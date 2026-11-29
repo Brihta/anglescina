@@ -1296,3 +1296,94 @@ html { height: 100%; }
   .match-tile-lang { font-size: 0.55rem; }
   .achievement-toast { right: 12px; bottom: 12px; max-width: calc(100vw - 24px); }
 }
+
+/* ═══════════════════════════════════════
+   RAČUN (racun.js): prijava, pregled razreda
+═══════════════════════════════════════ */
+.racun-btn {
+  flex-shrink: 0; display: flex; align-items: center; gap: 6px;
+  height: 36px; padding: 0 12px 0 8px; margin-left: auto;
+  border: none; border-radius: 10px; background: rgba(255,255,255,0.15);
+  color: #fff; cursor: pointer; font: 600 0.9rem 'Source Sans 3', sans-serif;
+  max-width: 190px; transition: background 0.2s;
+}
+.racun-btn:hover { background: rgba(255,255,255,0.28); }
+.racun-btn .rc-av { font-size: 1.15rem; line-height: 1; }
+.racun-btn .rc-ime { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.toolbar-top .toolbar-summary + .racun-btn { margin-left: 0; }
+
+.rc-overlay {
+  position: fixed; inset: 0; z-index: 6000; display: flex; align-items: flex-start; justify-content: center;
+  padding: 5vh 12px; overflow-y: auto; background: rgba(0,0,0,0.6); backdrop-filter: blur(6px);
+  animation: overlayFadeIn 0.25s ease forwards;
+}
+.rc-box {
+  position: relative; width: 100%; max-width: 400px; padding: 28px 26px 22px;
+  background: #fff; color: #2d2350; border-radius: 22px; box-shadow: 0 24px 70px rgba(0,0,0,0.45);
+  display: flex; flex-direction: column; gap: 10px; text-align: center;
+}
+.rc-box.rc-wide { max-width: 1000px; text-align: left; }
+.rc-box h2 { margin: 0; font-family: 'Oswald', sans-serif; font-size: 1.5rem; color: #4b2a8a; }
+.rc-box h3 { margin: 14px 0 4px; font-family: 'Oswald', sans-serif; font-size: 1.15rem; color: #4b2a8a; }
+.rc-x {
+  position: absolute; top: 12px; right: 12px; width: 34px; height: 34px; border: none; border-radius: 10px;
+  background: #f0ecfa; color: #4b2a8a; font-size: 1rem; cursor: pointer;
+}
+.rc-big { font-size: 3rem; line-height: 1; }
+.rc-sub { margin: 0; color: #6b6290; font-size: 0.95rem; }
+.rc-note { margin: 0; color: #8a83a8; font-size: 0.8rem; }
+.rc-label { text-align: left; font-weight: 700; font-size: 0.85rem; color: #4b2a8a; margin-top: 4px; }
+.rc-input {
+  width: 100%; padding: 11px 13px; border: 2px solid #ddd5f3; border-radius: 12px;
+  font: 600 1rem 'Source Sans 3', sans-serif; color: #2d2350; background: #faf8ff;
+}
+.rc-input:focus { outline: none; border-color: #764ba2; }
+.rc-btn {
+  margin-top: 6px; padding: 12px 20px; border: none; border-radius: 13px; cursor: pointer;
+  background: linear-gradient(135deg, #667eea, #764ba2); color: #fff;
+  font: 700 1.05rem 'Oswald', sans-serif; letter-spacing: 0.04em;
+}
+.rc-btn:disabled { opacity: 0.6; cursor: default; }
+.rc-btn-sec { background: #f0ecfa; color: #4b2a8a; }
+.rc-small { margin: 0; padding: 9px 16px; font-size: 0.95rem; flex-shrink: 0; }
+.rc-link { background: none; border: none; color: #764ba2; font: 600 0.9rem 'Source Sans 3', sans-serif; cursor: pointer; text-decoration: none; padding: 4px; }
+.rc-link:hover { text-decoration: underline; }
+.rc-msg { color: #c0392b; font-weight: 600; font-size: 0.92rem; min-height: 1em; margin: 0; }
+.rc-row { display: flex; gap: 10px; align-items: center; }
+.rc-sel { flex: 1; max-width: 340px; }
+
+.rc-slots { display: flex; gap: 8px; justify-content: center; }
+.rc-slots span {
+  width: 52px; height: 52px; border-radius: 14px; border: 2px dashed #cfc4ee;
+  display: flex; align-items: center; justify-content: center; font-size: 1.8rem;
+}
+.rc-slots span.full { border-style: solid; border-color: #764ba2; background: #f3eefc; }
+.rc-animals { display: grid; grid-template-columns: repeat(6, 1fr); gap: 6px; margin-top: 10px; }
+.rc-animals button {
+  aspect-ratio: 1; border: none; border-radius: 12px; background: #f0ecfa; font-size: 1.7rem; cursor: pointer;
+  transition: transform 0.1s;
+}
+.rc-animals button:active { transform: scale(0.9); }
+.rc-animals-row { display: flex; justify-content: space-between; align-items: center; font-size: 0.85rem; color: #6b6290; margin-top: 4px; }
+
+.rc-table-wrap { overflow-x: auto; border: 1px solid #ece6f8; border-radius: 14px; }
+.rc-table { width: 100%; border-collapse: collapse; font-size: 0.9rem; }
+.rc-table th { position: sticky; top: 0; background: #f6f2fd; color: #4b2a8a; font-size: 0.78rem; text-transform: uppercase; letter-spacing: 0.03em; padding: 8px 8px; text-align: center; white-space: nowrap; }
+.rc-table th:first-child { text-align: left; }
+.rc-table td { padding: 7px 8px; border-top: 1px solid #f0ecf7; }
+.rc-table tr.rc-nic td { color: #aaa3c2; }
+.rc-uc { white-space: nowrap; font-weight: 600; }
+.rc-num { text-align: center; white-space: nowrap; font-variant-numeric: tabular-nums; }
+.rc-pill { display: inline-block; min-width: 2.4em; padding: 2px 7px; border-radius: 999px; font-weight: 700; font-size: 0.82rem; }
+.rc-ok  { background: #dcf5e3; color: #1e7a3c; }
+.rc-mid { background: #fff1cc; color: #8a6200; }
+.rc-low { background: #fde0dd; color: #b0281a; }
+.rc-tezke { list-style: none; padding: 0; margin: 0; display: flex; flex-direction: column; gap: 6px; }
+.rc-tezke li { padding: 6px 10px; background: #faf8ff; border-radius: 10px; }
+.rc-dim { color: #8a83a8; font-size: 0.85rem; }
+
+@media (max-width: 600px) {
+  .racun-btn .rc-ime { display: none; }
+  .racun-btn { padding: 0 8px; }
+  .rc-box { padding: 24px 16px 18px; }
+}

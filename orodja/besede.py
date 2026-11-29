@@ -1,0 +1,127 @@
+#!/usr/bin/env python3
+"""Brihta-ANG: zgradi podatke aplikacije iz seznamov besed v mapi `besede/`.
+
+Vsak nabor je ena datoteka `besede/<id>.txt` (id = ime datoteke, npr. unit6):
+
+    Naslov: Unit 6
+    # komentar
+    hair = lase
+    a big dog = velik pes
+    I like apples. = Rad imam jabolka.
+    funny = zabaven / smešen
+
+- Vsaka vrstica: angleško = slovensko (s presledkoma okoli =).
+- Več pravilnih oblik loči s » / « (pokažejo se skupaj).
+- Neobvezne glave: `Naslov:`, `Vrstni red:` (število, manjše je prej),
+  `Vse enote: ne` (nabor ne gre v »Vse enote«).
+
+Uporaba:
+    python3 orodja/besede.py --preveri   # samo preveri
+    python3 orodja/besede.py             # preveri in zapiše <id>.json in nabori.json
+"""
+import json, re, sys
+from pathlib import Path
+
+KOREN = Path(__file__).resolve().parent.parent
+MAPA = KOREN / "besede"
+GLAVE = {"naslov", "vrstni red", "vse enote"}
+
+
+def vrsta(en):
+    """word / phrase / sentence (enako kot je app ugibal doslej)."""
+    t = en.strip()
+    if re.search(r"[.!?]$", t):
+        return "sentence"
+    n = len(t.split("/")[0].split())
+    return "word" if n == 1 else "sentence" if n >= 5 else "phrase"
+
+
+def preberi(pot):
+    napake, opozorila = [], []
+    glava = {"naslov": pot.stem, "vrstni red": "100", "vse enote": "da"}
+    besede = []
+    for st, vrstica in enumerate(pot.read_text(encoding="utf-8").splitlines(), 1):
+        s = vrstica.strip()
+        if not s or s.startswith("#"):
+            continue
+        m = re.match(r"^([A-Za-zČŠŽčšž ]+):\s*(.*)$", s)
+        if m and m.group(1).strip().lower() in GLAVE and " = " not in s:
+            glava[m.group(1).strip().lower()] = m.group(2).strip()
+            continue
+        deli = s.split(" = ")
+        if len(deli) != 2 or not deli[0].strip() or not deli[1].strip():
+            napake.append(f"{pot.name}:{st}: pričakujem »angleško = slovensko«: {s}")
+            continue
+        en, sl = (re.sub(r"\s+", " ", d.strip()) for d in deli)
+        besede.append({"en": en, "sl": sl, "vrstica": st})
+
+    # podvojeno
+    po_en, po_sl = {}, {}
+    for b in besede:
+        po_en.setdefault(b["en"].lower(), []).append(b)
+        po_sl.setdefault(b["sl"].lower(), []).append(b)
+    for kljuc, sk in list(po_en.items()) + list(po_sl.items()):
+        if len(sk) < 2:
+            continue
+        vrst = ", ".join(str(b["vrstica"]) for b in sk)
+        if len({(b["en"].lower(), b["sl"].lower()) for b in sk}) == 1:
+            sporocilo = f"{pot.name}: podvojeno »{sk[0]['en']} = {sk[0]['sl']}« (vrstice {vrst})"
+            if sporocilo not in napake:
+                napake.append(sporocilo)
+        else:
+            napake.append(
+                f"{pot.name}: »{kljuc}« ima več prevodov (vrstice {vrst}); združi jih v eno vrstico z » / «, "
+                "sicer je pri kvizu pravilni odgovor lahko ponujen kot napačen")
+    if not besede:
+        napake.append(f"{pot.name}: ni nobene besede")
+    try:
+        red = int(glava["vrstni red"])
+    except ValueError:
+        napake.append(f"{pot.name}: »Vrstni red« mora biti število")
+        red = 100
+    nabor = {
+        "id": pot.stem,
+        "name": glava["naslov"],
+        "order": red,
+        "inAll": glava["vse enote"].lower() not in ("ne", "no"),
+        "items": [{"question": b["sl"], "answer": b["en"], "type": vrsta(b["en"])} for b in besede],
+    }
+    if not re.fullmatch(r"[a-z0-9_-]+", pot.stem):
+        napake.append(f"{pot.name}: ime datoteke naj ima samo male črke, številke, - in _ (npr. unit6.txt)")
+    return nabor, napake, opozorila
+
+
+def naravno(s):
+    return [int(t) if t.isdigit() else t for t in re.split(r"(\d+)", s)]
+
+
+def main():
+    samo_preveri = "--preveri" in sys.argv
+    datoteke = sorted(MAPA.glob("*.txt"), key=lambda p: naravno(p.stem))
+    nabori, napake = [], []
+    for p in datoteke:
+        n, nap, _ = preberi(p)
+        nabori.append(n)
+        napake += nap
+    for n in nabori:
+        print(f"  {n['name']:<14} {len(n['items']):>4}  ({n['id']}.txt)")
+    if napake:
+        print("\n❌ Napake:")
+        for n in napake:
+            print("  -", n)
+        sys.exit(1)
+    print(f"✅ {len(nabori)} naborov, {sum(len(n['items']) for n in nabori)} besed, brez napak.")
+    if samo_preveri:
+        return
+    nabori.sort(key=lambda n: (n["order"], naravno(n["id"])))
+    for n in nabori:
+        (KOREN / f"{n['id']}.json").write_text(
+            json.dumps(n["items"], ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
+    seznam = [{"id": n["id"], "name": n["name"], "url": f"{n['id']}.json",
+               "count": len(n["items"]), "inAll": n["inAll"]} for n in nabori]
+    (KOREN / "nabori.json").write_text(json.dumps(seznam, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
+    print("Zapisano: nabori.json in", ", ".join(f"{n['id']}.json" for n in nabori))
+
+
+if __name__ == "__main__":
+    main()

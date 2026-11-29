@@ -3,16 +3,21 @@ const SUBJECTS = [
   { id: "anglescina", name: "🇬🇧 Angleščina" },
 ];
 
-// 📗 Seznam naborov
-const DATASETS = [
-  { id: "all",      subject: "anglescina", name: "Vse besede",  url: "english_words.json" },
-  { id: "combined", subject: "anglescina", name: "Vse enote",   url: null, combined: ["unit1.json","unit2.json","unit3.json","unit4.json","unit5.json"] },
-  { id: "unit1",    subject: "anglescina", name: "Unit 1",      url: "unit1.json" },
-  { id: "unit2",    subject: "anglescina", name: "Unit 2",      url: "unit2.json" },
-  { id: "unit3",    subject: "anglescina", name: "Unit 3",      url: "unit3.json" },
-  { id: "unit4",    subject: "anglescina", name: "Unit 4",      url: "unit4.json" },
-  { id: "unit5",    subject: "anglescina", name: "Unit 5",      url: "unit5.json" },
-];
+// 📗 Seznam naborov: nabori.json (zgradi ga orodja/besede.py iz mape besede/)
+let DATASETS = [];
+
+async function loadDatasets() {
+  const resp = await fetch('nabori.json?t=' + Date.now());
+  if (!resp.ok) throw new Error('Ni nabori.json');
+  const list = await resp.json();
+  // english_words je imel id "all": ohrani ga, da ostane shranjena izbira in statistika
+  const sets = list.map(n => ({ id: n.id === 'english_words' ? 'all' : n.id, subject: 'anglescina', name: n.name, url: n.url }));
+  const units = list.filter(n => n.inAll).map(n => n.url);
+  const firstUnit = list.findIndex(n => n.inAll);
+  const combined = { id: 'combined', subject: 'anglescina', name: 'Vse enote', url: null, combined: units };
+  if (units.length > 1) sets.splice(firstUnit < 0 ? sets.length : firstUnit, 0, combined);
+  DATASETS = sets;
+}
 const SELECT_KEY     = "anki_dataset_id";
 const SUBJECT_KEY    = "anki_subject_id";
 const SCORE_KEY      = "anki_quiz_score";
@@ -21,6 +26,10 @@ const STREAK_DATE_KEY = "anki_last_date";
 const STREAK_COUNT_KEY = "anki_daily_streak";
 const STREAK_MAX_KEY  = "anki_max_streak";
 const ACHIEVEMENTS_KEY = "anki_achievements";
+
+// Prijavljenemu učencu sporoči, da se je stanje spremenilo (racun.js ga shrani).
+function shraniNaRacun() { if (typeof Racun !== 'undefined') Racun.spremeba(); }
+const jePrijavljen = () => typeof Racun !== 'undefined' && !!Racun.ucenec;
 
 function getUnitStats() {
   try { return JSON.parse(localStorage.getItem(UNIT_STATS_KEY) || '{}'); }
@@ -55,6 +64,7 @@ function markDailyActivity() {
   localStorage.setItem(STREAK_DATE_KEY,  today);
   localStorage.setItem(STREAK_COUNT_KEY, newCount);
   localStorage.setItem(STREAK_MAX_KEY,   newMax);
+  shraniNaRacun();
 }
 
 function renderStreakBadge() {
@@ -94,6 +104,7 @@ function unlockAchievement(id) {
   if (unlocked.includes(id)) return false;
   unlocked.push(id);
   localStorage.setItem(ACHIEVEMENTS_KEY, JSON.stringify(unlocked));
+  shraniNaRacun();
   const ach = ACHIEVEMENTS.find(a => a.id === id);
   if (ach) showAchievementToast(ach);
   return true;
@@ -150,6 +161,7 @@ function recordWordStat(slovenian, unitId, isCorrect) {
   stats._words[slovenian].attempts++;
   if (isCorrect) stats._words[slovenian].correct++;
   localStorage.setItem(UNIT_STATS_KEY, JSON.stringify(stats));
+  shraniNaRacun();
 }
 let currentSubject = localStorage.getItem(SUBJECT_KEY) || "anglescina";
 let MASTER_DATA  = [];
@@ -361,7 +373,7 @@ function applyFilters() {
   const showSentences = document.getElementById('chkSentences').checked;
   let filtered = MASTER_DATA.filter(item => {
     const eng = item.answer ?? item.english ?? "";
-    const cat = getCategory(eng);
+    const cat = item.type || getCategory(eng);
     if (cat === "word"     && showWords)     return true;
     if (cat === "phrase"   && showPhrases)   return true;
     if (cat === "sentence" && showSentences) return true;
@@ -499,6 +511,7 @@ function updateScoreHUD(score, streak) {
   document.getElementById('ranksPopup').addEventListener('click', e => e.stopPropagation());
 
   document.getElementById('resetScoreBtn').addEventListener('click', () => {
+    if (jePrijavljen()) { alert('Ko si prijavljen/-a, se rezultat shranjuje na tvoj račun in ga ne moreš ponastaviti.'); return; }
     if (confirm('Res želiš ponastaviti rezultat na nič?')) {
       localStorage.setItem(SCORE_KEY, '0');
       if (window.quizApp) { window.quizApp.score = 0; window.quizApp.streak = 0; window.quizApp.render(); }
@@ -622,7 +635,7 @@ class QuizApp {
       this.streak++;
       const pts = getMultiplier(this.streak);
       this.score += pts;
-      localStorage.setItem(SCORE_KEY, this.score);
+      localStorage.setItem(SCORE_KEY, this.score); shraniNaRacun();
       const newMult = getMultiplier(this.streak);
       feedback.className = 'quiz-feedback feedback-correct';
       feedback.innerHTML = `✅ Pravilno! <strong>+${pts} točk${pts > 1 ? ` (×${pts})` : ''}</strong>${newMult > mult ? `<br>🔥 Množilnik ×${newMult} aktiviran!` : this.streak >= 2 ? `<br>🔥 Niz: ${this.streak} zapored!` : ''}`;
@@ -630,7 +643,7 @@ class QuizApp {
       SoundFX.wrong();
       this.streak = 0;
       this.score = Math.max(0, this.score - 1);
-      localStorage.setItem(SCORE_KEY, this.score);
+      localStorage.setItem(SCORE_KEY, this.score); shraniNaRacun();
       feedback.className = 'quiz-feedback feedback-wrong';
       feedback.innerHTML = `❌ Narobe! <strong>-1 točka</strong> · Pravilen odgovor: <strong>${escapeHtml(correct)}</strong>`;
     }
@@ -1280,10 +1293,11 @@ function renderStatsPanel() {
     <div class="stats-units">${unitRowsHTML}</div>
     ${weakHTML}
     ${achHTML}
-    <button class="stats-reset-btn" id="statsResetBtn">↺ Ponastavi statistiko</button>
+    ${jePrijavljen() ? '' : '<button class="stats-reset-btn" id="statsResetBtn">↺ Ponastavi statistiko</button>'}
   `;
 
-  document.getElementById('statsResetBtn').addEventListener('click', () => {
+  const resetBtn = document.getElementById('statsResetBtn');
+  if (resetBtn) resetBtn.addEventListener('click', () => {
     if (confirm('Res želiš ponastaviti vso statistiko napredka?')) {
       localStorage.removeItem(UNIT_STATS_KEY);
       renderStatsPanel();
@@ -1552,7 +1566,6 @@ async function loadAllUnitsPool() {
 
 // ── Init ──────────────────────────────────────────────────────────────────────
 buildSubjectSelect();
-buildDatasetSelect();
 const reloadBtn = document.getElementById("reloadBtn");
 
 // Subject change
@@ -1635,4 +1648,15 @@ updateScoreHUD(parseInt(localStorage.getItem(SCORE_KEY) || '0'), 0);
 markDailyActivity();
 renderStreakBadge();
 checkAchievements();
-loadAllUnitsPool().then(() => reloadBtn.click());
+loadDatasets()
+  .then(() => {
+    buildDatasetSelect();
+    if (typeof updateSummary === 'function') updateSummary();
+    return loadAllUnitsPool();
+  })
+  .then(() => reloadBtn.click())
+  .catch(err => {
+    console.error(err);
+    setFaceText(document.getElementById('cardFront'), "Napaka pri nalaganju naborov 😢");
+    setFaceText(document.getElementById('cardBack'),  "(preveri nabori.json)");
+  });

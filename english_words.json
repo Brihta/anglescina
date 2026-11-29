@@ -1,810 +1,1007 @@
 [
   {
     "question": "badminton",
-    "answer": "badminton"
+    "answer": "badminton",
+    "type": "word"
   },
   {
     "question": "tenis",
-    "answer": "tennis"
+    "answer": "tennis",
+    "type": "word"
   },
   {
     "question": "namizni tenis",
-    "answer": "table tennis"
+    "answer": "table tennis",
+    "type": "phrase"
   },
   {
     "question": "deskanje na snegu",
-    "answer": "snowboarding"
+    "answer": "snowboarding",
+    "type": "word"
   },
   {
     "question": "lopar",
-    "answer": "racket"
+    "answer": "racket",
+    "type": "word"
   },
   {
     "question": "smuči",
-    "answer": "skis"
+    "answer": "skis",
+    "type": "word"
   },
   {
     "question": "poglej",
-    "answer": "look"
+    "answer": "look",
+    "type": "word"
   },
   {
     "question": "poslušaj",
-    "answer": "listen"
+    "answer": "listen",
+    "type": "word"
   },
   {
     "question": "odpri",
-    "answer": "open"
+    "answer": "open",
+    "type": "word"
   },
   {
     "question": "zapri",
-    "answer": "close"
+    "answer": "close",
+    "type": "word"
   },
   {
     "question": "stoj",
-    "answer": "stand"
+    "answer": "stand",
+    "type": "word"
   },
   {
     "question": "nasmehni se",
-    "answer": "smile"
+    "answer": "smile",
+    "type": "word"
   },
   {
     "question": "smej se",
-    "answer": "laugh"
+    "answer": "laugh",
+    "type": "word"
   },
   {
     "question": "prinesi",
-    "answer": "bring"
+    "answer": "bring",
+    "type": "word"
   },
   {
     "question": "poljubi",
-    "answer": "kiss"
+    "answer": "kiss",
+    "type": "word"
   },
   {
     "question": "dotakni se",
-    "answer": "touch"
+    "answer": "touch",
+    "type": "word"
   },
   {
     "question": "sanjaj",
-    "answer": "dream"
+    "answer": "dream",
+    "type": "word"
   },
   {
     "question": "kuhaj",
-    "answer": "cook"
+    "answer": "cook",
+    "type": "word"
   },
   {
     "question": "peci",
-    "answer": "bake"
+    "answer": "bake",
+    "type": "word"
   },
   {
     "question": "postavi",
-    "answer": "put"
+    "answer": "put",
+    "type": "word"
   },
   {
     "question": "obiraj sadje",
-    "answer": "pick fruit"
+    "answer": "pick fruit",
+    "type": "phrase"
   },
   {
     "question": "vstani",
-    "answer": "get up"
+    "answer": "get up",
+    "type": "phrase"
   },
   {
     "question": "zajtrkuj",
-    "answer": "have breakfast"
+    "answer": "have breakfast",
+    "type": "phrase"
   },
   {
     "question": "obleci se",
-    "answer": "get dressed"
+    "answer": "get dressed",
+    "type": "phrase"
   },
   {
     "question": "pojdi v šolo",
-    "answer": "go to school"
+    "answer": "go to school",
+    "type": "phrase"
   },
   {
     "question": "igraj se zunaj",
-    "answer": "play outside"
+    "answer": "play outside",
+    "type": "phrase"
   },
   {
     "question": "beri",
-    "answer": "read"
+    "answer": "read",
+    "type": "word"
   },
   {
     "question": "piši",
-    "answer": "write"
+    "answer": "write",
+    "type": "word"
   },
   {
     "question": "jahaj / vozi",
-    "answer": "ride"
+    "answer": "ride",
+    "type": "word"
   },
   {
     "question": "recikliraj",
-    "answer": "recycle"
+    "answer": "recycle",
+    "type": "word"
   },
   {
     "question": "onesnažuj",
-    "answer": "pollute"
+    "answer": "pollute",
+    "type": "word"
   },
   {
     "question": "riši",
-    "answer": "draw"
+    "answer": "draw",
+    "type": "word"
   },
   {
     "question": "skopaj se",
-    "answer": "have a bath"
+    "answer": "have a bath",
+    "type": "phrase"
   },
   {
     "question": "tuširaj se",
-    "answer": "have a shower"
+    "answer": "have a shower",
+    "type": "phrase"
   },
   {
     "question": "slikaj",
-    "answer": "paint"
+    "answer": "paint",
+    "type": "word"
   },
   {
     "question": "postelji",
-    "answer": "make my bed"
+    "answer": "make my bed",
+    "type": "phrase"
   },
   {
     "question": "uči se",
-    "answer": "study / learn"
+    "answer": "study / learn",
+    "type": "word"
   },
   {
     "question": "ujemi avtobus",
-    "answer": "catch the bus"
+    "answer": "catch the bus",
+    "type": "phrase"
   },
   {
     "question": "pojdi peš v šolo",
-    "answer": "walk to school"
+    "answer": "walk to school",
+    "type": "phrase"
   },
   {
     "question": "pouk",
-    "answer": "have lessons"
+    "answer": "have lessons",
+    "type": "phrase"
   },
   {
     "question": "ščetkaj zobe",
-    "answer": "brush my teeth"
+    "answer": "brush my teeth",
+    "type": "phrase"
   },
   {
     "question": "išči školjke",
-    "answer": "look for seashells"
+    "answer": "look for seashells",
+    "type": "phrase"
   },
   {
     "question": "naredi snežaka",
-    "answer": "make a snowman"
+    "answer": "make a snowman",
+    "type": "phrase"
   },
   {
     "question": "imej piknik",
-    "answer": "have a picnic"
+    "answer": "have a picnic",
+    "type": "phrase"
   },
   {
     "question": "peci kostanj",
-    "answer": "bake chestnuts"
+    "answer": "bake chestnuts",
+    "type": "phrase"
   },
   {
     "question": "čisti",
-    "answer": "clean"
+    "answer": "clean",
+    "type": "word"
   },
   {
     "question": "zalivaj",
-    "answer": "water"
+    "answer": "water",
+    "type": "word"
   },
   {
     "question": "hraniti",
-    "answer": "feed"
+    "answer": "feed",
+    "type": "word"
   },
   {
     "question": "bela",
-    "answer": "white"
+    "answer": "white",
+    "type": "word"
   },
   {
     "question": "rumena",
-    "answer": "yellow"
+    "answer": "yellow",
+    "type": "word"
   },
   {
     "question": "oranžna",
-    "answer": "orange"
+    "answer": "orange",
+    "type": "word"
   },
   {
     "question": "rdeča",
-    "answer": "red"
+    "answer": "red",
+    "type": "word"
   },
   {
     "question": "roza",
-    "answer": "pink"
+    "answer": "pink",
+    "type": "word"
   },
   {
     "question": "vijolična",
-    "answer": "purple"
+    "answer": "purple",
+    "type": "word"
   },
   {
     "question": "modra",
-    "answer": "blue"
+    "answer": "blue",
+    "type": "word"
   },
   {
     "question": "svetlo modra",
-    "answer": "light blue"
+    "answer": "light blue",
+    "type": "phrase"
   },
   {
     "question": "temno modra",
-    "answer": "dark blue"
+    "answer": "dark blue",
+    "type": "phrase"
   },
   {
     "question": "zelena",
-    "answer": "green"
+    "answer": "green",
+    "type": "word"
   },
   {
     "question": "rjava",
-    "answer": "brown"
+    "answer": "brown",
+    "type": "word"
   },
   {
     "question": "črna",
-    "answer": "black"
+    "answer": "black",
+    "type": "word"
   },
   {
     "question": "siva",
-    "answer": "grey"
+    "answer": "grey",
+    "type": "word"
   },
   {
     "question": "zlata",
-    "answer": "gold"
+    "answer": "gold",
+    "type": "word"
   },
   {
     "question": "srebrna",
-    "answer": "silver"
+    "answer": "silver",
+    "type": "word"
   },
   {
     "question": "trikotnik",
-    "answer": "triangle"
+    "answer": "triangle",
+    "type": "word"
   },
   {
     "question": "trikotna oblika",
-    "answer": "triangular"
+    "answer": "triangular",
+    "type": "word"
   },
   {
     "question": "kvadrat",
-    "answer": "square"
+    "answer": "square",
+    "type": "word"
   },
   {
     "question": "pravokotnik",
-    "answer": "rectangle"
+    "answer": "rectangle",
+    "type": "word"
   },
   {
     "question": "pravokotna oblika",
-    "answer": "rectangular"
+    "answer": "rectangular",
+    "type": "word"
   },
   {
     "question": "srce",
-    "answer": "heart"
+    "answer": "heart",
+    "type": "word"
   },
   {
     "question": "krog",
-    "answer": "circle"
+    "answer": "circle",
+    "type": "word"
   },
   {
     "question": "okrogla",
-    "answer": "circular"
+    "answer": "circular",
+    "type": "word"
   },
   {
     "question": "ravna",
-    "answer": "straight"
+    "answer": "straight",
+    "type": "word"
   },
   {
     "question": "četrt",
-    "answer": "quarter"
+    "answer": "quarter",
+    "type": "word"
   },
   {
     "question": "minuta",
-    "answer": "minute"
+    "answer": "minute",
+    "type": "word"
   },
   {
     "question": "ura",
-    "answer": "hour"
+    "answer": "hour",
+    "type": "word"
   },
   {
     "question": "pol",
-    "answer": "half"
+    "answer": "half",
+    "type": "word"
   },
   {
     "question": "ura (na zapestju)",
-    "answer": "watch"
+    "answer": "watch",
+    "type": "word"
   },
   {
     "question": "ura na steni",
-    "answer": "clock"
+    "answer": "clock",
+    "type": "word"
   },
   {
     "question": "stolpna ura",
-    "answer": "tower clock"
+    "answer": "tower clock",
+    "type": "phrase"
   },
   {
     "question": "hiša",
-    "answer": "house"
+    "answer": "house",
+    "type": "word"
   },
   {
     "question": "stanovanje",
-    "answer": "flat"
+    "answer": "flat",
+    "type": "word"
   },
   {
     "question": "kmetija",
-    "answer": "farmhouse"
+    "answer": "farmhouse",
+    "type": "word"
   },
   {
     "question": "nebotičnik",
-    "answer": "skyscraper"
+    "answer": "skyscraper",
+    "type": "word"
   },
   {
     "question": "blok",
-    "answer": "block of flats"
+    "answer": "block of flats",
+    "type": "phrase"
   },
   {
     "question": "iglu",
-    "answer": "igloo"
+    "answer": "igloo",
+    "type": "word"
   },
   {
     "question": "šotor",
-    "answer": "tent"
+    "answer": "tent",
+    "type": "word"
   },
   {
     "question": "indijanski šotor tipi",
-    "answer": "teepee"
+    "answer": "teepee",
+    "type": "word"
   },
   {
     "question": "hiša na drevesu",
-    "answer": "treehouse"
+    "answer": "treehouse",
+    "type": "word"
   },
   {
     "question": "grad",
-    "answer": "castle"
+    "answer": "castle",
+    "type": "word"
   },
   {
     "question": "hiša dvojček",
-    "answer": "semi-detached house"
+    "answer": "semi-detached house",
+    "type": "phrase"
   },
   {
     "question": "samostojna hiša",
-    "answer": "detached house"
+    "answer": "detached house",
+    "type": "phrase"
   },
   {
     "question": "kuhinja",
-    "answer": "kitchen"
+    "answer": "kitchen",
+    "type": "word"
   },
   {
     "question": "stranišče",
-    "answer": "toilet"
+    "answer": "toilet",
+    "type": "word"
   },
   {
     "question": "dnevna soba",
-    "answer": "living room"
+    "answer": "living room",
+    "type": "phrase"
   },
   {
     "question": "jedilnica",
-    "answer": "dining room"
+    "answer": "dining room",
+    "type": "phrase"
   },
   {
     "question": "hodnik",
-    "answer": "hall"
+    "answer": "hall",
+    "type": "word"
   },
   {
     "question": "garaža",
-    "answer": "garage"
+    "answer": "garage",
+    "type": "word"
   },
   {
     "question": "balkon",
-    "answer": "balcony"
+    "answer": "balcony",
+    "type": "word"
   },
   {
     "question": "Japonska",
-    "answer": "Japan"
+    "answer": "Japan",
+    "type": "word"
   },
   {
     "question": "Indija",
-    "answer": "India"
+    "answer": "India",
+    "type": "word"
   },
   {
     "question": "Islandija",
-    "answer": "Iceland"
+    "answer": "Iceland",
+    "type": "word"
   },
   {
     "question": "Avstralija",
-    "answer": "Australia"
+    "answer": "Australia",
+    "type": "word"
   },
   {
     "question": "Avstrija",
-    "answer": "Austria"
+    "answer": "Austria",
+    "type": "word"
   },
   {
     "question": "Afrika",
-    "answer": "Africa"
+    "answer": "Africa",
+    "type": "word"
   },
   {
     "question": "Francija",
-    "answer": "France"
+    "answer": "France",
+    "type": "word"
   },
   {
     "question": "glava",
-    "answer": "head"
+    "answer": "head",
+    "type": "word"
   },
   {
     "question": "oko",
-    "answer": "eye"
+    "answer": "eye",
+    "type": "word"
   },
   {
     "question": "uho",
-    "answer": "ear"
+    "answer": "ear",
+    "type": "word"
   },
   {
     "question": "lase",
-    "answer": "hair"
+    "answer": "hair",
+    "type": "word"
   },
   {
     "question": "nos",
-    "answer": "nose"
+    "answer": "nose",
+    "type": "word"
   },
   {
     "question": "usta",
-    "answer": "mouth"
+    "answer": "mouth",
+    "type": "word"
   },
   {
     "question": "zob",
-    "answer": "tooth"
+    "answer": "tooth",
+    "type": "word"
   },
   {
     "question": "telo",
-    "answer": "body"
+    "answer": "body",
+    "type": "word"
   },
   {
     "question": "noga",
-    "answer": "leg"
+    "answer": "leg",
+    "type": "word"
   },
   {
     "question": "roka",
-    "answer": "arm / hand"
+    "answer": "arm / hand",
+    "type": "word"
   },
   {
     "question": "stopalo",
-    "answer": "foot"
+    "answer": "foot",
+    "type": "word"
   },
   {
     "question": "prst",
-    "answer": "finger"
+    "answer": "finger",
+    "type": "word"
   },
   {
     "question": "prst na nogi",
-    "answer": "toe"
+    "answer": "toe",
+    "type": "word"
   },
   {
     "question": "vrat",
-    "answer": "neck"
+    "answer": "neck",
+    "type": "word"
   },
   {
     "question": "rama",
-    "answer": "shoulder"
+    "answer": "shoulder",
+    "type": "word"
   },
   {
     "question": "rep",
-    "answer": "tail"
+    "answer": "tail",
+    "type": "word"
   },
   {
     "question": "kljun",
-    "answer": "beak"
+    "answer": "beak",
+    "type": "word"
   },
   {
     "question": "luske",
-    "answer": "scales"
+    "answer": "scales",
+    "type": "word"
   },
   {
-    "question": "krilo",
-    "answer": "wing"
+    "question": "krilo (ptičje)",
+    "answer": "wing",
+    "type": "word"
   },
   {
     "question": "šapa",
-    "answer": "paw"
+    "answer": "paw",
+    "type": "word"
   },
   {
     "question": "kmečka žival",
-    "answer": "farm animal"
+    "answer": "farm animal",
+    "type": "phrase"
   },
   {
     "question": "domišljijsko bitje",
-    "answer": "imaginary creature"
+    "answer": "imaginary creature",
+    "type": "phrase"
   },
   {
     "question": "trava",
-    "answer": "grass"
+    "answer": "grass",
+    "type": "word"
   },
   {
     "question": "listi",
-    "answer": "leaves"
+    "answer": "leaves",
+    "type": "word"
   },
   {
     "question": "džungla",
-    "answer": "jungle"
+    "answer": "jungle",
+    "type": "word"
   },
   {
     "question": "gozd",
-    "answer": "forest"
+    "answer": "forest",
+    "type": "word"
   },
   {
     "question": "kača",
-    "answer": "snake"
+    "answer": "snake",
+    "type": "word"
   },
   {
     "question": "slon",
-    "answer": "elephant"
+    "answer": "elephant",
+    "type": "word"
   },
   {
     "question": "krokodil",
-    "answer": "crocodile"
+    "answer": "crocodile",
+    "type": "word"
   },
   {
     "question": "medved",
-    "answer": "bear"
+    "answer": "bear",
+    "type": "word"
   },
   {
     "question": "kenguru",
-    "answer": "kangaroo"
+    "answer": "kangaroo",
+    "type": "word"
   },
   {
     "question": "zebra",
-    "answer": "zebra"
+    "answer": "zebra",
+    "type": "word"
   },
   {
     "question": "papiga",
-    "answer": "parrot"
+    "answer": "parrot",
+    "type": "word"
   },
   {
     "question": "pingvin",
-    "answer": "penguin"
+    "answer": "penguin",
+    "type": "word"
   },
   {
     "question": "delfin",
-    "answer": "dolphin"
+    "answer": "dolphin",
+    "type": "word"
   },
   {
     "question": "tiger",
-    "answer": "tiger"
+    "answer": "tiger",
+    "type": "word"
   },
   {
     "question": "lev",
-    "answer": "lion"
+    "answer": "lion",
+    "type": "word"
   },
   {
     "question": "žirafa",
-    "answer": "giraffe"
+    "answer": "giraffe",
+    "type": "word"
   },
   {
     "question": "povodni konj",
-    "answer": "hippo"
+    "answer": "hippo",
+    "type": "word"
   },
   {
     "question": "nosorog",
-    "answer": "rhino"
+    "answer": "rhino",
+    "type": "word"
   },
   {
     "question": "osel",
-    "answer": "donkey"
+    "answer": "donkey",
+    "type": "word"
   },
   {
     "question": "metulj",
-    "answer": "butterfly"
+    "answer": "butterfly",
+    "type": "word"
   },
   {
     "question": "mravlja",
-    "answer": "ant"
+    "answer": "ant",
+    "type": "word"
   },
   {
     "question": "krava",
-    "answer": "cow"
+    "answer": "cow",
+    "type": "word"
   },
   {
     "question": "hlače",
-    "answer": "trousers"
+    "answer": "trousers",
+    "type": "word"
   },
   {
-    "question": "krilo",
-    "answer": "skirt"
+    "question": "krilo (oblačilo)",
+    "answer": "skirt",
+    "type": "word"
   },
   {
     "question": "srajca",
-    "answer": "shirt"
+    "answer": "shirt",
+    "type": "word"
   },
   {
     "question": "bluza",
-    "answer": "blouse"
+    "answer": "blouse",
+    "type": "word"
   },
   {
     "question": "obleka",
-    "answer": "dress"
+    "answer": "dress",
+    "type": "word"
   },
   {
     "question": "jakna",
-    "answer": "jacket"
+    "answer": "jacket",
+    "type": "word"
   },
   {
     "question": "plašč",
-    "answer": "coat"
+    "answer": "coat",
+    "type": "word"
   },
   {
     "question": "klobuk",
-    "answer": "hat"
+    "answer": "hat",
+    "type": "word"
   },
   {
     "question": "škornji",
-    "answer": "boots"
+    "answer": "boots",
+    "type": "word"
   },
   {
     "question": "čevlji",
-    "answer": "shoes"
+    "answer": "shoes",
+    "type": "word"
   },
   {
     "question": "japonke",
-    "answer": "flip flops"
+    "answer": "flip flops",
+    "type": "phrase"
   },
   {
     "question": "kopalke",
-    "answer": "swimsuit"
+    "answer": "swimsuit / swimming costume",
+    "type": "word"
   },
   {
     "question": "športni copati",
-    "answer": "trainers"
+    "answer": "trainers",
+    "type": "word"
   },
   {
     "question": "pižama",
-    "answer": "pyjamas"
+    "answer": "pyjamas",
+    "type": "word"
   },
   {
     "question": "šolska uniforma",
-    "answer": "school uniform"
-  },
-  {
-    "question": "kopalke",
-    "answer": "swimming costume"
+    "answer": "school uniform",
+    "type": "phrase"
   },
   {
     "question": "nočna srajca",
-    "answer": "nightdress"
+    "answer": "nightdress",
+    "type": "word"
   },
   {
     "question": "nahrbtnik",
-    "answer": "rucksack"
+    "answer": "rucksack",
+    "type": "word"
   },
   {
     "question": "sončna očala",
-    "answer": "sunglasses"
+    "answer": "sunglasses",
+    "type": "word"
   },
   {
     "question": "potapljaška cev",
-    "answer": "snorkel"
+    "answer": "snorkel",
+    "type": "word"
   },
   {
     "question": "kopalne hlače",
-    "answer": "swimming trunks"
+    "answer": "swimming trunks",
+    "type": "phrase"
   },
   {
     "question": "slovenščina",
-    "answer": "Slovene"
+    "answer": "Slovene",
+    "type": "word"
   },
   {
     "question": "športna vzgoja",
-    "answer": "P.E."
+    "answer": "P.E.",
+    "type": "sentence"
   },
   {
     "question": "matematika",
-    "answer": "Maths"
+    "answer": "Maths",
+    "type": "word"
   },
   {
     "question": "geografija",
-    "answer": "Geography"
+    "answer": "Geography",
+    "type": "word"
   },
   {
     "question": "angleščina",
-    "answer": "English"
+    "answer": "English",
+    "type": "word"
   },
   {
     "question": "francoščina",
-    "answer": "French"
+    "answer": "French",
+    "type": "word"
   },
   {
     "question": "nemščina",
-    "answer": "German"
+    "answer": "German",
+    "type": "word"
   },
   {
     "question": "naravoslovje",
-    "answer": "Science"
+    "answer": "Science",
+    "type": "word"
   },
   {
     "question": "kuhanje",
-    "answer": "Cookery"
+    "answer": "Cookery",
+    "type": "word"
   },
   {
     "question": "likovna vzgoja",
-    "answer": "Art"
+    "answer": "Art",
+    "type": "word"
   },
   {
     "question": "glasbena vzgoja",
-    "answer": "Music"
+    "answer": "Music",
+    "type": "word"
   },
   {
     "question": "tehnika",
-    "answer": "Technology"
+    "answer": "Technology",
+    "type": "word"
   },
   {
     "question": "računalništvo",
-    "answer": "Computing"
+    "answer": "Computing",
+    "type": "word"
   },
   {
     "question": "zgodovina",
-    "answer": "History"
+    "answer": "History",
+    "type": "word"
   },
   {
     "question": "telovadnica",
-    "answer": "gym"
+    "answer": "gym",
+    "type": "word"
   },
   {
     "question": "plesna šola",
-    "answer": "dance school"
+    "answer": "dance school",
+    "type": "phrase"
   },
   {
     "question": "šolski zbor",
-    "answer": "school choir"
+    "answer": "school choir",
+    "type": "phrase"
   },
   {
     "question": "glasbene ure",
-    "answer": "music lessons"
+    "answer": "music lessons",
+    "type": "phrase"
   },
   {
     "question": "balet",
-    "answer": "ballet"
+    "answer": "ballet",
+    "type": "word"
   },
   {
     "question": "dramski krožek",
-    "answer": "drama club"
+    "answer": "drama club",
+    "type": "phrase"
   },
   {
     "question": "keramični tečaj",
-    "answer": "pottery class"
+    "answer": "pottery class",
+    "type": "phrase"
   },
   {
     "question": "gimnastika",
-    "answer": "gymnastics"
+    "answer": "gymnastics",
+    "type": "word"
   },
   {
     "question": "tečaji slikanja",
-    "answer": "art classes"
+    "answer": "art classes",
+    "type": "phrase"
   },
   {
     "question": "tečaji francoščine",
-    "answer": "French classes"
+    "answer": "French classes",
+    "type": "phrase"
   },
   {
     "question": "šolski orkester",
-    "answer": "school orchestra"
+    "answer": "school orchestra",
+    "type": "phrase"
   },
   {
     "question": "aerobika",
-    "answer": "aerobics"
+    "answer": "aerobics",
+    "type": "word"
   },
   {
     "question": "operna hiša",
-    "answer": "opera house"
+    "answer": "opera house",
+    "type": "phrase"
   },
   {
     "question": "muzej",
-    "answer": "museum"
+    "answer": "museum",
+    "type": "word"
   },
   {
     "question": "kino",
-    "answer": "cinema"
+    "answer": "cinema",
+    "type": "word"
   },
   {
     "question": "cerkev",
-    "answer": "church"
+    "answer": "church",
+    "type": "word"
   },
   {
     "question": "tempelj",
-    "answer": "temple"
+    "answer": "temple",
+    "type": "word"
   },
   {
     "question": "stolp",
-    "answer": "tower"
+    "answer": "tower",
+    "type": "word"
   }
 ]

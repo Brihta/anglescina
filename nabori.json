@@ -1,0 +1,44 @@
+[
+  {
+    "id": "english_words",
+    "name": "Vse besede",
+    "url": "english_words.json",
+    "count": 201,
+    "inAll": false
+  },
+  {
+    "id": "unit1",
+    "name": "Unit 1",
+    "url": "unit1.json",
+    "count": 153,
+    "inAll": true
+  },
+  {
+    "id": "unit2",
+    "name": "Unit 2",
+    "url": "unit2.json",
+    "count": 169,
+    "inAll": true
+  },
+  {
+    "id": "unit3",
+    "name": "Unit 3",
+    "url": "unit3.json",
+    "count": 245,
+    "inAll": true
+  },
+  {
+    "id": "unit4",
+    "name": "Unit 4",
+    "url": "unit4.json",
+    "count": 259,
+    "inAll": true
+  },
+  {
+    "id": "unit5",
+    "name": "Unit 5",
+    "url": "unit5.json",
+    "count": 202,
+    "inAll": true
+  }
+]
