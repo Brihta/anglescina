@@ -1,6 +1,7 @@
 # Brihta-ANG: Vse besede
 # Vsaka vrstica: angleško = slovensko. Več pravilnih oblik loči z » / «.
 Naslov: Vse besede
+Emoji: 📚
 Vrstni red: 0
 Vse enote: ne
 

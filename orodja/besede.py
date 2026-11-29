@@ -13,18 +13,18 @@ Vsak nabor je ena datoteka `besede/<id>.txt` (id = ime datoteke, npr. unit6):
 - Vsaka vrstica: angleško = slovensko (s presledkoma okoli =).
 - Več pravilnih oblik loči s » / « (pokažejo se skupaj).
 - Neobvezne glave: `Naslov:`, `Vrstni red:` (število, manjše je prej),
-  `Vse enote: ne` (nabor ne gre v »Vse enote«).
+  `Vse enote: ne` (nabor ne gre v »Vse enote«), `Emoji:` (sličica na ploščici).
 
 Uporaba:
     python3 orodja/besede.py --preveri   # samo preveri
     python3 orodja/besede.py             # preveri in zapiše <id>.json in nabori.json
 """
-import json, re, sys
+import hashlib, json, re, sys
 from pathlib import Path
 
 KOREN = Path(__file__).resolve().parent.parent
 MAPA = KOREN / "besede"
-GLAVE = {"naslov", "vrstni red", "vse enote"}
+GLAVE = {"naslov", "vrstni red", "vse enote", "emoji"}
 
 
 def vrsta(en):
@@ -38,7 +38,7 @@ def vrsta(en):
 
 def preberi(pot):
     napake, opozorila = [], []
-    glava = {"naslov": pot.stem, "vrstni red": "100", "vse enote": "da"}
+    glava = {"naslov": pot.stem, "vrstni red": "100", "vse enote": "da", "emoji": ""}
     besede = []
     for st, vrstica in enumerate(pot.read_text(encoding="utf-8").splitlines(), 1):
         s = vrstica.strip()
@@ -84,6 +84,7 @@ def preberi(pot):
         "name": glava["naslov"],
         "order": red,
         "inAll": glava["vse enote"].lower() not in ("ne", "no"),
+        "emoji": glava["emoji"],
         "items": [{"question": b["sl"], "answer": b["en"], "type": vrsta(b["en"])} for b in besede],
     }
     if not re.fullmatch(r"[a-z0-9_-]+", pot.stem):
@@ -114,11 +115,14 @@ def main():
     if samo_preveri:
         return
     nabori.sort(key=lambda n: (n["order"], naravno(n["id"])))
+    seznam = []
     for n in nabori:
-        (KOREN / f"{n['id']}.json").write_text(
-            json.dumps(n["items"], ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
-    seznam = [{"id": n["id"], "name": n["name"], "url": f"{n['id']}.json",
-               "count": len(n["items"]), "inAll": n["inAll"]} for n in nabori]
+        vsebina = json.dumps(n["items"], ensure_ascii=False, indent=2) + "\n"
+        (KOREN / f"{n['id']}.json").write_text(vsebina, encoding="utf-8")
+        # ?v= se spremeni samo, ko se spremenijo besede: brskalnik sme datoteko hraniti
+        v = hashlib.sha1(vsebina.encode()).hexdigest()[:8]
+        seznam.append({"id": n["id"], "name": n["name"], "url": f"{n['id']}.json?v={v}",
+                       "count": len(n["items"]), "inAll": n["inAll"], "emoji": n["emoji"]})
     (KOREN / "nabori.json").write_text(json.dumps(seznam, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
     print("Zapisano: nabori.json in", ", ".join(f"{n['id']}.json" for n in nabori))
 

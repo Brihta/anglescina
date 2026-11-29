@@ -1,6 +1,7 @@
 # Brihta-ANG: Unit 3
 # Vsaka vrstica: angleško = slovensko. Več pravilnih oblik loči z » / «.
 Naslov: Unit 3
+Emoji: 🐹
 
 Puppy = Mladiček / Psiček
 Guinea pig = Morski prašiček

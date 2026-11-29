@@ -1,6 +1,43 @@
-# Brihta-ANG (brihta.github.io/anglescina)
+# Brihta · Angleščina (brihta.github.io/anglescina)
 
-Vadnica angleških besed: kartice, kviz, tekma s časom, povezovanje, spomin (`memory.html`).
+Vadnica angleških besed za učence. Domov → enota → način vadbe:
+
+| Način | Kaj dela |
+|---|---|
+| 🃏 Kartice | obrni, poslušaj, »Znam« / »Še vadim« |
+| 🎯 Kviz | izberi pravi prevod (SLO → EN ali EN → SLO) |
+| 👂 Poslušaj | sliši angleško besedo (britanski glas) in izbere zapis |
+| ✍️ Črkuj | napiše angleško besedo; namig doda naslednjo črko |
+| 🧩 Spajanje | vse ploščice odkrite, poveži pare |
+| 🧠 Spomin | skrite karte, poišči pare (najboljši rezultat ostane na napravi) |
+| ⏱️ Tekma | pet ravni (medalje), ura teče |
+| 🔁 Moje napake | besede, ki jih je zgrešil; vsak krog težje (izbira → poslušanje → pisanje) |
+
+Kviz, Poslušaj, Črkuj in Napake so krogi do 10 vprašanj z zvezdicami na koncu.
+
+**Napredek po besedah** (Leitnerjeve škatle, `js/stanje.js`): pravilen odgovor → škatla +1, napačen → 0.
+Škatla 3 ali več = »znam«. Napake so besede, ki jih je zgrešil in jih še ne zna; izginejo, ko jih
+3-krat zapored ve. Besede z napakami pridejo pogosteje, znane redko. S karticami pride beseda
+največ do škatle 2 (»znam« je treba pokazati v kvizu, poslušanju ali črkovanju). Povedi pridejo redkeje.
+
+## Zgradba
+
+```
+index.html            glava + <main id="app">
+css/app.css           oblika (Nunito, krem ozadje, kot Šola)
+js/main.js            zasloni in usmerjanje (#/, #/e/<nabor>, #/e/<nabor>/<način>, #/napake, #/napredek, #/ucitelj)
+js/podatki.js         nabori in besede (nabori.json)
+js/stanje.js          točke, niz dni, dosežki, škatle besed (localStorage anki_*)
+js/izbira.js          izbira besed, napačni odgovori, preverjanje črkovanja
+js/dosezki.js         rangi in dosežki
+js/racun.js           prijava, shranjevanje v Supabase, klici za učitelja
+js/ucitelj.js         pregled razredov
+js/zvok.js            zvočni učinki in izgovorjava (en-GB)
+js/nacini/*.js        načini (krog.js = kviz, poslušaj, črkuj, napake)
+pisave/               Nunito in barvni emojiji (strežemo sami, brez Google Fonts)
+```
+
+Brez gradnje: ES moduli, GitHub Pages.
 
 ## Dodajanje besed
 
@@ -9,6 +46,7 @@ ker jih zgradi skripta.
 
 ```
 Naslov: Unit 6
+Emoji: ⛄
 
 snowman = snežak
 sledge = sani
@@ -19,28 +57,32 @@ It is snowing. = Sneži.
 - Vrstica: `angleško = slovensko` (s presledkoma okoli `=`). `#` je komentar.
 - Več pravilnih prevodov iste besede daj v ENO vrstico, ločene z ` / `. Če je ista beseda
   v dveh vrsticah, lahko kviz pravilni odgovor ponudi kot napačnega (skripta to javi).
+  Pri črkovanju šteje vsaka oblika (`Mouse / Mice`), oklepaj je neobvezen (`cut (hair)`),
+  `To jump` sprejme tudi `jump`.
 - Enake slovenske besede z različnim pomenom loči v oklepaju: `wing = krilo (ptičje)`.
 - Nov nabor: nova datoteka, npr. `besede/unit6.txt` (ime z malimi črkami, brez presledkov).
-  V meniju se pojavi sam in gre v »Vse enote«. Neobvezne glave: `Vrstni red: 0` (prej v meniju),
-  `Vse enote: ne`.
-- Besede, fraze in povedi aplikacija loči sama (pika, klicaj ali vprašaj na koncu pomeni poved).
+  Na domači strani se pojavi sam in gre v »Vse enote«. Neobvezne glave: `Emoji:` (sličica na
+  ploščici), `Vrstni red: 0` (prej), `Vse enote: ne`.
+- Besede, zveze in povedi aplikacija loči sama (pika, klicaj ali vprašaj na koncu pomeni poved).
 
 Nato:
 
 ```
 python3 orodja/besede.py --preveri   # samo preveri
-python3 orodja/besede.py             # zgradi <id>.json in nabori.json
+python3 orodja/besede.py             # zgradi <id>.json?v=… in nabori.json
 ```
 
-in commit + push na `main`. Stran se osveži v 1 do 2 minutah.
+Nov emoji (npr. v `Emoji:`): `python3 orodja/emoji_pisava.py` (potrebuje fonttools in brotli).
+Nato commit + push na `main`. Stran se osveži v 1 do 2 minutah.
 
-## Prijava in napredek (od 29. 11. 2026)
+## Prijava in napredek
 
 - Prijava je z Brihta računom (isti kot na Šoli in v Brihta-MAT, 4 živali). Ker so vse strani na
-  brihta.github.io, je kdor je prijavljen na Šoli, prijavljen tudi tukaj. Koda: `racun.js`.
+  brihta.github.io, je kdor je prijavljen na Šoli, prijavljen tudi tukaj.
 - Brez prijave učenec vadi kot gost (vse ostane na napravi). Gostovo stanje se ob prijavi odloži
   in ob odjavi vrne, da se otroci na skupni napravi ne pomešajo.
-- Prijavljenemu se točke, niz dni, dosežki in statistika besed shranijo v Supabase
-  (`supabase_anglescina.sql`: tabeli `ang_stanje`, `ang_dnevi`). Pri dveh napravah zmaga večja vrednost.
-- Učitelj (prijava kot na Šoli) v meniju računa vidi pregled razreda: vaja ta teden, točnost po enotah,
-  najtežje besede. Imena učencev so samo v bazi, nikoli v repozitoriju.
+- Prijavljenemu se točke, niz dni, dosežki in škatle besed shranijo v Supabase
+  (`supabase_anglescina.sql`: tabeli `ang_stanje`, `ang_dnevi`). Pri dveh napravah zmaga večja
+  vrednost, škatla iz novejšega odgovora. Naprava odgovor strežnika vedno združi (nikoli prepiše).
+- Učitelj (prijava kot na Šoli) na `#/ucitelj` vidi pregled razreda: vaja ta teden, točnost,
+  znane besede, točnost po enotah, najtežje besede. Imena učencev so samo v bazi, nikoli v repozitoriju.

@@ -1,6 +1,7 @@
 # Brihta-ANG: Unit 5
 # Vsaka vrstica: angleško = slovensko. Več pravilnih oblik loči z » / «.
 Naslov: Unit 5
+Emoji: 🏙️
 
 Baker's = Pekarna
 Bank = Banka

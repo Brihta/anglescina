@@ -1,6 +1,7 @@
 # Brihta-ANG: Unit 2
 # Vsaka vrstica: angleško = slovensko. Več pravilnih oblik loči z » / «.
 Naslov: Unit 2
+Emoji: 👕
 
 coat = plašč
 blouse = bluza

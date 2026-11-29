@@ -38,8 +38,15 @@ returns int language sql immutable as $$
   select case when jsonb_typeof(j) = 'number' then least(greatest((j::text)::numeric, 0), 1000000000)::int else 0 end;
 $$;
 
--- Združi dva števca {ključ: {attempts, correct, unitId?}}: večja vrednost zmaga.
--- Tako se nič ne izgubi, ko učenec vadi na dveh napravah.
+-- Kot _ang_st, a za velika števila (čas v ms).
+create or replace function public._ang_st8(j jsonb)
+returns bigint language sql immutable as $$
+  select case when jsonb_typeof(j) = 'number' then least(greatest((j::text)::numeric, 0), 9e15)::bigint else 0 end;
+$$;
+
+-- Združi dva števca {ključ: {attempts, correct, unitId?, box?, seen?}}: večja vrednost zmaga.
+-- Tako se nič ne izgubi, ko učenec vadi na dveh napravah. Škatla (box 0..5, »znam« od 3 naprej)
+-- se vzame iz novejšega zapisa (seen = čas zadnjega odgovora v ms).
 create or replace function public._ang_stevci(a jsonb, b jsonb)
 returns jsonb language sql immutable as $$
   with x as (
@@ -52,6 +59,14 @@ returns jsonb language sql immutable as $$
              'correct',  greatest(public._ang_st(x.a->k->'correct'),  public._ang_st(x.b->k->'correct')))
            || case when jsonb_typeof(x.b->k->'unitId') = 'string' then jsonb_build_object('unitId', x.b->k->'unitId')
                    when jsonb_typeof(x.a->k->'unitId') = 'string' then jsonb_build_object('unitId', x.a->k->'unitId')
+                   else '{}'::jsonb end
+           || case when jsonb_typeof(x.b->k->'box') = 'number'
+                        and (jsonb_typeof(x.a->k->'box') <> 'number' or public._ang_st8(x.b->k->'seen') >= public._ang_st8(x.a->k->'seen'))
+                     then jsonb_build_object('box', least(public._ang_st(x.b->k->'box'), 5))
+                   when jsonb_typeof(x.a->k->'box') = 'number' then jsonb_build_object('box', least(public._ang_st(x.a->k->'box'), 5))
+                   else '{}'::jsonb end
+           || case when greatest(public._ang_st8(x.a->k->'seen'), public._ang_st8(x.b->k->'seen')) > 0
+                     then jsonb_build_object('seen', greatest(public._ang_st8(x.a->k->'seen'), public._ang_st8(x.b->k->'seen')))
                    else '{}'::jsonb end), '{}'::jsonb)
     from x, (select jsonb_object_keys(x.a) k from x union select jsonb_object_keys(x.b) from x) kk
    where length(k) <= 300;
@@ -168,6 +183,8 @@ begin
                'dni', coalesce((select count(*) from ang_dnevi d where d.student_id = u.id), 0),
                'tocke', public._ang_st(a.stanje->'score'),
                'niz', public._ang_st(a.stanje->'streak'->'count'),
+               'znanih', coalesce((select count(*) from jsonb_each(case when jsonb_typeof(a.stanje->'words') = 'object' then a.stanje->'words' end) w(k, v)
+                                    where public._ang_st(v->'box') >= 3), 0),
                'dosezkov', coalesce(jsonb_array_length(case when jsonb_typeof(a.stanje->'achievements') = 'array'
                                                          then a.stanje->'achievements' end), 0),
                'enote', coalesce(a.stanje->'units', '{}'::jsonb))

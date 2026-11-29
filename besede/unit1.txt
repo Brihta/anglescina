@@ -1,6 +1,7 @@
 # Brihta-ANG: Unit 1
 # Vsaka vrstica: angleško = slovensko. Več pravilnih oblik loči z » / «.
 Naslov: Unit 1
+Emoji: 🙂
 
 hair = lase
 fingers = prsti na roki
