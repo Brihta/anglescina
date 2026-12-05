@@ -1,0 +1,33 @@
+# Brihta-ANG: Hrana (fraze)
+# Vir: seznami besed G. Š., razvrstitev po temah.
+Naslov: Hrana
+Emoji: 🍳
+Skupina: fraze
+Vrstni red: 6034
+
+What do you usually have for breakfast? = Kaj navadno ješ za zajtrk?
+yoghurt = jogurt
+muesli = kosmiči (müsli)
+bread = kruh
+rolls = žemljice
+jam = marmelada
+honey = med
+a boiled egg = kuhano jajce
+bacon = slanina
+cheese = sir
+Say cheese! = Nasmešek, prosim!
+fresh fish = sveža riba
+ice cream = sladoled
+onions = čebula
+potatoes = krompir
+courgettes = bučke
+barbecue = piknik z žarom
+That is my favourite dish. = To je moja najljubša jed.
+Try it! = Poskusi!
+delicious = slasten
+very sweet = zelo sladek
+tasty = okusen
+spicy = pekoč / oster
+yummy = njami
+It was very tasty. = Bilo je zelo okusno.
+I can't eat any more. = Ne morem več.

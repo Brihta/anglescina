@@ -1,0 +1,202 @@
+[
+  {
+    "question": "slovenščina",
+    "answer": "Slovene",
+    "type": "word"
+  },
+  {
+    "question": "šport / športna vzgoja",
+    "answer": "Sports",
+    "type": "word"
+  },
+  {
+    "question": "glasba / glasbena vzgoja",
+    "answer": "Music",
+    "type": "word"
+  },
+  {
+    "question": "likovna umetnost / likovna vzgoja",
+    "answer": "Art",
+    "type": "word"
+  },
+  {
+    "question": "ročna dela / tehnika / tehnična vzgoja",
+    "answer": "Craft",
+    "type": "word"
+  },
+  {
+    "question": "naravoslovje",
+    "answer": "Science",
+    "type": "word"
+  },
+  {
+    "question": "zgodovina",
+    "answer": "History",
+    "type": "word"
+  },
+  {
+    "question": "po pouku",
+    "answer": "after school",
+    "type": "phrase"
+  },
+  {
+    "question": "oglasna deska",
+    "answer": "a bulletin board",
+    "type": "phrase"
+  },
+  {
+    "question": "Si lahko sposodim tvoje ravnilo?",
+    "answer": "Can I borrow your ruler?",
+    "type": "sentence"
+  },
+  {
+    "question": "odmor",
+    "answer": "break",
+    "type": "word"
+  },
+  {
+    "question": "med odmorom",
+    "answer": "at the break time",
+    "type": "phrase"
+  },
+  {
+    "question": "računati",
+    "answer": "calculate",
+    "type": "word"
+  },
+  {
+    "question": "kalkulator",
+    "answer": "calculator",
+    "type": "word"
+  },
+  {
+    "question": "razred",
+    "answer": "class",
+    "type": "word"
+  },
+  {
+    "question": "razrednik / razredničarka",
+    "answer": "class teacher",
+    "type": "phrase"
+  },
+  {
+    "question": "spis",
+    "answer": "essay",
+    "type": "word"
+  },
+  {
+    "question": "napisati spis",
+    "answer": "write an essay",
+    "type": "phrase"
+  },
+  {
+    "question": "Naredi domačo nalogo.",
+    "answer": "Do your homework.",
+    "type": "sentence"
+  },
+  {
+    "question": "učiti se / naučiti se",
+    "answer": "learn",
+    "type": "word"
+  },
+  {
+    "question": "(šolska) ura",
+    "answer": "lesson",
+    "type": "word"
+  },
+  {
+    "question": "Naslednja ura je slovenščina.",
+    "answer": "Our next lesson is Slovene.",
+    "type": "sentence"
+  },
+  {
+    "question": "Smem iti na stranišče?",
+    "answer": "May I go to the loo?",
+    "type": "sentence"
+  },
+  {
+    "question": "Tudi matematika je lahko zabavna.",
+    "answer": "Maths can be fun too.",
+    "type": "sentence"
+  },
+  {
+    "question": "učenec / učenka",
+    "answer": "pupil",
+    "type": "word"
+  },
+  {
+    "question": "šolski predmeti",
+    "answer": "school subjects",
+    "type": "phrase"
+  },
+  {
+    "question": "šolske potrebščine",
+    "answer": "school things",
+    "type": "phrase"
+  },
+  {
+    "question": "pouk",
+    "answer": "school time",
+    "type": "phrase"
+  },
+  {
+    "question": "predmet",
+    "answer": "subject",
+    "type": "word"
+  },
+  {
+    "question": "šolski predmet",
+    "answer": "a school subject",
+    "type": "phrase"
+  },
+  {
+    "question": "naloga / vaja",
+    "answer": "task",
+    "type": "word"
+  },
+  {
+    "question": "Ali lahko uporabim tvoje ravnilo?",
+    "answer": "Can I use your ruler?",
+    "type": "sentence"
+  },
+  {
+    "question": "delovni zvezek",
+    "answer": "workbook",
+    "type": "word"
+  },
+  {
+    "question": "papir",
+    "answer": "paper",
+    "type": "word"
+  },
+  {
+    "question": "Dopolni manjkajoče črke.",
+    "answer": "Fill in the missing letters.",
+    "type": "sentence"
+  },
+  {
+    "question": "Vrzi kocko in zapiši.",
+    "answer": "Throw a dice and write.",
+    "type": "sentence"
+  },
+  {
+    "question": "Prepiši v zvezek.",
+    "answer": "Copy into your notebook.",
+    "type": "sentence"
+  },
+  {
+    "question": "Preberi in pobarvaj.",
+    "answer": "Read and colour.",
+    "type": "sentence"
+  },
+  {
+    "question": "Uporabi besede iz okvirja.",
+    "answer": "Use the words in the box.",
+    "type": "sentence"
+  },
+  {
+    "question": "Obkroži.",
+    "answer": "Circle.",
+    "type": "sentence"
+  }
+]

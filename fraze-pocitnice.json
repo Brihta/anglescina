@@ -1,0 +1,62 @@
+[
+  {
+    "question": "počitnice",
+    "answer": "holiday",
+    "type": "word"
+  },
+  {
+    "question": "na morje",
+    "answer": "to the seaside",
+    "type": "phrase"
+  },
+  {
+    "question": "v gorah",
+    "answer": "in the mountains",
+    "type": "phrase"
+  },
+  {
+    "question": "motor",
+    "answer": "motorbike",
+    "type": "word"
+  },
+  {
+    "question": "avtobus (turistični)",
+    "answer": "coach",
+    "type": "word"
+  },
+  {
+    "question": "peš",
+    "answer": "on foot",
+    "type": "phrase"
+  },
+  {
+    "question": "prijazen",
+    "answer": "friendly",
+    "type": "word"
+  },
+  {
+    "question": "domače živali",
+    "answer": "pets",
+    "type": "word"
+  },
+  {
+    "question": "ukvarjati se s športom",
+    "answer": "do sport",
+    "type": "phrase"
+  },
+  {
+    "question": "pešačiti",
+    "answer": "go walking",
+    "type": "phrase"
+  },
+  {
+    "question": "ogledovati si znamenitosti",
+    "answer": "go sightseeing",
+    "type": "phrase"
+  },
+  {
+    "question": "sprostiti se",
+    "answer": "relax",
+    "type": "word"
+  }
+]

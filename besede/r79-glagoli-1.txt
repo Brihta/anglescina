@@ -1,0 +1,40 @@
+# Brihta-ANG: Glagoli 1 (r79)
+# Vir: seznami besed G. Š., razvrstitev po temah.
+Naslov: Glagoli 1
+Emoji: 🏃
+Skupina: r79
+Vrstni red: 5017
+
+admire = občudovati
+admit = priznati
+against = proti
+appreciate = ceniti
+arrange = urediti
+arrive = prispeti
+ask = vprašati
+attend = udeležiti se
+avoid = izogibati se
+believe = verjeti
+bite = ugrizniti
+blow up = razstreliti / napihniti
+borrow = sposoditi si / izposoditi si
+bother = motiti
+bring = prinesti
+carry = nositi / prenašati
+choose = izbrati
+climb = plezati
+collect = zbirati
+cry = jokati
+dare = upati si
+dig = kopati
+dive = potopiti se / potapljati se
+divide = deliti
+do = narediti
+drag / pull = vleči
+fasten = pritrditi
+get = dobiti
+hate = sovražiti
+hear = slišati
+hide = skriti / skrivati
+hit = udariti / zadeti
+instruct = poučiti

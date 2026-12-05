@@ -1,0 +1,23 @@
+# Brihta-ANG: Svet in potovanja (r5)
+# Vir: seznami besed G. Š., razvrstitev po temah.
+Naslov: Svet in potovanja
+Emoji: ✈️
+Skupina: r5
+Vrstni red: 3013
+
+Africa = Afrika
+Australia = Avstralija
+boat = čoln
+car = avto
+compass = kompas
+cycle = kolesariti
+cycling = kolesarjenje
+drive = voziti
+drive a car = voziti avto
+Iceland = Islandija
+Japan = Japonska
+sail = jadro / jadrati
+sailing = jadranje
+sailing boat = jadrnica
+ship = ladja
+truck = tovornjak

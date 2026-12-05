@@ -1,0 +1,42 @@
+# Brihta-ANG: Glagoli 2 (r5)
+# Vir: seznami besed G. Š., razvrstitev po temah.
+Naslov: Glagoli 2
+Emoji: 🏃
+Skupina: r5
+Vrstni red: 3017
+
+excuse = oprostiti / odpustiti / opravičiti
+fall asleep = zaspati
+fancy = predstavljati si / domnevati / zamišljati si
+feed = nahraniti / hraniti / krmiti
+fight = boriti se / bojevati se
+find = najti / poiskati
+fly = leteti / letati / muha
+get = dobiti / kupiti / nabaviti
+get out of bed = vstati
+give = dati / nuditi / podariti
+glitter = bleščati se / svetiti se
+go = iti
+go back = vrniti se / iti nazaj
+guess = uganiti / ugibati
+hang = obesiti
+hate = sovražiti / ne marati
+hear = slišati
+help = pomagati / pomoč
+hold = držati / prijeti
+hop = skakati / poskakovati
+hurry up = pohiteti
+jump = skakati / skočiti
+keep = držati
+kiss = poljubiti
+kneel = klečati
+know = vedeti / znati / poznati
+laugh = smejati se
+let = pustiti / dovoliti / spustiti
+lick = lizati / polizati
+like = rad imeti / ugajati / kakor
+live = živeti / stanovati / prebivati
+look = gledati / pogledati / zdeti se
+lose = izgubiti
+love = ljubiti / zelo rad imeti / oboževati
+make = napraviti / narediti / izdelati

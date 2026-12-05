@@ -1,0 +1,42 @@
+# Brihta-ANG: Prosti čas in šport 1 (r4)
+# Vir: seznami besed G. Š., razvrstitev po temah.
+Naslov: Prosti čas in šport 1
+Emoji: ⚽
+Skupina: r4
+Vrstni red: 2014
+
+ball = žoga
+fun = zabava / zabaven
+game = igra
+hunt = lov
+have fun = dobro se imeti
+a PC game = računalniška igrica
+a treasure hunt = lov za zakladom (igra)
+sing = peti / zapeti
+song = pesem
+Listen to the song. = Poslušaj pesem.
+sticks = palčke
+pick up sticks = pobrati palčke
+Bingo = tombola
+hangman = vislice (igra)
+musician = muzikant / glasbenik / godec
+violin = violina
+toys = igrače
+balloon = balon
+blocks = kocke (za igro)
+board game = družabna igra / namizna igra
+cards = karte
+doll = punčka / lutka
+hoop = obroč
+kite = zmaj (igrača)
+puzzle = sestavljanka
+robot = robot
+teddy bear = medvedek
+yo-yo / a yo-yo = jojo
+clap = ploskati / zaploskati
+clapping = ploskanje
+click = tleskniti
+click fingers = tleskniti s prsti
+clicking = tleskanje
+clown = klovn
+dance = plesati

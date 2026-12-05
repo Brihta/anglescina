@@ -1,0 +1,32 @@
+# Brihta-ANG: Prazniki (r5)
+# Vir: seznami besed G. Š., razvrstitev po temah.
+Naslov: Prazniki
+Emoji: 🎄
+Skupina: r5
+Vrstni red: 3015
+
+April Fools' Day = prvi april
+birthday = rojstni dan
+birthday party = rojstnodnevna zabava
+birthday present = darilo za rojstni dan
+celebrate = praznovati / slaviti
+Christmas Day = božič
+decorate = okrasiti
+Easter = velika noč
+Easter eggs = pirhi / pisanice
+ghost = duh / prikazen
+Halloween = noč čarovnic
+holiday = praznik
+holidays = počitnice / prazniki
+like a ghost = kot duh
+monster = pošast / spaka / grdoba
+New Year's Eve = silvestrovo
+party = zabava
+present = darilo
+pumpkin = buča
+Shrove Tuesday = pustni torek
+skeleton = okostnjak
+snowman = snežak / sneženi mož
+trick-or-treat = sladkarije ali ponagajamo (za noč čarovnic)
+vampire = vampir
+witch = čarovnica

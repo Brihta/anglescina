@@ -1,0 +1,46 @@
+# Brihta-ANG: Lastnosti in občutki 2 (r4)
+# Vir: seznami besed G. Š., razvrstitev po temah.
+Naslov: Lastnosti in občutki 2
+Emoji: 😊
+Skupina: r4
+Vrstni red: 2016
+
+frightened = prestrašen
+pleasant = prijeten
+proud = ponosen
+same = enak
+simple = preprost / enostaven
+simple things = preproste stvari
+soft = mehek
+surprised = presenečen
+enormous = ogromen / velikanski / gromozanski
+clever = pameten / bister / prebrisan
+dangerous = nevaren
+lazy = len
+fussy = izbirčen / siten
+friendly = prijazen
+cosy = prijeten / udoben / topel
+busy = zaseden
+interesting = zanimiv
+How interesting! = Kako zanimivo!
+smart = pameten / bister
+special = poseben
+horrible = grozen / strašen
+scary = strašljiv / strah vzbujajoč
+They are afraid. = Prestrašena sta.
+bad = hudoben / slab
+ready = pripravljen / gotov
+sweet = sladek / ljubek / srčkan
+tiny = majcen / drobcen
+wise = pameten / moder
+wrong = narobe / napačen
+What's wrong? = Kaj je narobe?
+brilliant = sijajen / super
+different = različen
+dirty = umazan
+kind = prijazen / ljubezniv / skrben
+messy = neurejen / razmetan
+silly = neumen / trapast / smešen
+Silly me. = Sem pa res trapa.
+true = res / resničen
+an umbrella = dežnik

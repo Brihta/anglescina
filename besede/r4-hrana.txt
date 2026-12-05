@@ -1,0 +1,43 @@
+# Brihta-ANG: Hrana in pijača (r4)
+# Vir: seznami besed G. Š., razvrstitev po temah.
+Naslov: Hrana in pijača
+Emoji: 🍎
+Skupina: r4
+Vrstni red: 2008
+
+tea = čaj
+a cup of tea = skodelica čaja
+Would you like a cup of tea? = Bi rad(a) skodelico čaja?
+yummy = dober / izvrsten / slasten
+banana = banana
+food = hrana
+I'm hungry. = Lačen sem.
+milk = mleko
+water = voda
+pizza = pica
+egg / an egg = jajce
+apple / an apple = jabolko
+ice-cream / an ice-cream = sladoled
+fruits = sadje
+cake = torta
+carrot = korenje
+carrot cake = korenčkova torta
+carrot soup = korenčkova juha
+dinner = kosilo / večerja
+soup = juha
+cook = kuhati
+cook dinner = skuhati kosilo / večerjo
+eat = jesti
+lunch = kosilo
+have lunch = kositi
+Pass me the salt, please., Here you are. = Podaj mi sol, prosim., Izvoli.
+Pizzas are ready. = Pice so gotove.
+salt = sol
+sugar = sladkor
+a bottle of juice = steklenica soka
+doughnut = krof
+juice = sok
+pancake = palačinka
+plum = sliva
+an orange = pomaranča
+knife = nož

@@ -1,0 +1,202 @@
+[
+  {
+    "question": "bogat / premožen",
+    "answer": "rich",
+    "type": "word"
+  },
+  {
+    "question": "žalosten / otožen",
+    "answer": "sad",
+    "type": "word"
+  },
+  {
+    "question": "varen",
+    "answer": "safe",
+    "type": "word"
+  },
+  {
+    "question": "prestrašen / preplašen",
+    "answer": "scared",
+    "type": "word"
+  },
+  {
+    "question": "resen / resnoben / premišljen",
+    "answer": "serious",
+    "type": "word"
+  },
+  {
+    "question": "kratek / majhen / majhne postave",
+    "answer": "short",
+    "type": "word"
+  },
+  {
+    "question": "zaprt",
+    "answer": "shut",
+    "type": "word"
+  },
+  {
+    "question": "plah / boječ",
+    "answer": "shy",
+    "type": "word"
+  },
+  {
+    "question": "prismojen / neumen",
+    "answer": "silly",
+    "type": "word"
+  },
+  {
+    "question": "suh / ozek",
+    "answer": "slim",
+    "type": "word"
+  },
+  {
+    "question": "počasen",
+    "answer": "slow",
+    "type": "word"
+  },
+  {
+    "question": "majhen / droben",
+    "answer": "small",
+    "type": "word"
+  },
+  {
+    "question": "pameten / bister",
+    "answer": "smart",
+    "type": "word"
+  },
+  {
+    "question": "mehek",
+    "answer": "soft",
+    "type": "word"
+  },
+  {
+    "question": "razmočen / namočen",
+    "answer": "soggy",
+    "type": "word"
+  },
+  {
+    "question": "umazan / popackan",
+    "answer": "soiled",
+    "type": "word"
+  },
+  {
+    "question": "poseben / izjemen",
+    "answer": "special",
+    "type": "word"
+  },
+  {
+    "question": "lepljiv",
+    "answer": "sticky",
+    "type": "word"
+  },
+  {
+    "question": "raven / gladek",
+    "answer": "straight",
+    "type": "word"
+  },
+  {
+    "question": "čuden / nenavaden",
+    "answer": "strange",
+    "type": "word"
+  },
+  {
+    "question": "močan / krepak",
+    "answer": "strong",
+    "type": "word"
+  },
+  {
+    "question": "neumen / zabit / bedast",
+    "answer": "stupid",
+    "type": "word"
+  },
+  {
+    "question": "uspešen",
+    "answer": "successful",
+    "type": "word"
+  },
+  {
+    "question": "gotov / prepričan / seveda",
+    "answer": "sure",
+    "type": "word"
+  },
+  {
+    "question": "presenečen",
+    "answer": "surprised",
+    "type": "word"
+  },
+  {
+    "question": "visok / visoke postave",
+    "answer": "tall",
+    "type": "word"
+  },
+  {
+    "question": "krotek / pohleven / udomačen",
+    "answer": "tame",
+    "type": "word"
+  },
+  {
+    "question": "suh / vitek",
+    "answer": "thin",
+    "type": "word"
+  },
+  {
+    "question": "majcen / drobcen",
+    "answer": "tiny",
+    "type": "word"
+  },
+  {
+    "question": "raztrgan",
+    "answer": "torn",
+    "type": "word"
+  },
+  {
+    "question": "resničen / pravilen",
+    "answer": "true",
+    "type": "word"
+  },
+  {
+    "question": "zavit / zvit / spleten",
+    "answer": "twisted",
+    "type": "word"
+  },
+  {
+    "question": "neudoben",
+    "answer": "uncomfortable",
+    "type": "word"
+  },
+  {
+    "question": "nenavaden",
+    "answer": "unusual",
+    "type": "word"
+  },
+  {
+    "question": "valovit / kodrast",
+    "answer": "wavy",
+    "type": "word"
+  },
+  {
+    "question": "šibek / slaboten / brez moči",
+    "answer": "weak",
+    "type": "word"
+  },
+  {
+    "question": "moker / deževen",
+    "answer": "wet",
+    "type": "word"
+  },
+  {
+    "question": "širok",
+    "answer": "wide",
+    "type": "word"
+  },
+  {
+    "question": "divji",
+    "answer": "wild",
+    "type": "word"
+  },
+  {
+    "question": "čudovit",
+    "answer": "wonderful",
+    "type": "word"
+  }
+]

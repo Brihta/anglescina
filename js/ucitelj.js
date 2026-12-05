@@ -1,6 +1,7 @@
 // Pregled razredov za učitelja (#/ucitelj).
 import * as racun from './racun.js';
 import { esc, $, prviDel } from './ui.js';
+import * as podatki from './podatki.js';
 
 const odstotek = (pr, odg) => (odg ? Math.round(pr / odg * 100) : null);
 const barva = p => (p == null ? '' : p >= 80 ? 'dobro' : p >= 60 ? 'srednje' : 'slabo');
@@ -19,7 +20,8 @@ export async function izris(el, { nabori, pool }) {
     $('#uPrijava', el).addEventListener('click', () => racun.odpri('ucitelj'));
     return;
   }
-  const imeEnote = id => (nabori.find(n => n.id === id) || {}).ime || id;
+  const imeEnote = id => (podatki.skupina(id) || nabori.find(n => n.id === id) || {}).ime || id;
+  const imeTeme = id => { const n = nabori.find(x => x.id === id); if (!n) return id; const g = podatki.skupina(n.skupina); return g && g.id !== 'enote' ? `${g.ime}: ${n.ime}` : n.ime; };
   const angl = sl => (pool.find(b => b.sl === sl) || {}).en || '';
   el.innerHTML = `
     <div class="naslov-vrstica"><a class="gumb-krog" href="#/" aria-label="Domov">⬅️</a><h1>📊 Napredek razredov</h1></div>
@@ -49,8 +51,19 @@ export async function izris(el, { nabori, pool }) {
     vs.innerHTML = '<p class="tiho">Nalagam …</p>';
     const d = await racun.razred(sel.value);
     if (!d || d === racun.NEDOSEGLJIVO) { vs.innerHTML = '<p class="napaka">Ni podatkov (strežnik ali seja).</p>'; return; }
-    const ucenci = d.ucenci || [];
-    const enote = [...new Set(ucenci.flatMap(u => Object.keys(u.enote || {})))].sort((a, b) => a.localeCompare(b, 'sl', { numeric: true }));
+    // točnost po razredih (skupinah): teme iste skupine seštejemo, sicer bi bilo stolpcev preveč
+    const skupinaOd = id => (nabori.find(n => n.id === id) || {}).skupina || id;
+    const ucenci = (d.ucenci || []).map(u => {
+      const po = {};
+      for (const [id, x] of Object.entries(u.enote || {})) {
+        const g = po[skupinaOd(id)] ||= { correct: 0, attempts: 0 };
+        g.correct += x.correct || 0; g.attempts += x.attempts || 0;
+      }
+      return { ...u, enote: po };
+    });
+    const vrstniRed = podatki.skupine().map(g => g.id);
+    const enote = [...new Set(ucenci.flatMap(u => Object.keys(u.enote)))]
+      .sort((a, b) => (vrstniRed.indexOf(a) + 1 || 99) - (vrstniRed.indexOf(b) + 1 || 99) || a.localeCompare(b));
     const vadili = ucenci.filter(u => u.odgovorov > 0).length;
     const vrstice = ucenci.map(u => {
       const p = odstotek(u.pravilnih, u.odgovorov);
@@ -69,7 +82,7 @@ export async function izris(el, { nabori, pool }) {
     const tezke = (d.tezke || []).map(t => {
       const p = odstotek(t.pravilnih, t.odgovorov), en = angl(t.beseda);
       return `<li><span class="pil ${barva(p)}">${p} %</span> <b>${esc(en ? prviDel(en) : t.beseda)}</b>${en ? ` <span class="tiho">= ${esc(t.beseda)}</span>` : ''}
-        <span class="tiho">· ${esc(imeEnote(t.enota))} · ${t.odgovorov} odg., ${t.ucencev} uč.</span></li>`;
+        <span class="tiho">· ${esc(imeTeme(t.enota))} · ${t.odgovorov} odg., ${t.ucencev} uč.</span></li>`;
     }).join('');
     vs.innerHTML = `
       <p class="tiho">Vadilo je <b>${vadili}</b> od ${ucenci.length} učencev.</p>

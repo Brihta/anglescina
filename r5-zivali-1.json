@@ -1,0 +1,172 @@
+[
+  {
+    "question": "aligator",
+    "answer": "alligator",
+    "type": "word"
+  },
+  {
+    "question": "žival",
+    "answer": "animal",
+    "type": "word"
+  },
+  {
+    "question": "mravlja",
+    "answer": "ant",
+    "type": "word"
+  },
+  {
+    "question": "skedenj",
+    "answer": "barn",
+    "type": "word"
+  },
+  {
+    "question": "pegasta sova",
+    "answer": "barn owl",
+    "type": "phrase"
+  },
+  {
+    "question": "netopir",
+    "answer": "bat",
+    "type": "word"
+  },
+  {
+    "question": "kljun",
+    "answer": "beak",
+    "type": "word"
+  },
+  {
+    "question": "medved",
+    "answer": "bear",
+    "type": "word"
+  },
+  {
+    "question": "čebela",
+    "answer": "bee",
+    "type": "word"
+  },
+  {
+    "question": "ptica / ptič",
+    "answer": "bird",
+    "type": "word"
+  },
+  {
+    "question": "hrošč / žuželka",
+    "answer": "bug",
+    "type": "word"
+  },
+  {
+    "question": "bik",
+    "answer": "bull",
+    "type": "word"
+  },
+  {
+    "question": "zajček / zajčica",
+    "answer": "bunny",
+    "type": "word"
+  },
+  {
+    "question": "kletka",
+    "answer": "cage",
+    "type": "word"
+  },
+  {
+    "question": "kamela",
+    "answer": "camel",
+    "type": "word"
+  },
+  {
+    "question": "mačka",
+    "answer": "cat",
+    "type": "word"
+  },
+  {
+    "question": "piščanček",
+    "answer": "chick",
+    "type": "word"
+  },
+  {
+    "question": "perutnina / piščanec",
+    "answer": "chicken",
+    "type": "word"
+  },
+  {
+    "question": "krempelj",
+    "answer": "claw",
+    "type": "word"
+  },
+  {
+    "question": "kremplji",
+    "answer": "claws",
+    "type": "word"
+  },
+  {
+    "question": "petelin",
+    "answer": "cockerel",
+    "type": "word"
+  },
+  {
+    "question": "krava",
+    "answer": "cow",
+    "type": "word"
+  },
+  {
+    "question": "rakovica",
+    "answer": "crab",
+    "type": "word"
+  },
+  {
+    "question": "krokodil",
+    "answer": "crocodile",
+    "type": "word"
+  },
+  {
+    "question": "vrana",
+    "answer": "crow",
+    "type": "word"
+  },
+  {
+    "question": "delfin",
+    "answer": "dolphin",
+    "type": "word"
+  },
+  {
+    "question": "raca",
+    "answer": "duck",
+    "type": "word"
+  },
+  {
+    "question": "slon",
+    "answer": "elephant",
+    "type": "word"
+  },
+  {
+    "question": "perje",
+    "answer": "feathers",
+    "type": "word"
+  },
+  {
+    "question": "plavut",
+    "answer": "fin",
+    "type": "word"
+  },
+  {
+    "question": "riba / ribe",
+    "answer": "fish",
+    "type": "word"
+  },
+  {
+    "question": "akvarij",
+    "answer": "fish tank",
+    "type": "phrase"
+  },
+  {
+    "question": "bolha",
+    "answer": "flea",
+    "type": "word"
+  },
+  {
+    "question": "gozdne živali",
+    "answer": "forest animals",
+    "type": "phrase"
+  }
+]

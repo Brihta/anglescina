@@ -1,0 +1,172 @@
+[
+  {
+    "question": "nameravati",
+    "answer": "intend",
+    "type": "word"
+  },
+  {
+    "question": "prekiniti",
+    "answer": "interrupt",
+    "type": "word"
+  },
+  {
+    "question": "trkati",
+    "answer": "knock",
+    "type": "word"
+  },
+  {
+    "question": "posoditi",
+    "answer": "lend",
+    "type": "word"
+  },
+  {
+    "question": "poslušati",
+    "answer": "listen",
+    "type": "word"
+  },
+  {
+    "question": "živeti / v živo",
+    "answer": "live",
+    "type": "word"
+  },
+  {
+    "question": "gledati",
+    "answer": "look",
+    "type": "word"
+  },
+  {
+    "question": "ljubiti / imeti rad",
+    "answer": "love",
+    "type": "word"
+  },
+  {
+    "question": "srečati",
+    "answer": "meet",
+    "type": "word"
+  },
+  {
+    "question": "niti / nobeden od obeh",
+    "answer": "neither",
+    "type": "word"
+  },
+  {
+    "question": "odpreti",
+    "answer": "open",
+    "type": "word"
+  },
+  {
+    "question": "pobrati",
+    "answer": "pick up",
+    "type": "phrase"
+  },
+  {
+    "question": "raje imeti",
+    "answer": "prefer",
+    "type": "word"
+  },
+  {
+    "question": "pripraviti",
+    "answer": "prepare",
+    "type": "word"
+  },
+  {
+    "question": "potisniti",
+    "answer": "push",
+    "type": "word"
+  },
+  {
+    "question": "položiti / dati",
+    "answer": "put",
+    "type": "word"
+  },
+  {
+    "question": "jahati / voziti (kolo)",
+    "answer": "ride",
+    "type": "word"
+  },
+  {
+    "question": "zvoniti / prstan",
+    "answer": "ring",
+    "type": "word"
+  },
+  {
+    "question": "rjoveti",
+    "answer": "roar",
+    "type": "word"
+  },
+  {
+    "question": "teči",
+    "answer": "run",
+    "type": "word"
+  },
+  {
+    "question": "rešiti",
+    "answer": "save",
+    "type": "word"
+  },
+  {
+    "question": "prodati / prodajati",
+    "answer": "sell",
+    "type": "word"
+  },
+  {
+    "question": "spati",
+    "answer": "sleep",
+    "type": "word"
+  },
+  {
+    "question": "nasmehniti se",
+    "answer": "smile",
+    "type": "word"
+  },
+  {
+    "question": "stati",
+    "answer": "stand",
+    "type": "word"
+  },
+  {
+    "question": "stradati",
+    "answer": "starve",
+    "type": "word"
+  },
+  {
+    "question": "pogoltniti / požirati",
+    "answer": "swallow",
+    "type": "word"
+  },
+  {
+    "question": "plavati",
+    "answer": "swim",
+    "type": "word"
+  },
+  {
+    "question": "zdraviti / poslastica",
+    "answer": "treat",
+    "type": "word"
+  },
+  {
+    "question": "poskusiti",
+    "answer": "try",
+    "type": "word"
+  },
+  {
+    "question": "obrniti / obrat / vrtenje",
+    "answer": "turn",
+    "type": "word"
+  },
+  {
+    "question": "hoditi",
+    "answer": "walk",
+    "type": "word"
+  },
+  {
+    "question": "hoteti",
+    "answer": "want",
+    "type": "word"
+  },
+  {
+    "question": "prati / pranje",
+    "answer": "wash",
+    "type": "word"
+  }
+]

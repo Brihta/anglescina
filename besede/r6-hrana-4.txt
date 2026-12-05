@@ -1,0 +1,43 @@
+# Brihta-ANG: Hrana in pijača 4 (r6)
+# Vir: seznami besed G. Š., razvrstitev po temah.
+Naslov: Hrana in pijača 4
+Emoji: 🍎
+Skupina: r6
+Vrstni red: 4008
+
+rice = riž
+rolls = žemlje
+salad = solata
+salami = salama
+salt = sol
+sandwich = sendvič
+sandwiches = sendviči
+sausage = klobasa
+serve = postreči / servirati
+snack = prigrizek / malica
+soup = juha
+spaghetti = špageti
+spinach = špinača
+spoon = žlica
+spread = namazati
+sprinkle = posuti / potresti
+stir = premešati
+strawberry = jagoda
+strudel = jabolčni zavitek
+supper = večerja (manjša)
+sweets = sladkarije / bonboni
+table cloth = namizni prt
+taste = poskusiti
+tea = čaj
+teaspoon = čajna žlička
+tomato = paradižnik
+tomatoes = paradižniki
+traditional breakfast = tradicionalni zajtrk
+vegetable soup = zelenjavna juha
+vegetables = zelenjava
+water = voda
+water bottle = bidon
+watermelon = lubenica
+yoghurt = jogurt
+yucky = fuj / zoprn
+yummy = njami / okusen

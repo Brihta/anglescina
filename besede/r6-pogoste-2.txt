@@ -1,0 +1,36 @@
+# Brihta-ANG: Pogoste besede 2 (r6)
+# Vir: seznami besed G. Š., razvrstitev po temah.
+Naslov: Pogoste besede 2
+Emoji: 🧩
+Skupina: r6
+Vrstni red: 4020
+
+in the box = v škatli
+in the middle of = na sredini
+king = kralj
+make loud noises = delati glasen hrup
+middle = sredina
+money = denar
+near the box = blizu škatle
+next to = poleg / zraven / tik ob
+next to the box = poleg škatle
+nobody = nihče
+nothing = nič
+on = na
+on the box = na škatli
+other = drug
+problem = težava / problem
+queue = vrsta (čakajočih)
+Scouts = taborniki / skavti
+season = letni čas
+shrug = skomigniti (z rameni)
+smile = nasmeh / nasmehniti se
+tiptoe = hoditi po prstih
+to the top = do vrha
+umbrella = dežnik
+under = pod
+under the box = pod škatlo
+well = vodnjak / dobro
+what = kaj
+why = zakaj
+wizard = čarovnik

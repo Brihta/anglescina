@@ -1,0 +1,38 @@
+# Brihta-ANG: Družina in ljudje (r5)
+# Vir: seznami besed G. Š., razvrstitev po temah.
+Naslov: Družina in ljudje
+Emoji: 👪
+Skupina: r5
+Vrstni red: 3005
+
+age = starost
+company = družba
+cousin = bratranec / sestrična
+dear = draga / dragi
+eldest = najstarejši
+friend = prijatelj / prijateljica
+girl = dekle / deklica
+granddad = dedek / ded
+granny = babica / stara mama
+guest = gost / gostja / povabljenec
+he = on
+husband = mož / soprog
+I = jaz
+invited = povabljen
+keep company = delati družbo
+keep people company = delati družbo ljudem
+kid = otrok
+lady = dama / gospa / gospodična
+madam = gospa
+man = človek / mož / moški
+married = poročen
+me = mene / me / meni
+our = naš / najin
+parents = starši
+people = ljudje
+she = ona
+sir = gospod
+son = sin
+sweetie = ljubica / ljubček
+uncle = stric
+we = mi

@@ -1,0 +1,132 @@
+[
+  {
+    "question": "noč",
+    "answer": "night",
+    "type": "word"
+  },
+  {
+    "question": "november",
+    "answer": "November",
+    "type": "word"
+  },
+  {
+    "question": "zdaj",
+    "answer": "now",
+    "type": "word"
+  },
+  {
+    "question": "ura (npr. ob štirih)",
+    "answer": "o'clock",
+    "type": "word"
+  },
+  {
+    "question": "oktober",
+    "answer": "October",
+    "type": "word"
+  },
+  {
+    "question": "enkrat / nekoč",
+    "answer": "once",
+    "type": "word"
+  },
+  {
+    "question": "sobota",
+    "answer": "Saturday",
+    "type": "word"
+  },
+  {
+    "question": "letni čas",
+    "answer": "season",
+    "type": "word"
+  },
+  {
+    "question": "september",
+    "answer": "September",
+    "type": "word"
+  },
+  {
+    "question": "odkar",
+    "answer": "since",
+    "type": "word"
+  },
+  {
+    "question": "kmalu",
+    "answer": "soon",
+    "type": "word"
+  },
+  {
+    "question": "pomlad",
+    "answer": "spring",
+    "type": "word"
+  },
+  {
+    "question": "pomlad / spomladanski čas",
+    "answer": "springtime",
+    "type": "word"
+  },
+  {
+    "question": "poletje",
+    "answer": "summer",
+    "type": "word"
+  },
+  {
+    "question": "nedelja",
+    "answer": "Sunday",
+    "type": "word"
+  },
+  {
+    "question": "četrtek",
+    "answer": "Thursday",
+    "type": "word"
+  },
+  {
+    "question": "čas",
+    "answer": "time",
+    "type": "word"
+  },
+  {
+    "question": "danes",
+    "answer": "today",
+    "type": "word"
+  },
+  {
+    "question": "jutri",
+    "answer": "tomorrow",
+    "type": "word"
+  },
+  {
+    "question": "nocoj / drevi",
+    "answer": "tonight",
+    "type": "word"
+  },
+  {
+    "question": "torek",
+    "answer": "Tuesday",
+    "type": "word"
+  },
+  {
+    "question": "do",
+    "answer": "until",
+    "type": "word"
+  },
+  {
+    "question": "sreda",
+    "answer": "Wednesday",
+    "type": "word"
+  },
+  {
+    "question": "teden",
+    "answer": "week",
+    "type": "word"
+  },
+  {
+    "question": "zima",
+    "answer": "winter",
+    "type": "word"
+  },
+  {
+    "question": "leto",
+    "answer": "year",
+    "type": "word"
+  }
+]

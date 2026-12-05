@@ -1,0 +1,32 @@
+# Brihta-ANG: Čas in koledar 1 (r5)
+# Vir: seznami besed G. Š., razvrstitev po temah.
+Naslov: Čas in koledar 1
+Emoji: 📅
+Skupina: r5
+Vrstni red: 3003
+
+April = april
+at last = končno / nazadnje
+at once = takoj / pri priči
+August = avgust
+century = stoletje
+clock = ura
+day = dan
+December = december
+early = zgodaj
+February = februar
+Friday = petek
+January = januar
+July = julij
+June = junij
+last = zadnji
+last year = lani
+late = pozen / kasen
+later = pozneje
+March = marec
+May = maj
+Monday = ponedeljek
+month = mesec
+morning = jutro
+never = nikoli
+next time = prihodnjič / naslednjič

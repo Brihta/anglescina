@@ -1,0 +1,27 @@
+# Brihta-ANG: Števila (r13)
+# Vir: seznami besed G. Š., razvrstitev po temah.
+Naslov: Števila
+Emoji: 🔢
+Skupina: r13
+Vrstni red: 1002
+
+one = ena
+two = dva
+three = tri
+four = štiri
+five = pet
+six = šest
+seven = sedem
+eight = osem
+nine = devet
+ten = deset
+eleven = enajst
+twelve = dvanajst
+thirteen = trinajst
+fourteen = štirinajst
+fifteen = petnajst
+sixteen = šestnajst
+seventeen = sedemnajst
+eighteen = osemnajst
+nineteen = devetnajst
+twenty = dvajset

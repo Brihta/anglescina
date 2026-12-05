@@ -1,0 +1,34 @@
+# Brihta-ANG: Poklici (r79)
+# Vir: seznami besed G. Š., razvrstitev po temah.
+Naslov: Poklici
+Emoji: 👩‍🚒
+Skupina: r79
+Vrstni red: 5006
+
+actor = igralec
+actress = igralka
+astronaut = astronavt
+baker = pek
+bus driver = voznik avtobusa
+caretaker = hišnik
+clown = klovn
+cook = kuhar / kuhati
+dentist = zobozdravnik
+editor = urednik
+explorer = raziskovalec
+gardener = vrtnar
+hairdresser = frizer
+hunter = lovec
+librarian = knjižničar
+mechanic = mehanik
+monk = menih
+nurse = medicinska sestra
+occupation = poklic
+pilot = pilot
+police officer / policeman = policist
+sailor = mornar
+salesman / shop assistant = prodajalec
+shepherd = pastir
+singer = pevec
+waiter = natakar
+writer = pisatelj

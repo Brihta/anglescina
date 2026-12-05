@@ -1,0 +1,152 @@
+[
+  {
+    "question": "narezati jabolko",
+    "answer": "cut the apple",
+    "type": "phrase"
+  },
+  {
+    "question": "slasten",
+    "answer": "delicious",
+    "type": "word"
+  },
+  {
+    "question": "sladica / posladek",
+    "answer": "dessert",
+    "type": "word"
+  },
+  {
+    "question": "kosilo / večerja (glavni obrok dneva)",
+    "answer": "dinner",
+    "type": "word"
+  },
+  {
+    "question": "krof",
+    "answer": "doughnut",
+    "type": "word"
+  },
+  {
+    "question": "pijača",
+    "answer": "drink",
+    "type": "word"
+  },
+  {
+    "question": "jesti",
+    "answer": "eat",
+    "type": "word"
+  },
+  {
+    "question": "jajce",
+    "answer": "egg",
+    "type": "word"
+  },
+  {
+    "question": "jajca",
+    "answer": "eggs",
+    "type": "word"
+  },
+  {
+    "question": "ocvrta riba in krompirček",
+    "answer": "fish and chips",
+    "type": "phrase"
+  },
+  {
+    "question": "gazirana pijača",
+    "answer": "fizzy drink",
+    "type": "phrase"
+  },
+  {
+    "question": "gazirane pijače",
+    "answer": "fizzy drinks",
+    "type": "phrase"
+  },
+  {
+    "question": "okus",
+    "answer": "flavour",
+    "type": "word"
+  },
+  {
+    "question": "hrana",
+    "answer": "food",
+    "type": "word"
+  },
+  {
+    "question": "svež",
+    "answer": "fresh",
+    "type": "word"
+  },
+  {
+    "question": "ocvrt",
+    "answer": "fried",
+    "type": "word"
+  },
+  {
+    "question": "sadje",
+    "answer": "fruit",
+    "type": "word"
+  },
+  {
+    "question": "glaziran",
+    "answer": "glazed",
+    "type": "word"
+  },
+  {
+    "question": "pšenica / zrnje / žito",
+    "answer": "grain",
+    "type": "word"
+  },
+  {
+    "question": "grozdje",
+    "answer": "grapes",
+    "type": "word"
+  },
+  {
+    "question": "požirek",
+    "answer": "gulp",
+    "type": "word"
+  },
+  {
+    "question": "gnjat / šunka",
+    "answer": "ham",
+    "type": "word"
+  },
+  {
+    "question": "hamburger",
+    "answer": "hamburger",
+    "type": "word"
+  },
+  {
+    "question": "segreti",
+    "answer": "heat",
+    "type": "word"
+  },
+  {
+    "question": "segreti pečico",
+    "answer": "heat the oven",
+    "type": "phrase"
+  },
+  {
+    "question": "vroča hrenovka v štručki",
+    "answer": "hot dog",
+    "type": "phrase"
+  },
+  {
+    "question": "sladoled",
+    "answer": "ice cream",
+    "type": "phrase"
+  },
+  {
+    "question": "oblit s sladkorjem",
+    "answer": "iced",
+    "type": "word"
+  },
+  {
+    "question": "marmelada / džem",
+    "answer": "jam",
+    "type": "word"
+  },
+  {
+    "question": "steklena posoda / kozarec",
+    "answer": "jar",
+    "type": "word"
+  }
+]

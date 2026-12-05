@@ -1,0 +1,36 @@
+# Brihta-ANG: Pogoste besede 1 (r6)
+# Vir: seznami besed G. Š., razvrstitev po temah.
+Naslov: Pogoste besede 1
+Emoji: 🧩
+Skupina: r6
+Vrstni red: 4020
+
+above = nad
+above the box = nad škatlo
+ask for help = prositi za pomoč
+away = stran / drugje
+backpack = nahrbtnik
+backwards = nazaj / vzvratno
+bag = torba
+behind = za
+behind the box = za škatlo
+bench = klop
+between = med
+bow = lok
+buzz = brenčanje
+carry a person = nositi človeka
+climb a tree = plezati na drevo
+climb trees = plezati po drevesih
+collect nuts = nabirati oreščke
+dig holes = kopati luknje
+dolls = punčke / lutke
+duty = dolžnost
+envelope = kuverta / ovojnica
+far from = daleč od
+far from the box = daleč od škatle
+football = nogometna žoga / nogomet
+glass = kozarec / steklo
+go to bed = iti spat
+in = v
+in front of = pred
+in front of the box = pred škatlo

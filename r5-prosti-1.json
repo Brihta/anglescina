@@ -1,0 +1,107 @@
+[
+  {
+    "question": "košarka",
+    "answer": "basketball",
+    "type": "word"
+  },
+  {
+    "question": "plezati po drevesih",
+    "answer": "climb trees",
+    "type": "phrase"
+  },
+  {
+    "question": "igralna kocka",
+    "answer": "dice",
+    "type": "word"
+  },
+  {
+    "question": "basen",
+    "answer": "fable",
+    "type": "word"
+  },
+  {
+    "question": "ribiška palica",
+    "answer": "fishing rod",
+    "type": "phrase"
+  },
+  {
+    "question": "spuščati zmaja",
+    "answer": "fly a kite",
+    "type": "phrase"
+  },
+  {
+    "question": "nogomet",
+    "answer": "football",
+    "type": "word"
+  },
+  {
+    "question": "zabava / razvedrilo",
+    "answer": "fun",
+    "type": "word"
+  },
+  {
+    "question": "igra",
+    "answer": "game",
+    "type": "word"
+  },
+  {
+    "question": "iti na plavanje",
+    "answer": "go for a swim",
+    "type": "phrase"
+  },
+  {
+    "question": "iti na sprehod",
+    "answer": "go for a walk",
+    "type": "phrase"
+  },
+  {
+    "question": "kitara",
+    "answer": "guitar",
+    "type": "word"
+  },
+  {
+    "question": "telovadba / telesna vzgoja",
+    "answer": "gym",
+    "type": "word"
+  },
+  {
+    "question": "drsanje",
+    "answer": "ice skate",
+    "type": "phrase"
+  },
+  {
+    "question": "šala",
+    "answer": "joke",
+    "type": "word"
+  },
+  {
+    "question": "skakati z drevesa na drevo",
+    "answer": "jump from tree to tree",
+    "type": "sentence"
+  },
+  {
+    "question": "karate",
+    "answer": "karate",
+    "type": "word"
+  },
+  {
+    "question": "papirnati zmaj",
+    "answer": "kite",
+    "type": "word"
+  },
+  {
+    "question": "Rdeča kapica",
+    "answer": "Little Red Riding Hood",
+    "type": "phrase"
+  },
+  {
+    "question": "na prostem",
+    "answer": "open-air",
+    "type": "word"
+  },
+  {
+    "question": "slika",
+    "answer": "painting",
+    "type": "word"
+  }
+]

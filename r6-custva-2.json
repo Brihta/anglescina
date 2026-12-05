@@ -1,0 +1,147 @@
+[
+  {
+    "question": "smešen / zabaven",
+    "answer": "funny",
+    "type": "word"
+  },
+  {
+    "question": "radodaren",
+    "answer": "generous",
+    "type": "word"
+  },
+  {
+    "question": "dober",
+    "answer": "good",
+    "type": "word"
+  },
+  {
+    "question": "srečen / vesel",
+    "answer": "happy",
+    "type": "word"
+  },
+  {
+    "question": "trd",
+    "answer": "hard",
+    "type": "word"
+  },
+  {
+    "question": "delaven / marljiv",
+    "answer": "hard-working",
+    "type": "word"
+  },
+  {
+    "question": "težek",
+    "answer": "heavy",
+    "type": "word"
+  },
+  {
+    "question": "ustrežljiv / v pomoč",
+    "answer": "helpful",
+    "type": "word"
+  },
+  {
+    "question": "pošten",
+    "answer": "honest",
+    "type": "word"
+  },
+  {
+    "question": "lačen",
+    "answer": "hungry",
+    "type": "word"
+  },
+  {
+    "question": "nepotrpežljiv",
+    "answer": "impatient",
+    "type": "word"
+  },
+  {
+    "question": "navdihujoč",
+    "answer": "inspirational",
+    "type": "word"
+  },
+  {
+    "question": "inteligenten / pameten",
+    "answer": "intelligent",
+    "type": "word"
+  },
+  {
+    "question": "zanimiv",
+    "answer": "interesting",
+    "type": "word"
+  },
+  {
+    "question": "razgledan / poučen",
+    "answer": "knowledgeable",
+    "type": "word"
+  },
+  {
+    "question": "len",
+    "answer": "lazy",
+    "type": "word"
+  },
+  {
+    "question": "živahen",
+    "answer": "lively",
+    "type": "word"
+  },
+  {
+    "question": "dolg",
+    "answer": "long",
+    "type": "word"
+  },
+  {
+    "question": "glasen",
+    "answer": "loud",
+    "type": "word"
+  },
+  {
+    "question": "nizek",
+    "answer": "low",
+    "type": "word"
+  },
+  {
+    "question": "neurejen / nečeden",
+    "answer": "messy",
+    "type": "word"
+  },
+  {
+    "question": "glasbeno nadarjen",
+    "answer": "musical",
+    "type": "word"
+  },
+  {
+    "question": "nov",
+    "answer": "new",
+    "type": "word"
+  },
+  {
+    "question": "Nihče ni popoln.",
+    "answer": "Nobody is perfect.",
+    "type": "sentence"
+  },
+  {
+    "question": "hrupen / glasen",
+    "answer": "noisy",
+    "type": "word"
+  },
+  {
+    "question": "star",
+    "answer": "old",
+    "type": "word"
+  },
+  {
+    "question": "organiziran",
+    "answer": "organized",
+    "type": "word"
+  },
+  {
+    "question": "potrpežljiv",
+    "answer": "patient",
+    "type": "word"
+  },
+  {
+    "question": "popoln",
+    "answer": "perfect",
+    "type": "word"
+  }
+]

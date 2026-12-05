@@ -1,0 +1,172 @@
+[
+  {
+    "question": "otok",
+    "answer": "island",
+    "type": "word"
+  },
+  {
+    "question": "tla / zemlja",
+    "answer": "ground",
+    "type": "word"
+  },
+  {
+    "question": "Luna / mesec",
+    "answer": "Moon",
+    "type": "word"
+  },
+  {
+    "question": "morsko dno",
+    "answer": "ocean floor / the ocean floor",
+    "type": "phrase"
+  },
+  {
+    "question": "deževati / dež",
+    "answer": "rain",
+    "type": "word"
+  },
+  {
+    "question": "vesolje",
+    "answer": "space",
+    "type": "word"
+  },
+  {
+    "question": "kamen",
+    "answer": "stone",
+    "type": "word"
+  },
+  {
+    "question": "sonce",
+    "answer": "sun",
+    "type": "word"
+  },
+  {
+    "question": "drevo",
+    "answer": "tree",
+    "type": "word"
+  },
+  {
+    "question": "popek / brst",
+    "answer": "bud",
+    "type": "word"
+  },
+  {
+    "question": "rasti / brsteti / poganjati",
+    "answer": "grow",
+    "type": "word"
+  },
+  {
+    "question": "sijati",
+    "answer": "shine",
+    "type": "word"
+  },
+  {
+    "question": "gozd",
+    "answer": "woods",
+    "type": "word"
+  },
+  {
+    "question": "hladen / mrzel",
+    "answer": "cold",
+    "type": "word"
+  },
+  {
+    "question": "sever",
+    "answer": "north",
+    "type": "word"
+  },
+  {
+    "question": "na severu",
+    "answer": "in the North",
+    "type": "phrase"
+  },
+  {
+    "question": "severni tečaj",
+    "answer": "North Pole",
+    "type": "phrase"
+  },
+  {
+    "question": "snežen / poln snega",
+    "answer": "snowy",
+    "type": "word"
+  },
+  {
+    "question": "s snegom bogata zima",
+    "answer": "snowy winter",
+    "type": "phrase"
+  },
+  {
+    "question": "jama / votlina",
+    "answer": "cave",
+    "type": "word"
+  },
+  {
+    "question": "premog / oglje",
+    "answer": "coal",
+    "type": "word"
+  },
+  {
+    "question": "list",
+    "answer": "leaf",
+    "type": "word"
+  },
+  {
+    "question": "polna luna",
+    "answer": "full moon",
+    "type": "phrase"
+  },
+  {
+    "question": "ribnik / jezerce / mlaka",
+    "answer": "pond",
+    "type": "word"
+  },
+  {
+    "question": "seme",
+    "answer": "seed",
+    "type": "word"
+  },
+  {
+    "question": "sneg",
+    "answer": "snow",
+    "type": "word"
+  },
+  {
+    "question": "palma",
+    "answer": "palm tree",
+    "type": "phrase"
+  },
+  {
+    "question": "ogenj",
+    "answer": "fire",
+    "type": "word"
+  },
+  {
+    "question": "slama",
+    "answer": "straw",
+    "type": "word"
+  },
+  {
+    "question": "les",
+    "answer": "wood",
+    "type": "word"
+  },
+  {
+    "question": "zrak",
+    "answer": "air",
+    "type": "word"
+  },
+  {
+    "question": "v zraku",
+    "answer": "in the air",
+    "type": "phrase"
+  },
+  {
+    "question": "nebo",
+    "answer": "sky",
+    "type": "word"
+  },
+  {
+    "question": "Dotakneš se neba.",
+    "answer": "You touch the sky.",
+    "type": "sentence"
+  }
+]

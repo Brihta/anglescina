@@ -1,0 +1,152 @@
+[
+  {
+    "question": "jesen",
+    "answer": "autumn",
+    "type": "word"
+  },
+  {
+    "question": "jama / votlina",
+    "answer": "cave",
+    "type": "word"
+  },
+  {
+    "question": "hladno",
+    "answer": "chilly",
+    "type": "word"
+  },
+  {
+    "question": "jasno",
+    "answer": "clear",
+    "type": "word"
+  },
+  {
+    "question": "oblak",
+    "answer": "cloud",
+    "type": "word"
+  },
+  {
+    "question": "oblačen / oblačno",
+    "answer": "cloudy",
+    "type": "word"
+  },
+  {
+    "question": "hladen / mrzel",
+    "answer": "cold",
+    "type": "word"
+  },
+  {
+    "question": "rosen / orosen",
+    "answer": "dewy",
+    "type": "word"
+  },
+  {
+    "question": "različen",
+    "answer": "different",
+    "type": "word"
+  },
+  {
+    "question": "kapljati / kaplja / kapljica",
+    "answer": "drop",
+    "type": "word"
+  },
+  {
+    "question": "vzhod",
+    "answer": "east",
+    "type": "word"
+  },
+  {
+    "question": "izpareti",
+    "answer": "evaporate",
+    "type": "word"
+  },
+  {
+    "question": "pasti / jesen (am.)",
+    "answer": "fall",
+    "type": "word"
+  },
+  {
+    "question": "ogenj / požar",
+    "answer": "fire",
+    "type": "word"
+  },
+  {
+    "question": "cvet / cvetlica / roža",
+    "answer": "flower",
+    "type": "word"
+  },
+  {
+    "question": "megla",
+    "answer": "fog",
+    "type": "word"
+  },
+  {
+    "question": "meglen",
+    "answer": "foggy",
+    "type": "word"
+  },
+  {
+    "question": "gozd",
+    "answer": "forest",
+    "type": "word"
+  },
+  {
+    "question": "ledeno mrzel / prekrit z ivjem",
+    "answer": "frosty",
+    "type": "word"
+  },
+  {
+    "question": "trava",
+    "answer": "grass",
+    "type": "word"
+  },
+  {
+    "question": "seno",
+    "answer": "hay",
+    "type": "word"
+  },
+  {
+    "question": "hrib / grič",
+    "answer": "hill",
+    "type": "word"
+  },
+  {
+    "question": "luknja / odprtina",
+    "answer": "hole",
+    "type": "word"
+  },
+  {
+    "question": "led",
+    "answer": "ice",
+    "type": "word"
+  },
+  {
+    "question": "leden",
+    "answer": "icy",
+    "type": "word"
+  },
+  {
+    "question": "listje / listi",
+    "answer": "leaves",
+    "type": "word"
+  },
+  {
+    "question": "mesec / luna",
+    "answer": "moon",
+    "type": "word"
+  },
+  {
+    "question": "narava",
+    "answer": "nature",
+    "type": "word"
+  },
+  {
+    "question": "gnezdo",
+    "answer": "nest",
+    "type": "word"
+  },
+  {
+    "question": "ocean",
+    "answer": "ocean",
+    "type": "word"
+  }
+]

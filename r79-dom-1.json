@@ -1,0 +1,147 @@
+[
+  {
+    "question": "vlažna brisača",
+    "answer": "a damp towel",
+    "type": "phrase"
+  },
+  {
+    "question": "velik pokrov",
+    "answer": "a large cover",
+    "type": "phrase"
+  },
+  {
+    "question": "klimatska naprava",
+    "answer": "air conditioner",
+    "type": "phrase"
+  },
+  {
+    "question": "fotelj",
+    "answer": "armchair",
+    "type": "word"
+  },
+  {
+    "question": "podstrešje",
+    "answer": "attic",
+    "type": "word"
+  },
+  {
+    "question": "balkon",
+    "answer": "balcony",
+    "type": "word"
+  },
+  {
+    "question": "kopalnica",
+    "answer": "bathroom",
+    "type": "word"
+  },
+  {
+    "question": "postelja",
+    "answer": "bed",
+    "type": "word"
+  },
+  {
+    "question": "posteljno pregrinjalo",
+    "answer": "bed cover",
+    "type": "phrase"
+  },
+  {
+    "question": "posteljnina",
+    "answer": "bedding",
+    "type": "word"
+  },
+  {
+    "question": "odeja / prevleka",
+    "answer": "blanket",
+    "type": "word"
+  },
+  {
+    "question": "steklenica",
+    "answer": "bottle",
+    "type": "word"
+  },
+  {
+    "question": "steklenice",
+    "answer": "bottles",
+    "type": "word"
+  },
+  {
+    "question": "skleda",
+    "answer": "bowl",
+    "type": "word"
+  },
+  {
+    "question": "preproga",
+    "answer": "carpet",
+    "type": "word"
+  },
+  {
+    "question": "motorna žaga",
+    "answer": "chainsaw",
+    "type": "word"
+  },
+  {
+    "question": "stol",
+    "answer": "chair",
+    "type": "word"
+  },
+  {
+    "question": "ura",
+    "answer": "clock",
+    "type": "word"
+  },
+  {
+    "question": "zapreti",
+    "answer": "close",
+    "type": "word"
+  },
+  {
+    "question": "zapreti okno",
+    "answer": "close the window",
+    "type": "phrase"
+  },
+  {
+    "question": "klubska mizica",
+    "answer": "coffee table",
+    "type": "phrase"
+  },
+  {
+    "question": "balzam",
+    "answer": "conditioner",
+    "type": "word"
+  },
+  {
+    "question": "štedilnik",
+    "answer": "cooker",
+    "type": "word"
+  },
+  {
+    "question": "kot / vogal",
+    "answer": "corner",
+    "type": "word"
+  },
+  {
+    "question": "omara",
+    "answer": "cupboard",
+    "type": "word"
+  },
+  {
+    "question": "zavese",
+    "answer": "curtains",
+    "type": "word"
+  },
+  {
+    "question": "ležalnik",
+    "answer": "deck chair",
+    "type": "phrase"
+  },
+  {
+    "question": "pisalna miza",
+    "answer": "desk",
+    "type": "word"
+  },
+  {
+    "question": "samostojna hiša",
+    "answer": "detached house",
+    "type": "phrase"
+  }
+]

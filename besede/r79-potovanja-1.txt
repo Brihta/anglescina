@@ -1,0 +1,33 @@
+# Brihta-ANG: Svet in potovanja 1 (r79)
+# Vir: seznami besed G. Š., razvrstitev po temah.
+Naslov: Svet in potovanja 1
+Emoji: ✈️
+Skupina: r79
+Vrstni red: 5013
+
+aeroplane = letalo
+Africa = Afrika
+anchor = sidro
+Australia = Avstralija
+Austria = Avstrija
+baggage = prtljaga
+boat = čoln
+bus = avtobus
+by car = z avtom
+car = avto
+carriage = kočija
+catch the bus = ujeti avtobus
+Croatia = Hrvaška
+departure = odhod
+England = Anglija
+Europe = Evropa
+explore = raziskovati
+ferry = trajekt
+France = Francija
+Germany = Nemčija
+Great Britain = Velika Britanija
+Hungary = Madžarska
+Iceland = Islandija
+India = Indija
+Ireland = Irska
+island = otok

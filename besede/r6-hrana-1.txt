@@ -1,0 +1,42 @@
+# Brihta-ANG: Hrana in pijača 1 (r6)
+# Vir: seznami besed G. Š., razvrstitev po temah.
+Naslov: Hrana in pijača 1
+Emoji: 🍎
+Skupina: r6
+Vrstni red: 4008
+
+apple = jabolko
+apple pie = jabolčna pita
+apples = jabolka
+bake = speči
+bake bread = peči kruh
+banana = banana
+bananas = banane
+beans = fižol
+biscuit tin = škatla za piškote
+biscuits / cookies = piškoti
+blackberry = robida
+blueberry = borovnica
+bottle of wine = steklenica vina
+bowl = skleda
+bread = kruh
+breakfast = zajtrk
+broccoli = brokoli
+butter = maslo
+cake = torta / kolač
+cakes = torte / kolači
+candy = bonbon
+carrot / carrots = korenje
+cheese = sir
+cherries = češnje
+cherry = češnja
+chew = žvečiti
+chips = ocvrt krompirček
+chocolate = čokolada
+chocolate bar = tablica čokolade
+chocolates = čokoladni bonboni
+chopsticks = palčke za hrano
+cocoa = kakav
+coffee = kava
+coke / cola = kokakola
+cooked food = kuhana hrana

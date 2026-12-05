@@ -1,0 +1,122 @@
+[
+  {
+    "question": "glasbena trgovina",
+    "answer": "music shop",
+    "type": "phrase"
+  },
+  {
+    "question": "pisarna",
+    "answer": "office",
+    "type": "word"
+  },
+  {
+    "question": "poslovna stavba",
+    "answer": "office building",
+    "type": "phrase"
+  },
+  {
+    "question": "operna hiša",
+    "answer": "opera house",
+    "type": "phrase"
+  },
+  {
+    "question": "park",
+    "answer": "park",
+    "type": "word"
+  },
+  {
+    "question": "policijska postaja",
+    "answer": "police station",
+    "type": "phrase"
+  },
+  {
+    "question": "poštni nabiralnik",
+    "answer": "post box",
+    "type": "phrase"
+  },
+  {
+    "question": "pošta",
+    "answer": "post office",
+    "type": "phrase"
+  },
+  {
+    "question": "razglednica",
+    "answer": "postcard",
+    "type": "word"
+  },
+  {
+    "question": "poštar",
+    "answer": "postman",
+    "type": "word"
+  },
+  {
+    "question": "skiro",
+    "answer": "scooter",
+    "type": "word"
+  },
+  {
+    "question": "trgovina",
+    "answer": "shop",
+    "type": "word"
+  },
+  {
+    "question": "nakupovanje",
+    "answer": "shopping",
+    "type": "word"
+  },
+  {
+    "question": "nebotičnik",
+    "answer": "skyscraper",
+    "type": "word"
+  },
+  {
+    "question": "športna trgovina",
+    "answer": "sports shop",
+    "type": "phrase"
+  },
+  {
+    "question": "znamka",
+    "answer": "stamp",
+    "type": "word"
+  },
+  {
+    "question": "album za znamke",
+    "answer": "stamp album",
+    "type": "phrase"
+  },
+  {
+    "question": "znamke",
+    "answer": "stamps",
+    "type": "word"
+  },
+  {
+    "question": "ulica",
+    "answer": "street",
+    "type": "word"
+  },
+  {
+    "question": "trgovina z živili",
+    "answer": "supermarket",
+    "type": "word"
+  },
+  {
+    "question": "taksi",
+    "answer": "taxi",
+    "type": "word"
+  },
+  {
+    "question": "gledališče",
+    "answer": "theatre",
+    "type": "word"
+  },
+  {
+    "question": "vlak",
+    "answer": "train",
+    "type": "word"
+  },
+  {
+    "question": "vas",
+    "answer": "village",
+    "type": "word"
+  }
+]

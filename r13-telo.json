@@ -1,0 +1,112 @@
+[
+  {
+    "question": "telo",
+    "answer": "body",
+    "type": "word"
+  },
+  {
+    "question": "glava",
+    "answer": "head",
+    "type": "word"
+  },
+  {
+    "question": "lasje",
+    "answer": "hair",
+    "type": "word"
+  },
+  {
+    "question": "obraz",
+    "answer": "face",
+    "type": "word"
+  },
+  {
+    "question": "oko",
+    "answer": "eye",
+    "type": "word"
+  },
+  {
+    "question": "oči",
+    "answer": "eyes",
+    "type": "word"
+  },
+  {
+    "question": "uho",
+    "answer": "ear",
+    "type": "word"
+  },
+  {
+    "question": "ušesa",
+    "answer": "ears",
+    "type": "word"
+  },
+  {
+    "question": "nos",
+    "answer": "nose",
+    "type": "word"
+  },
+  {
+    "question": "usta",
+    "answer": "mouth",
+    "type": "word"
+  },
+  {
+    "question": "vrat",
+    "answer": "neck",
+    "type": "word"
+  },
+  {
+    "question": "rame",
+    "answer": "shoulders",
+    "type": "word"
+  },
+  {
+    "question": "roka (od rame do zapestja)",
+    "answer": "arm",
+    "type": "word"
+  },
+  {
+    "question": "roka (dlan)",
+    "answer": "hand",
+    "type": "word"
+  },
+  {
+    "question": "prsti (na roki)",
+    "answer": "fingers",
+    "type": "word"
+  },
+  {
+    "question": "noga",
+    "answer": "leg",
+    "type": "word"
+  },
+  {
+    "question": "noge",
+    "answer": "legs",
+    "type": "word"
+  },
+  {
+    "question": "stopalo",
+    "answer": "foot",
+    "type": "word"
+  },
+  {
+    "question": "prsti na nogi",
+    "answer": "toes",
+    "type": "word"
+  },
+  {
+    "question": "rep",
+    "answer": "tail",
+    "type": "word"
+  },
+  {
+    "question": "šapa",
+    "answer": "paw",
+    "type": "word"
+  },
+  {
+    "question": "brki (pri živalih)",
+    "answer": "whiskers",
+    "type": "word"
+  }
+]

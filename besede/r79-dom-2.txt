@@ -1,0 +1,36 @@
+# Brihta-ANG: Dom 2 (r79)
+# Vir: seznami besed G. Š., razvrstitev po temah.
+Naslov: Dom 2
+Emoji: 🏠
+Skupina: r79
+Vrstni red: 5011
+
+dining room = jedilnica
+dishwasher = pomivalni stroj
+door = vrata
+doorknob = kljuka
+downstairs = spodaj
+drill = vrtati / vrtalnik / sveder
+dryers = sušilniki
+farm house = kmečka hiša
+fence = ograja
+flat = stanovanje
+floor = tla
+fork = vilice
+garage = garaža
+garden = vrt
+get dressed = obleči se
+get up = vstati
+glass = kozarec / steklo
+hall = hodnik / veža
+hammer = kladivo
+have a bath = kopati se
+house = hiša
+household = gospodinjstvo
+iron = železo / likalnik
+ironing = likanje
+key = ključ
+key rings = obeski za ključe
+kitchen = kuhinja
+knife = nož
+lamp = svetilka

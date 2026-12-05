@@ -1,0 +1,182 @@
+[
+  {
+    "question": "dobrodošel / dobrodošli",
+    "answer": "welcome",
+    "type": "word"
+  },
+  {
+    "question": "odprt / odpreti",
+    "answer": "open",
+    "type": "word"
+  },
+  {
+    "question": "ponovno / zopet / še enkrat",
+    "answer": "again",
+    "type": "word"
+  },
+  {
+    "question": "pozornost",
+    "answer": "attention",
+    "type": "word"
+  },
+  {
+    "question": "nazaj",
+    "answer": "back",
+    "type": "word"
+  },
+  {
+    "question": "bitje",
+    "answer": "creature",
+    "type": "word"
+  },
+  {
+    "question": "skok na glavo (v vodo)",
+    "answer": "dive",
+    "type": "word"
+  },
+  {
+    "question": "konec",
+    "answer": "end",
+    "type": "word"
+  },
+  {
+    "question": "slovo",
+    "answer": "farewell",
+    "type": "word"
+  },
+  {
+    "question": "lepo / v redu",
+    "answer": "fine",
+    "type": "word"
+  },
+  {
+    "question": "vrata (vrtna, v ograji) / vrata / izhod",
+    "answer": "gate",
+    "type": "word"
+  },
+  {
+    "question": "zbogom / srečno / slovo",
+    "answer": "goodbye",
+    "type": "word"
+  },
+  {
+    "question": "pozdravi",
+    "answer": "greetings",
+    "type": "word"
+  },
+  {
+    "question": "tu / tukaj",
+    "answer": "here",
+    "type": "word"
+  },
+  {
+    "question": "hura",
+    "answer": "hurray",
+    "type": "word"
+  },
+  {
+    "question": "imeti rad / marati / biti všeč",
+    "answer": "like",
+    "type": "word"
+  },
+  {
+    "question": "sreča",
+    "answer": "luck",
+    "type": "word"
+  },
+  {
+    "question": "srečati (se) / spoznati (se) / dobiti se",
+    "answer": "meet",
+    "type": "word"
+  },
+  {
+    "question": "imenovan / po imenu",
+    "answer": "named",
+    "type": "word"
+  },
+  {
+    "question": "seveda / jasno",
+    "answer": "of course",
+    "type": "phrase"
+  },
+  {
+    "question": "stran / proč",
+    "answer": "off",
+    "type": "word"
+  },
+  {
+    "question": "kos / košček",
+    "answer": "piece",
+    "type": "word"
+  },
+  {
+    "question": "čisto sam",
+    "answer": "all alone",
+    "type": "phrase"
+  },
+  {
+    "question": "splezati na drevo",
+    "answer": "climb a tree",
+    "type": "phrase"
+  },
+  {
+    "question": "skočiti na glavo (v vodo)",
+    "answer": "take a dive",
+    "type": "phrase"
+  },
+  {
+    "question": "moja najljubša knjiga",
+    "answer": "my favourite book",
+    "type": "phrase"
+  },
+  {
+    "question": "do tal / na tla",
+    "answer": "down to the ground",
+    "type": "phrase"
+  },
+  {
+    "question": "iti na pohod / marširati",
+    "answer": "go marching",
+    "type": "phrase"
+  },
+  {
+    "question": "drug za drugim / eden po eden",
+    "answer": "one by one",
+    "type": "phrase"
+  },
+  {
+    "question": "prav / pravilno / desno",
+    "answer": "right",
+    "type": "word"
+  },
+  {
+    "question": "sedež",
+    "answer": "seat",
+    "type": "word"
+  },
+  {
+    "question": "hišica / majhna hiša",
+    "answer": "a small house",
+    "type": "phrase"
+  },
+  {
+    "question": "tako",
+    "answer": "so",
+    "type": "word"
+  },
+  {
+    "question": "ta / to",
+    "answer": "this",
+    "type": "word"
+  },
+  {
+    "question": "tudi / pre- / preveč",
+    "answer": "too",
+    "type": "word"
+  },
+  {
+    "question": "dobro / vodnjak / no",
+    "answer": "well",
+    "type": "word"
+  }
+]

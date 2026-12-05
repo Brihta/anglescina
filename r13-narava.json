@@ -1,0 +1,52 @@
+[
+  {
+    "question": "vreme",
+    "answer": "weather",
+    "type": "word"
+  },
+  {
+    "question": "Kakšno je vreme danes?",
+    "answer": "What's the weather like today?",
+    "type": "sentence"
+  },
+  {
+    "question": "Sončno je.",
+    "answer": "It's sunny.",
+    "type": "sentence"
+  },
+  {
+    "question": "Deževno je.",
+    "answer": "It's rainy.",
+    "type": "sentence"
+  },
+  {
+    "question": "Megleno je.",
+    "answer": "It's foggy.",
+    "type": "sentence"
+  },
+  {
+    "question": "Vetrovno je.",
+    "answer": "It's windy.",
+    "type": "sentence"
+  },
+  {
+    "question": "Nevihtno je.",
+    "answer": "It's stormy.",
+    "type": "sentence"
+  },
+  {
+    "question": "Sneži.",
+    "answer": "It's snowy.",
+    "type": "sentence"
+  },
+  {
+    "question": "Vroče je.",
+    "answer": "It's hot.",
+    "type": "sentence"
+  },
+  {
+    "question": "Mrzlo je.",
+    "answer": "It's cold.",
+    "type": "sentence"
+  }
+]

@@ -1,0 +1,40 @@
+# Brihta-ANG: Živali (r13)
+# Vir: seznami besed G. Š., razvrstitev po temah.
+Naslov: Živali
+Emoji: 🐾
+Skupina: r13
+Vrstni red: 1009
+
+farm animals = živali na kmetiji
+cow = krava
+pig = prašič
+horse = konj
+sheep = ovca
+goat = koza
+hen = kokoš
+rooster = petelin
+chicken = piščanec
+duck = raca
+dog = pes
+puppy = kuža / mladiček
+cat = mačka
+mouse = miš
+goldfish = zlata ribica
+rabbit = zajec
+hedgehog = jež
+fox = lisica
+bear = medved
+owl = sova
+frog = žaba
+bird = ptica
+bat = netopir
+spider = pajek
+zoo animals = živali v živalskem vrtu
+elephant = slon
+snake = kača
+giraffe = žirafa
+camel = kamela
+lion = lev
+tiger = tiger
+zebra = zebra
+monkey = opica

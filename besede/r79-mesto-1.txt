@@ -1,0 +1,29 @@
+# Brihta-ANG: Mesto 1 (r79)
+# Vir: seznami besed G. Š., razvrstitev po temah.
+Naslov: Mesto 1
+Emoji: 🏙️
+Skupina: r79
+Vrstni red: 5012
+
+airport = letališče
+ambulance = reševalno vozilo
+bakery = pekarna
+bank = banka
+block of flats = blok
+book shop = knjigarna
+bridge = most
+bus station = avtobusna postaja
+bus stop = avtobusno postajališče
+cafe = kavarna
+capital city = glavno mesto
+castle = grad
+church = cerkev
+cinema = kino
+city / town = mesto
+crossing = prehod
+district = okrožje / okoliš / predel
+florist = cvetličarna
+foreign office = zunanje ministrstvo
+hospital = bolnišnica
+hotel = hotel
+library = knjižnica

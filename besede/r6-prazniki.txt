@@ -1,0 +1,14 @@
+# Brihta-ANG: Prazniki (r6)
+# Vir: seznami besed G. Š., razvrstitev po temah.
+Naslov: Prazniki
+Emoji: 🎄
+Skupina: r6
+Vrstni red: 4015
+
+coffin = krsta
+fairy = vila
+gift / present = darilo
+pumpkin = buča
+Reformation Day = dan reformacije
+Remembrance Day = dan spomina na mrtve
+wish = želja

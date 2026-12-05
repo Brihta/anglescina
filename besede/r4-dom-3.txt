@@ -1,0 +1,42 @@
+# Brihta-ANG: Dom 3 (r4)
+# Vir: seznami besed G. Š., razvrstitev po temah.
+Naslov: Dom 3
+Emoji: 🏠
+Skupina: r4
+Vrstni red: 2011
+
+sink = umivalnik (korito) / pomivalno korito
+around the house = po hiši / naokrog po hiši
+have a bath = okopati se
+behind the wardrobe = za omaro
+block of flats = stanovanjski blok / stolpnica
+brick = opeka
+front door = vhodna vrata
+Is the front door shut? = Ali so vhodna vrata zaprta?
+flat = stanovanje
+furniture = pohištvo
+Home, sweet home. = Ljubo doma, kdor ga ima.
+There's no place like home. = Povsod je lepo, doma je najlepše.
+in the wardrobe = v omari
+make the bed = postlati posteljo
+next to the wardrobe = zraven omare
+on the wardrobe = na omari
+pulled down = spuščen / zagrnjen
+Are the shades pulled down? = Ali so žaluzije spuščene?
+shades = žaluzije / senčila
+under the wardrobe = pod omaro
+WC = wc / stranišče
+bookshelf = knjižna polica
+waste-paper basket = koš za papir / koš za smeti
+bookcase = knjižna omara
+corner = kot
+in the corner = v kotu
+loo = stranišče
+mess = nered / razmetanost
+Don't make a mess. = Ne razmetavaj. / Ne packaj.
+middle = sredina
+in the middle = v sredini
+rug = (majhna) preproga
+Tidy your room. = Pospravi svojo sobo.
+on the wall = na steni
+iron / an iron = likalnik

@@ -1,0 +1,167 @@
+[
+  {
+    "question": "nadeti si / obleči / obuti",
+    "answer": "put on",
+    "type": "phrase"
+  },
+  {
+    "question": "pižama",
+    "answer": "pyjamas",
+    "type": "word"
+  },
+  {
+    "question": "dežni plašč",
+    "answer": "raincoat",
+    "type": "word"
+  },
+  {
+    "question": "prstan",
+    "answer": "ring",
+    "type": "word"
+  },
+  {
+    "question": "sandala",
+    "answer": "sandal",
+    "type": "word"
+  },
+  {
+    "question": "sandali",
+    "answer": "sandals",
+    "type": "word"
+  },
+  {
+    "question": "šal",
+    "answer": "scarf",
+    "type": "word"
+  },
+  {
+    "question": "srajca / športna majica",
+    "answer": "shirt",
+    "type": "word"
+  },
+  {
+    "question": "čevelj",
+    "answer": "shoe",
+    "type": "word"
+  },
+  {
+    "question": "čevlji",
+    "answer": "shoes",
+    "type": "word"
+  },
+  {
+    "question": "kratke hlače",
+    "answer": "shorts",
+    "type": "word"
+  },
+  {
+    "question": "smučarska bunda",
+    "answer": "ski jacket",
+    "type": "phrase"
+  },
+  {
+    "question": "krilo",
+    "answer": "skirt",
+    "type": "word"
+  },
+  {
+    "question": "nočno perilo",
+    "answer": "sleepwear",
+    "type": "word"
+  },
+  {
+    "question": "copat",
+    "answer": "slipper",
+    "type": "word"
+  },
+  {
+    "question": "(kratka) nogavica",
+    "answer": "sock",
+    "type": "word"
+  },
+  {
+    "question": "nogavice",
+    "answer": "socks",
+    "type": "word"
+  },
+  {
+    "question": "sončna očala",
+    "answer": "sunglasses",
+    "type": "word"
+  },
+  {
+    "question": "pulover / pletena jopica",
+    "answer": "sweater",
+    "type": "word"
+  },
+  {
+    "question": "majica s kratkimi rokavi",
+    "answer": "T-shirt",
+    "type": "word"
+  },
+  {
+    "question": "sleči / odložiti",
+    "answer": "take off",
+    "type": "phrase"
+  },
+  {
+    "question": "športni copat",
+    "answer": "tennis shoe",
+    "type": "phrase"
+  },
+  {
+    "question": "športni copati",
+    "answer": "tennis shoes",
+    "type": "phrase"
+  },
+  {
+    "question": "kravata / zavezati kravato",
+    "answer": "tie",
+    "type": "word"
+  },
+  {
+    "question": "hlačne nogavice / pajkice",
+    "answer": "tights",
+    "type": "word"
+  },
+  {
+    "question": "superge / športni copati",
+    "answer": "trainers",
+    "type": "word"
+  },
+  {
+    "question": "hlače",
+    "answer": "trousers",
+    "type": "word"
+  },
+  {
+    "question": "uniforma",
+    "answer": "uniform",
+    "type": "word"
+  },
+  {
+    "question": "nositi (na sebi) / imeti oblečeno",
+    "answer": "wear",
+    "type": "word"
+  },
+  {
+    "question": "volnen",
+    "answer": "woollen",
+    "type": "word"
+  },
+  {
+    "question": "volnen / volnast",
+    "answer": "woolly",
+    "type": "word"
+  },
+  {
+    "question": "volnena kapa",
+    "answer": "woolly cap",
+    "type": "phrase"
+  },
+  {
+    "question": "zadrga / zapreti zadrgo",
+    "answer": "zip",
+    "type": "word"
+  }
+]

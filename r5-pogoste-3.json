@@ -1,0 +1,187 @@
+[
+  {
+    "question": "nekje",
+    "answer": "somewhere",
+    "type": "word"
+  },
+  {
+    "question": "glas / zvok",
+    "answer": "sound",
+    "type": "word"
+  },
+  {
+    "question": "jug",
+    "answer": "south / the South",
+    "type": "word"
+  },
+  {
+    "question": "stopinja / korak",
+    "answer": "step",
+    "type": "word"
+  },
+  {
+    "question": "moč",
+    "answer": "strength",
+    "type": "word"
+  },
+  {
+    "question": "nenadoma",
+    "answer": "suddenly",
+    "type": "word"
+  },
+  {
+    "question": "skrbeti za / oskrbovati",
+    "answer": "take care of",
+    "type": "phrase"
+  },
+  {
+    "question": "zbiralnik / rezervoar",
+    "answer": "tank",
+    "type": "word"
+  },
+  {
+    "question": "rahel udarec / potrkati",
+    "answer": "tap",
+    "type": "word"
+  },
+  {
+    "question": "vzhod",
+    "answer": "the East",
+    "type": "phrase"
+  },
+  {
+    "question": "zahod",
+    "answer": "the West / west",
+    "type": "phrase"
+  },
+  {
+    "question": "tam",
+    "answer": "there",
+    "type": "word"
+  },
+  {
+    "question": "stvar / reč",
+    "answer": "thing",
+    "type": "word"
+  },
+  {
+    "question": "misel / premišljevanje",
+    "answer": "thought",
+    "type": "word"
+  },
+  {
+    "question": "skozi / čez / po",
+    "answer": "through",
+    "type": "word"
+  },
+  {
+    "question": "vreči stran / zavreči",
+    "answer": "throw away",
+    "type": "phrase"
+  },
+  {
+    "question": "hoditi po prstih",
+    "answer": "tiptoe",
+    "type": "word"
+  },
+  {
+    "question": "skupaj",
+    "answer": "together",
+    "type": "word"
+  },
+  {
+    "question": "tudi / prav tako / pre-",
+    "answer": "too",
+    "type": "word"
+  },
+  {
+    "question": "vrh",
+    "answer": "top",
+    "type": "word"
+  },
+  {
+    "question": "pristriči (lase)",
+    "answer": "trim",
+    "type": "word"
+  },
+  {
+    "question": "poteza / vrsta / krog",
+    "answer": "turn",
+    "type": "word"
+  },
+  {
+    "question": "dežnik",
+    "answer": "umbrella",
+    "type": "word"
+  },
+  {
+    "question": "gor",
+    "answer": "up",
+    "type": "word"
+  },
+  {
+    "question": "paziti (se)",
+    "answer": "watch out",
+    "type": "phrase"
+  },
+  {
+    "question": "dobro",
+    "answer": "well",
+    "type": "word"
+  },
+  {
+    "question": "kaj / koliko",
+    "answer": "what",
+    "type": "word"
+  },
+  {
+    "question": "ko / kdaj",
+    "answer": "when",
+    "type": "word"
+  },
+  {
+    "question": "kje",
+    "answer": "where",
+    "type": "word"
+  },
+  {
+    "question": "kateri",
+    "answer": "which",
+    "type": "word"
+  },
+  {
+    "question": "šelest / šepetati",
+    "answer": "whisper",
+    "type": "word"
+  },
+  {
+    "question": "kdo",
+    "answer": "who",
+    "type": "word"
+  },
+  {
+    "question": "čigav",
+    "answer": "whose",
+    "type": "word"
+  },
+  {
+    "question": "zakaj",
+    "answer": "why",
+    "type": "word"
+  },
+  {
+    "question": "s / z",
+    "answer": "with",
+    "type": "word"
+  },
+  {
+    "question": "brez",
+    "answer": "without",
+    "type": "word"
+  },
+  {
+    "question": "volna",
+    "answer": "wool",
+    "type": "word"
+  }
+]

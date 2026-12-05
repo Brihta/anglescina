@@ -1,0 +1,77 @@
+[
+  {
+    "question": "črna",
+    "answer": "black",
+    "type": "word"
+  },
+  {
+    "question": "moder",
+    "answer": "blue",
+    "type": "word"
+  },
+  {
+    "question": "rjava",
+    "answer": "brown",
+    "type": "word"
+  },
+  {
+    "question": "temno modra",
+    "answer": "dark blue",
+    "type": "phrase"
+  },
+  {
+    "question": "zlata",
+    "answer": "gold",
+    "type": "word"
+  },
+  {
+    "question": "zelena",
+    "answer": "green",
+    "type": "word"
+  },
+  {
+    "question": "siva",
+    "answer": "grey",
+    "type": "word"
+  },
+  {
+    "question": "svetlo modra",
+    "answer": "light blue",
+    "type": "phrase"
+  },
+  {
+    "question": "oranžna / pomaranča",
+    "answer": "orange",
+    "type": "word"
+  },
+  {
+    "question": "roza",
+    "answer": "pink",
+    "type": "word"
+  },
+  {
+    "question": "vijolična",
+    "answer": "purple / violet",
+    "type": "word"
+  },
+  {
+    "question": "rdeča",
+    "answer": "red",
+    "type": "word"
+  },
+  {
+    "question": "srebrna",
+    "answer": "silver",
+    "type": "word"
+  },
+  {
+    "question": "bela",
+    "answer": "white",
+    "type": "word"
+  },
+  {
+    "question": "rumena",
+    "answer": "yellow",
+    "type": "word"
+  }
+]

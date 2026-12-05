@@ -1,0 +1,44 @@
+# Brihta-ANG: Lastnosti in občutki 1 (r79)
+# Vir: seznami besed G. Š., razvrstitev po temah.
+Naslov: Lastnosti in občutki 1
+Emoji: 😊
+Skupina: r79
+Vrstni red: 5016
+
+afraid = prestrašen / boječ
+alive = živ / pri življenju
+angrily = jezno
+angry = jezen
+awful = grozen
+big = velik
+bitter = grenak
+bored = zdolgočasen
+boring = dolgočasen
+brave = pogumen
+bravely = pogumno
+careful = previden
+cheap = poceni
+cold = mrzel
+colossal = ogromen / orjaški
+courage = pogum / hrabrost
+crazy = nor
+cruel = krut
+curly = kodrast
+dangerous = nevaren
+dead = mrtev
+decent = dostojen
+delicate = občutljiv
+delicious = okusen
+desperate = obupan
+distraught = ves iz sebe
+entertaining = zabaven
+expensive = drag
+extraordinary = izreden
+fair / honest = pošten
+faithful = zvest / veren
+fake = ponaredek / lažen
+fast / quick = hiter
+fear = strah
+fears = strahovi
+feeling = občutek
+fierce = divji / srdit

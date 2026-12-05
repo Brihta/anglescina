@@ -1,0 +1,44 @@
+# Brihta-ANG: Pogoste besede 3 (r4)
+# Vir: seznami besed G. Š., razvrstitev po temah.
+Naslov: Pogoste besede 3
+Emoji: 🧩
+Skupina: r4
+Vrstni red: 2020
+
+love = imeti rad / ljubiti
+matter = stvar / zadeva
+only = samo / edini
+perhaps = morda / mogoče
+photo = fotografija / slika
+please = prosim
+scrapbook = album izrezkov
+around = naokrog
+blow down = podreti (veter)
+a house of brick = hiša iz opeke
+enough = dovolj / zadosti
+fall into = pasti v
+far = daleč
+finally = nazadnje / končno
+jump down = skočiti dol
+pleasure = veselje / radost / užitek
+pole = palica / drog
+run away = steči proč / pobegniti
+slowly = počasi
+still = še vedno / še
+a house of straw = hiša iz slame
+tight = čvrsto / močno
+where = kje
+a house of wood = hiša iz lesa
+after = po
+curled up = zvit (v klobčič)
+the teacher's desk = učiteljeva miza / kateder
+everywhere = povsod
+on the ground = na tleh
+if = če
+surprise = presenečenje / presenetiti
+through = skozi
+why = zakaj
+soldier = vojak
+police officer = policist
+farmer = kmet
+teacher = učitelj / učiteljica

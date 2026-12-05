@@ -1,0 +1,34 @@
+# Brihta-ANG: Čas in koledar (r79)
+# Vir: seznami besed G. Š., razvrstitev po temah.
+Naslov: Čas in koledar
+Emoji: 📅
+Skupina: r79
+Vrstni red: 5003
+
+after = po
+afternoon = popoldne / popoldan
+afterwards = pozneje
+already = že
+April = april
+August = avgust
+before = pred
+December = december
+evening = večer
+February = februar
+hour = ura
+January = januar
+July = julij
+June = junij
+late = pozen
+March = marec
+May = maj
+minute = minuta
+morning = jutro
+November = november
+October = oktober
+quarter = četrt
+recently = nedavno
+September = september
+suddenly = nenadoma
+until = do
+while = medtem ko

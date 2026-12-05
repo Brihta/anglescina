@@ -1,0 +1,182 @@
+[
+  {
+    "question": "kosilo",
+    "answer": "lunch",
+    "type": "word"
+  },
+  {
+    "question": "škatla za malico",
+    "answer": "lunchbox",
+    "type": "word"
+  },
+  {
+    "question": "pripraviti palačinke",
+    "answer": "make pancakes",
+    "type": "phrase"
+  },
+  {
+    "question": "mango",
+    "answer": "mango",
+    "type": "word"
+  },
+  {
+    "question": "pire krompir",
+    "answer": "mashed potatoes",
+    "type": "phrase"
+  },
+  {
+    "question": "obrok",
+    "answer": "meal",
+    "type": "word"
+  },
+  {
+    "question": "meso",
+    "answer": "meat",
+    "type": "word"
+  },
+  {
+    "question": "mesna štruca",
+    "answer": "meat loaf",
+    "type": "phrase"
+  },
+  {
+    "question": "mesne kroglice",
+    "answer": "meatballs",
+    "type": "word"
+  },
+  {
+    "question": "mleko",
+    "answer": "milk",
+    "type": "word"
+  },
+  {
+    "question": "mlečni napitek",
+    "answer": "milkshake",
+    "type": "word"
+  },
+  {
+    "question": "mafin",
+    "answer": "muffin",
+    "type": "word"
+  },
+  {
+    "question": "lonček / skodelica",
+    "answer": "mug",
+    "type": "word"
+  },
+  {
+    "question": "goba",
+    "answer": "mushroom",
+    "type": "word"
+  },
+  {
+    "question": "oreh",
+    "answer": "nut",
+    "type": "word"
+  },
+  {
+    "question": "ponev",
+    "answer": "pan",
+    "type": "word"
+  },
+  {
+    "question": "palačinka",
+    "answer": "pancake",
+    "type": "word"
+  },
+  {
+    "question": "testenine",
+    "answer": "pasta",
+    "type": "word"
+  },
+  {
+    "question": "pecivo",
+    "answer": "pastry",
+    "type": "word"
+  },
+  {
+    "question": "grahova juha",
+    "answer": "pea soup",
+    "type": "phrase"
+  },
+  {
+    "question": "breskev",
+    "answer": "peach",
+    "type": "word"
+  },
+  {
+    "question": "breskve",
+    "answer": "peaches",
+    "type": "word"
+  },
+  {
+    "question": "hruška",
+    "answer": "pear",
+    "type": "word"
+  },
+  {
+    "question": "hruške",
+    "answer": "pears",
+    "type": "word"
+  },
+  {
+    "question": "grah",
+    "answer": "peas",
+    "type": "word"
+  },
+  {
+    "question": "olupiti",
+    "answer": "peel",
+    "type": "word"
+  },
+  {
+    "question": "pita",
+    "answer": "pie",
+    "type": "word"
+  },
+  {
+    "question": "ananas",
+    "answer": "pineapple",
+    "type": "word"
+  },
+  {
+    "question": "pica",
+    "answer": "pizza",
+    "type": "word"
+  },
+  {
+    "question": "krožnik",
+    "answer": "plate",
+    "type": "word"
+  },
+  {
+    "question": "sliva",
+    "answer": "plum",
+    "type": "word"
+  },
+  {
+    "question": "lonec",
+    "answer": "pot",
+    "type": "word"
+  },
+  {
+    "question": "krompir",
+    "answer": "potato / potatoes",
+    "type": "word"
+  },
+  {
+    "question": "naliti",
+    "answer": "pour",
+    "type": "word"
+  },
+  {
+    "question": "bučna juha",
+    "answer": "pumpkin soup",
+    "type": "phrase"
+  },
+  {
+    "question": "malina",
+    "answer": "raspberry",
+    "type": "word"
+  }
+]

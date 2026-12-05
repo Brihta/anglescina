@@ -1,0 +1,67 @@
+[
+  {
+    "question": "občutki",
+    "answer": "feelings",
+    "type": "word"
+  },
+  {
+    "question": "vesel",
+    "answer": "happy",
+    "type": "word"
+  },
+  {
+    "question": "žalosten",
+    "answer": "sad",
+    "type": "word"
+  },
+  {
+    "question": "jezen",
+    "answer": "angry",
+    "type": "word"
+  },
+  {
+    "question": "prestrašen",
+    "answer": "scared",
+    "type": "word"
+  },
+  {
+    "question": "zaspan",
+    "answer": "sleepy",
+    "type": "word"
+  },
+  {
+    "question": "lačen",
+    "answer": "hungry",
+    "type": "word"
+  },
+  {
+    "question": "strašen",
+    "answer": "scary",
+    "type": "word"
+  },
+  {
+    "question": "smešen",
+    "answer": "funny",
+    "type": "word"
+  },
+  {
+    "question": "lep",
+    "answer": "beautiful",
+    "type": "word"
+  },
+  {
+    "question": "čist",
+    "answer": "clean",
+    "type": "word"
+  },
+  {
+    "question": "umazan",
+    "answer": "dirty",
+    "type": "word"
+  },
+  {
+    "question": "kosmat / dlakav",
+    "answer": "hairy",
+    "type": "word"
+  }
+]

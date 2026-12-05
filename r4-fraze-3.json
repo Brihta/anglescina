@@ -1,0 +1,177 @@
+[
+  {
+    "question": "Kako se črkuje tvoje ime?",
+    "answer": "How do you spell your name?",
+    "type": "sentence"
+  },
+  {
+    "question": "Kaj je narobe?",
+    "answer": "What's the matter?",
+    "type": "sentence"
+  },
+  {
+    "question": "Kam greš? / Kam gresta? / Kam greste?",
+    "answer": "Where are you going?",
+    "type": "sentence"
+  },
+  {
+    "question": "Veliko igrač.",
+    "answer": "Lots of toys.",
+    "type": "sentence"
+  },
+  {
+    "question": "Si že končal?",
+    "answer": "Finished already? / Have you finished?",
+    "type": "sentence"
+  },
+  {
+    "question": "Pozabil sem jih poslati.",
+    "answer": "I forgot to post them.",
+    "type": "sentence"
+  },
+  {
+    "question": "Dotakni se tal!",
+    "answer": "Touch the ground.",
+    "type": "sentence"
+  },
+  {
+    "question": "Kakšen je?",
+    "answer": "What is it like?",
+    "type": "sentence"
+  },
+  {
+    "question": "Ne bodi žalosten.",
+    "answer": "Don't be sad.",
+    "type": "sentence"
+  },
+  {
+    "question": "Hvala, enako.",
+    "answer": "Same to you.",
+    "type": "sentence"
+  },
+  {
+    "question": "Ali mi lahko pomagaš?, Z veseljem. / Seveda.",
+    "answer": "Can you help me?, Sure.",
+    "type": "sentence"
+  },
+  {
+    "question": "Pozornost je tisto, kar šteje.",
+    "answer": "It's the thought that counts.",
+    "type": "sentence"
+  },
+  {
+    "question": "Pridi in nam pomagaj.",
+    "answer": "Come and help us.",
+    "type": "sentence"
+  },
+  {
+    "question": "Ne najdem svoje mačke.",
+    "answer": "I can't find my cat.",
+    "type": "sentence"
+  },
+  {
+    "question": "Zelo je zabaven.",
+    "answer": "He is lots of fun.",
+    "type": "sentence"
+  },
+  {
+    "question": "Bilo je zelo vroče.",
+    "answer": "It was very hot.",
+    "type": "sentence"
+  },
+  {
+    "question": "Kakšna je videti?",
+    "answer": "What does she look like?",
+    "type": "sentence"
+  },
+  {
+    "question": "Še enega potrebujemo.",
+    "answer": "We need one more.",
+    "type": "sentence"
+  },
+  {
+    "question": "Samo štirje?",
+    "answer": "Only four?",
+    "type": "sentence"
+  },
+  {
+    "question": "Tako je. / Točno.",
+    "answer": "That's right.",
+    "type": "sentence"
+  },
+  {
+    "question": "Je tako?",
+    "answer": "Right?",
+    "type": "sentence"
+  },
+  {
+    "question": "Sedaj razumem.",
+    "answer": "Now I see.",
+    "type": "sentence"
+  },
+  {
+    "question": "Bela je kot sneg.",
+    "answer": "She is as white as snow.",
+    "type": "sentence"
+  },
+  {
+    "question": "Vedno smo skupaj.",
+    "answer": "We are always together.",
+    "type": "sentence"
+  },
+  {
+    "question": "Sploh nisem sam(a).",
+    "answer": "I'm not alone at all.",
+    "type": "sentence"
+  },
+  {
+    "question": "Zame je dovolj dobro.",
+    "answer": "It's good enough for me.",
+    "type": "sentence"
+  },
+  {
+    "question": "Ali lahko svoje kolo spravim semkaj?",
+    "answer": "Can I put my bike in here?",
+    "type": "sentence"
+  },
+  {
+    "question": "Sladko spi!",
+    "answer": "Sleep tight!",
+    "type": "sentence"
+  },
+  {
+    "question": "Skupaj smo.",
+    "answer": "We are together.",
+    "type": "sentence"
+  },
+  {
+    "question": "Ni lahko, verjemi mi.",
+    "answer": "It's not easy, believe me.",
+    "type": "sentence"
+  },
+  {
+    "question": "Zaploskaj. / Zaploskajte.",
+    "answer": "Clap your hands.",
+    "type": "sentence"
+  },
+  {
+    "question": "Ni lahko.",
+    "answer": "It's not easy.",
+    "type": "sentence"
+  },
+  {
+    "question": "Veseli nas, da smo se spoznali.",
+    "answer": "We are glad to meet you.",
+    "type": "sentence"
+  },
+  {
+    "question": "Dotakni se tal.",
+    "answer": "Touch the floor.",
+    "type": "sentence"
+  },
+  {
+    "question": "Dobrodošli ste.",
+    "answer": "You are welcome.",
+    "type": "sentence"
+  }
+]

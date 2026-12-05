@@ -1,0 +1,34 @@
+# Brihta-ANG: Čas in koledar (r4)
+# Vir: seznami besed G. Š., razvrstitev po temah.
+Naslov: Čas in koledar
+Emoji: 📅
+Skupina: r4
+Vrstni red: 2003
+
+morning = jutro
+noon = poldne
+afternoon / in the afternoon = popoldne
+evening = večer
+night = noč
+midnight = polnoč
+clock = (stenska) ura
+early = zgodaj
+check the time = preveriti / koliko je ura
+early in the morning = zgodaj zjutraj
+in the evening = zvečer
+at midnight = ob polnoči
+at night = ponoči
+at noon = opoldne
+soon = kmalu
+time = čas
+for a while = nekaj časa
+day = dan
+a pleasant day = prijeten dan
+last year = lani
+These are from last year. = Te so od lani.
+week = teden
+year = leto
+always = vedno
+sometimes = včasih
+next = naslednji
+now = zdaj / sedaj

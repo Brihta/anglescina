@@ -1,0 +1,187 @@
+[
+  {
+    "question": "obirati sadje",
+    "answer": "pick fruit",
+    "type": "phrase"
+  },
+  {
+    "question": "pita",
+    "answer": "pie",
+    "type": "word"
+  },
+  {
+    "question": "pica",
+    "answer": "pizza",
+    "type": "word"
+  },
+  {
+    "question": "krožnik",
+    "answer": "plate",
+    "type": "word"
+  },
+  {
+    "question": "sliva",
+    "answer": "plum",
+    "type": "word"
+  },
+  {
+    "question": "lonec",
+    "answer": "pot",
+    "type": "word"
+  },
+  {
+    "question": "krompir",
+    "answer": "potato",
+    "type": "word"
+  },
+  {
+    "question": "riž",
+    "answer": "rice",
+    "type": "word"
+  },
+  {
+    "question": "zrel",
+    "answer": "ripe",
+    "type": "word"
+  },
+  {
+    "question": "solata",
+    "answer": "salad",
+    "type": "word"
+  },
+  {
+    "question": "salama",
+    "answer": "salami",
+    "type": "word"
+  },
+  {
+    "question": "sol",
+    "answer": "salt",
+    "type": "word"
+  },
+  {
+    "question": "slan",
+    "answer": "salty",
+    "type": "word"
+  },
+  {
+    "question": "sendvič",
+    "answer": "sandwich",
+    "type": "word"
+  },
+  {
+    "question": "krožniček",
+    "answer": "saucer",
+    "type": "word"
+  },
+  {
+    "question": "klobasa",
+    "answer": "sausage",
+    "type": "word"
+  },
+  {
+    "question": "začimbe",
+    "answer": "seasonings / spices",
+    "type": "word"
+  },
+  {
+    "question": "malica",
+    "answer": "snack",
+    "type": "word"
+  },
+  {
+    "question": "juha",
+    "answer": "soup",
+    "type": "word"
+  },
+  {
+    "question": "kisel",
+    "answer": "sour",
+    "type": "word"
+  },
+  {
+    "question": "špageti",
+    "answer": "spaghetti",
+    "type": "word"
+  },
+  {
+    "question": "pekoč / začinjen",
+    "answer": "spicy",
+    "type": "word"
+  },
+  {
+    "question": "žlica",
+    "answer": "spoon",
+    "type": "word"
+  },
+  {
+    "question": "postan / zastarel",
+    "answer": "stale",
+    "type": "word"
+  },
+  {
+    "question": "zrezek",
+    "answer": "steak",
+    "type": "word"
+  },
+  {
+    "question": "jagoda",
+    "answer": "strawberry",
+    "type": "word"
+  },
+  {
+    "question": "sladkor",
+    "answer": "sugar",
+    "type": "word"
+  },
+  {
+    "question": "sladkarije",
+    "answer": "sweets",
+    "type": "word"
+  },
+  {
+    "question": "okus / okusiti",
+    "answer": "taste",
+    "type": "word"
+  },
+  {
+    "question": "okusen",
+    "answer": "tasteful",
+    "type": "word"
+  },
+  {
+    "question": "čaj",
+    "answer": "tea",
+    "type": "word"
+  },
+  {
+    "question": "paradižnik",
+    "answer": "tomato",
+    "type": "word"
+  },
+  {
+    "question": "nekuhan",
+    "answer": "uncooked",
+    "type": "word"
+  },
+  {
+    "question": "zelenjava",
+    "answer": "vegetables",
+    "type": "word"
+  },
+  {
+    "question": "vegetarijanec",
+    "answer": "vegetarian",
+    "type": "word"
+  },
+  {
+    "question": "jogurt",
+    "answer": "yoghurt",
+    "type": "word"
+  },
+  {
+    "question": "bučke",
+    "answer": "zucchini",
+    "type": "word"
+  }
+]

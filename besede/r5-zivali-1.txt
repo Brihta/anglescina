@@ -1,0 +1,41 @@
+# Brihta-ANG: Živali 1 (r5)
+# Vir: seznami besed G. Š., razvrstitev po temah.
+Naslov: Živali 1
+Emoji: 🐾
+Skupina: r5
+Vrstni red: 3009
+
+alligator = aligator
+animal = žival
+ant = mravlja
+barn = skedenj
+barn owl = pegasta sova
+bat = netopir
+beak = kljun
+bear = medved
+bee = čebela
+bird = ptica / ptič
+bug = hrošč / žuželka
+bull = bik
+bunny = zajček / zajčica
+cage = kletka
+camel = kamela
+cat = mačka
+chick = piščanček
+chicken = perutnina / piščanec
+claw = krempelj
+claws = kremplji
+cockerel = petelin
+cow = krava
+crab = rakovica
+crocodile = krokodil
+crow = vrana
+dolphin = delfin
+duck = raca
+elephant = slon
+feathers = perje
+fin = plavut
+fish = riba / ribe
+fish tank = akvarij
+flea = bolha
+forest animals = gozdne živali

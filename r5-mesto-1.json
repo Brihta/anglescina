@@ -1,0 +1,142 @@
+[
+  {
+    "question": "nesreča / nezgoda",
+    "answer": "accident",
+    "type": "word"
+  },
+  {
+    "question": "čez / preko / na drugi strani",
+    "answer": "across",
+    "type": "word"
+  },
+  {
+    "question": "letališče",
+    "answer": "airport",
+    "type": "word"
+  },
+  {
+    "question": "vzdolž / po",
+    "answer": "along",
+    "type": "word"
+  },
+  {
+    "question": "rešilni avto",
+    "answer": "ambulance",
+    "type": "word"
+  },
+  {
+    "question": "pekarna",
+    "answer": "baker's",
+    "type": "word"
+  },
+  {
+    "question": "banka",
+    "answer": "bank",
+    "type": "word"
+  },
+  {
+    "question": "knjigarna",
+    "answer": "bookshop",
+    "type": "word"
+  },
+  {
+    "question": "most",
+    "answer": "bridge",
+    "type": "word"
+  },
+  {
+    "question": "stavba / zgradba",
+    "answer": "building",
+    "type": "word"
+  },
+  {
+    "question": "grad",
+    "answer": "castle",
+    "type": "word"
+  },
+  {
+    "question": "cerkev",
+    "answer": "church",
+    "type": "word"
+  },
+  {
+    "question": "kino",
+    "answer": "cinema",
+    "type": "word"
+  },
+  {
+    "question": "mesto / velemesto",
+    "answer": "city",
+    "type": "word"
+  },
+  {
+    "question": "blizu",
+    "answer": "close by",
+    "type": "phrase"
+  },
+  {
+    "question": "trgovina z oblačili",
+    "answer": "clothes shop",
+    "type": "phrase"
+  },
+  {
+    "question": "dežela / podeželje",
+    "answer": "country",
+    "type": "word"
+  },
+  {
+    "question": "prečkati / iti čez",
+    "answer": "cross",
+    "type": "word"
+  },
+  {
+    "question": "križišče",
+    "answer": "crossing",
+    "type": "word"
+  },
+  {
+    "question": "vhod",
+    "answer": "entrance",
+    "type": "word"
+  },
+  {
+    "question": "daleč",
+    "answer": "far",
+    "type": "word"
+  },
+  {
+    "question": "gasilska brigada / gasilci",
+    "answer": "fire brigade",
+    "type": "phrase"
+  },
+  {
+    "question": "gasilski dom",
+    "answer": "fire station",
+    "type": "phrase"
+  },
+  {
+    "question": "gasilski avto",
+    "answer": "fire truck",
+    "type": "phrase"
+  },
+  {
+    "question": "galerija",
+    "answer": "gallery",
+    "type": "word"
+  },
+  {
+    "question": "frizerski salon",
+    "answer": "hairdresser's / hairdressing salon",
+    "type": "word"
+  },
+  {
+    "question": "bolnišnica / bolnica",
+    "answer": "hospital",
+    "type": "word"
+  },
+  {
+    "question": "hotel",
+    "answer": "hotel",
+    "type": "word"
+  }
+]

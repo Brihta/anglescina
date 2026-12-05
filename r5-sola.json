@@ -1,0 +1,132 @@
+[
+  {
+    "question": "abeceda",
+    "answer": "alphabet",
+    "type": "word"
+  },
+  {
+    "question": "odgovor / odgovoriti",
+    "answer": "answer",
+    "type": "word"
+  },
+  {
+    "question": "knjiga",
+    "answer": "book",
+    "type": "word"
+  },
+  {
+    "question": "koledar",
+    "answer": "calendar",
+    "type": "word"
+  },
+  {
+    "question": "risati / narisati",
+    "answer": "draw",
+    "type": "word"
+  },
+  {
+    "question": "angleščina / angleški",
+    "answer": "English",
+    "type": "word"
+  },
+  {
+    "question": "francoščina / francoski",
+    "answer": "French",
+    "type": "word"
+  },
+  {
+    "question": "nemščina / nemški",
+    "answer": "German",
+    "type": "word"
+  },
+  {
+    "question": "italijanščina / italijanski",
+    "answer": "Italian",
+    "type": "word"
+  },
+  {
+    "question": "jezik",
+    "answer": "language",
+    "type": "word"
+  },
+  {
+    "question": "naučiti se / učiti se",
+    "answer": "learn",
+    "type": "word"
+  },
+  {
+    "question": "črka / pismo",
+    "answer": "letter",
+    "type": "word"
+  },
+  {
+    "question": "vrv / vrstica",
+    "answer": "line",
+    "type": "word"
+  },
+  {
+    "question": "revija",
+    "answer": "magazine",
+    "type": "word"
+  },
+  {
+    "question": "nalivno pero",
+    "answer": "pen",
+    "type": "word"
+  },
+  {
+    "question": "pregovor / rek",
+    "answer": "proverb",
+    "type": "word"
+  },
+  {
+    "question": "učenka / učenec",
+    "answer": "pupil",
+    "type": "word"
+  },
+  {
+    "question": "vprašanje",
+    "answer": "question",
+    "type": "word"
+  },
+  {
+    "question": "brati / prebrati",
+    "answer": "read",
+    "type": "word"
+  },
+  {
+    "question": "šola",
+    "answer": "school",
+    "type": "word"
+  },
+  {
+    "question": "slovenščina / slovenski",
+    "answer": "Slovene",
+    "type": "word"
+  },
+  {
+    "question": "pravilno pisati / črkovati",
+    "answer": "spell",
+    "type": "word"
+  },
+  {
+    "question": "učiti / poučevati",
+    "answer": "teach",
+    "type": "word"
+  },
+  {
+    "question": "tipkati",
+    "answer": "type",
+    "type": "word"
+  },
+  {
+    "question": "tipkati pisma",
+    "answer": "type letters",
+    "type": "phrase"
+  },
+  {
+    "question": "beseda",
+    "answer": "word",
+    "type": "word"
+  }
+]

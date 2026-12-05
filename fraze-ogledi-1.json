@@ -1,0 +1,107 @@
+[
+  {
+    "question": "galerija",
+    "answer": "gallery",
+    "type": "word"
+  },
+  {
+    "question": "katedrala",
+    "answer": "cathedral",
+    "type": "word"
+  },
+  {
+    "question": "cerkev",
+    "answer": "church",
+    "type": "word"
+  },
+  {
+    "question": "most",
+    "answer": "bridge",
+    "type": "word"
+  },
+  {
+    "question": "muzej",
+    "answer": "museum",
+    "type": "word"
+  },
+  {
+    "question": "spomenik",
+    "answer": "monument",
+    "type": "word"
+  },
+  {
+    "question": "stolp",
+    "answer": "tower",
+    "type": "word"
+  },
+  {
+    "question": "grad",
+    "answer": "castle",
+    "type": "word"
+  },
+  {
+    "question": "živalski vrt",
+    "answer": "zoo",
+    "type": "word"
+  },
+  {
+    "question": "Kje je muzej?",
+    "answer": "Where is the museum?",
+    "type": "sentence"
+  },
+  {
+    "question": "vodič",
+    "answer": "guide",
+    "type": "word"
+  },
+  {
+    "question": "voden ogled",
+    "answer": "guided tour",
+    "type": "phrase"
+  },
+  {
+    "question": "vožnja z ladjico",
+    "answer": "boat trip",
+    "type": "phrase"
+  },
+  {
+    "question": "vodnik (knjiga)",
+    "answer": "guide book",
+    "type": "phrase"
+  },
+  {
+    "question": "razglednica",
+    "answer": "postcard",
+    "type": "word"
+  },
+  {
+    "question": "znamka",
+    "answer": "stamp",
+    "type": "word"
+  },
+  {
+    "question": "kamp",
+    "answer": "camp site",
+    "type": "phrase"
+  },
+  {
+    "question": "prikolica",
+    "answer": "caravan",
+    "type": "word"
+  },
+  {
+    "question": "šotor",
+    "answer": "tent",
+    "type": "word"
+  },
+  {
+    "question": "bazen",
+    "answer": "swimming pool",
+    "type": "phrase"
+  },
+  {
+    "question": "plaža",
+    "answer": "beach",
+    "type": "word"
+  }
+]

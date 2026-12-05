@@ -1,0 +1,31 @@
+# Brihta-ANG: Mesto 2 (r6)
+# Vir: seznami besed G. Š., razvrstitev po temah.
+Naslov: Mesto 2
+Emoji: 🏙️
+Skupina: r6
+Vrstni red: 4012
+
+music shop = glasbena trgovina
+office = pisarna
+office building = poslovna stavba
+opera house = operna hiša
+park = park
+police station = policijska postaja
+post box = poštni nabiralnik
+post office = pošta
+postcard = razglednica
+postman = poštar
+scooter = skiro
+shop = trgovina
+shopping = nakupovanje
+skyscraper = nebotičnik
+sports shop = športna trgovina
+stamp = znamka
+stamp album = album za znamke
+stamps = znamke
+street = ulica
+supermarket = trgovina z živili
+taxi = taksi
+theatre = gledališče
+train = vlak
+village = vas

@@ -1,0 +1,41 @@
+# Brihta-ANG: Glagoli 2 (r79)
+# Vir: seznami besed G. Š., razvrstitev po temah.
+Naslov: Glagoli 2
+Emoji: 🏃
+Skupina: r79
+Vrstni red: 5017
+
+intend = nameravati
+interrupt = prekiniti
+knock = trkati
+lend = posoditi
+listen = poslušati
+live = živeti / v živo
+look = gledati
+love = ljubiti / imeti rad
+meet = srečati
+neither = niti / nobeden od obeh
+open = odpreti
+pick up = pobrati
+prefer = raje imeti
+prepare = pripraviti
+push = potisniti
+put = položiti / dati
+ride = jahati / voziti (kolo)
+ring = zvoniti / prstan
+roar = rjoveti
+run = teči
+save = rešiti
+sell = prodati / prodajati
+sleep = spati
+smile = nasmehniti se
+stand = stati
+starve = stradati
+swallow = pogoltniti / požirati
+swim = plavati
+treat = zdraviti / poslastica
+try = poskusiti
+turn = obrniti / obrat / vrtenje
+walk = hoditi
+want = hoteti
+wash = prati / pranje

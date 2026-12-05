@@ -1,0 +1,44 @@
+# Brihta-ANG: Lastnosti in občutki 2 (r79)
+# Vir: seznami besed G. Š., razvrstitev po temah.
+Naslov: Lastnosti in občutki 2
+Emoji: 😊
+Skupina: r79
+Vrstni red: 5016
+
+filthy = umazan
+friendly = prijazen
+furious = besen
+giant = velikan / ogromen
+glad = vesel
+good = dober
+great = odličen / velik
+grief / sorrow = žalost
+happy = srečen
+hard-working = priden
+horrible = grozen / strašen
+hot = vroč
+huge = ogromen
+imaginary = namišljen
+impressionable = dovzeten
+incredible = neverjeten
+interesting = zanimiv
+known = znan
+lazy = len
+lively = živahen
+mood = razpoloženje
+mood swings = nihanje razpoloženja
+moody = muhast
+mute = nem
+narrow = ozek
+nasty = grd / zoprn
+nervous = živčen
+nice = lep / prijeten
+noisy = hrupen
+own = lasten
+particular = poseben
+playful = igriv
+quickly = hitro
+quiet = tih
+quietly = tiho
+quite tall = precej visok
+rare = redek

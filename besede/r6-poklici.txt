@@ -1,0 +1,29 @@
+# Brihta-ANG: Poklici (r6)
+# Vir: seznami besed G. Š., razvrstitev po temah.
+Naslov: Poklici
+Emoji: 👩‍🚒
+Skupina: r6
+Vrstni red: 4006
+
+arrest = aretirati
+baker = pek
+caretaker = hišnik / oskrbnik
+cleaner = čistilec
+cook = kuhar / kuhati
+criminal = kriminalec
+doctor = zdravnik
+firefighter = gasilec
+gardener = vrtnar
+hairdresser = frizer
+librarian = knjižničar
+police officer = policist
+secretary = tajnica
+shop assistant = prodajalec
+teacher = učitelj / učiteljica
+thief = tat
+thieves = tatovi
+truck driver = voznik tovornjaka
+veterinarian = veterinar
+waiter = natakar
+What's your job? = Kaj si po poklicu?
+zoo keeper = oskrbnik v živalskem vrtu

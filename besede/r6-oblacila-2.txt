@@ -1,0 +1,35 @@
+# Brihta-ANG: Oblačila 2 (r6)
+# Vir: seznami besed G. Š., razvrstitev po temah.
+Naslov: Oblačila 2
+Emoji: 👕
+Skupina: r6
+Vrstni red: 4007
+
+high heels = visoke pete
+hood = kapuca
+hoody = majica s kapuco
+jacket = jakna / jopič
+jeans = kavbojke
+jewellery = nakit
+leggings = pajkice
+lipstick = šminka
+mittens = palčniki
+necklace = ogrlica
+nightgown = spalna srajca
+nightshirt = moška pižama
+pearl = biser
+pearls = biseri
+perfume = parfum
+pocket = žep
+pullover / sweater = pulover
+pyjamas = pižama
+raincoat = dežni plašč
+ring = prstan
+sandals = sandali
+scarf = šal
+shirt = srajca
+shoe = čevelj
+shoes = čevlji
+shorts = kratke hlače
+skirt = krilo
+sleepwear = oblačila za spanje

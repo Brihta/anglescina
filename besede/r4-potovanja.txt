@@ -1,0 +1,46 @@
+# Brihta-ANG: Svet in potovanja (r4)
+# Vir: seznami besed G. Š., razvrstitev po temah.
+Naslov: Svet in potovanja
+Emoji: ✈️
+Skupina: r4
+Vrstni red: 2013
+
+anchor = sidro
+boat = čoln / ladja
+Britain = (Velika) Britanija
+captain = kapitan
+map = zemljevid
+sails = jadra
+Slovenia = Slovenija
+treasure = zaklad / dragocena najdba
+aboard / on board = na krovu
+ahoy = na vidiku
+board = krov / paluba / deska
+chest = skrinja / zaboj
+crew = posadka
+deck = krov / paluba
+flag = zastava
+Welcome aboard! = Dobrodošli na krovu!
+Land ahoy! = Kopno na vidiku!
+Weigh the anchor! = Dvigni sidro!
+Come on board! = Vkrcajte se!
+a treasure chest = skrinja z zakladom
+find the treasure = najti zaklad
+Off we go! = Gremo! / Odpeljimo se! / Odplujmo!
+rocket = raketa
+sail = jadrati
+come sailing = prijadrati
+sea = morje
+ship = ladja
+a pirate ship = piratska / gusarska ladja
+aeroplane / plane / an aeroplane = letalo
+bike = kolo
+car = avto / avtomobil
+train = vlak
+mast = jambor
+pack = pakirati
+ride = voziti se / peljati se
+sleigh = sani
+a one-horse open sleigh = enovprežne odprte sani
+park = parkirati
+park the car = parkirati avto

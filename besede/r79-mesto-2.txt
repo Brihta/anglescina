@@ -1,0 +1,30 @@
+# Brihta-ANG: Mesto 2 (r79)
+# Vir: seznami besed G. Š., razvrstitev po temah.
+Naslov: Mesto 2
+Emoji: 🏙️
+Skupina: r79
+Vrstni red: 5012
+
+monuments = spomeniki
+museum = muzej
+opera house = operna hiša
+park = park
+pedestrian = pešec
+pedestrian crossing = prehod za pešce
+police car = policijski avto
+post office = pošta
+postcard = razglednica
+reception = recepcija
+road = cesta
+shop = trgovina
+skyscraper = nebotičnik
+square = trg / kvadrat
+street = ulica
+supermarket = supermarket
+temple = tempelj
+tower = stolp
+tower clock = ura na stolpu
+traffic = promet
+traffic lights = semafor
+tunnel = predor
+village = vas

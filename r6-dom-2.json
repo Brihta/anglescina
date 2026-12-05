@@ -1,0 +1,187 @@
+[
+  {
+    "question": "hodnik / predsoba",
+    "answer": "hall",
+    "type": "word"
+  },
+  {
+    "question": "obešalnik",
+    "answer": "hanger",
+    "type": "word"
+  },
+  {
+    "question": "kljuka / obešalnik",
+    "answer": "hook",
+    "type": "word"
+  },
+  {
+    "question": "hiša",
+    "answer": "house",
+    "type": "word"
+  },
+  {
+    "question": "likalnik / železo / likati",
+    "answer": "iron",
+    "type": "word"
+  },
+  {
+    "question": "ključ",
+    "answer": "key",
+    "type": "word"
+  },
+  {
+    "question": "ključi",
+    "answer": "keys",
+    "type": "word"
+  },
+  {
+    "question": "kuhinja",
+    "answer": "kitchen",
+    "type": "word"
+  },
+  {
+    "question": "lestev",
+    "answer": "ladder",
+    "type": "word"
+  },
+  {
+    "question": "svetilka",
+    "answer": "lamp",
+    "type": "word"
+  },
+  {
+    "question": "luč",
+    "answer": "light",
+    "type": "word"
+  },
+  {
+    "question": "dnevna soba",
+    "answer": "living room",
+    "type": "phrase"
+  },
+  {
+    "question": "stojalo za revije",
+    "answer": "magazine rack",
+    "type": "phrase"
+  },
+  {
+    "question": "vžigalica",
+    "answer": "match",
+    "type": "word"
+  },
+  {
+    "question": "ogledalo",
+    "answer": "mirror",
+    "type": "word"
+  },
+  {
+    "question": "obešanka / ključavnica",
+    "answer": "padlock",
+    "type": "word"
+  },
+  {
+    "question": "lončnica",
+    "answer": "potted plant",
+    "type": "phrase"
+  },
+  {
+    "question": "grablje",
+    "answer": "rake",
+    "type": "word"
+  },
+  {
+    "question": "počivalnik",
+    "answer": "relax chair / resting chair",
+    "type": "phrase"
+  },
+  {
+    "question": "streha",
+    "answer": "roof",
+    "type": "word"
+  },
+  {
+    "question": "soba",
+    "answer": "room",
+    "type": "word"
+  },
+  {
+    "question": "preproga / tepih",
+    "answer": "rug",
+    "type": "word"
+  },
+  {
+    "question": "polica",
+    "answer": "shelf",
+    "type": "word"
+  },
+  {
+    "question": "police",
+    "answer": "shelves",
+    "type": "word"
+  },
+  {
+    "question": "spalna vreča",
+    "answer": "sleeping bag",
+    "type": "phrase"
+  },
+  {
+    "question": "gugalnica",
+    "answer": "swing",
+    "type": "word"
+  },
+  {
+    "question": "miza",
+    "answer": "table",
+    "type": "word"
+  },
+  {
+    "question": "namizna svetilka",
+    "answer": "table lamp",
+    "type": "phrase"
+  },
+  {
+    "question": "pipa",
+    "answer": "tap",
+    "type": "word"
+  },
+  {
+    "question": "šotor",
+    "answer": "tent",
+    "type": "word"
+  },
+  {
+    "question": "svetilka / bakla",
+    "answer": "torch",
+    "type": "word"
+  },
+  {
+    "question": "brisača",
+    "answer": "towel",
+    "type": "word"
+  },
+  {
+    "question": "vaza",
+    "answer": "vase",
+    "type": "word"
+  },
+  {
+    "question": "zid / stena",
+    "answer": "wall",
+    "type": "word"
+  },
+  {
+    "question": "omara za obleke",
+    "answer": "wardrobe",
+    "type": "word"
+  },
+  {
+    "question": "koš za smeti",
+    "answer": "waste bin / waste-paper basket",
+    "type": "phrase"
+  },
+  {
+    "question": "okno",
+    "answer": "window",
+    "type": "word"
+  }
+]

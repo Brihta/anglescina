@@ -1,0 +1,167 @@
+[
+  {
+    "question": "občudovati",
+    "answer": "admire",
+    "type": "word"
+  },
+  {
+    "question": "priznati",
+    "answer": "admit",
+    "type": "word"
+  },
+  {
+    "question": "proti",
+    "answer": "against",
+    "type": "word"
+  },
+  {
+    "question": "ceniti",
+    "answer": "appreciate",
+    "type": "word"
+  },
+  {
+    "question": "urediti",
+    "answer": "arrange",
+    "type": "word"
+  },
+  {
+    "question": "prispeti",
+    "answer": "arrive",
+    "type": "word"
+  },
+  {
+    "question": "vprašati",
+    "answer": "ask",
+    "type": "word"
+  },
+  {
+    "question": "udeležiti se",
+    "answer": "attend",
+    "type": "word"
+  },
+  {
+    "question": "izogibati se",
+    "answer": "avoid",
+    "type": "word"
+  },
+  {
+    "question": "verjeti",
+    "answer": "believe",
+    "type": "word"
+  },
+  {
+    "question": "ugrizniti",
+    "answer": "bite",
+    "type": "word"
+  },
+  {
+    "question": "razstreliti / napihniti",
+    "answer": "blow up",
+    "type": "phrase"
+  },
+  {
+    "question": "sposoditi si / izposoditi si",
+    "answer": "borrow",
+    "type": "word"
+  },
+  {
+    "question": "motiti",
+    "answer": "bother",
+    "type": "word"
+  },
+  {
+    "question": "prinesti",
+    "answer": "bring",
+    "type": "word"
+  },
+  {
+    "question": "nositi / prenašati",
+    "answer": "carry",
+    "type": "word"
+  },
+  {
+    "question": "izbrati",
+    "answer": "choose",
+    "type": "word"
+  },
+  {
+    "question": "plezati",
+    "answer": "climb",
+    "type": "word"
+  },
+  {
+    "question": "zbirati",
+    "answer": "collect",
+    "type": "word"
+  },
+  {
+    "question": "jokati",
+    "answer": "cry",
+    "type": "word"
+  },
+  {
+    "question": "upati si",
+    "answer": "dare",
+    "type": "word"
+  },
+  {
+    "question": "kopati",
+    "answer": "dig",
+    "type": "word"
+  },
+  {
+    "question": "potopiti se / potapljati se",
+    "answer": "dive",
+    "type": "word"
+  },
+  {
+    "question": "deliti",
+    "answer": "divide",
+    "type": "word"
+  },
+  {
+    "question": "narediti",
+    "answer": "do",
+    "type": "word"
+  },
+  {
+    "question": "vleči",
+    "answer": "drag / pull",
+    "type": "word"
+  },
+  {
+    "question": "pritrditi",
+    "answer": "fasten",
+    "type": "word"
+  },
+  {
+    "question": "dobiti",
+    "answer": "get",
+    "type": "word"
+  },
+  {
+    "question": "sovražiti",
+    "answer": "hate",
+    "type": "word"
+  },
+  {
+    "question": "slišati",
+    "answer": "hear",
+    "type": "word"
+  },
+  {
+    "question": "skriti / skrivati",
+    "answer": "hide",
+    "type": "word"
+  },
+  {
+    "question": "udariti / zadeti",
+    "answer": "hit",
+    "type": "word"
+  },
+  {
+    "question": "poučiti",
+    "answer": "instruct",
+    "type": "word"
+  }
+]

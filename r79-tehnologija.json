@@ -1,0 +1,67 @@
+[
+  {
+    "question": "oglas",
+    "answer": "advertisement",
+    "type": "word"
+  },
+  {
+    "question": "kanal",
+    "answer": "channel",
+    "type": "word"
+  },
+  {
+    "question": "polnilec",
+    "answer": "charger",
+    "type": "word"
+  },
+  {
+    "question": "reklama / komercialen",
+    "answer": "commercial",
+    "type": "word"
+  },
+  {
+    "question": "slušalke",
+    "answer": "headphones",
+    "type": "word"
+  },
+  {
+    "question": "posnel sem",
+    "answer": "I filmed",
+    "type": "phrase"
+  },
+  {
+    "question": "izstreliti",
+    "answer": "launch",
+    "type": "word"
+  },
+  {
+    "question": "posnetek",
+    "answer": "record",
+    "type": "word"
+  },
+  {
+    "question": "snemanje / posnetek",
+    "answer": "recording",
+    "type": "word"
+  },
+  {
+    "question": "pršilo",
+    "answer": "spray",
+    "type": "word"
+  },
+  {
+    "question": "izklopiti / ugasniti",
+    "answer": "switch off",
+    "type": "phrase"
+  },
+  {
+    "question": "vklopiti / prižgati",
+    "answer": "switch on",
+    "type": "phrase"
+  },
+  {
+    "question": "gledati televizijo",
+    "answer": "watch TV",
+    "type": "phrase"
+  }
+]

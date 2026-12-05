@@ -1,0 +1,152 @@
+[
+  {
+    "question": "pralnica",
+    "answer": "launderette",
+    "type": "word"
+  },
+  {
+    "question": "storitev pranja perila",
+    "answer": "laundry service",
+    "type": "phrase"
+  },
+  {
+    "question": "svetloba / luč",
+    "answer": "light",
+    "type": "word"
+  },
+  {
+    "question": "dnevna soba",
+    "answer": "living room",
+    "type": "phrase"
+  },
+  {
+    "question": "postlati posteljo",
+    "answer": "make my bed",
+    "type": "phrase"
+  },
+  {
+    "question": "nered",
+    "answer": "mess",
+    "type": "word"
+  },
+  {
+    "question": "ogledalo",
+    "answer": "mirror",
+    "type": "word"
+  },
+  {
+    "question": "blazina",
+    "answer": "pillow",
+    "type": "word"
+  },
+  {
+    "question": "klešče",
+    "answer": "pliers",
+    "type": "word"
+  },
+  {
+    "question": "veranda",
+    "answer": "porch",
+    "type": "word"
+  },
+  {
+    "question": "streha",
+    "answer": "roof",
+    "type": "word"
+  },
+  {
+    "question": "sostanovalec",
+    "answer": "roommate",
+    "type": "word"
+  },
+  {
+    "question": "žaga",
+    "answer": "saw",
+    "type": "word"
+  },
+  {
+    "question": "dvojček (hiša)",
+    "answer": "semi-detached house",
+    "type": "phrase"
+  },
+  {
+    "question": "prha",
+    "answer": "shower",
+    "type": "word"
+  },
+  {
+    "question": "umivalnik / korito",
+    "answer": "sink",
+    "type": "word"
+  },
+  {
+    "question": "kavč",
+    "answer": "sofa",
+    "type": "word"
+  },
+  {
+    "question": "stopnice",
+    "answer": "stairs",
+    "type": "word"
+  },
+  {
+    "question": "miza",
+    "answer": "table",
+    "type": "word"
+  },
+  {
+    "question": "stranišče",
+    "answer": "toilet",
+    "type": "word"
+  },
+  {
+    "question": "brisača",
+    "answer": "towel",
+    "type": "word"
+  },
+  {
+    "question": "hiška na drevesu",
+    "answer": "tree house",
+    "type": "phrase"
+  },
+  {
+    "question": "zgoraj",
+    "answer": "upstairs",
+    "type": "word"
+  },
+  {
+    "question": "vaza",
+    "answer": "vase",
+    "type": "word"
+  },
+  {
+    "question": "zid / stena",
+    "answer": "wall",
+    "type": "word"
+  },
+  {
+    "question": "omara za obleke",
+    "answer": "wardrobe",
+    "type": "word"
+  },
+  {
+    "question": "okno",
+    "answer": "window",
+    "type": "word"
+  },
+  {
+    "question": "okenska polica",
+    "answer": "windowsill",
+    "type": "word"
+  },
+  {
+    "question": "les",
+    "answer": "wood",
+    "type": "word"
+  },
+  {
+    "question": "lesen",
+    "answer": "wooden",
+    "type": "word"
+  }
+]

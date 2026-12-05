@@ -1,0 +1,36 @@
+# Brihta-ANG: Nogomet (fraze)
+# Vir: seznami besed G. Š., razvrstitev po temah.
+Naslov: Nogomet
+Emoji: ⚽
+Skupina: fraze
+Vrstni red: 6032
+
+Who won? = Kdo je zmagal?
+victory = zmaga
+defeat = poraz
+draw = neodločeno
+sports ground = športno igrišče
+sports club = športno društvo
+sports day = športni dan
+referee = sodnik
+coach (sport) = trener
+captain = kapetan
+goalkeeper = vratar
+first half = prvi polčas
+half-time = polčas (odmor)
+kick-off = začetni udarec
+pass = podaja
+free kick = prosti strel
+penalty = enajstmetrovka
+Good save! = Lepa obramba!
+What's the score? = Kakšen je rezultat?
+one all = ena / ena
+Good shot! = Lep strel!
+corner = kot
+header = strel z glavo
+goal = gol
+We won. = Zmagali smo.
+strength = moč
+speed = hitrost
+She is in good shape. = V dobri formi je.
+The game is over. = Igre je konec.

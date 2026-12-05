@@ -1,0 +1,39 @@
+# Brihta-ANG: Prosti čas in šport 1 (r79)
+# Vir: seznami besed G. Š., razvrstitev po temah.
+Naslov: Prosti čas in šport 1
+Emoji: ⚽
+Skupina: r79
+Vrstni red: 5014
+
+aerobics = aerobika
+art classes = likovni tečaj
+awards = nagrade
+badminton = badminton
+bagpipes = dude
+ballet = balet
+basketball = košarka
+cards = karte
+competition = tekmovanje
+counting game = igra s štetjem
+court = sodišče / igrišče
+curveball = zavita žoga
+dance school = plesna šola
+dice = igralne kocke
+dominoes = domine
+drama club = dramski krožek
+drums = bobni
+entertainment = zabava
+fan = ventilator / oboževalec
+fans = oboževalci
+flute = flavta
+fly a kite = spuščati zmaja
+football = nogomet
+guitar = kitara
+gym = telovadnica
+gymnastics = gimnastika
+handball = rokomet
+have a picnic = iti na piknik
+I practise volleyball = treniram odbojko
+ice skating = drsanje
+instrument = glasbilo
+jumping on a trampoline = skoki na trampolinu

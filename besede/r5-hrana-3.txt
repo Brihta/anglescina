@@ -1,0 +1,37 @@
+# Brihta-ANG: Hrana in pijača 3 (r5)
+# Vir: seznami besed G. Š., razvrstitev po temah.
+Naslov: Hrana in pijača 3
+Emoji: 🍎
+Skupina: r5
+Vrstni red: 3008
+
+jelly = žele / želatina
+juice = sok
+kiwi = kivi
+lemon = limona
+lemonade = limonada
+lettuce = zelena solata
+lunch = kosilo / opoldanska malica
+meat = meso
+milk = mleko
+milkshake = mlečni napitek
+muffin = mafin / kolaček
+munch = žvečiti
+pan = ponev
+pancake = palačinka
+pasta = testenine
+peach = breskev
+peanuts = kikiriki / arašidi
+pear = hruška
+peas = grah
+peel = lupiti / olupiti
+peel the banana = olupiti banano
+pie = sadni kolač / pita
+pineapple = ananas
+pizza = pica
+plum = sliva
+popcorn = pokovka
+potato = krompir
+pour = naliti
+pour milk = naliti mleko
+raspberry = malina

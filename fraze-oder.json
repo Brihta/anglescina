@@ -1,0 +1,52 @@
+[
+  {
+    "question": "igralec",
+    "answer": "actor",
+    "type": "word"
+  },
+  {
+    "question": "igralka",
+    "answer": "actress",
+    "type": "word"
+  },
+  {
+    "question": "oder",
+    "answer": "stage",
+    "type": "word"
+  },
+  {
+    "question": "kostumi",
+    "answer": "costumes",
+    "type": "word"
+  },
+  {
+    "question": "igra",
+    "answer": "play",
+    "type": "word"
+  },
+  {
+    "question": "komedija",
+    "answer": "comedy",
+    "type": "word"
+  },
+  {
+    "question": "občinstvo",
+    "answer": "audience",
+    "type": "word"
+  },
+  {
+    "question": "odmor",
+    "answer": "interval",
+    "type": "word"
+  },
+  {
+    "question": "pisarna",
+    "answer": "office",
+    "type": "word"
+  },
+  {
+    "question": "tovarna",
+    "answer": "factory",
+    "type": "word"
+  }
+]

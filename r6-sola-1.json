@@ -1,0 +1,147 @@
+[
+  {
+    "question": "odsoten",
+    "answer": "absent",
+    "type": "word"
+  },
+  {
+    "question": "pridevnik",
+    "answer": "adjective",
+    "type": "word"
+  },
+  {
+    "question": "knjiga",
+    "answer": "book",
+    "type": "word"
+  },
+  {
+    "question": "knjige",
+    "answer": "books",
+    "type": "word"
+  },
+  {
+    "question": "razred",
+    "answer": "class",
+    "type": "word"
+  },
+  {
+    "question": "soglasnik",
+    "answer": "consonant",
+    "type": "word"
+  },
+  {
+    "question": "dnevnik",
+    "answer": "diary",
+    "type": "word"
+  },
+  {
+    "question": "slovar",
+    "answer": "dictionary",
+    "type": "word"
+  },
+  {
+    "question": "risati",
+    "answer": "draw",
+    "type": "word"
+  },
+  {
+    "question": "nalivno pero",
+    "answer": "fountain pen",
+    "type": "phrase"
+  },
+  {
+    "question": "geografija",
+    "answer": "Geography",
+    "type": "word"
+  },
+  {
+    "question": "globus",
+    "answer": "globe",
+    "type": "word"
+  },
+  {
+    "question": "lepilo v stiku",
+    "answer": "glue stick",
+    "type": "phrase"
+  },
+  {
+    "question": "kako se črkuje",
+    "answer": "how do you spell",
+    "type": "phrase"
+  },
+  {
+    "question": "jezik",
+    "answer": "language",
+    "type": "word"
+  },
+  {
+    "question": "učiti se",
+    "answer": "learn",
+    "type": "word"
+  },
+  {
+    "question": "ure / učne ure",
+    "answer": "lessons",
+    "type": "word"
+  },
+  {
+    "question": "pismo / črka",
+    "answer": "letter",
+    "type": "word"
+  },
+  {
+    "question": "omarica",
+    "answer": "locker",
+    "type": "word"
+  },
+  {
+    "question": "revija",
+    "answer": "magazine",
+    "type": "word"
+  },
+  {
+    "question": "revije",
+    "answer": "magazines",
+    "type": "word"
+  },
+  {
+    "question": "napaka",
+    "answer": "mistake",
+    "type": "word"
+  },
+  {
+    "question": "Nihče ni odsoten.",
+    "answer": "Nobody is absent.",
+    "type": "sentence"
+  },
+  {
+    "question": "oglasna deska",
+    "answer": "noticeboard",
+    "type": "word"
+  },
+  {
+    "question": "vsiljivec",
+    "answer": "odd one out",
+    "type": "phrase"
+  },
+  {
+    "question": "čopič",
+    "answer": "paintbrush",
+    "type": "word"
+  },
+  {
+    "question": "pero",
+    "answer": "pen",
+    "type": "word"
+  },
+  {
+    "question": "svinčnik",
+    "answer": "pencil",
+    "type": "word"
+  },
+  {
+    "question": "peresnica",
+    "answer": "pencil case",
+    "type": "phrase"
+  }
+]

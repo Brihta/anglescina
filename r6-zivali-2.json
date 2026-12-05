@@ -1,0 +1,162 @@
+[
+  {
+    "question": "nahraniti",
+    "answer": "feed",
+    "type": "word"
+  },
+  {
+    "question": "boriti se s kremplji",
+    "answer": "fight with claws",
+    "type": "phrase"
+  },
+  {
+    "question": "plavut",
+    "answer": "fin",
+    "type": "word"
+  },
+  {
+    "question": "riba / ribe",
+    "answer": "fish",
+    "type": "word"
+  },
+  {
+    "question": "akvarij (okrogel)",
+    "answer": "fish bowl",
+    "type": "phrase"
+  },
+  {
+    "question": "akvarij",
+    "answer": "fish tank",
+    "type": "phrase"
+  },
+  {
+    "question": "plavutke",
+    "answer": "flippers",
+    "type": "word"
+  },
+  {
+    "question": "muha",
+    "answer": "fly",
+    "type": "word"
+  },
+  {
+    "question": "letati naokoli",
+    "answer": "fly around",
+    "type": "phrase"
+  },
+  {
+    "question": "lisica",
+    "answer": "fox",
+    "type": "word"
+  },
+  {
+    "question": "gosi",
+    "answer": "geese",
+    "type": "word"
+  },
+  {
+    "question": "škrge",
+    "answer": "gills",
+    "type": "word"
+  },
+  {
+    "question": "žirafa",
+    "answer": "giraffe",
+    "type": "word"
+  },
+  {
+    "question": "koza",
+    "answer": "goat",
+    "type": "word"
+  },
+  {
+    "question": "zlata ribica",
+    "answer": "goldfish",
+    "type": "word"
+  },
+  {
+    "question": "gos",
+    "answer": "goose",
+    "type": "word"
+  },
+  {
+    "question": "gorila",
+    "answer": "gorilla",
+    "type": "word"
+  },
+  {
+    "question": "morski prašiček",
+    "answer": "guinea pig",
+    "type": "phrase"
+  },
+  {
+    "question": "hrček",
+    "answer": "hamster",
+    "type": "word"
+  },
+  {
+    "question": "povodni konj",
+    "answer": "hippopotamus",
+    "type": "word"
+  },
+  {
+    "question": "panj",
+    "answer": "hive",
+    "type": "word"
+  },
+  {
+    "question": "domači akvarij",
+    "answer": "home aquarium",
+    "type": "phrase"
+  },
+  {
+    "question": "kopita",
+    "answer": "hoofs",
+    "type": "word"
+  },
+  {
+    "question": "rogovi",
+    "answer": "horns",
+    "type": "word"
+  },
+  {
+    "question": "konj",
+    "answer": "horse",
+    "type": "word"
+  },
+  {
+    "question": "grba",
+    "answer": "hump",
+    "type": "word"
+  },
+  {
+    "question": "žuželka",
+    "answer": "insect",
+    "type": "word"
+  },
+  {
+    "question": "meduza",
+    "answer": "jellyfish",
+    "type": "word"
+  },
+  {
+    "question": "kenguru",
+    "answer": "kangaroo",
+    "type": "word"
+  },
+  {
+    "question": "pasja uta",
+    "answer": "kennel",
+    "type": "word"
+  },
+  {
+    "question": "koala",
+    "answer": "koala",
+    "type": "word"
+  },
+  {
+    "question": "lev",
+    "answer": "lion",
+    "type": "word"
+  }
+]

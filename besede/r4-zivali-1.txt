@@ -1,0 +1,36 @@
+# Brihta-ANG: Živali 1 (r4)
+# Vir: seznami besed G. Š., razvrstitev po temah.
+Naslov: Živali 1
+Emoji: 🐾
+Skupina: r4
+Vrstni red: 2009
+
+fish = riba / ribe
+parrot = papiga / papagaj
+ant / an ant = mravlja
+crab = rak / rakovica
+jellyfish = meduza / klobučnjak
+octopus / an octopus = hobotnica
+animal = žival
+dolphin = delfin
+goat = koza
+sea creatures = morska bitja
+little goats = kozice / kozlički
+mother goat = mama koza
+sea horse = morski konjiček
+sea urchin / urchin / an urchin = morski ježek
+starfish = morska zvezda
+wolf = volk
+bug = hrošč / žužek / žuželka
+butterfly = metulj
+cat = mačka / maček
+cock / cockerel = petelin
+cow = krava
+crocodile = krokodil
+dog = pes
+donkey = osel
+duck = raca
+elephant / an elephant = slon
+fox = lisica / lisjak
+frog = žaba
+goldfish = zlata ribica

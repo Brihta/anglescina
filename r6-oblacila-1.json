@@ -1,0 +1,142 @@
+[
+  {
+    "question": "predpasnik",
+    "answer": "apron",
+    "type": "word"
+  },
+  {
+    "question": "značke",
+    "answer": "badges",
+    "type": "word"
+  },
+  {
+    "question": "baletni copati",
+    "answer": "ballet shoes",
+    "type": "phrase"
+  },
+  {
+    "question": "perlice / perle",
+    "answer": "beads",
+    "type": "word"
+  },
+  {
+    "question": "pas",
+    "answer": "belt",
+    "type": "word"
+  },
+  {
+    "question": "bluza",
+    "answer": "blouse",
+    "type": "word"
+  },
+  {
+    "question": "škornji",
+    "answer": "boots",
+    "type": "word"
+  },
+  {
+    "question": "metuljček",
+    "answer": "bow tie",
+    "type": "phrase"
+  },
+  {
+    "question": "oblačila samo za fante",
+    "answer": "boys' only clothes",
+    "type": "phrase"
+  },
+  {
+    "question": "zapestnica",
+    "answer": "bracelet",
+    "type": "word"
+  },
+  {
+    "question": "naramnice (za hlače) / naramnice",
+    "answer": "braces",
+    "type": "word"
+  },
+  {
+    "question": "gumb",
+    "answer": "button",
+    "type": "word"
+  },
+  {
+    "question": "kapa s šiltom",
+    "answer": "cap",
+    "type": "word"
+  },
+  {
+    "question": "jopica",
+    "answer": "cardigan",
+    "type": "word"
+  },
+  {
+    "question": "oblačila",
+    "answer": "clothes",
+    "type": "word"
+  },
+  {
+    "question": "plašč",
+    "answer": "coat",
+    "type": "word"
+  },
+  {
+    "question": "čelada",
+    "answer": "crash helmet",
+    "type": "phrase"
+  },
+  {
+    "question": "obleka",
+    "answer": "dress",
+    "type": "word"
+  },
+  {
+    "question": "uhani",
+    "answer": "earrings",
+    "type": "word"
+  },
+  {
+    "question": "obutev",
+    "answer": "footwear",
+    "type": "word"
+  },
+  {
+    "question": "oblačila samo za dekleta",
+    "answer": "girls' only clothes",
+    "type": "phrase"
+  },
+  {
+    "question": "očala",
+    "answer": "glasses",
+    "type": "word"
+  },
+  {
+    "question": "rokavica",
+    "answer": "glove",
+    "type": "word"
+  },
+  {
+    "question": "rokavice",
+    "answer": "gloves",
+    "type": "word"
+  },
+  {
+    "question": "ročna torbica",
+    "answer": "handbag",
+    "type": "word"
+  },
+  {
+    "question": "klobuk",
+    "answer": "hat",
+    "type": "word"
+  },
+  {
+    "question": "ruta",
+    "answer": "headscarf",
+    "type": "word"
+  },
+  {
+    "question": "pokrivala",
+    "answer": "headwear",
+    "type": "word"
+  }
+]

@@ -1,0 +1,147 @@
+[
+  {
+    "question": "riba / ribe",
+    "answer": "fish",
+    "type": "word"
+  },
+  {
+    "question": "papiga / papagaj",
+    "answer": "parrot",
+    "type": "word"
+  },
+  {
+    "question": "mravlja",
+    "answer": "ant / an ant",
+    "type": "word"
+  },
+  {
+    "question": "rak / rakovica",
+    "answer": "crab",
+    "type": "word"
+  },
+  {
+    "question": "meduza / klobučnjak",
+    "answer": "jellyfish",
+    "type": "word"
+  },
+  {
+    "question": "hobotnica",
+    "answer": "octopus / an octopus",
+    "type": "word"
+  },
+  {
+    "question": "žival",
+    "answer": "animal",
+    "type": "word"
+  },
+  {
+    "question": "delfin",
+    "answer": "dolphin",
+    "type": "word"
+  },
+  {
+    "question": "koza",
+    "answer": "goat",
+    "type": "word"
+  },
+  {
+    "question": "morska bitja",
+    "answer": "sea creatures",
+    "type": "phrase"
+  },
+  {
+    "question": "kozice / kozlički",
+    "answer": "little goats",
+    "type": "phrase"
+  },
+  {
+    "question": "mama koza",
+    "answer": "mother goat",
+    "type": "phrase"
+  },
+  {
+    "question": "morski konjiček",
+    "answer": "sea horse",
+    "type": "phrase"
+  },
+  {
+    "question": "morski ježek",
+    "answer": "sea urchin / urchin / an urchin",
+    "type": "phrase"
+  },
+  {
+    "question": "morska zvezda",
+    "answer": "starfish",
+    "type": "word"
+  },
+  {
+    "question": "volk",
+    "answer": "wolf",
+    "type": "word"
+  },
+  {
+    "question": "hrošč / žužek / žuželka",
+    "answer": "bug",
+    "type": "word"
+  },
+  {
+    "question": "metulj",
+    "answer": "butterfly",
+    "type": "word"
+  },
+  {
+    "question": "mačka / maček",
+    "answer": "cat",
+    "type": "word"
+  },
+  {
+    "question": "petelin",
+    "answer": "cock / cockerel",
+    "type": "word"
+  },
+  {
+    "question": "krava",
+    "answer": "cow",
+    "type": "word"
+  },
+  {
+    "question": "krokodil",
+    "answer": "crocodile",
+    "type": "word"
+  },
+  {
+    "question": "pes",
+    "answer": "dog",
+    "type": "word"
+  },
+  {
+    "question": "osel",
+    "answer": "donkey",
+    "type": "word"
+  },
+  {
+    "question": "raca",
+    "answer": "duck",
+    "type": "word"
+  },
+  {
+    "question": "slon",
+    "answer": "elephant / an elephant",
+    "type": "word"
+  },
+  {
+    "question": "lisica / lisjak",
+    "answer": "fox",
+    "type": "word"
+  },
+  {
+    "question": "žaba",
+    "answer": "frog",
+    "type": "word"
+  },
+  {
+    "question": "zlata ribica",
+    "answer": "goldfish",
+    "type": "word"
+  }
+]

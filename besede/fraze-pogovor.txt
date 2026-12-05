@@ -1,0 +1,13 @@
+# Brihta-ANG: Pogovor (fraze)
+# Vir: seznami besed G. Š., razvrstitev po temah.
+Naslov: Pogovor
+Emoji: 💬
+Skupina: fraze
+Vrstni red: 6028
+
+phone number = telefonska številka
+Who's speaking? = Kdo kliče?
+It was nice meeting you. = Veseli me, da sem te spoznal/-a.
+I like this place very much. = Tukaj mi je zelo všeč.
+The weather is very nice today. = Vreme je danes zelo lepo.
+terrible weather = grozno vreme

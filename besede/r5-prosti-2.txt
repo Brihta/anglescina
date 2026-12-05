@@ -1,0 +1,29 @@
+# Brihta-ANG: Prosti čas in šport 2 (r5)
+# Vir: seznami besed G. Š., razvrstitev po temah.
+Naslov: Prosti čas in šport 2
+Emoji: ⚽
+Skupina: r5
+Vrstni red: 3014
+
+play = igrati
+poem = pesem / pesnitev
+pool / swimming pool = bazen
+portrait = portret
+ride = jezditi / jahati / ježa
+rock-climbing = plezanje
+roller-skating = rolanje
+sing = peti
+ski = smučati
+skiing = smučanje
+skip = preskakovati (vrv) / preskočiti / izpustiti
+skis = smuči
+song = pesem
+sport = šport
+statue = kip
+swim = plavati / plavanje
+swimming = plavanje
+team = moštvo / ekipa
+tennis = tenis
+torch = žepna svetilka / baterija
+volleyball = odbojka
+win = zmagati

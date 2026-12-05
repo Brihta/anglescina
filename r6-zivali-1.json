@@ -1,0 +1,157 @@
+[
+  {
+    "question": "žival",
+    "answer": "animal",
+    "type": "word"
+  },
+  {
+    "question": "mravlja",
+    "answer": "ant",
+    "type": "word"
+  },
+  {
+    "question": "antilopa",
+    "answer": "antelope",
+    "type": "word"
+  },
+  {
+    "question": "netopir",
+    "answer": "bat",
+    "type": "word"
+  },
+  {
+    "question": "kljun",
+    "answer": "beak",
+    "type": "word"
+  },
+  {
+    "question": "medved",
+    "answer": "bear",
+    "type": "word"
+  },
+  {
+    "question": "ptica",
+    "answer": "bird",
+    "type": "word"
+  },
+  {
+    "question": "bivol",
+    "answer": "buffalo",
+    "type": "word"
+  },
+  {
+    "question": "kamela",
+    "answer": "camel",
+    "type": "word"
+  },
+  {
+    "question": "kanarček",
+    "answer": "canary",
+    "type": "word"
+  },
+  {
+    "question": "mačka",
+    "answer": "cat",
+    "type": "word"
+  },
+  {
+    "question": "kameleon",
+    "answer": "chameleon",
+    "type": "word"
+  },
+  {
+    "question": "gams",
+    "answer": "chamois",
+    "type": "word"
+  },
+  {
+    "question": "gepard",
+    "answer": "cheetah",
+    "type": "word"
+  },
+  {
+    "question": "piščanec",
+    "answer": "chicken",
+    "type": "word"
+  },
+  {
+    "question": "šimpanz",
+    "answer": "chimp / chimpanzee",
+    "type": "word"
+  },
+  {
+    "question": "krempelj",
+    "answer": "claw",
+    "type": "word"
+  },
+  {
+    "question": "kobra",
+    "answer": "cobra",
+    "type": "word"
+  },
+  {
+    "question": "krava",
+    "answer": "cow",
+    "type": "word"
+  },
+  {
+    "question": "krokodil",
+    "answer": "crocodile",
+    "type": "word"
+  },
+  {
+    "question": "vrana",
+    "answer": "crow",
+    "type": "word"
+  },
+  {
+    "question": "jelen",
+    "answer": "deer",
+    "type": "word"
+  },
+  {
+    "question": "pes",
+    "answer": "dog",
+    "type": "word"
+  },
+  {
+    "question": "delfin",
+    "answer": "dolphin",
+    "type": "word"
+  },
+  {
+    "question": "osel",
+    "answer": "donkey",
+    "type": "word"
+  },
+  {
+    "question": "raca",
+    "answer": "duck",
+    "type": "word"
+  },
+  {
+    "question": "orel",
+    "answer": "eagle",
+    "type": "word"
+  },
+  {
+    "question": "slon",
+    "answer": "elephant",
+    "type": "word"
+  },
+  {
+    "question": "sokol",
+    "answer": "falcon",
+    "type": "word"
+  },
+  {
+    "question": "kmetija",
+    "answer": "farm",
+    "type": "word"
+  },
+  {
+    "question": "perje",
+    "answer": "feathers",
+    "type": "word"
+  }
+]

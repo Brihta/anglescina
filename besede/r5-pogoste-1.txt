@@ -1,0 +1,44 @@
+# Brihta-ANG: Pogoste besede 1 (r5)
+# Vir: seznami besed G. Š., razvrstitev po temah.
+Naslov: Pogoste besede 1
+Emoji: 🧩
+Skupina: r5
+Vrstni red: 3020
+
+a lot of = veliko / mnogo
+advice = nasvet
+again = ponovno / znova / zopet
+all = vsi
+all over / everywhere = povsod
+all right = v redu / dobro / prav
+almost = skoraj
+another = drug / še eden več
+badge = značka / priponka
+bar = tablica / košček / ploščica
+barefoot = bos / bosonog
+bell = zvonec
+bench = klop
+both = oba
+but = ampak / toda / samo
+can = morem / znam
+care = skrbeti (za kaj)
+customer = gost / stranka
+cut hair = striči lase
+dance = ples
+dig holes = kopati luknje
+each = vsak / posamezen
+end = konec
+everybody = vsakdo / vsi
+farm = kmetija
+fine = v redu / dobro
+flippers = plavutke
+float = plavati na površju
+footprint = stopinja / sled
+for = za
+front = spredaj / sprednji
+get out = priti ven
+here = tukaj / tu
+hide = skriti (se)
+himself = sebe / se / sam
+how = kako
+hug = objeti (se)

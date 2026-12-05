@@ -1,0 +1,187 @@
+[
+  {
+    "question": "ideja",
+    "answer": "idea",
+    "type": "word"
+  },
+  {
+    "question": "če",
+    "answer": "if",
+    "type": "word"
+  },
+  {
+    "question": "v",
+    "answer": "in",
+    "type": "word"
+  },
+  {
+    "question": "seveda / vsekakor",
+    "answer": "indeed",
+    "type": "word"
+  },
+  {
+    "question": "znotraj / notri / v",
+    "answer": "inside",
+    "type": "word"
+  },
+  {
+    "question": "ravno / točno",
+    "answer": "just",
+    "type": "word"
+  },
+  {
+    "question": "svinec",
+    "answer": "lead",
+    "type": "word"
+  },
+  {
+    "question": "dajmo",
+    "answer": "let's",
+    "type": "word"
+  },
+  {
+    "question": "sreča",
+    "answer": "luck",
+    "type": "word"
+  },
+  {
+    "question": "nered / zmešnjava",
+    "answer": "mess",
+    "type": "word"
+  },
+  {
+    "question": "sredina",
+    "answer": "middle",
+    "type": "word"
+  },
+  {
+    "question": "več / še / bolj",
+    "answer": "more",
+    "type": "word"
+  },
+  {
+    "question": "zelo / veliko",
+    "answer": "much",
+    "type": "word"
+  },
+  {
+    "question": "blizu / pri / v bližini",
+    "answer": "near",
+    "type": "word"
+  },
+  {
+    "question": "mreža",
+    "answer": "net",
+    "type": "word"
+  },
+  {
+    "question": "nobeden / nihče",
+    "answer": "none",
+    "type": "word"
+  },
+  {
+    "question": "sever",
+    "answer": "north / the North",
+    "type": "word"
+  },
+  {
+    "question": "nič / ničesar",
+    "answer": "nothing",
+    "type": "word"
+  },
+  {
+    "question": "seveda",
+    "answer": "of course",
+    "type": "phrase"
+  },
+  {
+    "question": "stran / proč",
+    "answer": "off",
+    "type": "word"
+  },
+  {
+    "question": "zunaj / ven",
+    "answer": "outside",
+    "type": "word"
+  },
+  {
+    "question": "nad",
+    "answer": "over",
+    "type": "word"
+  },
+  {
+    "question": "mir",
+    "answer": "peace",
+    "type": "word"
+  },
+  {
+    "question": "bucika / igla / pripeti",
+    "answer": "pin",
+    "type": "word"
+  },
+  {
+    "question": "načrt",
+    "answer": "plan",
+    "type": "word"
+  },
+  {
+    "question": "točka / pika",
+    "answer": "point",
+    "type": "word"
+  },
+  {
+    "question": "pok",
+    "answer": "pop",
+    "type": "word"
+  },
+  {
+    "question": "sled / odtis",
+    "answer": "print",
+    "type": "word"
+  },
+  {
+    "question": "povleči k sebi / potegniti gor",
+    "answer": "pull up",
+    "type": "phrase"
+  },
+  {
+    "question": "desen / desno / prav",
+    "answer": "right",
+    "type": "word"
+  },
+  {
+    "question": "(ribiška) palica",
+    "answer": "rod",
+    "type": "word"
+  },
+  {
+    "question": "vrv",
+    "answer": "rope",
+    "type": "word"
+  },
+  {
+    "question": "popihati jo / pobegniti / steči stran",
+    "answer": "run away",
+    "type": "phrase"
+  },
+  {
+    "question": "sedež",
+    "answer": "seat",
+    "type": "word"
+  },
+  {
+    "question": "nekoliko / nekaj",
+    "answer": "several",
+    "type": "word"
+  },
+  {
+    "question": "stran / bok",
+    "answer": "side",
+    "type": "word"
+  },
+  {
+    "question": "nekaj",
+    "answer": "some",
+    "type": "word"
+  }
+]

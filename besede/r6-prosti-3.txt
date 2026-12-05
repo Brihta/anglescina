@@ -1,0 +1,41 @@
+# Brihta-ANG: Prosti čas in šport 3 (r6)
+# Vir: seznami besed G. Š., razvrstitev po temah.
+Naslov: Prosti čas in šport 3
+Emoji: ⚽
+Skupina: r6
+Vrstni red: 4014
+
+play hockey = igrati hokej
+pottery classes = lončarski tečaj
+racket = lopar
+read music = brati note
+ride = jahati / voziti (kolo)
+riding = jahanje
+rollerblades = rolerji
+running = tek
+sing an English song = zapeti angleško pesem
+ski = smučati
+skiing = smučanje
+skip stones = metati žabice
+skis = smuči
+snow globe = snežna krogla
+song = pesem
+stand on my head = stati na glavi
+stay in and watch TV = ostati doma in gledati televizijo
+sunbathe = sončiti se
+swim here = plavati tukaj
+swim two kilometres = preplavati dva kilometra
+swimming = plavanje
+swimming flippers = plavutke za plavanje
+swimming pool = bazen
+take photos = fotografirati
+tennis balls = teniške žogice
+tennis racket = tenis lopar / teniški lopar
+Theatre Club = gledališki krožek
+toy = igrača
+trumpet = trobenta
+violin = violina
+whistle = žvižgati
+wiggle = migati
+workout mat = blazina za telovadbo
+xylophone = ksilofon

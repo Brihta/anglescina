@@ -1,0 +1,162 @@
+[
+  {
+    "question": "gripa",
+    "answer": "flu",
+    "type": "word"
+  },
+  {
+    "question": "stopalo",
+    "answer": "foot",
+    "type": "word"
+  },
+  {
+    "question": "frufru",
+    "answer": "fringe",
+    "type": "word"
+  },
+  {
+    "question": "lasje",
+    "answer": "hair",
+    "type": "word"
+  },
+  {
+    "question": "pričeska / frizura",
+    "answer": "hairstyle",
+    "type": "word"
+  },
+  {
+    "question": "roka / dlan",
+    "answer": "hand",
+    "type": "word"
+  },
+  {
+    "question": "glava",
+    "answer": "head",
+    "type": "word"
+  },
+  {
+    "question": "bolezen",
+    "answer": "illness",
+    "type": "word"
+  },
+  {
+    "question": "koleno",
+    "answer": "knee",
+    "type": "word"
+  },
+  {
+    "question": "noga",
+    "answer": "leg",
+    "type": "word"
+  },
+  {
+    "question": "usta",
+    "answer": "mouth",
+    "type": "word"
+  },
+  {
+    "question": "lak za nohte",
+    "answer": "nail polish",
+    "type": "phrase"
+  },
+  {
+    "question": "vrat",
+    "answer": "neck",
+    "type": "word"
+  },
+  {
+    "question": "nos",
+    "answer": "nose",
+    "type": "word"
+  },
+  {
+    "question": "deli telesa",
+    "answer": "parts of the body",
+    "type": "phrase"
+  },
+  {
+    "question": "kitke / repki",
+    "answer": "pigtails",
+    "type": "word"
+  },
+  {
+    "question": "kita",
+    "answer": "plait",
+    "type": "word"
+  },
+  {
+    "question": "obliži",
+    "answer": "plasters",
+    "type": "word"
+  },
+  {
+    "question": "konjski rep / čop",
+    "answer": "ponytail",
+    "type": "word"
+  },
+  {
+    "question": "rama",
+    "answer": "shoulder",
+    "type": "word"
+  },
+  {
+    "question": "bolan",
+    "answer": "sick",
+    "type": "word"
+  },
+  {
+    "question": "raven (lasje)",
+    "answer": "straight",
+    "type": "word"
+  },
+  {
+    "question": "zobje",
+    "answer": "teeth",
+    "type": "word"
+  },
+  {
+    "question": "palec",
+    "answer": "thumb",
+    "type": "word"
+  },
+  {
+    "question": "papirnati robček",
+    "answer": "tissue",
+    "type": "word"
+  },
+  {
+    "question": "prst na nogi",
+    "answer": "toe",
+    "type": "word"
+  },
+  {
+    "question": "prsti na nogah",
+    "answer": "toes",
+    "type": "word"
+  },
+  {
+    "question": "jezik",
+    "answer": "tongue",
+    "type": "word"
+  },
+  {
+    "question": "zob",
+    "answer": "tooth",
+    "type": "word"
+  },
+  {
+    "question": "zobobol",
+    "answer": "toothache",
+    "type": "word"
+  },
+  {
+    "question": "dotakniti se prstov na nogah",
+    "answer": "touch my toes",
+    "type": "phrase"
+  },
+  {
+    "question": "valovit",
+    "answer": "wavy",
+    "type": "word"
+  }
+]

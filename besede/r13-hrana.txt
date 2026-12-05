@@ -1,0 +1,32 @@
+# Brihta-ANG: Hrana in pijača (r13)
+# Vir: seznami besed G. Š., razvrstitev po temah.
+Naslov: Hrana in pijača
+Emoji: 🍎
+Skupina: r13
+Vrstni red: 1008
+
+food = hrana
+banana = banana
+apple = jabolko
+orange (fruit) = pomaranča
+pear = hruška
+tomato = paradižnik
+potato = krompir
+onion = čebula
+carrot = korenje
+rice = riž
+pasta = testenine
+bread = kruh
+butter = maslo
+honey = med
+jam = marmelada
+soup = juha
+salad = solata
+sandwich = sendvič
+pancakes = palačinke
+corn flakes = koruzni kosmiči
+chicken (food) = piščanec
+milk = mleko
+juice = sok
+tea = čaj
+water = voda

@@ -1,0 +1,92 @@
+[
+  {
+    "question": "oblačila",
+    "answer": "clothes",
+    "type": "word"
+  },
+  {
+    "question": "majica (s kratkimi rokavi)",
+    "answer": "T-shirt",
+    "type": "word"
+  },
+  {
+    "question": "srajca",
+    "answer": "shirt",
+    "type": "word"
+  },
+  {
+    "question": "pulover",
+    "answer": "jumper",
+    "type": "word"
+  },
+  {
+    "question": "jakna",
+    "answer": "jacket",
+    "type": "word"
+  },
+  {
+    "question": "plašč",
+    "answer": "coat",
+    "type": "word"
+  },
+  {
+    "question": "trenirka",
+    "answer": "tracksuit",
+    "type": "word"
+  },
+  {
+    "question": "hlače",
+    "answer": "trousers",
+    "type": "word"
+  },
+  {
+    "question": "kavbojke",
+    "answer": "jeans",
+    "type": "word"
+  },
+  {
+    "question": "kratke hlače",
+    "answer": "shorts",
+    "type": "word"
+  },
+  {
+    "question": "krilo",
+    "answer": "skirt",
+    "type": "word"
+  },
+  {
+    "question": "obleka",
+    "answer": "dress",
+    "type": "word"
+  },
+  {
+    "question": "nogavice",
+    "answer": "socks",
+    "type": "word"
+  },
+  {
+    "question": "čevlji",
+    "answer": "shoes",
+    "type": "word"
+  },
+  {
+    "question": "copati",
+    "answer": "slippers",
+    "type": "word"
+  },
+  {
+    "question": "klobuk",
+    "answer": "hat",
+    "type": "word"
+  },
+  {
+    "question": "kapa (s šiltom)",
+    "answer": "cap",
+    "type": "word"
+  },
+  {
+    "question": "palčnik (rokavica brez prstov)",
+    "answer": "mitten",
+    "type": "word"
+  }
+]

@@ -1,0 +1,97 @@
+[
+  {
+    "question": "črn / črna barva",
+    "answer": "black",
+    "type": "word"
+  },
+  {
+    "question": "moder / modra barva",
+    "answer": "blue",
+    "type": "word"
+  },
+  {
+    "question": "rjav / rjava barva",
+    "answer": "brown",
+    "type": "word"
+  },
+  {
+    "question": "barva",
+    "answer": "colour",
+    "type": "word"
+  },
+  {
+    "question": "zlato",
+    "answer": "gold",
+    "type": "word"
+  },
+  {
+    "question": "zlat / zlato rumen",
+    "answer": "golden",
+    "type": "word"
+  },
+  {
+    "question": "zelen / zelena barva",
+    "answer": "green",
+    "type": "word"
+  },
+  {
+    "question": "siv",
+    "answer": "grey",
+    "type": "word"
+  },
+  {
+    "question": "oranžen / oranžna barva / pomaranča",
+    "answer": "orange",
+    "type": "word"
+  },
+  {
+    "question": "roza / rožnat / rožnata barva",
+    "answer": "pink",
+    "type": "word"
+  },
+  {
+    "question": "pikčast vzorec",
+    "answer": "polka dot",
+    "type": "phrase"
+  },
+  {
+    "question": "škrlaten / vijoličasto rdeč",
+    "answer": "purple",
+    "type": "word"
+  },
+  {
+    "question": "rdeč / rdeča barva",
+    "answer": "red",
+    "type": "word"
+  },
+  {
+    "question": "okrogel / okoli / okrog",
+    "answer": "round",
+    "type": "word"
+  },
+  {
+    "question": "pika / lisa",
+    "answer": "spot",
+    "type": "word"
+  },
+  {
+    "question": "proga / trak / črta",
+    "answer": "stripe",
+    "type": "word"
+  },
+  {
+    "question": "vijoličast",
+    "answer": "violet",
+    "type": "word"
+  },
+  {
+    "question": "bel / bela barva",
+    "answer": "white",
+    "type": "word"
+  },
+  {
+    "question": "rumen / rumena barva",
+    "answer": "yellow",
+    "type": "word"
+  }
+]

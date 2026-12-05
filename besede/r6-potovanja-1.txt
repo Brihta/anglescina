@@ -1,0 +1,31 @@
+# Brihta-ANG: Svet in potovanja 1 (r6)
+# Vir: seznami besed G. Š., razvrstitev po temah.
+Naslov: Svet in potovanja 1
+Emoji: ✈️
+Skupina: r6
+Vrstni red: 4013
+
+American = ameriški / Američan
+anchor = sidro
+Australia = Avstralija
+Australian = avstralski / Avstralec
+Austria = Avstrija
+Austrian = avstrijski / Avstrijec
+boat = čoln
+British = britanski / Britanec
+Budapest = Budimpešta
+Canada = Kanada
+Canadian = kanadski / Kanadčan
+Canberra = Canberra
+countries = države
+country = država / dežela
+Croatia = Hrvaška
+Croatian = hrvaščina / hrvaški / Hrvat
+Dublin = Dublin
+England = Anglija
+English = angleščina / angleški / Anglež
+Europe = Evropa
+flag = zastava
+German = nemščina / nemški
+Great Britain = Velika Britanija
+Hungarian = madžarščina / madžarski / Madžar

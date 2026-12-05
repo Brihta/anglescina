@@ -1,0 +1,18 @@
+# Brihta-ANG: Družina in ljudje (r13)
+# Vir: seznami besed G. Š., razvrstitev po temah.
+Naslov: Družina in ljudje
+Emoji: 👪
+Skupina: r13
+Vrstni red: 1005
+
+family = družina
+grandfather / grandpa = dedek
+grandmother / grandma = babica
+mother / mum = mama
+father = oče
+brother = brat
+sister = sestra
+aunt = teta
+uncle = stric
+baby = dojenček
+you = ti

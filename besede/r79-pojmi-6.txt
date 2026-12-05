@@ -1,0 +1,41 @@
+# Brihta-ANG: Družba in pojmi 6 (r79)
+# Vir: seznami besed G. Š., razvrstitev po temah.
+Naslov: Družba in pojmi 6
+Emoji: 🧭
+Skupina: r79
+Vrstni red: 5019
+
+statement = izjava
+strength = moč
+strict terms = strogi pogoji
+subscription = naročnina
+success = uspeh
+suffer = trpeti
+suffered = trpel
+suffering = trpljenje
+suppose = domnevati
+suspect = osumljenec
+suspiciously = sumljivo
+teaser = zbadljivka
+term = izraz / rok
+testify = pričati
+testifying = pričanje
+testimony = pričevanje
+trend = trend
+trust = zaupati
+truth = resnica
+tweak = malo prilagoditi
+ugliness = grdota
+unconditional = brezpogojen
+unconventional = nekonvencionalen
+unmatched = neprimerljiv
+unnoticed = neopazno
+upbringing = vzgoja
+vacancy = prosto delovno mesto
+versus = proti
+victim = žrtev
+violators = kršitelji
+violence = nasilje
+warrant = nalog (sodni)
+withholding = zadrževanje
+yours sincerely = s spoštovanjem

@@ -1,0 +1,29 @@
+# Brihta-ANG: Oblačila 1 (r79)
+# Vir: seznami besed G. Š., razvrstitev po temah.
+Naslov: Oblačila 1
+Emoji: 👕
+Skupina: r79
+Vrstni red: 5007
+
+backpack = nahrbtnik
+badge = značka / broška
+badges = značke
+bag = torba / vrečka
+belt = pas
+blouse = bluza
+boots = škornji
+bra = modrček
+coat = plašč
+dress / suit = obleka
+flip flops = japonke
+football boots = nogometni čevlji / kopačke
+glasses = očala
+hat = klobuk
+jacket = jakna
+jeans = kavbojke
+jumper = pulover
+knickers / underpants = spodnje hlače
+nightdress = spalna srajca
+pants / trousers = hlače
+pocket = žep
+purse = torbica

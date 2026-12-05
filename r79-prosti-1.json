@@ -1,0 +1,162 @@
+[
+  {
+    "question": "aerobika",
+    "answer": "aerobics",
+    "type": "word"
+  },
+  {
+    "question": "likovni tečaj",
+    "answer": "art classes",
+    "type": "phrase"
+  },
+  {
+    "question": "nagrade",
+    "answer": "awards",
+    "type": "word"
+  },
+  {
+    "question": "badminton",
+    "answer": "badminton",
+    "type": "word"
+  },
+  {
+    "question": "dude",
+    "answer": "bagpipes",
+    "type": "word"
+  },
+  {
+    "question": "balet",
+    "answer": "ballet",
+    "type": "word"
+  },
+  {
+    "question": "košarka",
+    "answer": "basketball",
+    "type": "word"
+  },
+  {
+    "question": "karte",
+    "answer": "cards",
+    "type": "word"
+  },
+  {
+    "question": "tekmovanje",
+    "answer": "competition",
+    "type": "word"
+  },
+  {
+    "question": "igra s štetjem",
+    "answer": "counting game",
+    "type": "phrase"
+  },
+  {
+    "question": "sodišče / igrišče",
+    "answer": "court",
+    "type": "word"
+  },
+  {
+    "question": "zavita žoga",
+    "answer": "curveball",
+    "type": "word"
+  },
+  {
+    "question": "plesna šola",
+    "answer": "dance school",
+    "type": "phrase"
+  },
+  {
+    "question": "igralne kocke",
+    "answer": "dice",
+    "type": "word"
+  },
+  {
+    "question": "domine",
+    "answer": "dominoes",
+    "type": "word"
+  },
+  {
+    "question": "dramski krožek",
+    "answer": "drama club",
+    "type": "phrase"
+  },
+  {
+    "question": "bobni",
+    "answer": "drums",
+    "type": "word"
+  },
+  {
+    "question": "zabava",
+    "answer": "entertainment",
+    "type": "word"
+  },
+  {
+    "question": "ventilator / oboževalec",
+    "answer": "fan",
+    "type": "word"
+  },
+  {
+    "question": "oboževalci",
+    "answer": "fans",
+    "type": "word"
+  },
+  {
+    "question": "flavta",
+    "answer": "flute",
+    "type": "word"
+  },
+  {
+    "question": "spuščati zmaja",
+    "answer": "fly a kite",
+    "type": "phrase"
+  },
+  {
+    "question": "nogomet",
+    "answer": "football",
+    "type": "word"
+  },
+  {
+    "question": "kitara",
+    "answer": "guitar",
+    "type": "word"
+  },
+  {
+    "question": "telovadnica",
+    "answer": "gym",
+    "type": "word"
+  },
+  {
+    "question": "gimnastika",
+    "answer": "gymnastics",
+    "type": "word"
+  },
+  {
+    "question": "rokomet",
+    "answer": "handball",
+    "type": "word"
+  },
+  {
+    "question": "iti na piknik",
+    "answer": "have a picnic",
+    "type": "phrase"
+  },
+  {
+    "question": "treniram odbojko",
+    "answer": "I practise volleyball",
+    "type": "phrase"
+  },
+  {
+    "question": "drsanje",
+    "answer": "ice skating",
+    "type": "phrase"
+  },
+  {
+    "question": "glasbilo",
+    "answer": "instrument",
+    "type": "word"
+  },
+  {
+    "question": "skoki na trampolinu",
+    "answer": "jumping on a trampoline",
+    "type": "phrase"
+  }
+]

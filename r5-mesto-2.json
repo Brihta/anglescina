@@ -1,0 +1,142 @@
+[
+  {
+    "question": "pot / ulica",
+    "answer": "lane",
+    "type": "word"
+  },
+  {
+    "question": "levi / levo",
+    "answer": "left",
+    "type": "word"
+  },
+  {
+    "question": "knjižnica",
+    "answer": "library",
+    "type": "word"
+  },
+  {
+    "question": "pošta",
+    "answer": "mail / post office",
+    "type": "word"
+  },
+  {
+    "question": "muzej",
+    "answer": "museum",
+    "type": "word"
+  },
+  {
+    "question": "glasbena trgovina",
+    "answer": "music shop",
+    "type": "phrase"
+  },
+  {
+    "question": "pisarna / urad",
+    "answer": "office",
+    "type": "word"
+  },
+  {
+    "question": "nasproti",
+    "answer": "opposite",
+    "type": "word"
+  },
+  {
+    "question": "Pariz",
+    "answer": "Paris",
+    "type": "word"
+  },
+  {
+    "question": "park",
+    "answer": "park",
+    "type": "word"
+  },
+  {
+    "question": "kraj / mesto",
+    "answer": "place",
+    "type": "word"
+  },
+  {
+    "question": "policijska postaja",
+    "answer": "police station",
+    "type": "phrase"
+  },
+  {
+    "question": "poslati (po pošti)",
+    "answer": "post",
+    "type": "word"
+  },
+  {
+    "question": "restavracija",
+    "answer": "restaurant",
+    "type": "word"
+  },
+  {
+    "question": "cesta",
+    "answer": "road",
+    "type": "word"
+  },
+  {
+    "question": "Rim",
+    "answer": "Rome",
+    "type": "word"
+  },
+  {
+    "question": "pot / cesta",
+    "answer": "route",
+    "type": "word"
+  },
+  {
+    "question": "poslati",
+    "answer": "send",
+    "type": "word"
+  },
+  {
+    "question": "trgovina",
+    "answer": "shop",
+    "type": "word"
+  },
+  {
+    "question": "prometni znak",
+    "answer": "sign",
+    "type": "word"
+  },
+  {
+    "question": "športni center",
+    "answer": "sports centre",
+    "type": "phrase"
+  },
+  {
+    "question": "znamke",
+    "answer": "stamps",
+    "type": "word"
+  },
+  {
+    "question": "samopostrežna trgovina",
+    "answer": "supermarket",
+    "type": "word"
+  },
+  {
+    "question": "mesto",
+    "answer": "town",
+    "type": "word"
+  },
+  {
+    "question": "semafor",
+    "answer": "traffic lights",
+    "type": "phrase"
+  },
+  {
+    "question": "videoteka",
+    "answer": "video library",
+    "type": "phrase"
+  },
+  {
+    "question": "vas",
+    "answer": "village",
+    "type": "word"
+  },
+  {
+    "question": "pot",
+    "answer": "way",
+    "type": "word"
+  }
+]

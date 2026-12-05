@@ -1,0 +1,157 @@
+[
+  {
+    "question": "fant / deček",
+    "answer": "boy",
+    "type": "word"
+  },
+  {
+    "question": "otroci",
+    "answer": "children",
+    "type": "word"
+  },
+  {
+    "question": "prijatelj / prijateljica",
+    "answer": "friend",
+    "type": "word"
+  },
+  {
+    "question": "deklica / dekle",
+    "answer": "girl",
+    "type": "word"
+  },
+  {
+    "question": "ime",
+    "answer": "name",
+    "type": "word"
+  },
+  {
+    "question": "mati / mama",
+    "answer": "mother",
+    "type": "word"
+  },
+  {
+    "question": "on",
+    "answer": "he",
+    "type": "word"
+  },
+  {
+    "question": "moj najboljši prijatelj / moja najboljša prijateljica",
+    "answer": "my best friend",
+    "type": "phrase"
+  },
+  {
+    "question": "spoprijateljiti se",
+    "answer": "making friends / make friends",
+    "type": "phrase"
+  },
+  {
+    "question": "Spoznaj moje prijatelje. / Naj ti predstavim svoje prijatelje.",
+    "answer": "Come and meet my friends.",
+    "type": "sentence"
+  },
+  {
+    "question": "Me veseli (da sva se spoznala).",
+    "answer": "Nice to meet you!",
+    "type": "sentence"
+  },
+  {
+    "question": "Ime mi je (Sammy). / Moje ime je (Sammy).",
+    "answer": "My name's (Sammy).",
+    "type": "sentence"
+  },
+  {
+    "question": "Kako ti je ime?",
+    "answer": "What's your name?",
+    "type": "sentence"
+  },
+  {
+    "question": "ona",
+    "answer": "she",
+    "type": "word"
+  },
+  {
+    "question": "gospod / (gospod) učitelj",
+    "answer": "Sir",
+    "type": "word"
+  },
+  {
+    "question": "onadva / oni",
+    "answer": "they",
+    "type": "word"
+  },
+  {
+    "question": "oče",
+    "answer": "father",
+    "type": "word"
+  },
+  {
+    "question": "oči / ati / očka",
+    "answer": "Dad",
+    "type": "word"
+  },
+  {
+    "question": "mami / mama",
+    "answer": "Mum",
+    "type": "word"
+  },
+  {
+    "question": "družina",
+    "answer": "family",
+    "type": "word"
+  },
+  {
+    "question": "Koliko si star(a)?",
+    "answer": "How old are you?",
+    "type": "sentence"
+  },
+  {
+    "question": "žena",
+    "answer": "wife",
+    "type": "word"
+  },
+  {
+    "question": "sestra",
+    "answer": "sister",
+    "type": "word"
+  },
+  {
+    "question": "brat",
+    "answer": "brother",
+    "type": "word"
+  },
+  {
+    "question": "babica / stara mama",
+    "answer": "grandma / grandmother",
+    "type": "word"
+  },
+  {
+    "question": "dedek / stari oče",
+    "answer": "grandpa / grandfather",
+    "type": "word"
+  },
+  {
+    "question": "vnukinja",
+    "answer": "granddaughter",
+    "type": "word"
+  },
+  {
+    "question": "dojenček / otročiček",
+    "answer": "baby",
+    "type": "word"
+  },
+  {
+    "question": "sin",
+    "answer": "son",
+    "type": "word"
+  },
+  {
+    "question": "starši",
+    "answer": "parents",
+    "type": "word"
+  },
+  {
+    "question": "stari starši",
+    "answer": "grandparents",
+    "type": "word"
+  }
+]

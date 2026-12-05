@@ -1,0 +1,40 @@
+# Brihta-ANG: Narava in vreme 2 (r79)
+# Vir: seznami besed G. Š., razvrstitev po temah.
+Naslov: Narava in vreme 2
+Emoji: 🌳
+Skupina: r79
+Vrstni red: 5010
+
+rock = skala / kamnina
+root = korenina
+roots = korenine
+sanctuary = zatočišče / zavetišče
+sand = pesek
+sandy = peščen
+sea = morje
+seed = seme
+shelter = zavetje
+slope = pobočje
+snow = sneg
+soil = zemlja / prst
+south = jug
+spring = pomlad
+steam = para
+stone = kamen
+storm = nevihta
+summer = poletje
+sun = sonce
+sunflower = sončnica
+sunshine = sonce / sončno vreme
+thorns = trnje
+thunder = grom
+trail = pot / steza
+tree = drevo
+tulip = tulipan
+warm = topel
+wave = val
+weather = vreme
+west = zahod
+wet = moker
+windy = vetrovno
+winter = zima

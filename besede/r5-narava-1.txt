@@ -1,0 +1,37 @@
+# Brihta-ANG: Narava in vreme 1 (r5)
+# Vir: seznami besed G. Š., razvrstitev po temah.
+Naslov: Narava in vreme 1
+Emoji: 🌳
+Skupina: r5
+Vrstni red: 3010
+
+autumn = jesen
+cave = jama / votlina
+chilly = hladno
+clear = jasno
+cloud = oblak
+cloudy = oblačen / oblačno
+cold = hladen / mrzel
+dewy = rosen / orosen
+different = različen
+drop = kapljati / kaplja / kapljica
+east = vzhod
+evaporate = izpareti
+fall = pasti / jesen (am.)
+fire = ogenj / požar
+flower = cvet / cvetlica / roža
+fog = megla
+foggy = meglen
+forest = gozd
+frosty = ledeno mrzel / prekrit z ivjem
+grass = trava
+hay = seno
+hill = hrib / grič
+hole = luknja / odprtina
+ice = led
+icy = leden
+leaves = listje / listi
+moon = mesec / luna
+nature = narava
+nest = gnezdo
+ocean = ocean

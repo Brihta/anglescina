@@ -1,0 +1,42 @@
+# Brihta-ANG: Živali 3 (r5)
+# Vir: seznami besed G. Š., razvrstitev po temah.
+Naslov: Živali 3
+Emoji: 🐾
+Skupina: r5
+Vrstni red: 3009
+
+peacock = pav
+penguin = pingvin
+pet hospital = bolnišnica za male živali
+pet shop = trgovina z malimi živalmi
+pig = prašič / pujs
+piranha = piranja
+prey = plen / žrtev
+rabbit = zajec / kunec
+rat = podgana
+robin = taščica
+scale = luska
+shark = morski pes
+sheep = ovca / ovce
+shell = želvji oklep / polževa hišica
+snail = polž
+snake = kača
+snout = smrček / gobec
+stork = štorklja
+swallow = lastovica
+tail = rep
+tiger = tiger
+trunk = trup / rilec / slonov trobec
+turkey = puran
+turtle = želva
+tusk = okel / čekan
+waddle = racati
+whale = kit
+whiskers = živalski brki
+wing = krilo / perut
+wolf = volk
+worm = črv / glista
+worms = črvi
+zebra = zebra
+zoo = živalski vrt
+zoo keeper = oskrbnik v živalskem vrtu

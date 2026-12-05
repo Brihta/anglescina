@@ -1,0 +1,157 @@
+[
+  {
+    "question": "starost",
+    "answer": "age",
+    "type": "word"
+  },
+  {
+    "question": "družba",
+    "answer": "company",
+    "type": "word"
+  },
+  {
+    "question": "bratranec / sestrična",
+    "answer": "cousin",
+    "type": "word"
+  },
+  {
+    "question": "draga / dragi",
+    "answer": "dear",
+    "type": "word"
+  },
+  {
+    "question": "najstarejši",
+    "answer": "eldest",
+    "type": "word"
+  },
+  {
+    "question": "prijatelj / prijateljica",
+    "answer": "friend",
+    "type": "word"
+  },
+  {
+    "question": "dekle / deklica",
+    "answer": "girl",
+    "type": "word"
+  },
+  {
+    "question": "dedek / ded",
+    "answer": "granddad",
+    "type": "word"
+  },
+  {
+    "question": "babica / stara mama",
+    "answer": "granny",
+    "type": "word"
+  },
+  {
+    "question": "gost / gostja / povabljenec",
+    "answer": "guest",
+    "type": "word"
+  },
+  {
+    "question": "on",
+    "answer": "he",
+    "type": "word"
+  },
+  {
+    "question": "mož / soprog",
+    "answer": "husband",
+    "type": "word"
+  },
+  {
+    "question": "jaz",
+    "answer": "I",
+    "type": "word"
+  },
+  {
+    "question": "povabljen",
+    "answer": "invited",
+    "type": "word"
+  },
+  {
+    "question": "delati družbo",
+    "answer": "keep company",
+    "type": "phrase"
+  },
+  {
+    "question": "delati družbo ljudem",
+    "answer": "keep people company",
+    "type": "phrase"
+  },
+  {
+    "question": "otrok",
+    "answer": "kid",
+    "type": "word"
+  },
+  {
+    "question": "dama / gospa / gospodična",
+    "answer": "lady",
+    "type": "word"
+  },
+  {
+    "question": "gospa",
+    "answer": "madam",
+    "type": "word"
+  },
+  {
+    "question": "človek / mož / moški",
+    "answer": "man",
+    "type": "word"
+  },
+  {
+    "question": "poročen",
+    "answer": "married",
+    "type": "word"
+  },
+  {
+    "question": "mene / me / meni",
+    "answer": "me",
+    "type": "word"
+  },
+  {
+    "question": "naš / najin",
+    "answer": "our",
+    "type": "word"
+  },
+  {
+    "question": "starši",
+    "answer": "parents",
+    "type": "word"
+  },
+  {
+    "question": "ljudje",
+    "answer": "people",
+    "type": "word"
+  },
+  {
+    "question": "ona",
+    "answer": "she",
+    "type": "word"
+  },
+  {
+    "question": "gospod",
+    "answer": "sir",
+    "type": "word"
+  },
+  {
+    "question": "sin",
+    "answer": "son",
+    "type": "word"
+  },
+  {
+    "question": "ljubica / ljubček",
+    "answer": "sweetie",
+    "type": "word"
+  },
+  {
+    "question": "stric",
+    "answer": "uncle",
+    "type": "word"
+  },
+  {
+    "question": "mi",
+    "answer": "we",
+    "type": "word"
+  }
+]

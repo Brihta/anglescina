@@ -1,0 +1,36 @@
+# Brihta-ANG: Lastnosti in občutki 2 (r6)
+# Vir: seznami besed G. Š., razvrstitev po temah.
+Naslov: Lastnosti in občutki 2
+Emoji: 😊
+Skupina: r6
+Vrstni red: 4016
+
+funny = smešen / zabaven
+generous = radodaren
+good = dober
+happy = srečen / vesel
+hard = trd
+hard-working = delaven / marljiv
+heavy = težek
+helpful = ustrežljiv / v pomoč
+honest = pošten
+hungry = lačen
+impatient = nepotrpežljiv
+inspirational = navdihujoč
+intelligent = inteligenten / pameten
+interesting = zanimiv
+knowledgeable = razgledan / poučen
+lazy = len
+lively = živahen
+long = dolg
+loud = glasen
+low = nizek
+messy = neurejen / nečeden
+musical = glasbeno nadarjen
+new = nov
+Nobody is perfect. = Nihče ni popoln.
+noisy = hrupen / glasen
+old = star
+organized = organiziran
+patient = potrpežljiv
+perfect = popoln

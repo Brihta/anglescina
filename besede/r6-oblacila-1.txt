@@ -1,0 +1,35 @@
+# Brihta-ANG: Oblačila 1 (r6)
+# Vir: seznami besed G. Š., razvrstitev po temah.
+Naslov: Oblačila 1
+Emoji: 👕
+Skupina: r6
+Vrstni red: 4007
+
+apron = predpasnik
+badges = značke
+ballet shoes = baletni copati
+beads = perlice / perle
+belt = pas
+blouse = bluza
+boots = škornji
+bow tie = metuljček
+boys' only clothes = oblačila samo za fante
+bracelet = zapestnica
+braces = naramnice (za hlače) / naramnice
+button = gumb
+cap = kapa s šiltom
+cardigan = jopica
+clothes = oblačila
+coat = plašč
+crash helmet = čelada
+dress = obleka
+earrings = uhani
+footwear = obutev
+girls' only clothes = oblačila samo za dekleta
+glasses = očala
+glove = rokavica
+gloves = rokavice
+handbag = ročna torbica
+hat = klobuk
+headscarf = ruta
+headwear = pokrivala

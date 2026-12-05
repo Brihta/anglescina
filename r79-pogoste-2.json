@@ -1,0 +1,152 @@
+[
+  {
+    "question": "zgraditi grad",
+    "answer": "build a castle",
+    "type": "phrase"
+  },
+  {
+    "question": "hiša za kočije",
+    "answer": "carriage house",
+    "type": "phrase"
+  },
+  {
+    "question": "celica",
+    "answer": "cell",
+    "type": "word"
+  },
+  {
+    "question": "seveda / zagotovo",
+    "answer": "certainly",
+    "type": "word"
+  },
+  {
+    "question": "veriga",
+    "answer": "chain",
+    "type": "word"
+  },
+  {
+    "question": "goljufal",
+    "answer": "cheated",
+    "type": "word"
+  },
+  {
+    "question": "ropotanje",
+    "answer": "clattering / rattling",
+    "type": "word"
+  },
+  {
+    "question": "krsta",
+    "answer": "coffin",
+    "type": "word"
+  },
+  {
+    "question": "gradnja",
+    "answer": "construction",
+    "type": "word"
+  },
+  {
+    "question": "pravilen / popraviti",
+    "answer": "correct",
+    "type": "word"
+  },
+  {
+    "question": "država / podeželje",
+    "answer": "country",
+    "type": "word"
+  },
+  {
+    "question": "križarke",
+    "answer": "cruisers",
+    "type": "word"
+  },
+  {
+    "question": "ureznine / kosi",
+    "answer": "cuts",
+    "type": "word"
+  },
+  {
+    "question": "dol",
+    "answer": "down",
+    "type": "word"
+  },
+  {
+    "question": "spusti to",
+    "answer": "drop it",
+    "type": "phrase"
+  },
+  {
+    "question": "med / medtem",
+    "answer": "during",
+    "type": "word"
+  },
+  {
+    "question": "vsak",
+    "answer": "each",
+    "type": "word"
+  },
+  {
+    "question": "vsak posebej",
+    "answer": "each one",
+    "type": "phrase"
+  },
+  {
+    "question": "zlahka / lahko",
+    "answer": "easily",
+    "type": "word"
+  },
+  {
+    "question": "bodisi",
+    "answer": "either",
+    "type": "word"
+  },
+  {
+    "question": "dovolj",
+    "answer": "enough",
+    "type": "word"
+  },
+  {
+    "question": "celo",
+    "answer": "even",
+    "type": "word"
+  },
+  {
+    "question": "izdihne",
+    "answer": "exhales",
+    "type": "word"
+  },
+  {
+    "question": "zastava",
+    "answer": "flag",
+    "type": "word"
+  },
+  {
+    "question": "zaradi mene",
+    "answer": "for my sake",
+    "type": "phrase"
+  },
+  {
+    "question": "pogreb",
+    "answer": "funeral",
+    "type": "word"
+  },
+  {
+    "question": "darilo",
+    "answer": "gift",
+    "type": "word"
+  },
+  {
+    "question": "daj mi kovanec",
+    "answer": "give me a coin",
+    "type": "phrase"
+  },
+  {
+    "question": "mračnost",
+    "answer": "gloom",
+    "type": "word"
+  },
+  {
+    "question": "slišal",
+    "answer": "heard",
+    "type": "word"
+  }
+]

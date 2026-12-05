@@ -1,0 +1,47 @@
+# Brihta-ANG: Šola 1 (r4)
+# Vir: seznami besed G. Š., razvrstitev po temah.
+Naslov: Šola 1
+Emoji: 🏫
+Skupina: r4
+Vrstni red: 2000
+
+book = knjiga
+English = angleščina
+Maths = matematika
+crayons = voščenke / barvice
+list = seznam
+number = število / številka
+scissors = škarje
+Listen. = Poslušaj.
+Sing. = Poj.
+Colour. = Pobarvaj.
+Write. = Piši.
+Cut. = Reži.
+Read. = Beri.
+Draw. = Riši.
+alphabet = abeceda
+the English alphabet = angleška abeceda
+question = vprašanje
+quiz = kviz
+spell = črkovati
+schoolbag / satchel = šolska torba
+bag = torba / vreča
+homework = domača naloga
+school = šola
+storybook = knjiga pravljic / slikanica
+miss = pogrešati / (gospa) učiteljica
+blackboard = tabla
+light = luč
+poster = plakat
+teacher's desk = učiteljeva miza / kateder
+classroom = učilnica / razred
+coloured pencil = barvica
+compasses = šestilo
+eraser = radirka
+felt-tip pen = flomaster
+notebook = zvezek
+pen = pisalo / kemični svinčnik / (nalivno) pero
+pencil = svinčnik
+pencil sharpener = šilček
+pencil-case = peresnica / puščica
+ruler = ravnilo

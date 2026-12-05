@@ -1,0 +1,36 @@
+# Brihta-ANG: Narava in vreme 1 (r6)
+# Vir: seznami besed G. Š., razvrstitev po temah.
+Naslov: Narava in vreme 1
+Emoji: 🌳
+Skupina: r6
+Vrstni red: 4010
+
+autumn = jesen
+big hills = veliki hribi
+branch = veja
+cave = jama
+centigrade = stopinj Celzija
+cloud = oblak
+cloudy = oblačen
+cold = mrzel / hladen
+deep = globok / globoko
+degrees = stopinje
+desert = puščava
+dull = sivo / pusto (vreme)
+east = vzhod
+find some shade = poiskati senco
+flower = roža / cvetlica
+flowers = rože
+fog = megla
+foggy = meglen
+freezing = ledeno mrzel / ledeno mrzlo
+grass = trava
+hay = seno
+hot = vroč
+ice = led
+icy = leden
+in the east = na vzhodu
+in the north = na severu
+in the south = na jugu
+in the west = na zahodu
+It's raining. = Dežuje.

@@ -1,0 +1,112 @@
+[
+  {
+    "question": "igrati",
+    "answer": "play",
+    "type": "word"
+  },
+  {
+    "question": "pesem / pesnitev",
+    "answer": "poem",
+    "type": "word"
+  },
+  {
+    "question": "bazen",
+    "answer": "pool / swimming pool",
+    "type": "word"
+  },
+  {
+    "question": "portret",
+    "answer": "portrait",
+    "type": "word"
+  },
+  {
+    "question": "jezditi / jahati / ježa",
+    "answer": "ride",
+    "type": "word"
+  },
+  {
+    "question": "plezanje",
+    "answer": "rock-climbing",
+    "type": "word"
+  },
+  {
+    "question": "rolanje",
+    "answer": "roller-skating",
+    "type": "word"
+  },
+  {
+    "question": "peti",
+    "answer": "sing",
+    "type": "word"
+  },
+  {
+    "question": "smučati",
+    "answer": "ski",
+    "type": "word"
+  },
+  {
+    "question": "smučanje",
+    "answer": "skiing",
+    "type": "word"
+  },
+  {
+    "question": "preskakovati (vrv) / preskočiti / izpustiti",
+    "answer": "skip",
+    "type": "word"
+  },
+  {
+    "question": "smuči",
+    "answer": "skis",
+    "type": "word"
+  },
+  {
+    "question": "pesem",
+    "answer": "song",
+    "type": "word"
+  },
+  {
+    "question": "šport",
+    "answer": "sport",
+    "type": "word"
+  },
+  {
+    "question": "kip",
+    "answer": "statue",
+    "type": "word"
+  },
+  {
+    "question": "plavati / plavanje",
+    "answer": "swim",
+    "type": "word"
+  },
+  {
+    "question": "plavanje",
+    "answer": "swimming",
+    "type": "word"
+  },
+  {
+    "question": "moštvo / ekipa",
+    "answer": "team",
+    "type": "word"
+  },
+  {
+    "question": "tenis",
+    "answer": "tennis",
+    "type": "word"
+  },
+  {
+    "question": "žepna svetilka / baterija",
+    "answer": "torch",
+    "type": "word"
+  },
+  {
+    "question": "odbojka",
+    "answer": "volleyball",
+    "type": "word"
+  },
+  {
+    "question": "zmagati",
+    "answer": "win",
+    "type": "word"
+  }
+]

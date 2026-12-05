@@ -1,0 +1,35 @@
+# Brihta-ANG: Števila (r5)
+# Vir: seznami besed G. Š., razvrstitev po temah.
+Naslov: Števila
+Emoji: 🔢
+Skupina: r5
+Vrstni red: 3002
+
+eighteen = osemnajst
+eighty = osemdeset
+eleven = enajst
+fifteen = petnajst
+fifty = petdeset
+five = pet
+forty = štirideset
+fourteen = štirinajst
+how much = koliko
+hundred = sto
+million = milijon
+nineteen = devetnajst
+ninety = devetdeset
+number = število / številka
+one = eden
+pair = par
+seventeen = sedemnajst
+seventy = sedemdeset
+six = šest
+sixteen = šestnajst
+sixty = šestdeset
+ten = deset
+thirteen = trinajst
+thirty = trideset
+three = tri
+twelve = dvanajst
+twenty = dvajset
+twenty-one = enaindvajset

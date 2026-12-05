@@ -1,0 +1,22 @@
+# Brihta-ANG: Barve in oblike (r79)
+# Vir: seznami besed G. Š., razvrstitev po temah.
+Naslov: Barve in oblike
+Emoji: 🎨
+Skupina: r79
+Vrstni red: 5001
+
+black = črna
+blue = moder
+brown = rjava
+dark blue = temno modra
+gold = zlata
+green = zelena
+grey = siva
+light blue = svetlo modra
+orange = oranžna / pomaranča
+pink = roza
+purple / violet = vijolična
+red = rdeča
+silver = srebrna
+white = bela
+yellow = rumena

@@ -1,0 +1,14 @@
+# Brihta-ANG: Dom (r13)
+# Vir: seznami besed G. Š., razvrstitev po temah.
+Naslov: Dom
+Emoji: 🏠
+Skupina: r13
+Vrstni red: 1011
+
+house = hiša
+rooms in the house = prostori v hiši
+kitchen = kuhinja
+bedroom = spalnica
+bathroom = kopalnica
+living room = dnevna soba
+garden = vrt

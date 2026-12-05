@@ -1,0 +1,137 @@
+[
+  {
+    "question": "jutro",
+    "answer": "morning",
+    "type": "word"
+  },
+  {
+    "question": "poldne",
+    "answer": "noon",
+    "type": "word"
+  },
+  {
+    "question": "popoldne",
+    "answer": "afternoon / in the afternoon",
+    "type": "word"
+  },
+  {
+    "question": "večer",
+    "answer": "evening",
+    "type": "word"
+  },
+  {
+    "question": "noč",
+    "answer": "night",
+    "type": "word"
+  },
+  {
+    "question": "polnoč",
+    "answer": "midnight",
+    "type": "word"
+  },
+  {
+    "question": "(stenska) ura",
+    "answer": "clock",
+    "type": "word"
+  },
+  {
+    "question": "zgodaj",
+    "answer": "early",
+    "type": "word"
+  },
+  {
+    "question": "preveriti / koliko je ura",
+    "answer": "check the time",
+    "type": "phrase"
+  },
+  {
+    "question": "zgodaj zjutraj",
+    "answer": "early in the morning",
+    "type": "phrase"
+  },
+  {
+    "question": "zvečer",
+    "answer": "in the evening",
+    "type": "phrase"
+  },
+  {
+    "question": "ob polnoči",
+    "answer": "at midnight",
+    "type": "phrase"
+  },
+  {
+    "question": "ponoči",
+    "answer": "at night",
+    "type": "phrase"
+  },
+  {
+    "question": "opoldne",
+    "answer": "at noon",
+    "type": "phrase"
+  },
+  {
+    "question": "kmalu",
+    "answer": "soon",
+    "type": "word"
+  },
+  {
+    "question": "čas",
+    "answer": "time",
+    "type": "word"
+  },
+  {
+    "question": "nekaj časa",
+    "answer": "for a while",
+    "type": "phrase"
+  },
+  {
+    "question": "dan",
+    "answer": "day",
+    "type": "word"
+  },
+  {
+    "question": "prijeten dan",
+    "answer": "a pleasant day",
+    "type": "phrase"
+  },
+  {
+    "question": "lani",
+    "answer": "last year",
+    "type": "phrase"
+  },
+  {
+    "question": "Te so od lani.",
+    "answer": "These are from last year.",
+    "type": "sentence"
+  },
+  {
+    "question": "teden",
+    "answer": "week",
+    "type": "word"
+  },
+  {
+    "question": "leto",
+    "answer": "year",
+    "type": "word"
+  },
+  {
+    "question": "vedno",
+    "answer": "always",
+    "type": "word"
+  },
+  {
+    "question": "včasih",
+    "answer": "sometimes",
+    "type": "word"
+  },
+  {
+    "question": "naslednji",
+    "answer": "next",
+    "type": "word"
+  },
+  {
+    "question": "zdaj / sedaj",
+    "answer": "now",
+    "type": "word"
+  }
+]

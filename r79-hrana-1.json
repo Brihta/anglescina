@@ -1,0 +1,182 @@
+[
+  {
+    "question": "jabolko",
+    "answer": "apple",
+    "type": "word"
+  },
+  {
+    "question": "jablana",
+    "answer": "apple tree",
+    "type": "phrase"
+  },
+  {
+    "question": "slanina",
+    "answer": "bacon",
+    "type": "word"
+  },
+  {
+    "question": "peči",
+    "answer": "bake",
+    "type": "word"
+  },
+  {
+    "question": "banana",
+    "answer": "banana",
+    "type": "word"
+  },
+  {
+    "question": "fižol",
+    "answer": "beans",
+    "type": "word"
+  },
+  {
+    "question": "pivo",
+    "answer": "beer",
+    "type": "word"
+  },
+  {
+    "question": "jagodičevje",
+    "answer": "berry",
+    "type": "word"
+  },
+  {
+    "question": "piškoti",
+    "answer": "biscuits / cookies",
+    "type": "word"
+  },
+  {
+    "question": "borovnica",
+    "answer": "blueberry",
+    "type": "word"
+  },
+  {
+    "question": "kruh",
+    "answer": "bread",
+    "type": "word"
+  },
+  {
+    "question": "zajtrk",
+    "answer": "breakfast",
+    "type": "word"
+  },
+  {
+    "question": "maslo",
+    "answer": "butter",
+    "type": "word"
+  },
+  {
+    "question": "zelje",
+    "answer": "cabbage",
+    "type": "word"
+  },
+  {
+    "question": "torta",
+    "answer": "cake",
+    "type": "word"
+  },
+  {
+    "question": "korenček",
+    "answer": "carrot",
+    "type": "word"
+  },
+  {
+    "question": "kosmiči",
+    "answer": "cereal",
+    "type": "word"
+  },
+  {
+    "question": "sir",
+    "answer": "cheese",
+    "type": "word"
+  },
+  {
+    "question": "češnja",
+    "answer": "cherry",
+    "type": "word"
+  },
+  {
+    "question": "piščanec",
+    "answer": "chicken",
+    "type": "word"
+  },
+  {
+    "question": "čips / žetoni",
+    "answer": "chips",
+    "type": "word"
+  },
+  {
+    "question": "čokolada",
+    "answer": "chocolate",
+    "type": "word"
+  },
+  {
+    "question": "kakav",
+    "answer": "cocoa",
+    "type": "word"
+  },
+  {
+    "question": "kava",
+    "answer": "coffee",
+    "type": "word"
+  },
+  {
+    "question": "kokakola",
+    "answer": "coke",
+    "type": "word"
+  },
+  {
+    "question": "smetana",
+    "answer": "cream",
+    "type": "word"
+  },
+  {
+    "question": "kumara",
+    "answer": "cucumber",
+    "type": "word"
+  },
+  {
+    "question": "kuhinje",
+    "answer": "cuisines",
+    "type": "word"
+  },
+  {
+    "question": "skodelica",
+    "answer": "cup",
+    "type": "word"
+  },
+  {
+    "question": "mlečni izdelki",
+    "answer": "dairy products",
+    "type": "phrase"
+  },
+  {
+    "question": "sladica",
+    "answer": "dessert",
+    "type": "word"
+  },
+  {
+    "question": "večerja",
+    "answer": "dinner / supper",
+    "type": "word"
+  },
+  {
+    "question": "jedi / posoda",
+    "answer": "dishes",
+    "type": "word"
+  },
+  {
+    "question": "jesti",
+    "answer": "eat",
+    "type": "word"
+  },
+  {
+    "question": "jajce",
+    "answer": "egg",
+    "type": "word"
+  },
+  {
+    "question": "okus",
+    "answer": "flavour",
+    "type": "word"
+  }
+]

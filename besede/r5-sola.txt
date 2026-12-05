@@ -1,0 +1,33 @@
+# Brihta-ANG: Šola (r5)
+# Vir: seznami besed G. Š., razvrstitev po temah.
+Naslov: Šola
+Emoji: 🏫
+Skupina: r5
+Vrstni red: 3000
+
+alphabet = abeceda
+answer = odgovor / odgovoriti
+book = knjiga
+calendar = koledar
+draw = risati / narisati
+English = angleščina / angleški
+French = francoščina / francoski
+German = nemščina / nemški
+Italian = italijanščina / italijanski
+language = jezik
+learn = naučiti se / učiti se
+letter = črka / pismo
+line = vrv / vrstica
+magazine = revija
+pen = nalivno pero
+proverb = pregovor / rek
+pupil = učenka / učenec
+question = vprašanje
+read = brati / prebrati
+school = šola
+Slovene = slovenščina / slovenski
+spell = pravilno pisati / črkovati
+teach = učiti / poučevati
+type = tipkati
+type letters = tipkati pisma
+word = beseda

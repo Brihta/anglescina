@@ -1,0 +1,43 @@
+# Brihta-ANG: Šola 2 (r79)
+# Vir: seznami besed G. Š., razvrstitev po temah.
+Naslov: Šola 2
+Emoji: 🏫
+Skupina: r79
+Vrstni red: 5000
+
+notes = zapiski / opombe
+noun = samostalnik
+P.E. = športna vzgoja
+pencil = svinčnik
+playing truant = špricanje pouka
+plural = množina
+point to a picture = pokaži na sliko
+poster = plakat
+preposition = predlog
+pronoun = zaimek
+pronunciation = izgovorjava
+question = vprašanje / vprašati
+questions = vprašanja
+read = prebrati / brati
+repeat = ponoviti
+scholar = učenjak
+school = šola
+school choir = šolski pevski zbor
+school orchestra = šolski orkester
+science = znanost / naravoslovje
+sentence = stavek
+sentences = stavki
+Slovene = slovenščina
+spell = črkovati
+subscript = indeks
+subtraction = odštevanje
+task = naloga
+tasks = naloge
+teacher = učitelj
+Technology = tehnika
+timetable = vozni red / urnik
+topic = tema
+transitive = prehoden
+verb = glagol
+walk to school = iti peš v šolo
+write = pisati

@@ -1,0 +1,107 @@
+[
+  {
+    "question": "kako?",
+    "answer": "how?",
+    "type": "sentence"
+  },
+  {
+    "question": "koliko?",
+    "answer": "how many?",
+    "type": "sentence"
+  },
+  {
+    "question": "kateri?",
+    "answer": "which?",
+    "type": "sentence"
+  },
+  {
+    "question": "čigav?",
+    "answer": "whose?",
+    "type": "sentence"
+  },
+  {
+    "question": "jaz sem",
+    "answer": "I am",
+    "type": "phrase"
+  },
+  {
+    "question": "ti si / vi ste",
+    "answer": "you are",
+    "type": "phrase"
+  },
+  {
+    "question": "on je",
+    "answer": "he is",
+    "type": "phrase"
+  },
+  {
+    "question": "ona je",
+    "answer": "she is",
+    "type": "phrase"
+  },
+  {
+    "question": "ono je",
+    "answer": "it is",
+    "type": "phrase"
+  },
+  {
+    "question": "mi smo",
+    "answer": "we are",
+    "type": "phrase"
+  },
+  {
+    "question": "oni so",
+    "answer": "they are",
+    "type": "phrase"
+  },
+  {
+    "question": "imam",
+    "answer": "I have",
+    "type": "phrase"
+  },
+  {
+    "question": "imaš / imate",
+    "answer": "you have",
+    "type": "phrase"
+  },
+  {
+    "question": "on ima",
+    "answer": "he has",
+    "type": "phrase"
+  },
+  {
+    "question": "ona ima",
+    "answer": "she has",
+    "type": "phrase"
+  },
+  {
+    "question": "imamo",
+    "answer": "we have",
+    "type": "phrase"
+  },
+  {
+    "question": "imajo",
+    "answer": "they have",
+    "type": "phrase"
+  },
+  {
+    "question": "Prihajam iz Slovenije.",
+    "answer": "I'm from Slovenia.",
+    "type": "sentence"
+  },
+  {
+    "question": "Ne razumem.",
+    "answer": "I don't understand.",
+    "type": "sentence"
+  },
+  {
+    "question": "Ponovite, prosim.",
+    "answer": "Repeat, please.",
+    "type": "sentence"
+  },
+  {
+    "question": "Mi lahko pomagate, prosim?",
+    "answer": "Could you help me, please?",
+    "type": "sentence"
+  }
+]

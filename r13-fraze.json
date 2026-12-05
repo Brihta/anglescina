@@ -1,0 +1,32 @@
+[
+  {
+    "question": "Katera je tvoja najljubša barva?",
+    "answer": "What's your favourite colour?",
+    "type": "sentence"
+  },
+  {
+    "question": "Koliko?",
+    "answer": "How many?",
+    "type": "sentence"
+  },
+  {
+    "question": "da",
+    "answer": "yes",
+    "type": "word"
+  },
+  {
+    "question": "ne",
+    "answer": "no",
+    "type": "word"
+  },
+  {
+    "question": "Izreži in prilepi.",
+    "answer": "Cut and paste.",
+    "type": "sentence"
+  },
+  {
+    "question": "Poveži slike z ustreznimi besedami.",
+    "answer": "Match pictures with the correct words.",
+    "type": "sentence"
+  }
+]

@@ -1,0 +1,182 @@
+[
+  {
+    "question": "moka",
+    "answer": "flour",
+    "type": "word"
+  },
+  {
+    "question": "hrana",
+    "answer": "food",
+    "type": "word"
+  },
+  {
+    "question": "ocvrte školjke",
+    "answer": "fried clams",
+    "type": "phrase"
+  },
+  {
+    "question": "sadje",
+    "answer": "fruit",
+    "type": "word"
+  },
+  {
+    "question": "česen",
+    "answer": "garlic",
+    "type": "word"
+  },
+  {
+    "question": "grozdje",
+    "answer": "grape / grapes",
+    "type": "word"
+  },
+  {
+    "question": "grenivka",
+    "answer": "grapefruit",
+    "type": "word"
+  },
+  {
+    "question": "šunka",
+    "answer": "ham",
+    "type": "word"
+  },
+  {
+    "question": "zajtrkovati",
+    "answer": "have breakfast",
+    "type": "phrase"
+  },
+  {
+    "question": "med",
+    "answer": "honey",
+    "type": "word"
+  },
+  {
+    "question": "sladoled",
+    "answer": "ice cream",
+    "type": "phrase"
+  },
+  {
+    "question": "sestavine",
+    "answer": "ingredients",
+    "type": "word"
+  },
+  {
+    "question": "bilo je okusno",
+    "answer": "it was delicious",
+    "type": "phrase"
+  },
+  {
+    "question": "marmelada",
+    "answer": "jam",
+    "type": "word"
+  },
+  {
+    "question": "sok",
+    "answer": "juice",
+    "type": "word"
+  },
+  {
+    "question": "limona",
+    "answer": "lemon",
+    "type": "word"
+  },
+  {
+    "question": "zelena solata",
+    "answer": "lettuce",
+    "type": "word"
+  },
+  {
+    "question": "kosilo",
+    "answer": "lunch",
+    "type": "word"
+  },
+  {
+    "question": "mango",
+    "answer": "mango",
+    "type": "word"
+  },
+  {
+    "question": "meso",
+    "answer": "meat",
+    "type": "word"
+  },
+  {
+    "question": "mleko",
+    "answer": "milk",
+    "type": "word"
+  },
+  {
+    "question": "mineralna voda",
+    "answer": "mineral water",
+    "type": "phrase"
+  },
+  {
+    "question": "goba",
+    "answer": "mushroom",
+    "type": "word"
+  },
+  {
+    "question": "gorčica",
+    "answer": "mustard",
+    "type": "word"
+  },
+  {
+    "question": "prtiček",
+    "answer": "napkin",
+    "type": "word"
+  },
+  {
+    "question": "rezanci",
+    "answer": "noodles",
+    "type": "word"
+  },
+  {
+    "question": "čebula",
+    "answer": "onion",
+    "type": "word"
+  },
+  {
+    "question": "pečica",
+    "answer": "oven",
+    "type": "word"
+  },
+  {
+    "question": "ponev",
+    "answer": "pan",
+    "type": "word"
+  },
+  {
+    "question": "peteršilj",
+    "answer": "parsley",
+    "type": "word"
+  },
+  {
+    "question": "testenine",
+    "answer": "pasta",
+    "type": "word"
+  },
+  {
+    "question": "breskev",
+    "answer": "peach",
+    "type": "word"
+  },
+  {
+    "question": "hruška",
+    "answer": "pear",
+    "type": "word"
+  },
+  {
+    "question": "grah",
+    "answer": "peas",
+    "type": "word"
+  },
+  {
+    "question": "olupiti / lupina",
+    "answer": "peel",
+    "type": "word"
+  },
+  {
+    "question": "poper / paprika",
+    "answer": "pepper",
+    "type": "word"
+  }
+]

@@ -1,0 +1,127 @@
+[
+  {
+    "question": "prvi april",
+    "answer": "April Fools' Day",
+    "type": "phrase"
+  },
+  {
+    "question": "rojstni dan",
+    "answer": "birthday",
+    "type": "word"
+  },
+  {
+    "question": "rojstnodnevna zabava",
+    "answer": "birthday party",
+    "type": "phrase"
+  },
+  {
+    "question": "darilo za rojstni dan",
+    "answer": "birthday present",
+    "type": "phrase"
+  },
+  {
+    "question": "praznovati / slaviti",
+    "answer": "celebrate",
+    "type": "word"
+  },
+  {
+    "question": "božič",
+    "answer": "Christmas Day",
+    "type": "phrase"
+  },
+  {
+    "question": "okrasiti",
+    "answer": "decorate",
+    "type": "word"
+  },
+  {
+    "question": "velika noč",
+    "answer": "Easter",
+    "type": "word"
+  },
+  {
+    "question": "pirhi / pisanice",
+    "answer": "Easter eggs",
+    "type": "phrase"
+  },
+  {
+    "question": "duh / prikazen",
+    "answer": "ghost",
+    "type": "word"
+  },
+  {
+    "question": "noč čarovnic",
+    "answer": "Halloween",
+    "type": "word"
+  },
+  {
+    "question": "praznik",
+    "answer": "holiday",
+    "type": "word"
+  },
+  {
+    "question": "počitnice / prazniki",
+    "answer": "holidays",
+    "type": "word"
+  },
+  {
+    "question": "kot duh",
+    "answer": "like a ghost",
+    "type": "phrase"
+  },
+  {
+    "question": "pošast / spaka / grdoba",
+    "answer": "monster",
+    "type": "word"
+  },
+  {
+    "question": "silvestrovo",
+    "answer": "New Year's Eve",
+    "type": "phrase"
+  },
+  {
+    "question": "zabava",
+    "answer": "party",
+    "type": "word"
+  },
+  {
+    "question": "darilo",
+    "answer": "present",
+    "type": "word"
+  },
+  {
+    "question": "buča",
+    "answer": "pumpkin",
+    "type": "word"
+  },
+  {
+    "question": "pustni torek",
+    "answer": "Shrove Tuesday",
+    "type": "phrase"
+  },
+  {
+    "question": "okostnjak",
+    "answer": "skeleton",
+    "type": "word"
+  },
+  {
+    "question": "snežak / sneženi mož",
+    "answer": "snowman",
+    "type": "word"
+  },
+  {
+    "question": "sladkarije ali ponagajamo (za noč čarovnic)",
+    "answer": "trick-or-treat",
+    "type": "word"
+  },
+  {
+    "question": "vampir",
+    "answer": "vampire",
+    "type": "word"
+  },
+  {
+    "question": "čarovnica",
+    "answer": "witch",
+    "type": "word"
+  }
+]

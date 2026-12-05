@@ -1,0 +1,122 @@
+[
+  {
+    "question": "ameriški / Američan",
+    "answer": "American",
+    "type": "word"
+  },
+  {
+    "question": "sidro",
+    "answer": "anchor",
+    "type": "word"
+  },
+  {
+    "question": "Avstralija",
+    "answer": "Australia",
+    "type": "word"
+  },
+  {
+    "question": "avstralski / Avstralec",
+    "answer": "Australian",
+    "type": "word"
+  },
+  {
+    "question": "Avstrija",
+    "answer": "Austria",
+    "type": "word"
+  },
+  {
+    "question": "avstrijski / Avstrijec",
+    "answer": "Austrian",
+    "type": "word"
+  },
+  {
+    "question": "čoln",
+    "answer": "boat",
+    "type": "word"
+  },
+  {
+    "question": "britanski / Britanec",
+    "answer": "British",
+    "type": "word"
+  },
+  {
+    "question": "Budimpešta",
+    "answer": "Budapest",
+    "type": "word"
+  },
+  {
+    "question": "Kanada",
+    "answer": "Canada",
+    "type": "word"
+  },
+  {
+    "question": "kanadski / Kanadčan",
+    "answer": "Canadian",
+    "type": "word"
+  },
+  {
+    "question": "Canberra",
+    "answer": "Canberra",
+    "type": "word"
+  },
+  {
+    "question": "države",
+    "answer": "countries",
+    "type": "word"
+  },
+  {
+    "question": "država / dežela",
+    "answer": "country",
+    "type": "word"
+  },
+  {
+    "question": "Hrvaška",
+    "answer": "Croatia",
+    "type": "word"
+  },
+  {
+    "question": "hrvaščina / hrvaški / Hrvat",
+    "answer": "Croatian",
+    "type": "word"
+  },
+  {
+    "question": "Dublin",
+    "answer": "Dublin",
+    "type": "word"
+  },
+  {
+    "question": "Anglija",
+    "answer": "England",
+    "type": "word"
+  },
+  {
+    "question": "angleščina / angleški / Anglež",
+    "answer": "English",
+    "type": "word"
+  },
+  {
+    "question": "Evropa",
+    "answer": "Europe",
+    "type": "word"
+  },
+  {
+    "question": "zastava",
+    "answer": "flag",
+    "type": "word"
+  },
+  {
+    "question": "nemščina / nemški",
+    "answer": "German",
+    "type": "word"
+  },
+  {
+    "question": "Velika Britanija",
+    "answer": "Great Britain",
+    "type": "phrase"
+  },
+  {
+    "question": "madžarščina / madžarski / Madžar",
+    "answer": "Hungarian",
+    "type": "word"
+  }
+]

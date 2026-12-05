@@ -1,0 +1,37 @@
+# Brihta-ANG: Telo in zdravje 1 (r5)
+# Vir: seznami besed G. Š., razvrstitev po temah.
+Naslov: Telo in zdravje 1
+Emoji: 🩺
+Skupina: r5
+Vrstni red: 3004
+
+ankle = gleženj
+arm / hand = roka
+back = hrbet / zadaj
+bald = plešast
+beard / chin = brada
+belly = trebuh
+blond = plavolas / svetlolas
+blonde = plavolasa / svetlolasa / plavolaska
+body = telo
+bone = kost
+bones = kosti
+cheek = lice
+cheeks = lici
+crew cut = krtačka (frizura)
+curly = kodrast
+ear = uho
+ears = ušesa
+elbow = komolec
+eye = oko
+eyes = oči
+face = obraz / videz
+fair = svetlolas
+feet = stopala / noge
+finger = prst na roki
+foot = stopalo / noga
+fringe = frufru (frizura)
+glasses = očala
+hair = lasje
+hairy = kosmat / poraščen / dlakav
+head = glava

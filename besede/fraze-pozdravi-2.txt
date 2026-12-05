@@ -1,0 +1,28 @@
+# Brihta-ANG: Pozdravi in vljudnost 2 (fraze)
+# Vir: seznami besed G. Š., razvrstitev po temah.
+Naslov: Pozdravi in vljudnost 2
+Emoji: 👋
+Skupina: fraze
+Vrstni red: 6022
+
+how? = kako?
+how many? = koliko?
+which? = kateri?
+whose? = čigav?
+I am = jaz sem
+you are = ti si / vi ste
+he is = on je
+she is = ona je
+it is = ono je
+we are = mi smo
+they are = oni so
+I have = imam
+you have = imaš / imate
+he has = on ima
+she has = ona ima
+we have = imamo
+they have = imajo
+I'm from Slovenia. = Prihajam iz Slovenije.
+I don't understand. = Ne razumem.
+Repeat, please. = Ponovite, prosim.
+Could you help me, please? = Mi lahko pomagate, prosim?

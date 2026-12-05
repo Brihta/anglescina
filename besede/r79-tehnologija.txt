@@ -1,0 +1,20 @@
+# Brihta-ANG: Tehnologija (r79)
+# Vir: seznami besed G. Š., razvrstitev po temah.
+Naslov: Tehnologija
+Emoji: 💻
+Skupina: r79
+Vrstni red: 5018
+
+advertisement = oglas
+channel = kanal
+charger = polnilec
+commercial = reklama / komercialen
+headphones = slušalke
+I filmed = posnel sem
+launch = izstreliti
+record = posnetek
+recording = snemanje / posnetek
+spray = pršilo
+switch off = izklopiti / ugasniti
+switch on = vklopiti / prižgati
+watch TV = gledati televizijo

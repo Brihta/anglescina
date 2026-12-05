@@ -1,0 +1,182 @@
+[
+  {
+    "question": "koruza",
+    "answer": "corn",
+    "type": "word"
+  },
+  {
+    "question": "koruzni kosmiči",
+    "answer": "cornflakes",
+    "type": "word"
+  },
+  {
+    "question": "kumara",
+    "answer": "cucumber",
+    "type": "word"
+  },
+  {
+    "question": "kumare",
+    "answer": "cucumbers",
+    "type": "word"
+  },
+  {
+    "question": "skodelica",
+    "answer": "cup",
+    "type": "word"
+  },
+  {
+    "question": "tortica / kolaček",
+    "answer": "cupcake",
+    "type": "word"
+  },
+  {
+    "question": "mlečni izdelki",
+    "answer": "dairy products",
+    "type": "phrase"
+  },
+  {
+    "question": "sladica",
+    "answer": "dessert",
+    "type": "word"
+  },
+  {
+    "question": "večerja / glavni obrok (večji)",
+    "answer": "dinner",
+    "type": "word"
+  },
+  {
+    "question": "krof",
+    "answer": "doughnut",
+    "type": "word"
+  },
+  {
+    "question": "pijača",
+    "answer": "drink",
+    "type": "word"
+  },
+  {
+    "question": "piti to",
+    "answer": "drink that",
+    "type": "phrase"
+  },
+  {
+    "question": "pijače",
+    "answer": "drinks",
+    "type": "word"
+  },
+  {
+    "question": "jesti",
+    "answer": "eat",
+    "type": "word"
+  },
+  {
+    "question": "jesti med poukom",
+    "answer": "eat in class",
+    "type": "phrase"
+  },
+  {
+    "question": "jajce",
+    "answer": "egg",
+    "type": "word"
+  },
+  {
+    "question": "jajca",
+    "answer": "eggs",
+    "type": "word"
+  },
+  {
+    "question": "gazirane pijače",
+    "answer": "fizzy drinks",
+    "type": "phrase"
+  },
+  {
+    "question": "hrana",
+    "answer": "food",
+    "type": "word"
+  },
+  {
+    "question": "vilice",
+    "answer": "fork",
+    "type": "word"
+  },
+  {
+    "question": "sadje",
+    "answer": "fruit",
+    "type": "word"
+  },
+  {
+    "question": "sadna pita",
+    "answer": "fruit pie",
+    "type": "phrase"
+  },
+  {
+    "question": "grozdje",
+    "answer": "grapes",
+    "type": "word"
+  },
+  {
+    "question": "hamburger",
+    "answer": "hamburger",
+    "type": "word"
+  },
+  {
+    "question": "med",
+    "answer": "honey",
+    "type": "word"
+  },
+  {
+    "question": "hot dog / vroča hrenovka",
+    "answer": "hot dog",
+    "type": "phrase"
+  },
+  {
+    "question": "rad bi / rada bi",
+    "answer": "I'd like",
+    "type": "phrase"
+  },
+  {
+    "question": "sladoled",
+    "answer": "ice cream",
+    "type": "phrase"
+  },
+  {
+    "question": "marmelada",
+    "answer": "jam",
+    "type": "word"
+  },
+  {
+    "question": "sok",
+    "answer": "juice",
+    "type": "word"
+  },
+  {
+    "question": "grelec vode",
+    "answer": "kettle",
+    "type": "word"
+  },
+  {
+    "question": "kivi",
+    "answer": "kiwi",
+    "type": "word"
+  },
+  {
+    "question": "nož",
+    "answer": "knife",
+    "type": "word"
+  },
+  {
+    "question": "noži",
+    "answer": "knives",
+    "type": "word"
+  },
+  {
+    "question": "limona",
+    "answer": "lemon",
+    "type": "word"
+  },
+  {
+    "question": "zelena solata",
+    "answer": "lettuce",
+    "type": "word"
+  }
+]

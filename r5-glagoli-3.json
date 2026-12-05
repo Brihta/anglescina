@@ -1,0 +1,177 @@
+[
+  {
+    "question": "srečati / naleteti (na koga)",
+    "answer": "meet",
+    "type": "word"
+  },
+  {
+    "question": "upoštevati / paziti na (kaj)",
+    "answer": "mind",
+    "type": "word"
+  },
+  {
+    "question": "izpustiti",
+    "answer": "miss",
+    "type": "word"
+  },
+  {
+    "question": "premakniti se / premikati se",
+    "answer": "move",
+    "type": "word"
+  },
+  {
+    "question": "potrebovati",
+    "answer": "need",
+    "type": "word"
+  },
+  {
+    "question": "kimati / pokimati / prikimati",
+    "answer": "nod",
+    "type": "word"
+  },
+  {
+    "question": "odpreti / odpirati se",
+    "answer": "open",
+    "type": "word"
+  },
+  {
+    "question": "ukazati / naročiti",
+    "answer": "order",
+    "type": "word"
+  },
+  {
+    "question": "pobožati / potrepljati",
+    "answer": "pat",
+    "type": "word"
+  },
+  {
+    "question": "plačati",
+    "answer": "pay",
+    "type": "word"
+  },
+  {
+    "question": "nabirati / pobrati / obirati",
+    "answer": "pick",
+    "type": "word"
+  },
+  {
+    "question": "pomoliti / poriniti",
+    "answer": "poke",
+    "type": "word"
+  },
+  {
+    "question": "pripraviti",
+    "answer": "prepare",
+    "type": "word"
+  },
+  {
+    "question": "potegniti",
+    "answer": "pull",
+    "type": "word"
+  },
+  {
+    "question": "podreti / potegniti dol",
+    "answer": "pull down",
+    "type": "phrase"
+  },
+  {
+    "question": "potisniti",
+    "answer": "push",
+    "type": "word"
+  },
+  {
+    "question": "postaviti / odložiti / položiti",
+    "answer": "put",
+    "type": "word"
+  },
+  {
+    "question": "dodati / vstaviti",
+    "answer": "put in",
+    "type": "phrase"
+  },
+  {
+    "question": "gasiti / pogasiti",
+    "answer": "put out",
+    "type": "phrase"
+  },
+  {
+    "question": "udarjati / krcati",
+    "answer": "rap",
+    "type": "word"
+  },
+  {
+    "question": "popraviti",
+    "answer": "repair",
+    "type": "word"
+  },
+  {
+    "question": "bučati / hrumeti",
+    "answer": "roar",
+    "type": "word"
+  },
+  {
+    "question": "drgniti",
+    "answer": "rub",
+    "type": "word"
+  },
+  {
+    "question": "teči",
+    "answer": "run",
+    "type": "word"
+  },
+  {
+    "question": "šelesteti / šumeti / šelestenje",
+    "answer": "rustle",
+    "type": "word"
+  },
+  {
+    "question": "reči / izjaviti",
+    "answer": "say",
+    "type": "word"
+  },
+  {
+    "question": "iskati",
+    "answer": "search",
+    "type": "word"
+  },
+  {
+    "question": "videti",
+    "answer": "see",
+    "type": "word"
+  },
+  {
+    "question": "prodajati / prodati",
+    "answer": "sell",
+    "type": "word"
+  },
+  {
+    "question": "namestiti / naravnati",
+    "answer": "set",
+    "type": "word"
+  },
+  {
+    "question": "vzdihovati",
+    "answer": "sigh",
+    "type": "word"
+  },
+  {
+    "question": "sedeti / sesti / pozirati za portret",
+    "answer": "sit",
+    "type": "word"
+  },
+  {
+    "question": "spati",
+    "answer": "sleep",
+    "type": "word"
+  },
+  {
+    "question": "drseti / drčati / polzeti",
+    "answer": "slide",
+    "type": "word"
+  },
+  {
+    "question": "spodrsniti",
+    "answer": "slip",
+    "type": "word"
+  }
+]

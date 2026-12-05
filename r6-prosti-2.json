@@ -1,0 +1,167 @@
+[
+  {
+    "question": "iti na sprehod",
+    "answer": "go for a walk",
+    "type": "phrase"
+  },
+  {
+    "question": "iti jahat",
+    "answer": "go horse riding",
+    "type": "phrase"
+  },
+  {
+    "question": "iti drsat",
+    "answer": "go ice-skating",
+    "type": "phrase"
+  },
+  {
+    "question": "iti ven",
+    "answer": "go out",
+    "type": "phrase"
+  },
+  {
+    "question": "iti po nakupih",
+    "answer": "go shopping",
+    "type": "phrase"
+  },
+  {
+    "question": "iti smučat",
+    "answer": "go skiing",
+    "type": "phrase"
+  },
+  {
+    "question": "iti deskat",
+    "answer": "go surfing",
+    "type": "phrase"
+  },
+  {
+    "question": "iti plavat",
+    "answer": "go swimming",
+    "type": "phrase"
+  },
+  {
+    "question": "skupina",
+    "answer": "group",
+    "type": "word"
+  },
+  {
+    "question": "kitara",
+    "answer": "guitar",
+    "type": "word"
+  },
+  {
+    "question": "gimnastika",
+    "answer": "gymnastics",
+    "type": "word"
+  },
+  {
+    "question": "imeti ure karateja",
+    "answer": "have karate lessons",
+    "type": "phrase"
+  },
+  {
+    "question": "konjiček / hobi",
+    "answer": "hobby",
+    "type": "word"
+  },
+  {
+    "question": "ne znam peti / znam pa igrati klavir",
+    "answer": "I can't sing, but I can play the piano",
+    "type": "sentence"
+  },
+  {
+    "question": "drsati",
+    "answer": "ice skate / skate",
+    "type": "phrase"
+  },
+  {
+    "question": "sestavljanka",
+    "answer": "jigsaw",
+    "type": "word"
+  },
+  {
+    "question": "judo",
+    "answer": "judo",
+    "type": "word"
+  },
+  {
+    "question": "žonglirati",
+    "answer": "juggle",
+    "type": "word"
+  },
+  {
+    "question": "žonglirati s tremi pomarančami",
+    "answer": "juggle three oranges",
+    "type": "phrase"
+  },
+  {
+    "question": "karate",
+    "answer": "karate",
+    "type": "word"
+  },
+  {
+    "question": "papirnati zmaj",
+    "answer": "kite",
+    "type": "word"
+  },
+  {
+    "question": "glasbena skrinjica",
+    "answer": "music box",
+    "type": "phrase"
+  },
+  {
+    "question": "narodna lutka",
+    "answer": "national doll",
+    "type": "phrase"
+  },
+  {
+    "question": "komplet kart",
+    "answer": "pack of cards",
+    "type": "phrase"
+  },
+  {
+    "question": "tečaj slikanja",
+    "answer": "painting classes",
+    "type": "phrase"
+  },
+  {
+    "question": "zabava",
+    "answer": "party",
+    "type": "word"
+  },
+  {
+    "question": "fotografski krožek",
+    "answer": "Photography Club",
+    "type": "phrase"
+  },
+  {
+    "question": "klavir",
+    "answer": "piano",
+    "type": "word"
+  },
+  {
+    "question": "ure klavirja",
+    "answer": "piano lessons",
+    "type": "phrase"
+  },
+  {
+    "question": "igrati (se)",
+    "answer": "play",
+    "type": "word"
+  },
+  {
+    "question": "igrati glasbilo",
+    "answer": "play a musical instrument",
+    "type": "phrase"
+  },
+  {
+    "question": "igrati košarko",
+    "answer": "play basketball",
+    "type": "phrase"
+  },
+  {
+    "question": "igrati šah",
+    "answer": "play chess",
+    "type": "phrase"
+  }
+]

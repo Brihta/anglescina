@@ -1,0 +1,31 @@
+# Brihta-ANG: Mesto 1 (r6)
+# Vir: seznami besed G. Š., razvrstitev po temah.
+Naslov: Mesto 1
+Emoji: 🏙️
+Skupina: r6
+Vrstni red: 4012
+
+address = naslov
+all over the world = po vsem svetu
+baker's / bakery = pekarna
+bank = banka
+bookshop = knjigarna
+bridge = most
+bus = avtobus
+bus station = avtobusna postaja
+bus stop = avtobusno postajališče
+capital / capital city = glavno mesto
+castle = grad
+cemetery / graveyard = pokopališče
+church = cerkev
+cinema = kino
+city / town = mesto
+clothes shop = trgovina z oblačili
+fire station = gasilski dom
+gallery = galerija
+grave = grob
+hospital = bolnišnica
+in town = v mestu
+library = knjižnica
+market = tržnica
+museum = muzej

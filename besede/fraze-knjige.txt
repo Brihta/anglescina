@@ -1,0 +1,37 @@
+# Brihta-ANG: Knjige in filmi (fraze)
+# Vir: seznami besed G. Š., razvrstitev po temah.
+Naslov: Knjige in filmi
+Emoji: 🎬
+Skupina: fraze
+Vrstni red: 6036
+
+book = knjiga
+What sort of books do you read? = Kakšne knjige rad bereš?
+illustrated books = ilustrirane knjige
+detective story = kriminalka
+I am reading a book about Australia. = Berem knjigo o Avstraliji.
+exciting = napet / razburljiv
+spooky = srhljiv
+funny = smešen
+really boring = res dolgočasen
+newspaper = časopis
+magazine = revija
+author = pisatelj
+chapter = poglavje
+bookworm = knjižni molj
+film = film
+Have you seen the new film? = Si že videl novi film?
+trailer = filmski napovednik
+director = režiser
+special effects = posebni učinki
+film music = filmska glasba
+make a film = posneti film
+colour film = barvni film
+black and white = črno-bel
+short film = kratki film
+cartoon = risani film
+horror film = grozljivka
+documentary = dokumentarec
+true story = resnična zgodba
+I was very frightened. = Zelo sem se prestrašil/-a.
+It bored me. = Bilo mi je dolgčas.

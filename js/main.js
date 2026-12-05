@@ -1,6 +1,7 @@
 // Brihta-ANG: zasloni in usmerjanje (#/ …).
-//   #/                    domov: enote
-//   #/e/<nabor>           enota: načini vadbe
+//   #/                    domov: razredi (skupine iz besede/skupine.txt)
+//   #/r/<skupina>         razred: teme
+//   #/e/<nabor>           tema: načini vadbe
 //   #/e/<nabor>/<način>   igra
 //   #/napake              moje napake iz vseh enot
 //   #/napredek            moj napredek in dosežki
@@ -64,18 +65,16 @@ function domov() {
     <section class="pozdrav">
       <img src="slike/brihta.png" alt="" class="pozdrav-sova" width="96" height="96">
       <div><h1>${ime ? `Živjo, ${esc(ime)}! 👋` : 'Živjo! 👋'}</h1>
-      <p>Izberi enoto in začni vaditi angleščino.</p></div>
+      <p>Izberi razred, nato temo, in začni vaditi angleščino.</p></div>
     </section>
     ${ut ? `<a class="pasica pasica-ucitelj" href="#/ucitelj"><span>📊</span><div><b>Pregled razredov</b><small>Kako vadijo učenci in katere besede so težke</small></div><span class="puscica">➜</span></a>` : ''}
     <div id="dNapake"></div>
-    <h2 class="podnaslov">Izberi enoto</h2>
-    <div class="enote">${NABORI.map((n, i) => `
-      <a class="enota" href="#/e/${encodeURIComponent(n.id)}" style="--barva:${BARVE_ENOT[i % BARVE_ENOT.length]}">
-        <span class="enota-emoji">${esc(n.emoji)}</span>
-        <span class="enota-ime">${esc(n.ime)}</span>
-        <span class="enota-st">${n.stevilo} besed</span>
-        <span class="trak" data-trak="${esc(n.id)}"><i class="znam"></i><i class="ucim"></i></span>
-        <span class="enota-znam" data-znam="${esc(n.id)}">&nbsp;</span>
+    <h2 class="podnaslov">Izberi razred</h2>
+    <div class="enote">${podatki.skupine().map((g, i) => `
+      <a class="enota" href="#/r/${encodeURIComponent(g.id)}" style="--barva:${BARVE_ENOT[i % BARVE_ENOT.length]}">
+        <span class="enota-emoji">${esc(g.emoji)}</span>
+        <span class="enota-ime">${esc(g.ime)}</span>
+        <span class="enota-st">${g.tem} ${g.tem === 1 ? 'tema' : g.tem === 2 ? 'temi' : g.tem < 5 ? 'teme' : 'tem'} · ${g.stevilo} besed</span>
       </a>`).join('')}
     </div>
     <div class="domov-spodaj">
@@ -84,21 +83,37 @@ function domov() {
     </div>
     ${!uc && !ut ? '<p class="drobno sredina">Brez prijave vadiš kot gost: napredek ostane samo na tej napravi.</p>' : ''}`;
   $('#dPrijava')?.addEventListener('click', () => racun.odpri());
-  // napredek po enotah in napake (ko so besede naložene)
-  pool().then(async () => {
-    for (const n of NABORI) {
-      const z = st.znanje(brezPodvojenih(await podatki.besede(n.id)));
-      const t = app.querySelector(`[data-trak="${CSS.escape(n.id)}"]`);
-      if (!t) return;
-      t.querySelector('.znam').style.width = (z.znam / z.vse * 100) + '%';
-      t.querySelector('.ucim').style.width = (z.ucim / z.vse * 100) + '%';
-      app.querySelector(`[data-znam="${CSS.escape(n.id)}"]`).textContent = z.znam || z.ucim ? `🧠 ${z.znam} · 🌱 ${z.ucim}` : 'še nič vaje';
-    }
-    const n = napake(brezPodvojenih(POOL)).length;
-    const box = $('#dNapake');
-    if (box && n) box.innerHTML = `<a class="pasica pasica-napake" href="#/napake"><span>🔁</span>
-      <div><b>Ponovi svoje napake</b><small>${n} ${n === 1 ? 'beseda čaka' : n === 2 ? 'besedi čakata' : n < 5 ? 'besede čakajo' : 'besed čaka'} nate</small></div><span class="puscica">➜</span></a>`;
-  });
+  // napake: samo iz shranjenega stanja (besed ni treba nalagati)
+  const n = Object.keys(st.stanje().words).filter(k => st.jeNapaka(k)).length;
+  const box = $('#dNapake');
+  if (box && n) box.innerHTML = `<a class="pasica pasica-napake" href="#/napake"><span>🔁</span>
+    <div><b>Ponovi svoje napake</b><small>${n} ${n === 1 ? 'beseda čaka' : n === 2 ? 'besedi čakata' : n < 5 ? 'besede čakajo' : 'besed čaka'} nate</small></div><span class="puscica">➜</span></a>`;
+}
+
+// ── Razred (skupina tem) ──
+async function razred(id) {
+  const g = podatki.skupina(id);
+  if (!g) { location.hash = '#/'; return; }
+  app.innerHTML = `
+    <div class="naslov-vrstica"><a class="gumb-krog" href="#/" aria-label="Nazaj">⬅️</a><h1>${esc(g.emoji)} ${esc(g.ime)}</h1></div>
+    <h2 class="podnaslov">Izberi temo</h2>
+    <div class="enote">${g.nabori.map((n, i) => `
+      <a class="enota" href="#/e/${encodeURIComponent(n.id)}" style="--barva:${BARVE_ENOT[i % BARVE_ENOT.length]}">
+        <span class="enota-emoji">${esc(n.emoji)}</span>
+        <span class="enota-ime">${esc(n.ime)}</span>
+        <span class="enota-st">${n.stevilo} besed</span>
+        <span class="trak" data-trak="${esc(n.id)}"><i class="znam"></i><i class="ucim"></i></span>
+        <span class="enota-znam" data-znam="${esc(n.id)}">&nbsp;</span>
+      </a>`).join('')}
+    </div>`;
+  for (const n of g.nabori) {
+    const z = st.znanje(brezPodvojenih(await podatki.besede(n.id)));
+    const t = app.querySelector(`[data-trak="${CSS.escape(n.id)}"]`);
+    if (!t) return;   // medtem je odprl drug zaslon
+    t.querySelector('.znam').style.width = (z.znam / z.vse * 100) + '%';
+    t.querySelector('.ucim').style.width = (z.ucim / z.vse * 100) + '%';
+    app.querySelector(`[data-znam="${CSS.escape(n.id)}"]`).textContent = z.znam || z.ucim ? `🧠 ${z.znam} · 🌱 ${z.ucim}` : 'še nič vaje';
+  }
 }
 
 // ── Enota ──
@@ -110,7 +125,7 @@ async function enota(id) {
   const stNapak = napake(vse).length;
   const v = vrste();
   app.innerHTML = `
-    <div class="naslov-vrstica"><a class="gumb-krog" href="#/" aria-label="Nazaj">⬅️</a><h1>${esc(n.emoji)} ${esc(n.ime)}</h1></div>
+    <div class="naslov-vrstica"><a class="gumb-krog" href="#/r/${encodeURIComponent(n.skupina)}" aria-label="Nazaj">⬅️</a><h1>${esc(n.emoji)} ${esc(n.ime)}</h1></div>
     <div class="ploskev znanje">
       <div class="trak velik"><i class="znam" style="width:${z.znam / z.vse * 100}%"></i><i class="ucim" style="width:${z.ucim / z.vse * 100}%"></i></div>
       <div class="legenda"><span><i class="pika znam"></i>🧠 Znam <b>${z.znam}</b></span><span><i class="pika ucim"></i>🌱 Učim se <b>${z.ucim}</b></span><span><i class="pika novo"></i>✨ Novo <b>${z.novo}</b></span></div>
@@ -142,7 +157,8 @@ async function igra(id, nacinId) {
   const vseMistakes = id === '*';
   const n = vseMistakes ? { id: '*', ime: 'Vse enote', emoji: '🔁' } : podatki.nabor(id);
   if (!m || !n) { location.hash = '#/'; return; }
-  await pool();
+  // napačni odgovori iz istega razreda; pri »Moje napake« iz vseh
+  const zaloga = vseMistakes ? await pool() : await podatki.besedeSkupine(n.skupina);
   const besede = vseMistakes ? POOL : await podatki.besede(id);
   const nazajHref = vseMistakes ? '#/' : `#/e/${encodeURIComponent(id)}`;
   app.innerHTML = `
@@ -153,7 +169,7 @@ async function igra(id, nacinId) {
   const zazeni = () => {
     if (pocisti) pocisti();
     pocisti = m.modul.zazeni(el, {
-      nacin: m.id, nabor: n, pool: POOL,
+      nacin: m.id, nabor: n, pool: zaloga,
       besede: m.id === 'napake' ? besede : filtriraj(besede),
       nazaj: () => { location.hash = nazajHref; },
       znova: zazeni,
@@ -171,7 +187,7 @@ async function napredek() {
   const uc = racun.getUcenec();
   const vseNapake = napake(brezPodvojenih(POOL));
   const enote = [];
-  for (const n of NABORI) enote.push({ n, z: st.znanje(brezPodvojenih(await podatki.besede(n.id))) });
+  for (const g of podatki.skupine()) enote.push({ n: g, z: st.znanje(brezPodvojenih(await podatki.besedeSkupine(g.id))) });
   const procent = nasl ? Math.round((s.score - r.od) / (nasl.od - r.od) * 100) : 100;
   app.innerHTML = `
     <div class="naslov-vrstica"><a class="gumb-krog" href="#/" aria-label="Domov">⬅️</a><h1>📊 Moj napredek</h1></div>
@@ -182,9 +198,9 @@ async function napredek() {
       <div class="ploskev stat"><span class="stat-ikona">🔥</span><div><b>${st.nizDni()}</b><small>dni zapored · rekord ${s.streak.max || 0}</small></div></div>
       <div class="ploskev stat"><span class="stat-ikona">🧠</span><div><b>${st.steviloZnanih()}</b><small>besed znaš</small></div></div>
     </div>
-    <h2 class="podnaslov">Enote</h2>
+    <h2 class="podnaslov">Razredi</h2>
     <div class="ploskev">${enote.map(({ n, z }) => `
-      <a class="vrstica-enote" href="#/e/${encodeURIComponent(n.id)}"><span>${esc(n.emoji)} ${esc(n.ime)}</span>
+      <a class="vrstica-enote" href="#/r/${encodeURIComponent(n.id)}"><span>${esc(n.emoji)} ${esc(n.ime)}</span>
         <span class="trak"><i class="znam" style="width:${z.znam / z.vse * 100}%"></i><i class="ucim" style="width:${z.ucim / z.vse * 100}%"></i></span>
         <span class="tiho">${z.znam}/${z.vse}</span></a>`).join('')}
       <div class="legenda"><span><i class="pika znam"></i>Znam</span><span><i class="pika ucim"></i>Učim se</span><span><i class="pika novo"></i>Novo</span></div>
@@ -215,6 +231,7 @@ async function pot() {
   try {
     if (deli[0] === 'e' && deli[1] && deli[2]) await igra(deli[1], deli[2]);
     else if (deli[0] === 'e' && deli[1]) await enota(deli[1]);
+    else if (deli[0] === 'r' && deli[1]) await razred(deli[1]);
     else if (deli[0] === 'napake') await igra('*', 'napake');
     else if (deli[0] === 'napredek') await napredek();
     else if (deli[0] === 'ucitelj') { await pool(); await ucitelj.izris(app, { nabori: NABORI, pool: POOL }); }

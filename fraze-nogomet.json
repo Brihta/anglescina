@@ -1,0 +1,147 @@
+[
+  {
+    "question": "Kdo je zmagal?",
+    "answer": "Who won?",
+    "type": "sentence"
+  },
+  {
+    "question": "zmaga",
+    "answer": "victory",
+    "type": "word"
+  },
+  {
+    "question": "poraz",
+    "answer": "defeat",
+    "type": "word"
+  },
+  {
+    "question": "neodločeno",
+    "answer": "draw",
+    "type": "word"
+  },
+  {
+    "question": "športno igrišče",
+    "answer": "sports ground",
+    "type": "phrase"
+  },
+  {
+    "question": "športno društvo",
+    "answer": "sports club",
+    "type": "phrase"
+  },
+  {
+    "question": "športni dan",
+    "answer": "sports day",
+    "type": "phrase"
+  },
+  {
+    "question": "sodnik",
+    "answer": "referee",
+    "type": "word"
+  },
+  {
+    "question": "trener",
+    "answer": "coach (sport)",
+    "type": "phrase"
+  },
+  {
+    "question": "kapetan",
+    "answer": "captain",
+    "type": "word"
+  },
+  {
+    "question": "vratar",
+    "answer": "goalkeeper",
+    "type": "word"
+  },
+  {
+    "question": "prvi polčas",
+    "answer": "first half",
+    "type": "phrase"
+  },
+  {
+    "question": "polčas (odmor)",
+    "answer": "half-time",
+    "type": "word"
+  },
+  {
+    "question": "začetni udarec",
+    "answer": "kick-off",
+    "type": "word"
+  },
+  {
+    "question": "podaja",
+    "answer": "pass",
+    "type": "word"
+  },
+  {
+    "question": "prosti strel",
+    "answer": "free kick",
+    "type": "phrase"
+  },
+  {
+    "question": "enajstmetrovka",
+    "answer": "penalty",
+    "type": "word"
+  },
+  {
+    "question": "Lepa obramba!",
+    "answer": "Good save!",
+    "type": "sentence"
+  },
+  {
+    "question": "Kakšen je rezultat?",
+    "answer": "What's the score?",
+    "type": "sentence"
+  },
+  {
+    "question": "ena / ena",
+    "answer": "one all",
+    "type": "phrase"
+  },
+  {
+    "question": "Lep strel!",
+    "answer": "Good shot!",
+    "type": "sentence"
+  },
+  {
+    "question": "kot",
+    "answer": "corner",
+    "type": "word"
+  },
+  {
+    "question": "strel z glavo",
+    "answer": "header",
+    "type": "word"
+  },
+  {
+    "question": "gol",
+    "answer": "goal",
+    "type": "word"
+  },
+  {
+    "question": "Zmagali smo.",
+    "answer": "We won.",
+    "type": "sentence"
+  },
+  {
+    "question": "moč",
+    "answer": "strength",
+    "type": "word"
+  },
+  {
+    "question": "hitrost",
+    "answer": "speed",
+    "type": "word"
+  },
+  {
+    "question": "V dobri formi je.",
+    "answer": "She is in good shape.",
+    "type": "sentence"
+  },
+  {
+    "question": "Igre je konec.",
+    "answer": "The game is over.",
+    "type": "sentence"
+  }
+]

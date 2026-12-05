@@ -1,0 +1,162 @@
+[
+  {
+    "question": "paziti se / čuvati se",
+    "answer": "beware",
+    "type": "word"
+  },
+  {
+    "question": "imenovati / klicati / poklicati",
+    "answer": "call",
+    "type": "word"
+  },
+  {
+    "question": "preveriti / vprašati",
+    "answer": "check",
+    "type": "word"
+  },
+  {
+    "question": "plezati / splezati",
+    "answer": "climb",
+    "type": "word"
+  },
+  {
+    "question": "zapreti",
+    "answer": "close",
+    "type": "word"
+  },
+  {
+    "question": "priti",
+    "answer": "come",
+    "type": "word"
+  },
+  {
+    "question": "šteti / prešteti",
+    "answer": "count",
+    "type": "word"
+  },
+  {
+    "question": "ustvariti / napraviti",
+    "answer": "create",
+    "type": "word"
+  },
+  {
+    "question": "rezati / odrezati",
+    "answer": "cut",
+    "type": "word"
+  },
+  {
+    "question": "risati / narisati",
+    "answer": "draw",
+    "type": "word"
+  },
+  {
+    "question": "najti",
+    "answer": "find",
+    "type": "word"
+  },
+  {
+    "question": "odleteti",
+    "answer": "fly away",
+    "type": "phrase"
+  },
+  {
+    "question": "imeti",
+    "answer": "have",
+    "type": "word"
+  },
+  {
+    "question": "pomagati",
+    "answer": "help",
+    "type": "word"
+  },
+  {
+    "question": "pridružiti se / priključiti se",
+    "answer": "join",
+    "type": "word"
+  },
+  {
+    "question": "trkati / potrkati / trkanje",
+    "answer": "knock",
+    "type": "word"
+  },
+  {
+    "question": "poslušati",
+    "answer": "listen",
+    "type": "word"
+  },
+  {
+    "question": "gledati / pogledati / izgledati",
+    "answer": "look",
+    "type": "word"
+  },
+  {
+    "question": "narediti",
+    "answer": "make",
+    "type": "word"
+  },
+  {
+    "question": "korakati / marširati",
+    "answer": "march",
+    "type": "word"
+  },
+  {
+    "question": "smeti",
+    "answer": "may",
+    "type": "word"
+  },
+  {
+    "question": "pobrati",
+    "answer": "pick up",
+    "type": "phrase"
+  },
+  {
+    "question": "pripeti",
+    "answer": "pin",
+    "type": "word"
+  },
+  {
+    "question": "vrniti se",
+    "answer": "come back",
+    "type": "phrase"
+  },
+  {
+    "question": "odštevati",
+    "answer": "count down",
+    "type": "phrase"
+  },
+  {
+    "question": "izrezati",
+    "answer": "cut out",
+    "type": "phrase"
+  },
+  {
+    "question": "pritisniti",
+    "answer": "press",
+    "type": "word"
+  },
+  {
+    "question": "brati / prebrati",
+    "answer": "read",
+    "type": "word"
+  },
+  {
+    "question": "reči / povedati / praviti",
+    "answer": "say",
+    "type": "word"
+  },
+  {
+    "question": "videti / razumeti",
+    "answer": "see",
+    "type": "word"
+  },
+  {
+    "question": "zapreti / zaprt",
+    "answer": "shut",
+    "type": "word"
+  },
+  {
+    "question": "sedeti",
+    "answer": "sit",
+    "type": "word"
+  }
+]

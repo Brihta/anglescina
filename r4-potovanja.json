@@ -1,0 +1,197 @@
+[
+  {
+    "question": "sidro",
+    "answer": "anchor",
+    "type": "word"
+  },
+  {
+    "question": "čoln / ladja",
+    "answer": "boat",
+    "type": "word"
+  },
+  {
+    "question": "(Velika) Britanija",
+    "answer": "Britain",
+    "type": "word"
+  },
+  {
+    "question": "kapitan",
+    "answer": "captain",
+    "type": "word"
+  },
+  {
+    "question": "zemljevid",
+    "answer": "map",
+    "type": "word"
+  },
+  {
+    "question": "jadra",
+    "answer": "sails",
+    "type": "word"
+  },
+  {
+    "question": "Slovenija",
+    "answer": "Slovenia",
+    "type": "word"
+  },
+  {
+    "question": "zaklad / dragocena najdba",
+    "answer": "treasure",
+    "type": "word"
+  },
+  {
+    "question": "na krovu",
+    "answer": "aboard / on board",
+    "type": "word"
+  },
+  {
+    "question": "na vidiku",
+    "answer": "ahoy",
+    "type": "word"
+  },
+  {
+    "question": "krov / paluba / deska",
+    "answer": "board",
+    "type": "word"
+  },
+  {
+    "question": "skrinja / zaboj",
+    "answer": "chest",
+    "type": "word"
+  },
+  {
+    "question": "posadka",
+    "answer": "crew",
+    "type": "word"
+  },
+  {
+    "question": "krov / paluba",
+    "answer": "deck",
+    "type": "word"
+  },
+  {
+    "question": "zastava",
+    "answer": "flag",
+    "type": "word"
+  },
+  {
+    "question": "Dobrodošli na krovu!",
+    "answer": "Welcome aboard!",
+    "type": "sentence"
+  },
+  {
+    "question": "Kopno na vidiku!",
+    "answer": "Land ahoy!",
+    "type": "sentence"
+  },
+  {
+    "question": "Dvigni sidro!",
+    "answer": "Weigh the anchor!",
+    "type": "sentence"
+  },
+  {
+    "question": "Vkrcajte se!",
+    "answer": "Come on board!",
+    "type": "sentence"
+  },
+  {
+    "question": "skrinja z zakladom",
+    "answer": "a treasure chest",
+    "type": "phrase"
+  },
+  {
+    "question": "najti zaklad",
+    "answer": "find the treasure",
+    "type": "phrase"
+  },
+  {
+    "question": "Gremo! / Odpeljimo se! / Odplujmo!",
+    "answer": "Off we go!",
+    "type": "sentence"
+  },
+  {
+    "question": "raketa",
+    "answer": "rocket",
+    "type": "word"
+  },
+  {
+    "question": "jadrati",
+    "answer": "sail",
+    "type": "word"
+  },
+  {
+    "question": "prijadrati",
+    "answer": "come sailing",
+    "type": "phrase"
+  },
+  {
+    "question": "morje",
+    "answer": "sea",
+    "type": "word"
+  },
+  {
+    "question": "ladja",
+    "answer": "ship",
+    "type": "word"
+  },
+  {
+    "question": "piratska / gusarska ladja",
+    "answer": "a pirate ship",
+    "type": "phrase"
+  },
+  {
+    "question": "letalo",
+    "answer": "aeroplane / plane / an aeroplane",
+    "type": "word"
+  },
+  {
+    "question": "kolo",
+    "answer": "bike",
+    "type": "word"
+  },
+  {
+    "question": "avto / avtomobil",
+    "answer": "car",
+    "type": "word"
+  },
+  {
+    "question": "vlak",
+    "answer": "train",
+    "type": "word"
+  },
+  {
+    "question": "jambor",
+    "answer": "mast",
+    "type": "word"
+  },
+  {
+    "question": "pakirati",
+    "answer": "pack",
+    "type": "word"
+  },
+  {
+    "question": "voziti se / peljati se",
+    "answer": "ride",
+    "type": "word"
+  },
+  {
+    "question": "sani",
+    "answer": "sleigh",
+    "type": "word"
+  },
+  {
+    "question": "enovprežne odprte sani",
+    "answer": "a one-horse open sleigh",
+    "type": "phrase"
+  },
+  {
+    "question": "parkirati",
+    "answer": "park",
+    "type": "word"
+  },
+  {
+    "question": "parkirati avto",
+    "answer": "park the car",
+    "type": "phrase"
+  }
+]

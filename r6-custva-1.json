@@ -1,0 +1,147 @@
+[
+  {
+    "question": "zabaven",
+    "answer": "amusing",
+    "type": "word"
+  },
+  {
+    "question": "jezen",
+    "answer": "angry",
+    "type": "word"
+  },
+  {
+    "question": "lep",
+    "answer": "beautiful",
+    "type": "word"
+  },
+  {
+    "question": "velik",
+    "answer": "big",
+    "type": "word"
+  },
+  {
+    "question": "bahav",
+    "answer": "boastful",
+    "type": "word"
+  },
+  {
+    "question": "zdolgočasen",
+    "answer": "bored",
+    "type": "word"
+  },
+  {
+    "question": "dolgočasen",
+    "answer": "boring",
+    "type": "word"
+  },
+  {
+    "question": "ukazovalen",
+    "answer": "bossy",
+    "type": "word"
+  },
+  {
+    "question": "pogumen",
+    "answer": "brave",
+    "type": "word"
+  },
+  {
+    "question": "skrben",
+    "answer": "caring",
+    "type": "word"
+  },
+  {
+    "question": "poceni",
+    "answer": "cheap",
+    "type": "word"
+  },
+  {
+    "question": "debelušen / zajeten",
+    "answer": "chubby",
+    "type": "word"
+  },
+  {
+    "question": "ustvarjalen",
+    "answer": "creative",
+    "type": "word"
+  },
+  {
+    "question": "radoveden",
+    "answer": "curious",
+    "type": "word"
+  },
+  {
+    "question": "ljubek / srčkan",
+    "answer": "cute",
+    "type": "word"
+  },
+  {
+    "question": "nevaren",
+    "answer": "dangerous",
+    "type": "word"
+  },
+  {
+    "question": "temen",
+    "answer": "dark",
+    "type": "word"
+  },
+  {
+    "question": "potrt / depresiven",
+    "answer": "depressed",
+    "type": "word"
+  },
+  {
+    "question": "priden / marljiv",
+    "answer": "diligent",
+    "type": "word"
+  },
+  {
+    "question": "umazan",
+    "answer": "dirty",
+    "type": "word"
+  },
+  {
+    "question": "spodbuden",
+    "answer": "encouraging",
+    "type": "word"
+  },
+  {
+    "question": "navdušen",
+    "answer": "enthusiastic",
+    "type": "word"
+  },
+  {
+    "question": "drag",
+    "answer": "expensive",
+    "type": "word"
+  },
+  {
+    "question": "pravičen / pošten / svetel (lasje)",
+    "answer": "fair",
+    "type": "word"
+  },
+  {
+    "question": "hiter",
+    "answer": "fast",
+    "type": "word"
+  },
+  {
+    "question": "debel",
+    "answer": "fat / thick",
+    "type": "word"
+  },
+  {
+    "question": "čustvo",
+    "answer": "feeling",
+    "type": "word"
+  },
+  {
+    "question": "prilagodljiv",
+    "answer": "flexible",
+    "type": "word"
+  },
+  {
+    "question": "prijazen",
+    "answer": "friendly / kind",
+    "type": "word"
+  }
+]

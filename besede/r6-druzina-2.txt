@@ -1,0 +1,31 @@
+# Brihta-ANG: Družina in ljudje 2 (r6)
+# Vir: seznami besed G. Š., razvrstitev po temah.
+Naslov: Družina in ljudje 2
+Emoji: 👪
+Skupina: r6
+Vrstni red: 4005
+
+man = moški
+men = moški (množina)
+mother = mati / mama
+niece = nečakinja
+parent = starš
+people = ljudje
+please = prosim
+queen = kraljica
+sir = gospod
+sister = sestra
+son = sin
+that = tisti / to (tam)
+these = ti / te (ti tukaj)
+this = ta / to (tukaj)
+those = tisti (tam)
+uncle = stric
+who = kdo
+whose = čigav
+Whose is it? = Čigavo je?
+wife = žena
+wives = žene
+woman = ženska
+women = ženske
+you = ti / vi

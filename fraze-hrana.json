@@ -1,0 +1,132 @@
+[
+  {
+    "question": "Kaj navadno ješ za zajtrk?",
+    "answer": "What do you usually have for breakfast?",
+    "type": "sentence"
+  },
+  {
+    "question": "jogurt",
+    "answer": "yoghurt",
+    "type": "word"
+  },
+  {
+    "question": "kosmiči (müsli)",
+    "answer": "muesli",
+    "type": "word"
+  },
+  {
+    "question": "kruh",
+    "answer": "bread",
+    "type": "word"
+  },
+  {
+    "question": "žemljice",
+    "answer": "rolls",
+    "type": "word"
+  },
+  {
+    "question": "marmelada",
+    "answer": "jam",
+    "type": "word"
+  },
+  {
+    "question": "med",
+    "answer": "honey",
+    "type": "word"
+  },
+  {
+    "question": "kuhano jajce",
+    "answer": "a boiled egg",
+    "type": "phrase"
+  },
+  {
+    "question": "slanina",
+    "answer": "bacon",
+    "type": "word"
+  },
+  {
+    "question": "sir",
+    "answer": "cheese",
+    "type": "word"
+  },
+  {
+    "question": "Nasmešek, prosim!",
+    "answer": "Say cheese!",
+    "type": "sentence"
+  },
+  {
+    "question": "sveža riba",
+    "answer": "fresh fish",
+    "type": "phrase"
+  },
+  {
+    "question": "sladoled",
+    "answer": "ice cream",
+    "type": "phrase"
+  },
+  {
+    "question": "čebula",
+    "answer": "onions",
+    "type": "word"
+  },
+  {
+    "question": "krompir",
+    "answer": "potatoes",
+    "type": "word"
+  },
+  {
+    "question": "bučke",
+    "answer": "courgettes",
+    "type": "word"
+  },
+  {
+    "question": "piknik z žarom",
+    "answer": "barbecue",
+    "type": "word"
+  },
+  {
+    "question": "To je moja najljubša jed.",
+    "answer": "That is my favourite dish.",
+    "type": "sentence"
+  },
+  {
+    "question": "Poskusi!",
+    "answer": "Try it!",
+    "type": "sentence"
+  },
+  {
+    "question": "slasten",
+    "answer": "delicious",
+    "type": "word"
+  },
+  {
+    "question": "zelo sladek",
+    "answer": "very sweet",
+    "type": "phrase"
+  },
+  {
+    "question": "okusen",
+    "answer": "tasty",
+    "type": "word"
+  },
+  {
+    "question": "pekoč / oster",
+    "answer": "spicy",
+    "type": "word"
+  },
+  {
+    "question": "njami",
+    "answer": "yummy",
+    "type": "word"
+  },
+  {
+    "question": "Bilo je zelo okusno.",
+    "answer": "It was very tasty.",
+    "type": "sentence"
+  },
+  {
+    "question": "Ne morem več.",
+    "answer": "I can't eat any more.",
+    "type": "sentence"
+  }
+]

@@ -1,0 +1,172 @@
+[
+  {
+    "question": "ukrepati / delovati",
+    "answer": "act",
+    "type": "word"
+  },
+  {
+    "question": "dodati",
+    "answer": "add",
+    "type": "word"
+  },
+  {
+    "question": "vprašati / prositi",
+    "answer": "ask",
+    "type": "word"
+  },
+  {
+    "question": "biti",
+    "answer": "be",
+    "type": "word"
+  },
+  {
+    "question": "udarjati / tolči / udariti",
+    "answer": "beat",
+    "type": "word"
+  },
+  {
+    "question": "postati",
+    "answer": "become",
+    "type": "word"
+  },
+  {
+    "question": "upogniti",
+    "answer": "bend",
+    "type": "word"
+  },
+  {
+    "question": "gristi / ugrizniti",
+    "answer": "bite",
+    "type": "word"
+  },
+  {
+    "question": "pihati",
+    "answer": "blow",
+    "type": "word"
+  },
+  {
+    "question": "izposoditi si",
+    "answer": "borrow",
+    "type": "word"
+  },
+  {
+    "question": "prikloniti se",
+    "answer": "bow",
+    "type": "word"
+  },
+  {
+    "question": "prelomiti / zlomiti",
+    "answer": "break",
+    "type": "word"
+  },
+  {
+    "question": "prinesti",
+    "answer": "bring",
+    "type": "word"
+  },
+  {
+    "question": "krtačiti / ščetkati / krtača",
+    "answer": "brush",
+    "type": "word"
+  },
+  {
+    "question": "graditi / zgraditi / sezidati",
+    "answer": "build",
+    "type": "word"
+  },
+  {
+    "question": "kupiti",
+    "answer": "buy",
+    "type": "word"
+  },
+  {
+    "question": "nositi / prenašati / odnesti",
+    "answer": "carry",
+    "type": "word"
+  },
+  {
+    "question": "rezljati / klesati",
+    "answer": "carve",
+    "type": "word"
+  },
+  {
+    "question": "ujeti",
+    "answer": "catch",
+    "type": "word"
+  },
+  {
+    "question": "spremeniti se / spreminjati se",
+    "answer": "change",
+    "type": "word"
+  },
+  {
+    "question": "pregledati",
+    "answer": "check",
+    "type": "word"
+  },
+  {
+    "question": "izbrati",
+    "answer": "choose",
+    "type": "word"
+  },
+  {
+    "question": "ploskati / plosniti",
+    "answer": "clap",
+    "type": "word"
+  },
+  {
+    "question": "plezati / vzpenjati se / povzpeti se",
+    "answer": "climb",
+    "type": "word"
+  },
+  {
+    "question": "zbirati",
+    "answer": "collect",
+    "type": "word"
+  },
+  {
+    "question": "priti / dospeti",
+    "answer": "come",
+    "type": "word"
+  },
+  {
+    "question": "nadaljevati",
+    "answer": "continue",
+    "type": "word"
+  },
+  {
+    "question": "jokati / vpiti / kričati",
+    "answer": "cry",
+    "type": "word"
+  },
+  {
+    "question": "rezati / striči",
+    "answer": "cut",
+    "type": "word"
+  },
+  {
+    "question": "odločiti se / skleniti",
+    "answer": "decide",
+    "type": "word"
+  },
+  {
+    "question": "dostaviti / izročiti / raznašati",
+    "answer": "deliver",
+    "type": "word"
+  },
+  {
+    "question": "umreti / poginiti (žival)",
+    "answer": "die",
+    "type": "word"
+  },
+  {
+    "question": "kopati",
+    "answer": "dig",
+    "type": "word"
+  },
+  {
+    "question": "delati / početi / narediti",
+    "answer": "do",
+    "type": "word"
+  }
+]

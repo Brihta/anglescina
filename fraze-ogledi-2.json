@@ -1,0 +1,107 @@
+[
+  {
+    "question": "ladja",
+    "answer": "boat",
+    "type": "word"
+  },
+  {
+    "question": "motorni čoln",
+    "answer": "motor boat",
+    "type": "phrase"
+  },
+  {
+    "question": "deska za surfanje",
+    "answer": "surfboard",
+    "type": "word"
+  },
+  {
+    "question": "ležalnik",
+    "answer": "deck chair",
+    "type": "phrase"
+  },
+  {
+    "question": "kolo",
+    "answer": "bicycle",
+    "type": "word"
+  },
+  {
+    "question": "smuči",
+    "answer": "skis",
+    "type": "word"
+  },
+  {
+    "question": "Kje lahko igramo tenis?",
+    "answer": "Where can we play tennis?",
+    "type": "sentence"
+  },
+  {
+    "question": "kino",
+    "answer": "cinema",
+    "type": "word"
+  },
+  {
+    "question": "gledališče",
+    "answer": "theatre",
+    "type": "word"
+  },
+  {
+    "question": "predstava",
+    "answer": "show",
+    "type": "word"
+  },
+  {
+    "question": "koncert",
+    "answer": "concert",
+    "type": "word"
+  },
+  {
+    "question": "trgovina z živili",
+    "answer": "grocer's",
+    "type": "word"
+  },
+  {
+    "question": "trgovina s spominki",
+    "answer": "souvenir shop",
+    "type": "phrase"
+  },
+  {
+    "question": "nakupovalno središče",
+    "answer": "shopping centre",
+    "type": "phrase"
+  },
+  {
+    "question": "cena",
+    "answer": "price",
+    "type": "word"
+  },
+  {
+    "question": "Koliko stane?",
+    "answer": "How much is it?",
+    "type": "sentence"
+  },
+  {
+    "question": "drobiž",
+    "answer": "change",
+    "type": "word"
+  },
+  {
+    "question": "Vam lahko pomagam?",
+    "answer": "Can I help you?",
+    "type": "sentence"
+  },
+  {
+    "question": "Ne, hvala, samo gledam.",
+    "answer": "No, thanks, I'm just looking.",
+    "type": "sentence"
+  },
+  {
+    "question": "Tega bom vzel/-a.",
+    "answer": "I'll take this one.",
+    "type": "sentence"
+  },
+  {
+    "question": "telefonski klic",
+    "answer": "phone call",
+    "type": "phrase"
+  }
+]

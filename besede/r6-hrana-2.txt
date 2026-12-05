@@ -1,0 +1,43 @@
+# Brihta-ANG: Hrana in pijača 2 (r6)
+# Vir: seznami besed G. Š., razvrstitev po temah.
+Naslov: Hrana in pijača 2
+Emoji: 🍎
+Skupina: r6
+Vrstni red: 4008
+
+corn = koruza
+cornflakes = koruzni kosmiči
+cucumber = kumara
+cucumbers = kumare
+cup = skodelica
+cupcake = tortica / kolaček
+dairy products = mlečni izdelki
+dessert = sladica
+dinner = večerja / glavni obrok (večji)
+doughnut = krof
+drink = pijača
+drink that = piti to
+drinks = pijače
+eat = jesti
+eat in class = jesti med poukom
+egg = jajce
+eggs = jajca
+fizzy drinks = gazirane pijače
+food = hrana
+fork = vilice
+fruit = sadje
+fruit pie = sadna pita
+grapes = grozdje
+hamburger = hamburger
+honey = med
+hot dog = hot dog / vroča hrenovka
+I'd like = rad bi / rada bi
+ice cream = sladoled
+jam = marmelada
+juice = sok
+kettle = grelec vode
+kiwi = kivi
+knife = nož
+knives = noži
+lemon = limona
+lettuce = zelena solata

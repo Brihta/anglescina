@@ -1,0 +1,28 @@
+# Brihta-ANG: Ogledi in nakupi 1 (fraze)
+# Vir: seznami besed G. Š., razvrstitev po temah.
+Naslov: Ogledi in nakupi 1
+Emoji: 🏛️
+Skupina: fraze
+Vrstni red: 6027
+
+gallery = galerija
+cathedral = katedrala
+church = cerkev
+bridge = most
+museum = muzej
+monument = spomenik
+tower = stolp
+castle = grad
+zoo = živalski vrt
+Where is the museum? = Kje je muzej?
+guide = vodič
+guided tour = voden ogled
+boat trip = vožnja z ladjico
+guide book = vodnik (knjiga)
+postcard = razglednica
+stamp = znamka
+camp site = kamp
+caravan = prikolica
+tent = šotor
+swimming pool = bazen
+beach = plaža

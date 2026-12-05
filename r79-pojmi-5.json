@@ -1,0 +1,172 @@
+[
+  {
+    "question": "predstavljen",
+    "answer": "presented",
+    "type": "word"
+  },
+  {
+    "question": "novinarska izkaznica",
+    "answer": "press card",
+    "type": "phrase"
+  },
+  {
+    "question": "predlagati",
+    "answer": "propose / suggest",
+    "type": "word"
+  },
+  {
+    "question": "preskrbeti",
+    "answer": "provide",
+    "type": "word"
+  },
+  {
+    "question": "javnost",
+    "answer": "public",
+    "type": "word"
+  },
+  {
+    "question": "kazen",
+    "answer": "punishment",
+    "type": "word"
+  },
+  {
+    "question": "nakup",
+    "answer": "purchase",
+    "type": "word"
+  },
+  {
+    "question": "namen",
+    "answer": "purpose",
+    "type": "word"
+  },
+  {
+    "question": "zvonil",
+    "answer": "rang",
+    "type": "word"
+  },
+  {
+    "question": "raje",
+    "answer": "rather",
+    "type": "word"
+  },
+  {
+    "question": "prejeti",
+    "answer": "receive",
+    "type": "word"
+  },
+  {
+    "question": "prejel",
+    "answer": "received",
+    "type": "word"
+  },
+  {
+    "question": "nanašajoč se",
+    "answer": "referring",
+    "type": "word"
+  },
+  {
+    "question": "obžalovanje",
+    "answer": "regret",
+    "type": "word"
+  },
+  {
+    "question": "upodobiti",
+    "answer": "render",
+    "type": "word"
+  },
+  {
+    "question": "odgovor / odgovoriti",
+    "answer": "reply",
+    "type": "word"
+  },
+  {
+    "question": "razrešen",
+    "answer": "resolved",
+    "type": "word"
+  },
+  {
+    "question": "odgovornost",
+    "answer": "responsibility",
+    "type": "word"
+  },
+  {
+    "question": "omejen",
+    "answer": "restricted",
+    "type": "word"
+  },
+  {
+    "question": "maščevanje",
+    "answer": "revenge",
+    "type": "word"
+  },
+  {
+    "question": "ocene",
+    "answer": "reviews",
+    "type": "word"
+  },
+  {
+    "question": "preklican",
+    "answer": "revoked",
+    "type": "word"
+  },
+  {
+    "question": "pravila",
+    "answer": "rules",
+    "type": "word"
+  },
+  {
+    "question": "žrtvovanje",
+    "answer": "sacrifice",
+    "type": "word"
+  },
+  {
+    "question": "prodaja / razprodaja",
+    "answer": "sale",
+    "type": "word"
+  },
+  {
+    "question": "smisel / čut",
+    "answer": "sense",
+    "type": "word"
+  },
+  {
+    "question": "ločen",
+    "answer": "separated",
+    "type": "word"
+  },
+  {
+    "question": "znak",
+    "answer": "sign",
+    "type": "word"
+  },
+  {
+    "question": "spretnosti / veščine",
+    "answer": "skills",
+    "type": "word"
+  },
+  {
+    "question": "izgubil živce",
+    "answer": "snapped",
+    "type": "word"
+  },
+  {
+    "question": "zvok / ton",
+    "answer": "sound",
+    "type": "word"
+  },
+  {
+    "question": "prostori / presledki",
+    "answer": "spaces",
+    "type": "word"
+  },
+  {
+    "question": "govor",
+    "answer": "speech",
+    "type": "word"
+  },
+  {
+    "question": "porabiti",
+    "answer": "spend",
+    "type": "word"
+  }
+]

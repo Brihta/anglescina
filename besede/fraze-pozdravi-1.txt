@@ -1,0 +1,27 @@
+# Brihta-ANG: Pozdravi in vljudnost 1 (fraze)
+# Vir: seznami besed G. Š., razvrstitev po temah.
+Naslov: Pozdravi in vljudnost 1
+Emoji: 👋
+Skupina: fraze
+Vrstni red: 6022
+
+yes = da
+no = ne
+please = prosim
+thank you = hvala
+thank you very much = najlepša hvala
+you're welcome = ni za kaj
+I'm sorry. = Žal mi je.
+excuse me = oprostite
+hello = živijo
+good morning = dobro jutro
+good afternoon = dober dan
+good evening = dober večer
+good night = lahko noč
+goodbye = na svidenje
+How are you? = Kako si?
+Here you are. = Izvolite.
+who? = kdo?
+what? = kaj?
+where? = kje?
+when? = kdaj?

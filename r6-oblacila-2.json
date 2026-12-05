@@ -1,0 +1,142 @@
+[
+  {
+    "question": "visoke pete",
+    "answer": "high heels",
+    "type": "phrase"
+  },
+  {
+    "question": "kapuca",
+    "answer": "hood",
+    "type": "word"
+  },
+  {
+    "question": "majica s kapuco",
+    "answer": "hoody",
+    "type": "word"
+  },
+  {
+    "question": "jakna / jopič",
+    "answer": "jacket",
+    "type": "word"
+  },
+  {
+    "question": "kavbojke",
+    "answer": "jeans",
+    "type": "word"
+  },
+  {
+    "question": "nakit",
+    "answer": "jewellery",
+    "type": "word"
+  },
+  {
+    "question": "pajkice",
+    "answer": "leggings",
+    "type": "word"
+  },
+  {
+    "question": "šminka",
+    "answer": "lipstick",
+    "type": "word"
+  },
+  {
+    "question": "palčniki",
+    "answer": "mittens",
+    "type": "word"
+  },
+  {
+    "question": "ogrlica",
+    "answer": "necklace",
+    "type": "word"
+  },
+  {
+    "question": "spalna srajca",
+    "answer": "nightgown",
+    "type": "word"
+  },
+  {
+    "question": "moška pižama",
+    "answer": "nightshirt",
+    "type": "word"
+  },
+  {
+    "question": "biser",
+    "answer": "pearl",
+    "type": "word"
+  },
+  {
+    "question": "biseri",
+    "answer": "pearls",
+    "type": "word"
+  },
+  {
+    "question": "parfum",
+    "answer": "perfume",
+    "type": "word"
+  },
+  {
+    "question": "žep",
+    "answer": "pocket",
+    "type": "word"
+  },
+  {
+    "question": "pulover",
+    "answer": "pullover / sweater",
+    "type": "word"
+  },
+  {
+    "question": "pižama",
+    "answer": "pyjamas",
+    "type": "word"
+  },
+  {
+    "question": "dežni plašč",
+    "answer": "raincoat",
+    "type": "word"
+  },
+  {
+    "question": "prstan",
+    "answer": "ring",
+    "type": "word"
+  },
+  {
+    "question": "sandali",
+    "answer": "sandals",
+    "type": "word"
+  },
+  {
+    "question": "šal",
+    "answer": "scarf",
+    "type": "word"
+  },
+  {
+    "question": "srajca",
+    "answer": "shirt",
+    "type": "word"
+  },
+  {
+    "question": "čevelj",
+    "answer": "shoe",
+    "type": "word"
+  },
+  {
+    "question": "čevlji",
+    "answer": "shoes",
+    "type": "word"
+  },
+  {
+    "question": "kratke hlače",
+    "answer": "shorts",
+    "type": "word"
+  },
+  {
+    "question": "krilo",
+    "answer": "skirt",
+    "type": "word"
+  },
+  {
+    "question": "oblačila za spanje",
+    "answer": "sleepwear",
+    "type": "word"
+  }
+]

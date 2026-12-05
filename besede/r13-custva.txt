@@ -1,0 +1,20 @@
+# Brihta-ANG: Lastnosti in občutki (r13)
+# Vir: seznami besed G. Š., razvrstitev po temah.
+Naslov: Lastnosti in občutki
+Emoji: 😊
+Skupina: r13
+Vrstni red: 1016
+
+feelings = občutki
+happy = vesel
+sad = žalosten
+angry = jezen
+scared = prestrašen
+sleepy = zaspan
+hungry = lačen
+scary = strašen
+funny = smešen
+beautiful = lep
+clean = čist
+dirty = umazan
+hairy = kosmat / dlakav

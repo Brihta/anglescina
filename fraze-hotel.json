@@ -1,0 +1,152 @@
+[
+  {
+    "question": "hotel",
+    "answer": "hotel",
+    "type": "word"
+  },
+  {
+    "question": "recepcija",
+    "answer": "reception",
+    "type": "word"
+  },
+  {
+    "question": "soba",
+    "answer": "room",
+    "type": "word"
+  },
+  {
+    "question": "enoposteljna soba",
+    "answer": "single room",
+    "type": "phrase"
+  },
+  {
+    "question": "dvoposteljna soba",
+    "answer": "double room",
+    "type": "phrase"
+  },
+  {
+    "question": "kopalnica",
+    "answer": "bathroom",
+    "type": "word"
+  },
+  {
+    "question": "Ob kateri uri je zajtrk?",
+    "answer": "What time is breakfast?",
+    "type": "sentence"
+  },
+  {
+    "question": "Zbudi me, prosim.",
+    "answer": "Wake me up, please.",
+    "type": "sentence"
+  },
+  {
+    "question": "miza",
+    "answer": "table",
+    "type": "word"
+  },
+  {
+    "question": "Mizo za tri, prosim.",
+    "answer": "A table for three, please.",
+    "type": "sentence"
+  },
+  {
+    "question": "jedilni list",
+    "answer": "menu",
+    "type": "word"
+  },
+  {
+    "question": "račun",
+    "answer": "the bill",
+    "type": "phrase"
+  },
+  {
+    "question": "zajtrk",
+    "answer": "breakfast",
+    "type": "word"
+  },
+  {
+    "question": "kosilo",
+    "answer": "lunch",
+    "type": "word"
+  },
+  {
+    "question": "večerja",
+    "answer": "dinner",
+    "type": "word"
+  },
+  {
+    "question": "juha",
+    "answer": "soup",
+    "type": "word"
+  },
+  {
+    "question": "glavna jed",
+    "answer": "main course",
+    "type": "phrase"
+  },
+  {
+    "question": "priloga",
+    "answer": "side dish",
+    "type": "phrase"
+  },
+  {
+    "question": "riba",
+    "answer": "fish",
+    "type": "word"
+  },
+  {
+    "question": "meso",
+    "answer": "meat",
+    "type": "word"
+  },
+  {
+    "question": "ocvrt",
+    "answer": "fried",
+    "type": "word"
+  },
+  {
+    "question": "kuhan",
+    "answer": "boiled",
+    "type": "word"
+  },
+  {
+    "question": "zelenjava",
+    "answer": "vegetables",
+    "type": "word"
+  },
+  {
+    "question": "sladica",
+    "answer": "dessert",
+    "type": "word"
+  },
+  {
+    "question": "pijača",
+    "answer": "drinks",
+    "type": "word"
+  },
+  {
+    "question": "kava",
+    "answer": "coffee",
+    "type": "word"
+  },
+  {
+    "question": "skodelica čaja",
+    "answer": "a cup of tea",
+    "type": "phrase"
+  },
+  {
+    "question": "kozarec mineralne vode",
+    "answer": "a glass of mineral water",
+    "type": "sentence"
+  },
+  {
+    "question": "kozarec limonade",
+    "answer": "a glass of lemonade",
+    "type": "phrase"
+  },
+  {
+    "question": "z ledom",
+    "answer": "with ice",
+    "type": "phrase"
+  }
+]

@@ -1,0 +1,152 @@
+[
+  {
+    "question": "drži se / počakaj",
+    "answer": "hold on",
+    "type": "phrase"
+  },
+  {
+    "question": "opazil sem",
+    "answer": "I noticed",
+    "type": "phrase"
+  },
+  {
+    "question": "v / notri",
+    "answer": "in",
+    "type": "word"
+  },
+  {
+    "question": "spredaj / pred",
+    "answer": "in front of",
+    "type": "phrase"
+  },
+  {
+    "question": "v čem",
+    "answer": "in what",
+    "type": "phrase"
+  },
+  {
+    "question": "notri",
+    "answer": "inside",
+    "type": "word"
+  },
+  {
+    "question": "tih glas (v zaprtem prostoru)",
+    "answer": "inside voice",
+    "type": "phrase"
+  },
+  {
+    "question": "it is (to je)",
+    "answer": "it's",
+    "type": "word"
+  },
+  {
+    "question": "skupno",
+    "answer": "jointly",
+    "type": "word"
+  },
+  {
+    "question": "etiketa / nalepka / označiti",
+    "answer": "label",
+    "type": "word"
+  },
+  {
+    "question": "smeh / smejati se",
+    "answer": "laugh",
+    "type": "word"
+  },
+  {
+    "question": "noga",
+    "answer": "leg",
+    "type": "word"
+  },
+  {
+    "question": "manj",
+    "answer": "less",
+    "type": "word"
+  },
+  {
+    "question": "dvigni pokrov motorja",
+    "answer": "lift the hood",
+    "type": "phrase"
+  },
+  {
+    "question": "iskati školjke",
+    "answer": "look for shells",
+    "type": "phrase"
+  },
+  {
+    "question": "mrmranje",
+    "answer": "muttering",
+    "type": "word"
+  },
+  {
+    "question": "igla",
+    "answer": "needle",
+    "type": "word"
+  },
+  {
+    "question": "mreža",
+    "answer": "net",
+    "type": "word"
+  },
+  {
+    "question": "zvoki",
+    "answer": "noises",
+    "type": "word"
+  },
+  {
+    "question": "opazil",
+    "answer": "noticed",
+    "type": "word"
+  },
+  {
+    "question": "pridobljen",
+    "answer": "obtained",
+    "type": "word"
+  },
+  {
+    "question": "na",
+    "answer": "on",
+    "type": "word"
+  },
+  {
+    "question": "odpreti vrata",
+    "answer": "open the door",
+    "type": "phrase"
+  },
+  {
+    "question": "zunaj",
+    "answer": "outside",
+    "type": "word"
+  },
+  {
+    "question": "paket",
+    "answer": "package",
+    "type": "word"
+  },
+  {
+    "question": "stran",
+    "answer": "page",
+    "type": "word"
+  },
+  {
+    "question": "morda",
+    "answer": "perhaps",
+    "type": "word"
+  },
+  {
+    "question": "pobral",
+    "answer": "picked up",
+    "type": "phrase"
+  },
+  {
+    "question": "slika",
+    "answer": "picture",
+    "type": "word"
+  },
+  {
+    "question": "žepni nož",
+    "answer": "pocket knife",
+    "type": "phrase"
+  }
+]

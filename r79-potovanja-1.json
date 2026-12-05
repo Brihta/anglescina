@@ -1,0 +1,132 @@
+[
+  {
+    "question": "letalo",
+    "answer": "aeroplane",
+    "type": "word"
+  },
+  {
+    "question": "Afrika",
+    "answer": "Africa",
+    "type": "word"
+  },
+  {
+    "question": "sidro",
+    "answer": "anchor",
+    "type": "word"
+  },
+  {
+    "question": "Avstralija",
+    "answer": "Australia",
+    "type": "word"
+  },
+  {
+    "question": "Avstrija",
+    "answer": "Austria",
+    "type": "word"
+  },
+  {
+    "question": "prtljaga",
+    "answer": "baggage",
+    "type": "word"
+  },
+  {
+    "question": "čoln",
+    "answer": "boat",
+    "type": "word"
+  },
+  {
+    "question": "avtobus",
+    "answer": "bus",
+    "type": "word"
+  },
+  {
+    "question": "z avtom",
+    "answer": "by car",
+    "type": "phrase"
+  },
+  {
+    "question": "avto",
+    "answer": "car",
+    "type": "word"
+  },
+  {
+    "question": "kočija",
+    "answer": "carriage",
+    "type": "word"
+  },
+  {
+    "question": "ujeti avtobus",
+    "answer": "catch the bus",
+    "type": "phrase"
+  },
+  {
+    "question": "Hrvaška",
+    "answer": "Croatia",
+    "type": "word"
+  },
+  {
+    "question": "odhod",
+    "answer": "departure",
+    "type": "word"
+  },
+  {
+    "question": "Anglija",
+    "answer": "England",
+    "type": "word"
+  },
+  {
+    "question": "Evropa",
+    "answer": "Europe",
+    "type": "word"
+  },
+  {
+    "question": "raziskovati",
+    "answer": "explore",
+    "type": "word"
+  },
+  {
+    "question": "trajekt",
+    "answer": "ferry",
+    "type": "word"
+  },
+  {
+    "question": "Francija",
+    "answer": "France",
+    "type": "word"
+  },
+  {
+    "question": "Nemčija",
+    "answer": "Germany",
+    "type": "word"
+  },
+  {
+    "question": "Velika Britanija",
+    "answer": "Great Britain",
+    "type": "phrase"
+  },
+  {
+    "question": "Madžarska",
+    "answer": "Hungary",
+    "type": "word"
+  },
+  {
+    "question": "Islandija",
+    "answer": "Iceland",
+    "type": "word"
+  },
+  {
+    "question": "Indija",
+    "answer": "India",
+    "type": "word"
+  },
+  {
+    "question": "Irska",
+    "answer": "Ireland",
+    "type": "word"
+  },
+  {
+    "question": "otok",
+    "answer": "island",
+    "type": "word"
+  }
+]

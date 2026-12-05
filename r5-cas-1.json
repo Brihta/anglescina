@@ -1,0 +1,127 @@
+[
+  {
+    "question": "april",
+    "answer": "April",
+    "type": "word"
+  },
+  {
+    "question": "končno / nazadnje",
+    "answer": "at last",
+    "type": "phrase"
+  },
+  {
+    "question": "takoj / pri priči",
+    "answer": "at once",
+    "type": "phrase"
+  },
+  {
+    "question": "avgust",
+    "answer": "August",
+    "type": "word"
+  },
+  {
+    "question": "stoletje",
+    "answer": "century",
+    "type": "word"
+  },
+  {
+    "question": "ura",
+    "answer": "clock",
+    "type": "word"
+  },
+  {
+    "question": "dan",
+    "answer": "day",
+    "type": "word"
+  },
+  {
+    "question": "december",
+    "answer": "December",
+    "type": "word"
+  },
+  {
+    "question": "zgodaj",
+    "answer": "early",
+    "type": "word"
+  },
+  {
+    "question": "februar",
+    "answer": "February",
+    "type": "word"
+  },
+  {
+    "question": "petek",
+    "answer": "Friday",
+    "type": "word"
+  },
+  {
+    "question": "januar",
+    "answer": "January",
+    "type": "word"
+  },
+  {
+    "question": "julij",
+    "answer": "July",
+    "type": "word"
+  },
+  {
+    "question": "junij",
+    "answer": "June",
+    "type": "word"
+  },
+  {
+    "question": "zadnji",
+    "answer": "last",
+    "type": "word"
+  },
+  {
+    "question": "lani",
+    "answer": "last year",
+    "type": "phrase"
+  },
+  {
+    "question": "pozen / kasen",
+    "answer": "late",
+    "type": "word"
+  },
+  {
+    "question": "pozneje",
+    "answer": "later",
+    "type": "word"
+  },
+  {
+    "question": "marec",
+    "answer": "March",
+    "type": "word"
+  },
+  {
+    "question": "maj",
+    "answer": "May",
+    "type": "word"
+  },
+  {
+    "question": "ponedeljek",
+    "answer": "Monday",
+    "type": "word"
+  },
+  {
+    "question": "mesec",
+    "answer": "month",
+    "type": "word"
+  },
+  {
+    "question": "jutro",
+    "answer": "morning",
+    "type": "word"
+  },
+  {
+    "question": "nikoli",
+    "answer": "never",
+    "type": "word"
+  },
+  {
+    "question": "prihodnjič / naslednjič",
+    "answer": "next time",
+    "type": "phrase"
+  }
+]

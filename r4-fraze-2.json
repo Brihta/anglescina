@@ -1,0 +1,177 @@
+[
+  {
+    "question": "Kaj res? / Res? / Zares?",
+    "answer": "Really?",
+    "type": "sentence"
+  },
+  {
+    "question": "Prav imaš.",
+    "answer": "You're right.",
+    "type": "sentence"
+  },
+  {
+    "question": "Sedim na svojem sedežu.",
+    "answer": "I'm sitting in my seat.",
+    "type": "sentence"
+  },
+  {
+    "question": "Kmalu na svidenje!",
+    "answer": "See you soon!",
+    "type": "sentence"
+  },
+  {
+    "question": "Sedi. / Sedite.",
+    "answer": "Sit down.",
+    "type": "sentence"
+  },
+  {
+    "question": "Sedi čisto zraven mene.",
+    "answer": "Sit right next to me.",
+    "type": "sentence"
+  },
+  {
+    "question": "Oprosti! / Žal mi je. / Na žalost.",
+    "answer": "Sorry!",
+    "type": "sentence"
+  },
+  {
+    "question": "Vstani. / Vstanite.",
+    "answer": "Stand up.",
+    "type": "sentence"
+  },
+  {
+    "question": "Ostani tukaj še nekaj časa.",
+    "answer": "Stay here for a while.",
+    "type": "sentence"
+  },
+  {
+    "question": "Povej mi svoje ime.",
+    "answer": "Tell me your name.",
+    "type": "sentence"
+  },
+  {
+    "question": "Hvala.",
+    "answer": "Thank you. / Thanks.",
+    "type": "sentence"
+  },
+  {
+    "question": "Čas je, da gremo na lov za zakladom.",
+    "answer": "It's time to go on a treasure hunt.",
+    "type": "sentence"
+  },
+  {
+    "question": "Tudi jaz sem v redu.",
+    "answer": "I'm fine, too.",
+    "type": "sentence"
+  },
+  {
+    "question": "Odvisno je od tebe. / Ti se moraš odločiti.",
+    "answer": "It's up to you.",
+    "type": "sentence"
+  },
+  {
+    "question": "Dobro. / Bravo.",
+    "answer": "Well done.",
+    "type": "sentence"
+  },
+  {
+    "question": "Si dobro spal?",
+    "answer": "Slept well?",
+    "type": "sentence"
+  },
+  {
+    "question": "Kaj je to?",
+    "answer": "What's this?",
+    "type": "sentence"
+  },
+  {
+    "question": "Kaj pa ti? / Kako pa si ti?",
+    "answer": "What about you?",
+    "type": "sentence"
+  },
+  {
+    "question": "Kdo je to?",
+    "answer": "Who's this?",
+    "type": "sentence"
+  },
+  {
+    "question": "Da. / Ja.",
+    "answer": "Yes.",
+    "type": "sentence"
+  },
+  {
+    "question": "Znam peti.",
+    "answer": "I can sing.",
+    "type": "sentence"
+  },
+  {
+    "question": "Ali lahko grem s tabo?",
+    "answer": "Can I go with you?",
+    "type": "sentence"
+  },
+  {
+    "question": "Preštejmo jih.",
+    "answer": "Let's count them.",
+    "type": "sentence"
+  },
+  {
+    "question": "Da, seveda.",
+    "answer": "Yes, of course.",
+    "type": "sentence"
+  },
+  {
+    "question": "Dajem mleko.",
+    "answer": "I give milk.",
+    "type": "sentence"
+  },
+  {
+    "question": "Koliko?",
+    "answer": "How many?",
+    "type": "sentence"
+  },
+  {
+    "question": "Hura!",
+    "answer": "Hurray!",
+    "type": "sentence"
+  },
+  {
+    "question": "Da, res. / Res je.",
+    "answer": "Yes, indeed.",
+    "type": "sentence"
+  },
+  {
+    "question": "Rad/a imam mačke.",
+    "answer": "I like cats.",
+    "type": "sentence"
+  },
+  {
+    "question": "Ne maram psov.",
+    "answer": "I don't like dogs.",
+    "type": "sentence"
+  },
+  {
+    "question": "Si že kdaj videl(a) kuščarja?",
+    "answer": "Have you ever seen a lizard?",
+    "type": "sentence"
+  },
+  {
+    "question": "Pogledal je skozi okno.",
+    "answer": "He looked through the window.",
+    "type": "sentence"
+  },
+  {
+    "question": "Ne potrebujem domačih živali.",
+    "answer": "I don't need pets.",
+    "type": "sentence"
+  },
+  {
+    "question": "Prosim?",
+    "answer": "Pardon?",
+    "type": "sentence"
+  },
+  {
+    "question": "Znam govoriti.",
+    "answer": "I can speak.",
+    "type": "sentence"
+  }
+]

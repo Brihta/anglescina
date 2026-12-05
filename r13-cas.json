@@ -1,0 +1,162 @@
+[
+  {
+    "question": "dnevi v tednu",
+    "answer": "days of the week",
+    "type": "phrase"
+  },
+  {
+    "question": "dan",
+    "answer": "day",
+    "type": "word"
+  },
+  {
+    "question": "teden",
+    "answer": "week",
+    "type": "word"
+  },
+  {
+    "question": "ponedeljek",
+    "answer": "Monday",
+    "type": "word"
+  },
+  {
+    "question": "torek",
+    "answer": "Tuesday",
+    "type": "word"
+  },
+  {
+    "question": "sreda",
+    "answer": "Wednesday",
+    "type": "word"
+  },
+  {
+    "question": "četrtek",
+    "answer": "Thursday",
+    "type": "word"
+  },
+  {
+    "question": "petek",
+    "answer": "Friday",
+    "type": "word"
+  },
+  {
+    "question": "sobota",
+    "answer": "Saturday",
+    "type": "word"
+  },
+  {
+    "question": "nedelja",
+    "answer": "Sunday",
+    "type": "word"
+  },
+  {
+    "question": "včeraj",
+    "answer": "yesterday",
+    "type": "word"
+  },
+  {
+    "question": "danes",
+    "answer": "today",
+    "type": "word"
+  },
+  {
+    "question": "jutri",
+    "answer": "tomorrow",
+    "type": "word"
+  },
+  {
+    "question": "Kateri dan je danes?",
+    "answer": "What day is it today?",
+    "type": "sentence"
+  },
+  {
+    "question": "Danes je ponedeljek.",
+    "answer": "It's Monday.",
+    "type": "sentence"
+  },
+  {
+    "question": "meseci v letu",
+    "answer": "months of the year",
+    "type": "phrase"
+  },
+  {
+    "question": "januar",
+    "answer": "January",
+    "type": "word"
+  },
+  {
+    "question": "februar",
+    "answer": "February",
+    "type": "word"
+  },
+  {
+    "question": "marec",
+    "answer": "March",
+    "type": "word"
+  },
+  {
+    "question": "april",
+    "answer": "April",
+    "type": "word"
+  },
+  {
+    "question": "maj",
+    "answer": "May",
+    "type": "word"
+  },
+  {
+    "question": "junij",
+    "answer": "June",
+    "type": "word"
+  },
+  {
+    "question": "julij",
+    "answer": "July",
+    "type": "word"
+  },
+  {
+    "question": "avgust",
+    "answer": "August",
+    "type": "word"
+  },
+  {
+    "question": "september",
+    "answer": "September",
+    "type": "word"
+  },
+  {
+    "question": "oktober",
+    "answer": "October",
+    "type": "word"
+  },
+  {
+    "question": "november",
+    "answer": "November",
+    "type": "word"
+  },
+  {
+    "question": "december",
+    "answer": "December",
+    "type": "word"
+  },
+  {
+    "question": "pomlad",
+    "answer": "spring",
+    "type": "word"
+  },
+  {
+    "question": "poletje",
+    "answer": "summer",
+    "type": "word"
+  },
+  {
+    "question": "jesen",
+    "answer": "autumn",
+    "type": "word"
+  },
+  {
+    "question": "zima",
+    "answer": "winter",
+    "type": "word"
+  }
+]

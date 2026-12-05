@@ -1,0 +1,102 @@
+[
+  {
+    "question": "ena",
+    "answer": "one",
+    "type": "word"
+  },
+  {
+    "question": "dva",
+    "answer": "two",
+    "type": "word"
+  },
+  {
+    "question": "tri",
+    "answer": "three",
+    "type": "word"
+  },
+  {
+    "question": "štiri",
+    "answer": "four",
+    "type": "word"
+  },
+  {
+    "question": "pet",
+    "answer": "five",
+    "type": "word"
+  },
+  {
+    "question": "šest",
+    "answer": "six",
+    "type": "word"
+  },
+  {
+    "question": "sedem",
+    "answer": "seven",
+    "type": "word"
+  },
+  {
+    "question": "osem",
+    "answer": "eight",
+    "type": "word"
+  },
+  {
+    "question": "devet",
+    "answer": "nine",
+    "type": "word"
+  },
+  {
+    "question": "deset",
+    "answer": "ten",
+    "type": "word"
+  },
+  {
+    "question": "enajst",
+    "answer": "eleven",
+    "type": "word"
+  },
+  {
+    "question": "dvanajst",
+    "answer": "twelve",
+    "type": "word"
+  },
+  {
+    "question": "trinajst",
+    "answer": "thirteen",
+    "type": "word"
+  },
+  {
+    "question": "štirinajst",
+    "answer": "fourteen",
+    "type": "word"
+  },
+  {
+    "question": "petnajst",
+    "answer": "fifteen",
+    "type": "word"
+  },
+  {
+    "question": "šestnajst",
+    "answer": "sixteen",
+    "type": "word"
+  },
+  {
+    "question": "sedemnajst",
+    "answer": "seventeen",
+    "type": "word"
+  },
+  {
+    "question": "osemnajst",
+    "answer": "eighteen",
+    "type": "word"
+  },
+  {
+    "question": "devetnajst",
+    "answer": "nineteen",
+    "type": "word"
+  },
+  {
+    "question": "dvajset",
+    "answer": "twenty",
+    "type": "word"
+  }
+]

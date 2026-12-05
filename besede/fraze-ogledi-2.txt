@@ -1,0 +1,28 @@
+# Brihta-ANG: Ogledi in nakupi 2 (fraze)
+# Vir: seznami besed G. Š., razvrstitev po temah.
+Naslov: Ogledi in nakupi 2
+Emoji: 🏛️
+Skupina: fraze
+Vrstni red: 6027
+
+boat = ladja
+motor boat = motorni čoln
+surfboard = deska za surfanje
+deck chair = ležalnik
+bicycle = kolo
+skis = smuči
+Where can we play tennis? = Kje lahko igramo tenis?
+cinema = kino
+theatre = gledališče
+show = predstava
+concert = koncert
+grocer's = trgovina z živili
+souvenir shop = trgovina s spominki
+shopping centre = nakupovalno središče
+price = cena
+How much is it? = Koliko stane?
+change = drobiž
+Can I help you? = Vam lahko pomagam?
+No, thanks, I'm just looking. = Ne, hvala, samo gledam.
+I'll take this one. = Tega bom vzel/-a.
+phone call = telefonski klic

@@ -1,0 +1,157 @@
+[
+  {
+    "question": "verjetno",
+    "answer": "probably",
+    "type": "word"
+  },
+  {
+    "question": "jahati konja",
+    "answer": "ride a horse",
+    "type": "phrase"
+  },
+  {
+    "question": "zvitek",
+    "answer": "roll",
+    "type": "word"
+  },
+  {
+    "question": "vrv",
+    "answer": "rope",
+    "type": "word"
+  },
+  {
+    "question": "vrtnica",
+    "answer": "rose",
+    "type": "word"
+  },
+  {
+    "question": "drgnjenje",
+    "answer": "rubbing",
+    "type": "word"
+  },
+  {
+    "question": "nahrbtnik",
+    "answer": "rucksack",
+    "type": "word"
+  },
+  {
+    "question": "naj",
+    "answer": "shall",
+    "type": "word"
+  },
+  {
+    "question": "moral bi",
+    "answer": "should",
+    "type": "word"
+  },
+  {
+    "question": "kača",
+    "answer": "snake",
+    "type": "word"
+  },
+  {
+    "question": "prodano",
+    "answer": "sold",
+    "type": "word"
+  },
+  {
+    "question": "nekaj drugega",
+    "answer": "something else",
+    "type": "phrase"
+  },
+  {
+    "question": "zastoj / pat",
+    "answer": "stalemate",
+    "type": "word"
+  },
+  {
+    "question": "kip",
+    "answer": "statue",
+    "type": "word"
+  },
+  {
+    "question": "palica / nalepiti",
+    "answer": "stick",
+    "type": "word"
+  },
+  {
+    "question": "naravnost / raven",
+    "answer": "straight",
+    "type": "word"
+  },
+  {
+    "question": "meč",
+    "answer": "sword",
+    "type": "word"
+  },
+  {
+    "question": "nesi ga ven",
+    "answer": "take it outside",
+    "type": "phrase"
+  },
+  {
+    "question": "rezervoar",
+    "answer": "tank",
+    "type": "word"
+  },
+  {
+    "question": "skozi",
+    "answer": "through",
+    "type": "word"
+  },
+  {
+    "question": "vlak / trenirati",
+    "answer": "train",
+    "type": "word"
+  },
+  {
+    "question": "dežnik",
+    "answer": "umbrella",
+    "type": "word"
+  },
+  {
+    "question": "pod",
+    "answer": "under",
+    "type": "word"
+  },
+  {
+    "question": "gor",
+    "answer": "up",
+    "type": "word"
+  },
+  {
+    "question": "izginil",
+    "answer": "vanished",
+    "type": "word"
+  },
+  {
+    "question": "voda",
+    "answer": "water",
+    "type": "word"
+  },
+  {
+    "question": "pot",
+    "answer": "way",
+    "type": "word"
+  },
+  {
+    "question": "koga",
+    "answer": "whom",
+    "type": "word"
+  },
+  {
+    "question": "zaklad",
+    "answer": "treasure",
+    "type": "word"
+  },
+  {
+    "question": "čarovnica",
+    "answer": "witch",
+    "type": "word"
+  },
+  {
+    "question": "čarovnik",
+    "answer": "wizard",
+    "type": "word"
+  }
+]

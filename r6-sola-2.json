@@ -1,0 +1,147 @@
+[
+  {
+    "question": "množina",
+    "answer": "plural",
+    "type": "word"
+  },
+  {
+    "question": "plakat",
+    "answer": "poster",
+    "type": "word"
+  },
+  {
+    "question": "predlog",
+    "answer": "preposition",
+    "type": "word"
+  },
+  {
+    "question": "izgovorjava",
+    "answer": "pronunciation",
+    "type": "word"
+  },
+  {
+    "question": "kviz",
+    "answer": "quiz",
+    "type": "word"
+  },
+  {
+    "question": "brati",
+    "answer": "read",
+    "type": "word"
+  },
+  {
+    "question": "ravnilo",
+    "answer": "ruler",
+    "type": "word"
+  },
+  {
+    "question": "povedati angleško abecedo nazaj",
+    "answer": "say the English alphabet backwards",
+    "type": "sentence"
+  },
+  {
+    "question": "šola",
+    "answer": "school",
+    "type": "word"
+  },
+  {
+    "question": "šolska torba",
+    "answer": "school bag",
+    "type": "phrase"
+  },
+  {
+    "question": "šolski pevski zbor",
+    "answer": "school choir",
+    "type": "phrase"
+  },
+  {
+    "question": "krožek šolskega časopisa",
+    "answer": "School Magazine Club",
+    "type": "phrase"
+  },
+  {
+    "question": "šolski orkester",
+    "answer": "school orchestra",
+    "type": "phrase"
+  },
+  {
+    "question": "krožek šolskega radia",
+    "answer": "School Radio Station Club",
+    "type": "phrase"
+  },
+  {
+    "question": "sošolec",
+    "answer": "schoolmate",
+    "type": "word"
+  },
+  {
+    "question": "trikotnik (ravnilo)",
+    "answer": "set square",
+    "type": "phrase"
+  },
+  {
+    "question": "ednina",
+    "answer": "singular",
+    "type": "word"
+  },
+  {
+    "question": "slovenščina / slovenski",
+    "answer": "Slovene",
+    "type": "word"
+  },
+  {
+    "question": "črkovati",
+    "answer": "spell",
+    "type": "word"
+  },
+  {
+    "question": "črkovati svoje ime",
+    "answer": "spell my name",
+    "type": "phrase"
+  },
+  {
+    "question": "zgodba",
+    "answer": "story",
+    "type": "word"
+  },
+  {
+    "question": "strog učitelj",
+    "answer": "strict teacher",
+    "type": "phrase"
+  },
+  {
+    "question": "učenec / študent",
+    "answer": "student",
+    "type": "word"
+  },
+  {
+    "question": "govoriti s sošolcem",
+    "answer": "talk to your schoolmate",
+    "type": "phrase"
+  },
+  {
+    "question": "učiti / poučevati",
+    "answer": "teach",
+    "type": "word"
+  },
+  {
+    "question": "uporabljati mobilne telefone na tem območju",
+    "answer": "use mobile phones in this area",
+    "type": "sentence"
+  },
+  {
+    "question": "samoglasnik",
+    "answer": "vowel",
+    "type": "word"
+  },
+  {
+    "question": "nositi čevlje v razredu",
+    "answer": "wear your shoes in class",
+    "type": "sentence"
+  },
+  {
+    "question": "pisati",
+    "answer": "write",
+    "type": "word"
+  }
+]

@@ -1,0 +1,167 @@
+[
+  {
+    "question": "otroci v telovadnici",
+    "answer": "kids in the gym",
+    "type": "phrase"
+  },
+  {
+    "question": "tekma / vžigalica / ujemati se",
+    "answer": "match",
+    "type": "word"
+  },
+  {
+    "question": "ure glasbe",
+    "answer": "music lessons",
+    "type": "phrase"
+  },
+  {
+    "question": "slika (umetnina)",
+    "answer": "painting",
+    "type": "word"
+  },
+  {
+    "question": "klavir",
+    "answer": "piano",
+    "type": "word"
+  },
+  {
+    "question": "piknik",
+    "answer": "picnic",
+    "type": "word"
+  },
+  {
+    "question": "igrati se zunaj",
+    "answer": "play outside",
+    "type": "phrase"
+  },
+  {
+    "question": "soigralec",
+    "answer": "playmate",
+    "type": "word"
+  },
+  {
+    "question": "lončarski tečaj",
+    "answer": "pottery class",
+    "type": "phrase"
+  },
+  {
+    "question": "dirka",
+    "answer": "race",
+    "type": "word"
+  },
+  {
+    "question": "lopar",
+    "answer": "racket",
+    "type": "word"
+  },
+  {
+    "question": "rolanje",
+    "answer": "rollerblading",
+    "type": "word"
+  },
+  {
+    "question": "tek",
+    "answer": "running",
+    "type": "word"
+  },
+  {
+    "question": "rezultat",
+    "answer": "score",
+    "type": "word"
+  },
+  {
+    "question": "rezultati",
+    "answer": "scores",
+    "type": "word"
+  },
+  {
+    "question": "smučanje",
+    "answer": "skiing",
+    "type": "word"
+  },
+  {
+    "question": "smuči",
+    "answer": "skis",
+    "type": "word"
+  },
+  {
+    "question": "prespanje pri prijatelju",
+    "answer": "sleepover",
+    "type": "word"
+  },
+  {
+    "question": "dihalka",
+    "answer": "snorkel",
+    "type": "word"
+  },
+  {
+    "question": "deskanje na snegu",
+    "answer": "snowboarding",
+    "type": "word"
+  },
+  {
+    "question": "znamke",
+    "answer": "stamps",
+    "type": "word"
+  },
+  {
+    "question": "nalepke",
+    "answer": "stickers",
+    "type": "word"
+  },
+  {
+    "question": "plavanje",
+    "answer": "swimming",
+    "type": "word"
+  },
+  {
+    "question": "bazen",
+    "answer": "swimming pool",
+    "type": "phrase"
+  },
+  {
+    "question": "gugalnica / zanihati",
+    "answer": "swing",
+    "type": "word"
+  },
+  {
+    "question": "guganje / nihanje",
+    "answer": "swinging",
+    "type": "word"
+  },
+  {
+    "question": "namizni tenis",
+    "answer": "table tennis",
+    "type": "phrase"
+  },
+  {
+    "question": "soigralec v ekipi",
+    "answer": "teammate",
+    "type": "word"
+  },
+  {
+    "question": "tenis",
+    "answer": "tennis",
+    "type": "word"
+  },
+  {
+    "question": "drevesni ples",
+    "answer": "tree dance",
+    "type": "phrase"
+  },
+  {
+    "question": "trobenta",
+    "answer": "trumpet",
+    "type": "word"
+  },
+  {
+    "question": "odbojka",
+    "answer": "volleyball",
+    "type": "word"
+  },
+  {
+    "question": "deskanje na vodi",
+    "answer": "windsurfing",
+    "type": "word"
+  }
+]

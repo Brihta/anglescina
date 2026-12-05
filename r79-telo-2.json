@@ -1,0 +1,157 @@
+[
+  {
+    "question": "raniti / boleti / rana",
+    "answer": "hurt",
+    "type": "word"
+  },
+  {
+    "question": "poškodovati",
+    "answer": "injure",
+    "type": "word"
+  },
+  {
+    "question": "poškodovan",
+    "answer": "injured",
+    "type": "word"
+  },
+  {
+    "question": "črevo",
+    "answer": "intestine",
+    "type": "word"
+  },
+  {
+    "question": "koleno",
+    "answer": "knee",
+    "type": "word"
+  },
+  {
+    "question": "jetra",
+    "answer": "liver",
+    "type": "word"
+  },
+  {
+    "question": "pljuča",
+    "answer": "lungs",
+    "type": "word"
+  },
+  {
+    "question": "brki",
+    "answer": "moustache",
+    "type": "word"
+  },
+  {
+    "question": "usta",
+    "answer": "mouth",
+    "type": "word"
+  },
+  {
+    "question": "mišica",
+    "answer": "muscle",
+    "type": "word"
+  },
+  {
+    "question": "vrat",
+    "answer": "neck",
+    "type": "word"
+  },
+  {
+    "question": "nos",
+    "answer": "nose",
+    "type": "word"
+  },
+  {
+    "question": "recept (zdravniški)",
+    "answer": "prescription",
+    "type": "word"
+  },
+  {
+    "question": "okrevati",
+    "answer": "recover",
+    "type": "word"
+  },
+  {
+    "question": "okrevanje",
+    "answer": "recovering",
+    "type": "word"
+  },
+  {
+    "question": "brazgotine",
+    "answer": "scars",
+    "type": "word"
+  },
+  {
+    "question": "opraskan",
+    "answer": "scratched",
+    "type": "word"
+  },
+  {
+    "question": "praske",
+    "answer": "scratches",
+    "type": "word"
+  },
+  {
+    "question": "ostri zobje",
+    "answer": "sharp teeth",
+    "type": "phrase"
+  },
+  {
+    "question": "britje",
+    "answer": "shaving",
+    "type": "word"
+  },
+  {
+    "question": "rama",
+    "answer": "shoulder",
+    "type": "word"
+  },
+  {
+    "question": "kihati",
+    "answer": "sneeze",
+    "type": "word"
+  },
+  {
+    "question": "vneto grlo",
+    "answer": "sore throat",
+    "type": "phrase"
+  },
+  {
+    "question": "želodec / trebuh",
+    "answer": "stomach",
+    "type": "word"
+  },
+  {
+    "question": "zobje",
+    "answer": "teeth",
+    "type": "word"
+  },
+  {
+    "question": "grlo",
+    "answer": "throat",
+    "type": "word"
+  },
+  {
+    "question": "prst na nogi",
+    "answer": "toe",
+    "type": "word"
+  },
+  {
+    "question": "jezik",
+    "answer": "tongue",
+    "type": "word"
+  },
+  {
+    "question": "zob",
+    "answer": "tooth",
+    "type": "word"
+  },
+  {
+    "question": "lasulja",
+    "answer": "wig",
+    "type": "word"
+  },
+  {
+    "question": "zapestje",
+    "answer": "wrist",
+    "type": "word"
+  }
+]

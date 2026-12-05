@@ -1,0 +1,112 @@
+[
+  {
+    "question": "pižama",
+    "answer": "pyjamas",
+    "type": "word"
+  },
+  {
+    "question": "sandali",
+    "answer": "sandals",
+    "type": "word"
+  },
+  {
+    "question": "oblekla se je",
+    "answer": "she got dressed",
+    "type": "phrase"
+  },
+  {
+    "question": "srajca",
+    "answer": "shirt",
+    "type": "word"
+  },
+  {
+    "question": "čevlji",
+    "answer": "shoes",
+    "type": "word"
+  },
+  {
+    "question": "kratke hlače",
+    "answer": "shorts",
+    "type": "word"
+  },
+  {
+    "question": "krilo",
+    "answer": "skirt",
+    "type": "word"
+  },
+  {
+    "question": "copati",
+    "answer": "slippers",
+    "type": "word"
+  },
+  {
+    "question": "nogavice",
+    "answer": "socks",
+    "type": "word"
+  },
+  {
+    "question": "sončna očala",
+    "answer": "sunglasses",
+    "type": "word"
+  },
+  {
+    "question": "kopalke",
+    "answer": "swimming costume / swimsuit",
+    "type": "phrase"
+  },
+  {
+    "question": "majica s kratkimi rokavi",
+    "answer": "T-shirt",
+    "type": "word"
+  },
+  {
+    "question": "kravata",
+    "answer": "tie",
+    "type": "word"
+  },
+  {
+    "question": "hlačne nogavice",
+    "answer": "tights",
+    "type": "word"
+  },
+  {
+    "question": "superge",
+    "answer": "trainers",
+    "type": "word"
+  },
+  {
+    "question": "kopalne hlačke",
+    "answer": "trunks",
+    "type": "word"
+  },
+  {
+    "question": "spodnje perilo",
+    "answer": "underwear",
+    "type": "word"
+  },
+  {
+    "question": "telovnik / spodnja majica",
+    "answer": "vest",
+    "type": "word"
+  },
+  {
+    "question": "denarnica",
+    "answer": "wallet",
+    "type": "word"
+  },
+  {
+    "question": "ročna ura",
+    "answer": "watch",
+    "type": "word"
+  },
+  {
+    "question": "oblečeš se",
+    "answer": "you get dressed",
+    "type": "phrase"
+  },
+  {
+    "question": "zadrga",
+    "answer": "zip",
+    "type": "word"
+  }
+]

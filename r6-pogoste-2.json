@@ -1,0 +1,147 @@
+[
+  {
+    "question": "v škatli",
+    "answer": "in the box",
+    "type": "phrase"
+  },
+  {
+    "question": "na sredini",
+    "answer": "in the middle of",
+    "type": "phrase"
+  },
+  {
+    "question": "kralj",
+    "answer": "king",
+    "type": "word"
+  },
+  {
+    "question": "delati glasen hrup",
+    "answer": "make loud noises",
+    "type": "phrase"
+  },
+  {
+    "question": "sredina",
+    "answer": "middle",
+    "type": "word"
+  },
+  {
+    "question": "denar",
+    "answer": "money",
+    "type": "word"
+  },
+  {
+    "question": "blizu škatle",
+    "answer": "near the box",
+    "type": "phrase"
+  },
+  {
+    "question": "poleg / zraven / tik ob",
+    "answer": "next to",
+    "type": "phrase"
+  },
+  {
+    "question": "poleg škatle",
+    "answer": "next to the box",
+    "type": "phrase"
+  },
+  {
+    "question": "nihče",
+    "answer": "nobody",
+    "type": "word"
+  },
+  {
+    "question": "nič",
+    "answer": "nothing",
+    "type": "word"
+  },
+  {
+    "question": "na",
+    "answer": "on",
+    "type": "word"
+  },
+  {
+    "question": "na škatli",
+    "answer": "on the box",
+    "type": "phrase"
+  },
+  {
+    "question": "drug",
+    "answer": "other",
+    "type": "word"
+  },
+  {
+    "question": "težava / problem",
+    "answer": "problem",
+    "type": "word"
+  },
+  {
+    "question": "vrsta (čakajočih)",
+    "answer": "queue",
+    "type": "word"
+  },
+  {
+    "question": "taborniki / skavti",
+    "answer": "Scouts",
+    "type": "word"
+  },
+  {
+    "question": "letni čas",
+    "answer": "season",
+    "type": "word"
+  },
+  {
+    "question": "skomigniti (z rameni)",
+    "answer": "shrug",
+    "type": "word"
+  },
+  {
+    "question": "nasmeh / nasmehniti se",
+    "answer": "smile",
+    "type": "word"
+  },
+  {
+    "question": "hoditi po prstih",
+    "answer": "tiptoe",
+    "type": "word"
+  },
+  {
+    "question": "do vrha",
+    "answer": "to the top",
+    "type": "phrase"
+  },
+  {
+    "question": "dežnik",
+    "answer": "umbrella",
+    "type": "word"
+  },
+  {
+    "question": "pod",
+    "answer": "under",
+    "type": "word"
+  },
+  {
+    "question": "pod škatlo",
+    "answer": "under the box",
+    "type": "phrase"
+  },
+  {
+    "question": "vodnjak / dobro",
+    "answer": "well",
+    "type": "word"
+  },
+  {
+    "question": "kaj",
+    "answer": "what",
+    "type": "word"
+  },
+  {
+    "question": "zakaj",
+    "answer": "why",
+    "type": "word"
+  },
+  {
+    "question": "čarovnik",
+    "answer": "wizard",
+    "type": "word"
+  }
+]

@@ -1,0 +1,112 @@
+[
+  {
+    "question": "v centru",
+    "answer": "in the centre",
+    "type": "phrase"
+  },
+  {
+    "question": "na deželi",
+    "answer": "in the country",
+    "type": "phrase"
+  },
+  {
+    "question": "hiša",
+    "answer": "house",
+    "type": "word"
+  },
+  {
+    "question": "stanovanje",
+    "answer": "flat",
+    "type": "word"
+  },
+  {
+    "question": "vrtna vrata",
+    "answer": "gate",
+    "type": "word"
+  },
+  {
+    "question": "vhodna vrata",
+    "answer": "front door",
+    "type": "phrase"
+  },
+  {
+    "question": "hodnik",
+    "answer": "hall",
+    "type": "word"
+  },
+  {
+    "question": "kuhinja",
+    "answer": "kitchen",
+    "type": "word"
+  },
+  {
+    "question": "dnevna soba",
+    "answer": "living room",
+    "type": "phrase"
+  },
+  {
+    "question": "jedilnica",
+    "answer": "dining room",
+    "type": "phrase"
+  },
+  {
+    "question": "spalnica",
+    "answer": "bedroom",
+    "type": "word"
+  },
+  {
+    "question": "stranišče",
+    "answer": "toilet",
+    "type": "word"
+  },
+  {
+    "question": "podstrešje",
+    "answer": "attic",
+    "type": "word"
+  },
+  {
+    "question": "klet",
+    "answer": "cellar",
+    "type": "word"
+  },
+  {
+    "question": "kavč",
+    "answer": "sofa",
+    "type": "word"
+  },
+  {
+    "question": "klubska mizica",
+    "answer": "coffee table",
+    "type": "phrase"
+  },
+  {
+    "question": "predalnik",
+    "answer": "chest of drawers",
+    "type": "phrase"
+  },
+  {
+    "question": "garderobna omara",
+    "answer": "wardrobe",
+    "type": "word"
+  },
+  {
+    "question": "jedilna miza",
+    "answer": "dining table",
+    "type": "phrase"
+  },
+  {
+    "question": "tapeta",
+    "answer": "wallpaper",
+    "type": "word"
+  },
+  {
+    "question": "barva (za barvanje)",
+    "answer": "paint",
+    "type": "word"
+  },
+  {
+    "question": "ploščice",
+    "answer": "tiles",
+    "type": "word"
+  }
+]

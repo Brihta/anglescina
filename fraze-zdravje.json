@@ -1,0 +1,132 @@
+[
+  {
+    "question": "zdravnik",
+    "answer": "doctor",
+    "type": "word"
+  },
+  {
+    "question": "rešilec",
+    "answer": "ambulance",
+    "type": "word"
+  },
+  {
+    "question": "Slabo se počutim.",
+    "answer": "I am not feeling well.",
+    "type": "sentence"
+  },
+  {
+    "question": "Boli me zob.",
+    "answer": "I have a toothache.",
+    "type": "sentence"
+  },
+  {
+    "question": "Boli me grlo.",
+    "answer": "I have a sore throat.",
+    "type": "sentence"
+  },
+  {
+    "question": "Glava me boli.",
+    "answer": "I have a headache.",
+    "type": "sentence"
+  },
+  {
+    "question": "Vročino ima.",
+    "answer": "He has a temperature.",
+    "type": "sentence"
+  },
+  {
+    "question": "nesreča",
+    "answer": "accident",
+    "type": "word"
+  },
+  {
+    "question": "Na pomoč!",
+    "answer": "Help!",
+    "type": "sentence"
+  },
+  {
+    "question": "Pomagajte mi, prosim!",
+    "answer": "Help me, please!",
+    "type": "sentence"
+  },
+  {
+    "question": "Policija!",
+    "answer": "Police!",
+    "type": "sentence"
+  },
+  {
+    "question": "telefon",
+    "answer": "telephone",
+    "type": "word"
+  },
+  {
+    "question": "motor (avtomobila)",
+    "answer": "engine",
+    "type": "word"
+  },
+  {
+    "question": "Kako ohranjaš kondicijo?",
+    "answer": "How do you keep fit?",
+    "type": "sentence"
+  },
+  {
+    "question": "plavanje",
+    "answer": "swimming",
+    "type": "word"
+  },
+  {
+    "question": "s plavanjem",
+    "answer": "by swimming",
+    "type": "phrase"
+  },
+  {
+    "question": "tek (rekreativni)",
+    "answer": "jogging",
+    "type": "word"
+  },
+  {
+    "question": "gibanje",
+    "answer": "exercise",
+    "type": "word"
+  },
+  {
+    "question": "Ukvarjam se z jogo.",
+    "answer": "I do yoga.",
+    "type": "sentence"
+  },
+  {
+    "question": "Tudi smeh je zdrav.",
+    "answer": "Laughing is healthy, too.",
+    "type": "sentence"
+  },
+  {
+    "question": "vitamini",
+    "answer": "vitamins",
+    "type": "word"
+  },
+  {
+    "question": "Čestitam!",
+    "answer": "Congratulations!",
+    "type": "sentence"
+  },
+  {
+    "question": "Kako se počutiš danes?",
+    "answer": "How do you feel today?",
+    "type": "sentence"
+  },
+  {
+    "question": "Na zdravje! (ko kdo kihne)",
+    "answer": "Bless you!",
+    "type": "sentence"
+  },
+  {
+    "question": "Eno jabolko na dan odžene zdravnika stran.",
+    "answer": "An apple a day keeps the doctor away.",
+    "type": "sentence"
+  },
+  {
+    "question": "Zgodaj spat in zgodaj vstat, pa boš moder, zdrav, bogat.",
+    "answer": "Early to bed and early to rise makes a man healthy, wealthy and wise.",
+    "type": "sentence"
+  }
+]

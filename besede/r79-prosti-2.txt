@@ -1,0 +1,40 @@
+# Brihta-ANG: Prosti čas in šport 2 (r79)
+# Vir: seznami besed G. Š., razvrstitev po temah.
+Naslov: Prosti čas in šport 2
+Emoji: ⚽
+Skupina: r79
+Vrstni red: 5014
+
+kids in the gym = otroci v telovadnici
+match = tekma / vžigalica / ujemati se
+music lessons = ure glasbe
+painting = slika (umetnina)
+piano = klavir
+picnic = piknik
+play outside = igrati se zunaj
+playmate = soigralec
+pottery class = lončarski tečaj
+race = dirka
+racket = lopar
+rollerblading = rolanje
+running = tek
+score = rezultat
+scores = rezultati
+skiing = smučanje
+skis = smuči
+sleepover = prespanje pri prijatelju
+snorkel = dihalka
+snowboarding = deskanje na snegu
+stamps = znamke
+stickers = nalepke
+swimming = plavanje
+swimming pool = bazen
+swing = gugalnica / zanihati
+swinging = guganje / nihanje
+table tennis = namizni tenis
+teammate = soigralec v ekipi
+tennis = tenis
+tree dance = drevesni ples
+trumpet = trobenta
+volleyball = odbojka
+windsurfing = deskanje na vodi

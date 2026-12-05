@@ -1,0 +1,17 @@
+# Brihta-ANG: Čas in koledar (r6)
+# Vir: seznami besed G. Š., razvrstitev po temah.
+Naslov: Čas in koledar
+Emoji: 📅
+Skupina: r6
+Vrstni red: 4003
+
+alarm clock = budilka
+day = dan
+in the afternoon = popoldne
+in the evening = zvečer
+in the morning = zjutraj
+month = mesec
+morning = jutro
+usually = navadno / ponavadi
+week = teden
+What's the date today? = Katerega smo danes?

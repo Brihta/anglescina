@@ -1,0 +1,42 @@
+# Brihta-ANG: Glagoli 3 (r5)
+# Vir: seznami besed G. Š., razvrstitev po temah.
+Naslov: Glagoli 3
+Emoji: 🏃
+Skupina: r5
+Vrstni red: 3017
+
+meet = srečati / naleteti (na koga)
+mind = upoštevati / paziti na (kaj)
+miss = izpustiti
+move = premakniti se / premikati se
+need = potrebovati
+nod = kimati / pokimati / prikimati
+open = odpreti / odpirati se
+order = ukazati / naročiti
+pat = pobožati / potrepljati
+pay = plačati
+pick = nabirati / pobrati / obirati
+poke = pomoliti / poriniti
+prepare = pripraviti
+pull = potegniti
+pull down = podreti / potegniti dol
+push = potisniti
+put = postaviti / odložiti / položiti
+put in = dodati / vstaviti
+put out = gasiti / pogasiti
+rap = udarjati / krcati
+repair = popraviti
+roar = bučati / hrumeti
+rub = drgniti
+run = teči
+rustle = šelesteti / šumeti / šelestenje
+say = reči / izjaviti
+search = iskati
+see = videti
+sell = prodajati / prodati
+set = namestiti / naravnati
+sigh = vzdihovati
+sit = sedeti / sesti / pozirati za portret
+sleep = spati
+slide = drseti / drčati / polzeti
+slip = spodrsniti

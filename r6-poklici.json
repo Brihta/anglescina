@@ -1,0 +1,112 @@
+[
+  {
+    "question": "aretirati",
+    "answer": "arrest",
+    "type": "word"
+  },
+  {
+    "question": "pek",
+    "answer": "baker",
+    "type": "word"
+  },
+  {
+    "question": "hišnik / oskrbnik",
+    "answer": "caretaker",
+    "type": "word"
+  },
+  {
+    "question": "čistilec",
+    "answer": "cleaner",
+    "type": "word"
+  },
+  {
+    "question": "kuhar / kuhati",
+    "answer": "cook",
+    "type": "word"
+  },
+  {
+    "question": "kriminalec",
+    "answer": "criminal",
+    "type": "word"
+  },
+  {
+    "question": "zdravnik",
+    "answer": "doctor",
+    "type": "word"
+  },
+  {
+    "question": "gasilec",
+    "answer": "firefighter",
+    "type": "word"
+  },
+  {
+    "question": "vrtnar",
+    "answer": "gardener",
+    "type": "word"
+  },
+  {
+    "question": "frizer",
+    "answer": "hairdresser",
+    "type": "word"
+  },
+  {
+    "question": "knjižničar",
+    "answer": "librarian",
+    "type": "word"
+  },
+  {
+    "question": "policist",
+    "answer": "police officer",
+    "type": "phrase"
+  },
+  {
+    "question": "tajnica",
+    "answer": "secretary",
+    "type": "word"
+  },
+  {
+    "question": "prodajalec",
+    "answer": "shop assistant",
+    "type": "phrase"
+  },
+  {
+    "question": "učitelj / učiteljica",
+    "answer": "teacher",
+    "type": "word"
+  },
+  {
+    "question": "tat",
+    "answer": "thief",
+    "type": "word"
+  },
+  {
+    "question": "tatovi",
+    "answer": "thieves",
+    "type": "word"
+  },
+  {
+    "question": "voznik tovornjaka",
+    "answer": "truck driver",
+    "type": "phrase"
+  },
+  {
+    "question": "veterinar",
+    "answer": "veterinarian",
+    "type": "word"
+  },
+  {
+    "question": "natakar",
+    "answer": "waiter",
+    "type": "word"
+  },
+  {
+    "question": "Kaj si po poklicu?",
+    "answer": "What's your job?",
+    "type": "sentence"
+  },
+  {
+    "question": "oskrbnik v živalskem vrtu",
+    "answer": "zoo keeper",
+    "type": "phrase"
+  }
+]

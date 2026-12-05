@@ -1,0 +1,42 @@
+# Brihta-ANG: Prosti čas in šport 2 (r4)
+# Vir: seznami besed G. Š., razvrstitev po temah.
+Naslov: Prosti čas in šport 2
+Emoji: ⚽
+Skupina: r4
+Vrstni red: 2014
+
+dancing = plesanje / ples
+flute = flavta
+I'd like a teddy bear. = Rad/a bi medvedka.
+jingle bells = zvončki
+play = igrati (se)
+sound = zvok / zveneti
+toy = igrača
+toyshop = trgovina z igračami
+watch = gledati / opazovati
+I'm watching TV. = Gledam televizijo.
+football = nogomet / nogometna žoga
+He plays football. = Igra nogomet.
+a soft toy = plišasta igrača
+dice = igralna kocka
+store = shraniti
+store old toys = shraniti stare igrače
+watch TV = gledati televizijo
+playground = igrišče
+slide = tobogan
+swing = gugalnica / gugati se
+climbing pole = plezalni drog / plezalo
+bench = klop
+bar = drog / prečka
+Climb the bar. = Splezaj na drog.
+blind mouse = slepe miši (igra)
+drum = boben
+game boy = igralna konzola
+hide and seek = skrivalnice
+marbles = frnikole
+pump = poganjati
+Pump the swing. = Poganjaj gugalnico.
+Ride your bike. = Pelji se s kolesom.
+school playground = šolsko igrišče
+see-saw = prevesna gugalnica
+climbing frame = plezalo

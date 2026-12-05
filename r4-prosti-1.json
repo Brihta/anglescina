@@ -1,0 +1,177 @@
+[
+  {
+    "question": "žoga",
+    "answer": "ball",
+    "type": "word"
+  },
+  {
+    "question": "zabava / zabaven",
+    "answer": "fun",
+    "type": "word"
+  },
+  {
+    "question": "igra",
+    "answer": "game",
+    "type": "word"
+  },
+  {
+    "question": "lov",
+    "answer": "hunt",
+    "type": "word"
+  },
+  {
+    "question": "dobro se imeti",
+    "answer": "have fun",
+    "type": "phrase"
+  },
+  {
+    "question": "računalniška igrica",
+    "answer": "a PC game",
+    "type": "phrase"
+  },
+  {
+    "question": "lov za zakladom (igra)",
+    "answer": "a treasure hunt",
+    "type": "phrase"
+  },
+  {
+    "question": "peti / zapeti",
+    "answer": "sing",
+    "type": "word"
+  },
+  {
+    "question": "pesem",
+    "answer": "song",
+    "type": "word"
+  },
+  {
+    "question": "Poslušaj pesem.",
+    "answer": "Listen to the song.",
+    "type": "sentence"
+  },
+  {
+    "question": "palčke",
+    "answer": "sticks",
+    "type": "word"
+  },
+  {
+    "question": "pobrati palčke",
+    "answer": "pick up sticks",
+    "type": "phrase"
+  },
+  {
+    "question": "tombola",
+    "answer": "Bingo",
+    "type": "word"
+  },
+  {
+    "question": "vislice (igra)",
+    "answer": "hangman",
+    "type": "word"
+  },
+  {
+    "question": "muzikant / glasbenik / godec",
+    "answer": "musician",
+    "type": "word"
+  },
+  {
+    "question": "violina",
+    "answer": "violin",
+    "type": "word"
+  },
+  {
+    "question": "igrače",
+    "answer": "toys",
+    "type": "word"
+  },
+  {
+    "question": "balon",
+    "answer": "balloon",
+    "type": "word"
+  },
+  {
+    "question": "kocke (za igro)",
+    "answer": "blocks",
+    "type": "word"
+  },
+  {
+    "question": "družabna igra / namizna igra",
+    "answer": "board game",
+    "type": "phrase"
+  },
+  {
+    "question": "karte",
+    "answer": "cards",
+    "type": "word"
+  },
+  {
+    "question": "punčka / lutka",
+    "answer": "doll",
+    "type": "word"
+  },
+  {
+    "question": "obroč",
+    "answer": "hoop",
+    "type": "word"
+  },
+  {
+    "question": "zmaj (igrača)",
+    "answer": "kite",
+    "type": "word"
+  },
+  {
+    "question": "sestavljanka",
+    "answer": "puzzle",
+    "type": "word"
+  },
+  {
+    "question": "robot",
+    "answer": "robot",
+    "type": "word"
+  },
+  {
+    "question": "medvedek",
+    "answer": "teddy bear",
+    "type": "phrase"
+  },
+  {
+    "question": "jojo",
+    "answer": "yo-yo / a yo-yo",
+    "type": "word"
+  },
+  {
+    "question": "ploskati / zaploskati",
+    "answer": "clap",
+    "type": "word"
+  },
+  {
+    "question": "ploskanje",
+    "answer": "clapping",
+    "type": "word"
+  },
+  {
+    "question": "tleskniti",
+    "answer": "click",
+    "type": "word"
+  },
+  {
+    "question": "tleskniti s prsti",
+    "answer": "click fingers",
+    "type": "phrase"
+  },
+  {
+    "question": "tleskanje",
+    "answer": "clicking",
+    "type": "word"
+  },
+  {
+    "question": "klovn",
+    "answer": "clown",
+    "type": "word"
+  },
+  {
+    "question": "plesati",
+    "answer": "dance",
+    "type": "word"
+  }
+]

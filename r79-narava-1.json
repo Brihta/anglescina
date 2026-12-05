@@ -1,0 +1,167 @@
+[
+  {
+    "question": "jesen",
+    "answer": "autumn",
+    "type": "word"
+  },
+  {
+    "question": "bambus",
+    "answer": "bamboo",
+    "type": "word"
+  },
+  {
+    "question": "vetrič",
+    "answer": "breeze",
+    "type": "word"
+  },
+  {
+    "question": "grm",
+    "answer": "bush",
+    "type": "word"
+  },
+  {
+    "question": "grmovje",
+    "answer": "bushes",
+    "type": "word"
+  },
+  {
+    "question": "oblak",
+    "answer": "cloud",
+    "type": "word"
+  },
+  {
+    "question": "oblačno",
+    "answer": "cloudy",
+    "type": "word"
+  },
+  {
+    "question": "hladen",
+    "answer": "cool",
+    "type": "word"
+  },
+  {
+    "question": "vlažen",
+    "answer": "damp",
+    "type": "word"
+  },
+  {
+    "question": "Zemlja",
+    "answer": "Earth",
+    "type": "word"
+  },
+  {
+    "question": "vzhod",
+    "answer": "east",
+    "type": "word"
+  },
+  {
+    "question": "okolje",
+    "answer": "environment",
+    "type": "word"
+  },
+  {
+    "question": "polje",
+    "answer": "field",
+    "type": "word"
+  },
+  {
+    "question": "megleno",
+    "answer": "foggy",
+    "type": "word"
+  },
+  {
+    "question": "gozd",
+    "answer": "forest",
+    "type": "word"
+  },
+  {
+    "question": "trava",
+    "answer": "grass",
+    "type": "word"
+  },
+  {
+    "question": "vročina",
+    "answer": "heat",
+    "type": "word"
+  },
+  {
+    "question": "hrib / grič",
+    "answer": "hill",
+    "type": "word"
+  },
+  {
+    "question": "iglu",
+    "answer": "igloo",
+    "type": "word"
+  },
+  {
+    "question": "džungla",
+    "answer": "jungle",
+    "type": "word"
+  },
+  {
+    "question": "jezero",
+    "answer": "lake",
+    "type": "word"
+  },
+  {
+    "question": "dežela / kopno / pristati",
+    "answer": "land",
+    "type": "word"
+  },
+  {
+    "question": "listi",
+    "answer": "leaves",
+    "type": "word"
+  },
+  {
+    "question": "gora",
+    "answer": "mountain",
+    "type": "word"
+  },
+  {
+    "question": "gore",
+    "answer": "mountains",
+    "type": "word"
+  },
+  {
+    "question": "sever",
+    "answer": "north",
+    "type": "word"
+  },
+  {
+    "question": "palma",
+    "answer": "palm / palm tree",
+    "type": "word"
+  },
+  {
+    "question": "delno oblačno",
+    "answer": "partly cloudy",
+    "type": "phrase"
+  },
+  {
+    "question": "rastlina",
+    "answer": "plant",
+    "type": "word"
+  },
+  {
+    "question": "onesnaževati",
+    "answer": "pollute",
+    "type": "word"
+  },
+  {
+    "question": "dež",
+    "answer": "rain",
+    "type": "word"
+  },
+  {
+    "question": "reciklirati",
+    "answer": "recycle",
+    "type": "word"
+  },
+  {
+    "question": "reka",
+    "answer": "river",
+    "type": "word"
+  }
+]

@@ -1,0 +1,37 @@
+# Brihta-ANG: Hrana in pijača 2 (r5)
+# Vir: seznami besed G. Š., razvrstitev po temah.
+Naslov: Hrana in pijača 2
+Emoji: 🍎
+Skupina: r5
+Vrstni red: 3008
+
+cut the apple = narezati jabolko
+delicious = slasten
+dessert = sladica / posladek
+dinner = kosilo / večerja (glavni obrok dneva)
+doughnut = krof
+drink = pijača
+eat = jesti
+egg = jajce
+eggs = jajca
+fish and chips = ocvrta riba in krompirček
+fizzy drink = gazirana pijača
+fizzy drinks = gazirane pijače
+flavour = okus
+food = hrana
+fresh = svež
+fried = ocvrt
+fruit = sadje
+glazed = glaziran
+grain = pšenica / zrnje / žito
+grapes = grozdje
+gulp = požirek
+ham = gnjat / šunka
+hamburger = hamburger
+heat = segreti
+heat the oven = segreti pečico
+hot dog = vroča hrenovka v štručki
+ice cream = sladoled
+iced = oblit s sladkorjem
+jam = marmelada / džem
+jar = steklena posoda / kozarec

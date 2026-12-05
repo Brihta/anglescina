@@ -1,0 +1,152 @@
+[
+  {
+    "question": "dodati moko",
+    "answer": "add flour",
+    "type": "phrase"
+  },
+  {
+    "question": "jabolko",
+    "answer": "apple",
+    "type": "word"
+  },
+  {
+    "question": "jablana",
+    "answer": "apple tree",
+    "type": "phrase"
+  },
+  {
+    "question": "peči",
+    "answer": "bake",
+    "type": "word"
+  },
+  {
+    "question": "banana",
+    "answer": "banana",
+    "type": "word"
+  },
+  {
+    "question": "fižol",
+    "answer": "bean / beans",
+    "type": "word"
+  },
+  {
+    "question": "piškot / keks",
+    "answer": "biscuit / cookie",
+    "type": "word"
+  },
+  {
+    "question": "robida",
+    "answer": "blackberry",
+    "type": "word"
+  },
+  {
+    "question": "borovnica",
+    "answer": "blueberry",
+    "type": "word"
+  },
+  {
+    "question": "kruh",
+    "answer": "bread",
+    "type": "word"
+  },
+  {
+    "question": "zajtrk",
+    "answer": "breakfast",
+    "type": "word"
+  },
+  {
+    "question": "brokoli",
+    "answer": "broccoli",
+    "type": "word"
+  },
+  {
+    "question": "kolaček / žemlja",
+    "answer": "bun",
+    "type": "word"
+  },
+  {
+    "question": "maslo",
+    "answer": "butter",
+    "type": "word"
+  },
+  {
+    "question": "kolač / pecivo / torta",
+    "answer": "cake",
+    "type": "word"
+  },
+  {
+    "question": "sladkorna pena",
+    "answer": "candyfloss",
+    "type": "word"
+  },
+  {
+    "question": "korenček",
+    "answer": "carrot",
+    "type": "word"
+  },
+  {
+    "question": "korenje / korenček",
+    "answer": "carrots",
+    "type": "word"
+  },
+  {
+    "question": "sir",
+    "answer": "cheese",
+    "type": "word"
+  },
+  {
+    "question": "ocvrt krompirček (pomfri, čips)",
+    "answer": "chips",
+    "type": "word"
+  },
+  {
+    "question": "čokolada",
+    "answer": "chocolate",
+    "type": "word"
+  },
+  {
+    "question": "kokosov oreh",
+    "answer": "coconut",
+    "type": "word"
+  },
+  {
+    "question": "kava",
+    "answer": "coffee",
+    "type": "word"
+  },
+  {
+    "question": "zbirati hrano",
+    "answer": "collect food",
+    "type": "phrase"
+  },
+  {
+    "question": "koruza / žito / zrnje",
+    "answer": "corn",
+    "type": "word"
+  },
+  {
+    "question": "krema / nadev",
+    "answer": "cream",
+    "type": "word"
+  },
+  {
+    "question": "hrustljaj",
+    "answer": "crunch",
+    "type": "word"
+  },
+  {
+    "question": "kumara / kumarica",
+    "answer": "cucumber",
+    "type": "word"
+  },
+  {
+    "question": "skodelica",
+    "answer": "cup",
+    "type": "word"
+  },
+  {
+    "question": "kolaček",
+    "answer": "cupcake",
+    "type": "word"
+  }
+]

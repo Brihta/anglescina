@@ -1,0 +1,37 @@
+# Brihta-ANG: Dom 3 (r79)
+# Vir: seznami besed G. Š., razvrstitev po temah.
+Naslov: Dom 3
+Emoji: 🏠
+Skupina: r79
+Vrstni red: 5011
+
+launderette = pralnica
+laundry service = storitev pranja perila
+light = svetloba / luč
+living room = dnevna soba
+make my bed = postlati posteljo
+mess = nered
+mirror = ogledalo
+pillow = blazina
+pliers = klešče
+porch = veranda
+roof = streha
+roommate = sostanovalec
+saw = žaga
+semi-detached house = dvojček (hiša)
+shower = prha
+sink = umivalnik / korito
+sofa = kavč
+stairs = stopnice
+table = miza
+toilet = stranišče
+towel = brisača
+tree house = hiška na drevesu
+upstairs = zgoraj
+vase = vaza
+wall = zid / stena
+wardrobe = omara za obleke
+window = okno
+windowsill = okenska polica
+wood = les
+wooden = lesen

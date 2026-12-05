@@ -1,0 +1,36 @@
+# Brihta-ANG: Dom 1 (r79)
+# Vir: seznami besed G. Š., razvrstitev po temah.
+Naslov: Dom 1
+Emoji: 🏠
+Skupina: r79
+Vrstni red: 5011
+
+a damp towel = vlažna brisača
+a large cover = velik pokrov
+air conditioner = klimatska naprava
+armchair = fotelj
+attic = podstrešje
+balcony = balkon
+bathroom = kopalnica
+bed = postelja
+bed cover = posteljno pregrinjalo
+bedding = posteljnina
+blanket = odeja / prevleka
+bottle = steklenica
+bottles = steklenice
+bowl = skleda
+carpet = preproga
+chainsaw = motorna žaga
+chair = stol
+clock = ura
+close = zapreti
+close the window = zapreti okno
+coffee table = klubska mizica
+conditioner = balzam
+cooker = štedilnik
+corner = kot / vogal
+cupboard = omara
+curtains = zavese
+deck chair = ležalnik
+desk = pisalna miza
+detached house = samostojna hiša

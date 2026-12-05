@@ -1,0 +1,202 @@
+[
+  {
+    "question": "barva / barvati / pobarvati",
+    "answer": "colour",
+    "type": "word"
+  },
+  {
+    "question": "pika",
+    "answer": "spot",
+    "type": "word"
+  },
+  {
+    "question": "črna / črn",
+    "answer": "black",
+    "type": "word"
+  },
+  {
+    "question": "modra / moder",
+    "answer": "blue",
+    "type": "word"
+  },
+  {
+    "question": "rjava / rjav",
+    "answer": "brown",
+    "type": "word"
+  },
+  {
+    "question": "zlata / zlat",
+    "answer": "gold",
+    "type": "word"
+  },
+  {
+    "question": "zelena / zelen",
+    "answer": "green",
+    "type": "word"
+  },
+  {
+    "question": "siva / siv",
+    "answer": "grey",
+    "type": "word"
+  },
+  {
+    "question": "oranžna / oranžen / pomaranča",
+    "answer": "orange",
+    "type": "word"
+  },
+  {
+    "question": "roza / rožnata / rožnat",
+    "answer": "pink",
+    "type": "word"
+  },
+  {
+    "question": "vijolična / škrlaten / vijoličasto rdeč",
+    "answer": "purple",
+    "type": "word"
+  },
+  {
+    "question": "rdeča / rdeč",
+    "answer": "red",
+    "type": "word"
+  },
+  {
+    "question": "srebrna / srebrn",
+    "answer": "silver",
+    "type": "word"
+  },
+  {
+    "question": "bela / bel",
+    "answer": "white",
+    "type": "word"
+  },
+  {
+    "question": "rumena / rumen",
+    "answer": "yellow",
+    "type": "word"
+  },
+  {
+    "question": "Kakšne barve je tvoja papiga?",
+    "answer": "What colour is your parrot?",
+    "type": "sentence"
+  },
+  {
+    "question": "proga / črta",
+    "answer": "stripe",
+    "type": "word"
+  },
+  {
+    "question": "vijoličast / vijoličasta barva",
+    "answer": "violet",
+    "type": "word"
+  },
+  {
+    "question": "pisan / živobarven",
+    "answer": "colourful",
+    "type": "word"
+  },
+  {
+    "question": "temnorjav",
+    "answer": "dark brown",
+    "type": "phrase"
+  },
+  {
+    "question": "okrogel",
+    "answer": "round / circular",
+    "type": "word"
+  },
+  {
+    "question": "bel kot sneg",
+    "answer": "as white as snow",
+    "type": "phrase"
+  },
+  {
+    "question": "črn kot oglje",
+    "answer": "as black as coal",
+    "type": "phrase"
+  },
+  {
+    "question": "lik / oblika",
+    "answer": "shape",
+    "type": "word"
+  },
+  {
+    "question": "krog",
+    "answer": "circle",
+    "type": "word"
+  },
+  {
+    "question": "pravokotnik",
+    "answer": "rectangle",
+    "type": "word"
+  },
+  {
+    "question": "kvadrat / kvadraten",
+    "answer": "square",
+    "type": "word"
+  },
+  {
+    "question": "trikotnik",
+    "answer": "triangle",
+    "type": "word"
+  },
+  {
+    "question": "velik krog",
+    "answer": "a big circle",
+    "type": "phrase"
+  },
+  {
+    "question": "majhen krog",
+    "answer": "a small circle",
+    "type": "phrase"
+  },
+  {
+    "question": "velik kvadrat",
+    "answer": "a big square",
+    "type": "phrase"
+  },
+  {
+    "question": "majhen kvadrat",
+    "answer": "a small square",
+    "type": "phrase"
+  },
+  {
+    "question": "velik pravokotnik",
+    "answer": "a big rectangle",
+    "type": "phrase"
+  },
+  {
+    "question": "majhen pravokotnik",
+    "answer": "a small rectangle",
+    "type": "phrase"
+  },
+  {
+    "question": "velik trikotnik",
+    "answer": "a big triangle",
+    "type": "phrase"
+  },
+  {
+    "question": "majhen trikotnik",
+    "answer": "a small triangle",
+    "type": "phrase"
+  },
+  {
+    "question": "ovalen / jajčast",
+    "answer": "oval",
+    "type": "word"
+  },
+  {
+    "question": "pravokoten",
+    "answer": "rectangular",
+    "type": "word"
+  },
+  {
+    "question": "okrogle stvari",
+    "answer": "round things",
+    "type": "phrase"
+  },
+  {
+    "question": "trikoten",
+    "answer": "triangular",
+    "type": "word"
+  }
+]

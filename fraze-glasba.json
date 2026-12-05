@@ -1,0 +1,87 @@
+[
+  {
+    "question": "glasba",
+    "answer": "music",
+    "type": "word"
+  },
+  {
+    "question": "Kakšna glasba ti je všeč?",
+    "answer": "What sort of music do you like?",
+    "type": "sentence"
+  },
+  {
+    "question": "klasična glasba",
+    "answer": "classical music",
+    "type": "phrase"
+  },
+  {
+    "question": "ljudske pesmi",
+    "answer": "folk songs",
+    "type": "phrase"
+  },
+  {
+    "question": "violina",
+    "answer": "violin",
+    "type": "word"
+  },
+  {
+    "question": "električna kitara",
+    "answer": "electric guitar",
+    "type": "phrase"
+  },
+  {
+    "question": "klavir",
+    "answer": "piano",
+    "type": "word"
+  },
+  {
+    "question": "klaviatura",
+    "answer": "keyboard",
+    "type": "word"
+  },
+  {
+    "question": "klarinet",
+    "answer": "clarinet",
+    "type": "word"
+  },
+  {
+    "question": "trobenta",
+    "answer": "trumpet",
+    "type": "word"
+  },
+  {
+    "question": "saksofon",
+    "answer": "saxophone",
+    "type": "word"
+  },
+  {
+    "question": "tolkala",
+    "answer": "percussion instruments",
+    "type": "phrase"
+  },
+  {
+    "question": "orkester",
+    "answer": "orchestra",
+    "type": "word"
+  },
+  {
+    "question": "ritem",
+    "answer": "rhythm",
+    "type": "word"
+  },
+  {
+    "question": "melodija",
+    "answer": "melody",
+    "type": "word"
+  },
+  {
+    "question": "note",
+    "answer": "notes",
+    "type": "word"
+  },
+  {
+    "question": "skladatelj",
+    "answer": "composer",
+    "type": "word"
+  }
+]

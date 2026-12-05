@@ -1,0 +1,177 @@
+[
+  {
+    "question": "lisica / lisjak",
+    "answer": "fox",
+    "type": "word"
+  },
+  {
+    "question": "žaba",
+    "answer": "frog",
+    "type": "word"
+  },
+  {
+    "question": "gosi",
+    "answer": "geese",
+    "type": "word"
+  },
+  {
+    "question": "žirafa",
+    "answer": "giraffe",
+    "type": "word"
+  },
+  {
+    "question": "koza",
+    "answer": "goat",
+    "type": "word"
+  },
+  {
+    "question": "zlata ribica",
+    "answer": "goldfish",
+    "type": "word"
+  },
+  {
+    "question": "gos / goska",
+    "answer": "goose",
+    "type": "word"
+  },
+  {
+    "question": "hrček",
+    "answer": "hamster",
+    "type": "word"
+  },
+  {
+    "question": "kokoš / kura",
+    "answer": "hen",
+    "type": "word"
+  },
+  {
+    "question": "povodni konj",
+    "answer": "hippo",
+    "type": "word"
+  },
+  {
+    "question": "povodni konj / nilski konj",
+    "answer": "hippopotamus",
+    "type": "word"
+  },
+  {
+    "question": "kopito",
+    "answer": "hoof",
+    "type": "word"
+  },
+  {
+    "question": "kopita",
+    "answer": "hoofs",
+    "type": "word"
+  },
+  {
+    "question": "rog",
+    "answer": "horn",
+    "type": "word"
+  },
+  {
+    "question": "rogovi",
+    "answer": "horns",
+    "type": "word"
+  },
+  {
+    "question": "konj",
+    "answer": "horse",
+    "type": "word"
+  },
+  {
+    "question": "žuželka / mrčes",
+    "answer": "insect",
+    "type": "word"
+  },
+  {
+    "question": "kenguru",
+    "answer": "kangaroo",
+    "type": "word"
+  },
+  {
+    "question": "mucek / mucka",
+    "answer": "kitten",
+    "type": "word"
+  },
+  {
+    "question": "koala",
+    "answer": "koala",
+    "type": "word"
+  },
+  {
+    "question": "nesti (jajca)",
+    "answer": "lay",
+    "type": "word"
+  },
+  {
+    "question": "lev",
+    "answer": "lion",
+    "type": "word"
+  },
+  {
+    "question": "kuščar / martinček",
+    "answer": "lizard",
+    "type": "word"
+  },
+  {
+    "question": "griva",
+    "answer": "mane",
+    "type": "word"
+  },
+  {
+    "question": "miši",
+    "answer": "mice",
+    "type": "word"
+  },
+  {
+    "question": "pezdirk (majhna rečna riba)",
+    "answer": "minnow",
+    "type": "word"
+  },
+  {
+    "question": "opica",
+    "answer": "monkey",
+    "type": "word"
+  },
+  {
+    "question": "komar",
+    "answer": "mosquito",
+    "type": "word"
+  },
+  {
+    "question": "divja koza / gams",
+    "answer": "mountain goat",
+    "type": "phrase"
+  },
+  {
+    "question": "miš",
+    "answer": "mouse",
+    "type": "word"
+  },
+  {
+    "question": "noj",
+    "answer": "ostrich",
+    "type": "word"
+  },
+  {
+    "question": "sova",
+    "answer": "owl",
+    "type": "word"
+  },
+  {
+    "question": "panda",
+    "answer": "panda",
+    "type": "word"
+  },
+  {
+    "question": "panter",
+    "answer": "panther",
+    "type": "word"
+  },
+  {
+    "question": "papiga / papagaj",
+    "answer": "parrot",
+    "type": "word"
+  }
+]

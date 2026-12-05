@@ -1,0 +1,41 @@
+# Brihta-ANG: Družba in pojmi 4 (r79)
+# Vir: seznami besed G. Š., razvrstitev po temah.
+Naslov: Družba in pojmi 4
+Emoji: 🧭
+Skupina: r79
+Vrstni red: 5019
+
+honor = čast
+honour = čast / spoštovanje
+impact / influence = vpliv
+in jail = v zaporu
+inherited = podedovan
+instead = namesto tega
+insured = zavarovan
+intimidate = ustrahovati
+intrude = vdreti
+intruder = vsiljivec
+involved = vključen
+issue = težava / izdaja
+lack = pomanjkanje
+legacy = zapuščina
+liberty = svoboda
+life = življenje
+militia = milica (vojaška)
+nation = narod
+notice = obvestilo / opaziti
+occasion / opportunity = priložnost
+offer = ponudba / ponuditi
+offered = ponudil
+official = uraden
+officially = uradno
+on behalf of = v imenu
+opinion = mnenje
+oppressive = zatiralski
+order = naročiti / naročilo / urediti
+partition = pregrada / delitev
+pass = podaja / prehod / iti mimo
+patronise = pokroviteljsko ravnati
+population = prebivalstvo
+pound = funt
+presence = prisotnost

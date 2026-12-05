@@ -1,0 +1,24 @@
+# Brihta-ANG: Telo in zdravje (r4)
+# Vir: seznami besed G. Š., razvrstitev po temah.
+Naslov: Telo in zdravje
+Emoji: 🩺
+Skupina: r4
+Vrstni red: 2004
+
+feet = stopala / noge
+finger = prst (na roki)
+You are standing on your feet. = Stojiš na nogah.
+sick = slabo (biti slabo) / siliti na bruhanje
+I'm a little sick. = Malo mi je slabo.
+thumb = palec
+tummy = želodček / trebušček
+foot = stopalo / noga
+fingers = prsti
+leg = noga
+neck = vrat
+toe = prst (na nogi)
+arm = roka
+face = obraz / lice
+head = glava
+shoulder = rama
+nose = nos

@@ -1,0 +1,167 @@
+[
+  {
+    "question": "mucek",
+    "answer": "kitten",
+    "type": "word"
+  },
+  {
+    "question": "pikapolonica",
+    "answer": "ladybird",
+    "type": "word"
+  },
+  {
+    "question": "lev",
+    "answer": "lion",
+    "type": "word"
+  },
+  {
+    "question": "kuščar",
+    "answer": "lizard",
+    "type": "word"
+  },
+  {
+    "question": "opica",
+    "answer": "monkey",
+    "type": "word"
+  },
+  {
+    "question": "miš",
+    "answer": "mouse",
+    "type": "word"
+  },
+  {
+    "question": "slavček",
+    "answer": "nightingale",
+    "type": "word"
+  },
+  {
+    "question": "hobotnica",
+    "answer": "octopus",
+    "type": "word"
+  },
+  {
+    "question": "noj",
+    "answer": "ostrich",
+    "type": "word"
+  },
+  {
+    "question": "sova",
+    "answer": "owl",
+    "type": "word"
+  },
+  {
+    "question": "papiga",
+    "answer": "parrot",
+    "type": "word"
+  },
+  {
+    "question": "šapa",
+    "answer": "paw",
+    "type": "word"
+  },
+  {
+    "question": "pingvin",
+    "answer": "penguin",
+    "type": "word"
+  },
+  {
+    "question": "hišni ljubljenček",
+    "answer": "pet",
+    "type": "word"
+  },
+  {
+    "question": "prašič",
+    "answer": "pig",
+    "type": "word"
+  },
+  {
+    "question": "zajec",
+    "answer": "rabbit",
+    "type": "word"
+  },
+  {
+    "question": "podgana",
+    "answer": "rat",
+    "type": "word"
+  },
+  {
+    "question": "nosorog",
+    "answer": "rhino / rhinoceros",
+    "type": "word"
+  },
+  {
+    "question": "luske",
+    "answer": "scales",
+    "type": "word"
+  },
+  {
+    "question": "škorpijon",
+    "answer": "scorpion",
+    "type": "word"
+  },
+  {
+    "question": "morski pes",
+    "answer": "shark",
+    "type": "word"
+  },
+  {
+    "question": "veverica",
+    "answer": "squirrel",
+    "type": "word"
+  },
+  {
+    "question": "rep",
+    "answer": "tail",
+    "type": "word"
+  },
+  {
+    "question": "tiger",
+    "answer": "tiger",
+    "type": "word"
+  },
+  {
+    "question": "kopenska želva",
+    "answer": "tortoise",
+    "type": "word"
+  },
+  {
+    "question": "puran",
+    "answer": "turkey",
+    "type": "word"
+  },
+  {
+    "question": "želva",
+    "answer": "turtle",
+    "type": "word"
+  },
+  {
+    "question": "samorog",
+    "answer": "unicorn",
+    "type": "word"
+  },
+  {
+    "question": "veterinar",
+    "answer": "vet / veterinarian",
+    "type": "word"
+  },
+  {
+    "question": "kit",
+    "answer": "whale",
+    "type": "word"
+  },
+  {
+    "question": "krilo",
+    "answer": "wing",
+    "type": "word"
+  },
+  {
+    "question": "zebra",
+    "answer": "zebra",
+    "type": "word"
+  },
+  {
+    "question": "oskrbnik živalskega vrta",
+    "answer": "zookeeper",
+    "type": "word"
+  }
+]

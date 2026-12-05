@@ -1,0 +1,147 @@
+[
+  {
+    "question": "rokav",
+    "answer": "sleeve",
+    "type": "word"
+  },
+  {
+    "question": "copati",
+    "answer": "slippers",
+    "type": "word"
+  },
+  {
+    "question": "športni copati / superge",
+    "answer": "sneakers",
+    "type": "word"
+  },
+  {
+    "question": "nogavice",
+    "answer": "socks",
+    "type": "word"
+  },
+  {
+    "question": "športna torba",
+    "answer": "sports bag",
+    "type": "phrase"
+  },
+  {
+    "question": "športna oprema",
+    "answer": "sports kit",
+    "type": "phrase"
+  },
+  {
+    "question": "obleka (moška)",
+    "answer": "suit",
+    "type": "word"
+  },
+  {
+    "question": "sončna očala",
+    "answer": "sunglasses",
+    "type": "word"
+  },
+  {
+    "question": "naramnice (za hlače)",
+    "answer": "suspenders",
+    "type": "word"
+  },
+  {
+    "question": "pulover iz trenirke",
+    "answer": "sweatshirt",
+    "type": "word"
+  },
+  {
+    "question": "kopalne hlače",
+    "answer": "swimming trunks / swimming-trunks",
+    "type": "phrase"
+  },
+  {
+    "question": "kopalke",
+    "answer": "swimsuit",
+    "type": "word"
+  },
+  {
+    "question": "majica s kratkimi rokavi",
+    "answer": "T-shirt",
+    "type": "word"
+  },
+  {
+    "question": "športni čevlji / športni copati",
+    "answer": "tennis shoes",
+    "type": "phrase"
+  },
+  {
+    "question": "kravata",
+    "answer": "tie",
+    "type": "word"
+  },
+  {
+    "question": "hlačne nogavice",
+    "answer": "tights",
+    "type": "word"
+  },
+  {
+    "question": "trenirka",
+    "answer": "tracksuit",
+    "type": "word"
+  },
+  {
+    "question": "športni copati / superge / športni čevlji",
+    "answer": "trainers",
+    "type": "word"
+  },
+  {
+    "question": "ženska obleka s hlačami",
+    "answer": "trouser suit",
+    "type": "phrase"
+  },
+  {
+    "question": "hlače",
+    "answer": "trousers",
+    "type": "word"
+  },
+  {
+    "question": "spodnje hlače",
+    "answer": "underpants",
+    "type": "word"
+  },
+  {
+    "question": "uniforma",
+    "answer": "uniform",
+    "type": "word"
+  },
+  {
+    "question": "oblačila za oba spola",
+    "answer": "unisex clothes",
+    "type": "phrase"
+  },
+  {
+    "question": "spodnja majica",
+    "answer": "vest",
+    "type": "word"
+  },
+  {
+    "question": "telovnik",
+    "answer": "waistcoat",
+    "type": "word"
+  },
+  {
+    "question": "denarnica",
+    "answer": "wallet",
+    "type": "word"
+  },
+  {
+    "question": "gledati / ročna ura",
+    "answer": "watch",
+    "type": "word"
+  },
+  {
+    "question": "zadrga",
+    "answer": "zip",
+    "type": "word"
+  },
+  {
+    "question": "zapeti zadrgo",
+    "answer": "zip the zip",
+    "type": "phrase"
+  }
+]

@@ -1,0 +1,182 @@
+[
+  {
+    "question": "dvojna šolska ura / dvojna ura",
+    "answer": "a double period",
+    "type": "phrase"
+  },
+  {
+    "question": "ocena točnosti",
+    "answer": "accuracy score",
+    "type": "phrase"
+  },
+  {
+    "question": "pridevnik",
+    "answer": "adjective",
+    "type": "word"
+  },
+  {
+    "question": "prislov",
+    "answer": "adverb",
+    "type": "word"
+  },
+  {
+    "question": "likovna umetnost",
+    "answer": "Art",
+    "type": "word"
+  },
+  {
+    "question": "članek",
+    "answer": "article",
+    "type": "word"
+  },
+  {
+    "question": "knjige",
+    "answer": "books",
+    "type": "word"
+  },
+  {
+    "question": "poglavje",
+    "answer": "chapter",
+    "type": "word"
+  },
+  {
+    "question": "stolpec / steber",
+    "answer": "column",
+    "type": "word"
+  },
+  {
+    "question": "dokončaj zgodbo",
+    "answer": "complete the story",
+    "type": "phrase"
+  },
+  {
+    "question": "računalništvo",
+    "answer": "Computing",
+    "type": "word"
+  },
+  {
+    "question": "kuhanje",
+    "answer": "Cookery",
+    "type": "word"
+  },
+  {
+    "question": "dnevnik",
+    "answer": "diary",
+    "type": "word"
+  },
+  {
+    "question": "slovar",
+    "answer": "dictionary",
+    "type": "word"
+  },
+  {
+    "question": "risati",
+    "answer": "draw",
+    "type": "word"
+  },
+  {
+    "question": "prazna vrstica",
+    "answer": "empty row",
+    "type": "phrase"
+  },
+  {
+    "question": "angleščina",
+    "answer": "English",
+    "type": "word"
+  },
+  {
+    "question": "tekočnost",
+    "answer": "fluency",
+    "type": "word"
+  },
+  {
+    "question": "tuji jezik",
+    "answer": "foreign language",
+    "type": "phrase"
+  },
+  {
+    "question": "francoščina",
+    "answer": "French",
+    "type": "word"
+  },
+  {
+    "question": "tečaj francoščine",
+    "answer": "French classes",
+    "type": "phrase"
+  },
+  {
+    "question": "geografija",
+    "answer": "Geography",
+    "type": "word"
+  },
+  {
+    "question": "nemščina",
+    "answer": "German",
+    "type": "word"
+  },
+  {
+    "question": "iti v šolo",
+    "answer": "go to school",
+    "type": "phrase"
+  },
+  {
+    "question": "imeti pouk",
+    "answer": "have lessons",
+    "type": "phrase"
+  },
+  {
+    "question": "naslovi",
+    "answer": "headings",
+    "type": "word"
+  },
+  {
+    "question": "zgodovina",
+    "answer": "History",
+    "type": "word"
+  },
+  {
+    "question": "opravil sem",
+    "answer": "I passed",
+    "type": "phrase"
+  },
+  {
+    "question": "znanje",
+    "answer": "knowledge",
+    "type": "word"
+  },
+  {
+    "question": "jezik",
+    "answer": "language",
+    "type": "word"
+  },
+  {
+    "question": "učiti se",
+    "answer": "learn / study",
+    "type": "word"
+  },
+  {
+    "question": "pismo / črka",
+    "answer": "letter",
+    "type": "word"
+  },
+  {
+    "question": "matematika",
+    "answer": "Maths",
+    "type": "word"
+  },
+  {
+    "question": "oglasna deska",
+    "answer": "message board",
+    "type": "phrase"
+  },
+  {
+    "question": "glasba",
+    "answer": "Music",
+    "type": "word"
+  },
+  {
+    "question": "opomba",
+    "answer": "note",
+    "type": "word"
+  }
+]

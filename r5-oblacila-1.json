@@ -1,0 +1,167 @@
+[
+  {
+    "question": "kopalke",
+    "answer": "bathing suit / swimsuit / trunks",
+    "type": "phrase"
+  },
+  {
+    "question": "pas",
+    "answer": "belt",
+    "type": "word"
+  },
+  {
+    "question": "bluza",
+    "answer": "blouse",
+    "type": "word"
+  },
+  {
+    "question": "škorenj / visok čevelj",
+    "answer": "boot",
+    "type": "word"
+  },
+  {
+    "question": "škornji",
+    "answer": "boots",
+    "type": "word"
+  },
+  {
+    "question": "gumb / zapeti gumbe",
+    "answer": "button",
+    "type": "word"
+  },
+  {
+    "question": "kapa (s ščitnikom) / čepica",
+    "answer": "cap",
+    "type": "word"
+  },
+  {
+    "question": "modna pista",
+    "answer": "catwalk",
+    "type": "word"
+  },
+  {
+    "question": "oblačila / obleka",
+    "answer": "clothes",
+    "type": "word"
+  },
+  {
+    "question": "plašč / suknjič",
+    "answer": "coat",
+    "type": "word"
+  },
+  {
+    "question": "(ženska) obleka / obleči (se)",
+    "answer": "dress",
+    "type": "word"
+  },
+  {
+    "question": "lepo se obleči",
+    "answer": "dress up",
+    "type": "phrase"
+  },
+  {
+    "question": "oblečen",
+    "answer": "dressed",
+    "type": "word"
+  },
+  {
+    "question": "moda",
+    "answer": "fashion",
+    "type": "word"
+  },
+  {
+    "question": "modna revija",
+    "answer": "fashion show",
+    "type": "phrase"
+  },
+  {
+    "question": "obutev",
+    "answer": "footwear",
+    "type": "word"
+  },
+  {
+    "question": "rokavica",
+    "answer": "glove",
+    "type": "word"
+  },
+  {
+    "question": "rokavice",
+    "answer": "gloves",
+    "type": "word"
+  },
+  {
+    "question": "(ročna) torbica",
+    "answer": "handbag",
+    "type": "word"
+  },
+  {
+    "question": "klobuk / klobuček",
+    "answer": "hat",
+    "type": "word"
+  },
+  {
+    "question": "ruta",
+    "answer": "headscarf",
+    "type": "word"
+  },
+  {
+    "question": "pokrivalo",
+    "answer": "headwear",
+    "type": "word"
+  },
+  {
+    "question": "kapuca",
+    "answer": "hood",
+    "type": "word"
+  },
+  {
+    "question": "jopič / suknjič",
+    "answer": "jacket",
+    "type": "word"
+  },
+  {
+    "question": "kavbojke",
+    "answer": "jeans",
+    "type": "word"
+  },
+  {
+    "question": "dolg plašč",
+    "answer": "long coat",
+    "type": "phrase"
+  },
+  {
+    "question": "palčnik / palčna rokavica",
+    "answer": "mitten",
+    "type": "word"
+  },
+  {
+    "question": "palčniki",
+    "answer": "mittens",
+    "type": "word"
+  },
+  {
+    "question": "verižica",
+    "answer": "necklace",
+    "type": "word"
+  },
+  {
+    "question": "spalna srajca",
+    "answer": "nightgown",
+    "type": "word"
+  },
+  {
+    "question": "moška pižama",
+    "answer": "nightshirt",
+    "type": "word"
+  },
+  {
+    "question": "pulover",
+    "answer": "pullover",
+    "type": "word"
+  },
+  {
+    "question": "zavlačevati / motiti / sleči",
+    "answer": "put off",
+    "type": "phrase"
+  }
+]

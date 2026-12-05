@@ -1,0 +1,147 @@
+[
+  {
+    "question": "žirafa",
+    "answer": "giraffe",
+    "type": "word"
+  },
+  {
+    "question": "Imam domačo žival.",
+    "answer": "I've got a pet.",
+    "type": "sentence"
+  },
+  {
+    "question": "leopard",
+    "answer": "leopard",
+    "type": "word"
+  },
+  {
+    "question": "domača žival / hišni ljubljenček",
+    "answer": "pet",
+    "type": "word"
+  },
+  {
+    "question": "Imam veliko domačih živali.",
+    "answer": "I've got lots of pets.",
+    "type": "sentence"
+  },
+  {
+    "question": "presti (mačka)",
+    "answer": "purr",
+    "type": "word"
+  },
+  {
+    "question": "mucka",
+    "answer": "pussy",
+    "type": "word"
+  },
+  {
+    "question": "muca / mucka / muci",
+    "answer": "pussy cat",
+    "type": "phrase"
+  },
+  {
+    "question": "ovca / ovce",
+    "answer": "sheep",
+    "type": "word"
+  },
+  {
+    "question": "kača kot hišni ljubljenček",
+    "answer": "a pet snake",
+    "type": "phrase"
+  },
+  {
+    "question": "zajček",
+    "answer": "bunny",
+    "type": "word"
+  },
+  {
+    "question": "gnezdo",
+    "answer": "nest",
+    "type": "word"
+  },
+  {
+    "question": "povodni konj",
+    "answer": "hippo",
+    "type": "word"
+  },
+  {
+    "question": "severni jelen",
+    "answer": "reindeer",
+    "type": "word"
+  },
+  {
+    "question": "taščica",
+    "answer": "robin",
+    "type": "word"
+  },
+  {
+    "question": "medved",
+    "answer": "bear",
+    "type": "word"
+  },
+  {
+    "question": "kost",
+    "answer": "bone",
+    "type": "word"
+  },
+  {
+    "question": "Pes gloda kost.",
+    "answer": "The dog is chewing a bone.",
+    "type": "sentence"
+  },
+  {
+    "question": "vratca za muco / vratca za mačko",
+    "answer": "cat flap",
+    "type": "phrase"
+  },
+  {
+    "question": "loviti",
+    "answer": "catch",
+    "type": "word"
+  },
+  {
+    "question": "loviti miši",
+    "answer": "catch mice",
+    "type": "phrase"
+  },
+  {
+    "question": "miši",
+    "answer": "mice",
+    "type": "word"
+  },
+  {
+    "question": "rep",
+    "answer": "tail",
+    "type": "word"
+  },
+  {
+    "question": "Ima črn rep.",
+    "answer": "She's got a black tail.",
+    "type": "sentence"
+  },
+  {
+    "question": "pasja uta",
+    "answer": "dog house",
+    "type": "phrase"
+  },
+  {
+    "question": "jež",
+    "answer": "hedgehog",
+    "type": "word"
+  },
+  {
+    "question": "kužek",
+    "answer": "puppy",
+    "type": "word"
+  },
+  {
+    "question": "skozi vratca za mačko",
+    "answer": "through the cat flap",
+    "type": "phrase"
+  },
+  {
+    "question": "gos",
+    "answer": "goose",
+    "type": "word"
+  }
+]

@@ -1,0 +1,45 @@
+# Brihta-ANG: Lastnosti in občutki 1 (r4)
+# Vir: seznami besed G. Š., razvrstitev po temah.
+Naslov: Lastnosti in občutki 1
+Emoji: 😊
+Skupina: r4
+Vrstni red: 2016
+
+small / little = majhen
+sad = žalosten / nesrečen
+beautiful = lep / čudovit / krasen
+great = izreden / krasen / sijajen
+nice = prijeten / lep / lepo
+crazy = nor / prismojen
+alone = sam
+asleep = speč
+best = najboljši
+cool = kul / dober / super
+easy = lahek / enostaven
+favourite = najljubši
+funny = zabaven / smešen
+glad = vesel / zadovoljen
+good = dober
+lovely = lep / čudovit / ljubek
+big = velik
+happy = vesel / srečen / zadovoljen
+old = star
+long = dolg
+loud = glasen / glasno / hrupen
+afraid = prestrašen / boječ
+I'm afraid of spiders. = Bojim se pajkov. / Strah me je pajkov.
+bright = živobarven / pisan / bleščeč
+famous = znan / slaven
+hungry = lačen
+tired = utrujen / izčrpan
+fast = hiter / hitro
+slow = počasen
+fat = debel
+thin = suh / tanek
+young = mlad
+new = nov
+tall = visok
+short = nizek / kratek / majhen (po velikosti)
+closed = zaprt
+brave = pogumen / hraber / junaški
+dry = suh

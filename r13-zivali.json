@@ -1,0 +1,167 @@
+[
+  {
+    "question": "živali na kmetiji",
+    "answer": "farm animals",
+    "type": "phrase"
+  },
+  {
+    "question": "krava",
+    "answer": "cow",
+    "type": "word"
+  },
+  {
+    "question": "prašič",
+    "answer": "pig",
+    "type": "word"
+  },
+  {
+    "question": "konj",
+    "answer": "horse",
+    "type": "word"
+  },
+  {
+    "question": "ovca",
+    "answer": "sheep",
+    "type": "word"
+  },
+  {
+    "question": "koza",
+    "answer": "goat",
+    "type": "word"
+  },
+  {
+    "question": "kokoš",
+    "answer": "hen",
+    "type": "word"
+  },
+  {
+    "question": "petelin",
+    "answer": "rooster",
+    "type": "word"
+  },
+  {
+    "question": "piščanec",
+    "answer": "chicken",
+    "type": "word"
+  },
+  {
+    "question": "raca",
+    "answer": "duck",
+    "type": "word"
+  },
+  {
+    "question": "pes",
+    "answer": "dog",
+    "type": "word"
+  },
+  {
+    "question": "kuža / mladiček",
+    "answer": "puppy",
+    "type": "word"
+  },
+  {
+    "question": "mačka",
+    "answer": "cat",
+    "type": "word"
+  },
+  {
+    "question": "miš",
+    "answer": "mouse",
+    "type": "word"
+  },
+  {
+    "question": "zlata ribica",
+    "answer": "goldfish",
+    "type": "word"
+  },
+  {
+    "question": "zajec",
+    "answer": "rabbit",
+    "type": "word"
+  },
+  {
+    "question": "jež",
+    "answer": "hedgehog",
+    "type": "word"
+  },
+  {
+    "question": "lisica",
+    "answer": "fox",
+    "type": "word"
+  },
+  {
+    "question": "medved",
+    "answer": "bear",
+    "type": "word"
+  },
+  {
+    "question": "sova",
+    "answer": "owl",
+    "type": "word"
+  },
+  {
+    "question": "žaba",
+    "answer": "frog",
+    "type": "word"
+  },
+  {
+    "question": "ptica",
+    "answer": "bird",
+    "type": "word"
+  },
+  {
+    "question": "netopir",
+    "answer": "bat",
+    "type": "word"
+  },
+  {
+    "question": "pajek",
+    "answer": "spider",
+    "type": "word"
+  },
+  {
+    "question": "živali v živalskem vrtu",
+    "answer": "zoo animals",
+    "type": "phrase"
+  },
+  {
+    "question": "slon",
+    "answer": "elephant",
+    "type": "word"
+  },
+  {
+    "question": "kača",
+    "answer": "snake",
+    "type": "word"
+  },
+  {
+    "question": "žirafa",
+    "answer": "giraffe",
+    "type": "word"
+  },
+  {
+    "question": "kamela",
+    "answer": "camel",
+    "type": "word"
+  },
+  {
+    "question": "lev",
+    "answer": "lion",
+    "type": "word"
+  },
+  {
+    "question": "tiger",
+    "answer": "tiger",
+    "type": "word"
+  },
+  {
+    "question": "zebra",
+    "answer": "zebra",
+    "type": "word"
+  },
+  {
+    "question": "opica",
+    "answer": "monkey",
+    "type": "word"
+  }
+]

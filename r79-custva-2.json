@@ -1,0 +1,187 @@
+[
+  {
+    "question": "umazan",
+    "answer": "filthy",
+    "type": "word"
+  },
+  {
+    "question": "prijazen",
+    "answer": "friendly",
+    "type": "word"
+  },
+  {
+    "question": "besen",
+    "answer": "furious",
+    "type": "word"
+  },
+  {
+    "question": "velikan / ogromen",
+    "answer": "giant",
+    "type": "word"
+  },
+  {
+    "question": "vesel",
+    "answer": "glad",
+    "type": "word"
+  },
+  {
+    "question": "dober",
+    "answer": "good",
+    "type": "word"
+  },
+  {
+    "question": "odličen / velik",
+    "answer": "great",
+    "type": "word"
+  },
+  {
+    "question": "žalost",
+    "answer": "grief / sorrow",
+    "type": "word"
+  },
+  {
+    "question": "srečen",
+    "answer": "happy",
+    "type": "word"
+  },
+  {
+    "question": "priden",
+    "answer": "hard-working",
+    "type": "word"
+  },
+  {
+    "question": "grozen / strašen",
+    "answer": "horrible",
+    "type": "word"
+  },
+  {
+    "question": "vroč",
+    "answer": "hot",
+    "type": "word"
+  },
+  {
+    "question": "ogromen",
+    "answer": "huge",
+    "type": "word"
+  },
+  {
+    "question": "namišljen",
+    "answer": "imaginary",
+    "type": "word"
+  },
+  {
+    "question": "dovzeten",
+    "answer": "impressionable",
+    "type": "word"
+  },
+  {
+    "question": "neverjeten",
+    "answer": "incredible",
+    "type": "word"
+  },
+  {
+    "question": "zanimiv",
+    "answer": "interesting",
+    "type": "word"
+  },
+  {
+    "question": "znan",
+    "answer": "known",
+    "type": "word"
+  },
+  {
+    "question": "len",
+    "answer": "lazy",
+    "type": "word"
+  },
+  {
+    "question": "živahen",
+    "answer": "lively",
+    "type": "word"
+  },
+  {
+    "question": "razpoloženje",
+    "answer": "mood",
+    "type": "word"
+  },
+  {
+    "question": "nihanje razpoloženja",
+    "answer": "mood swings",
+    "type": "phrase"
+  },
+  {
+    "question": "muhast",
+    "answer": "moody",
+    "type": "word"
+  },
+  {
+    "question": "nem",
+    "answer": "mute",
+    "type": "word"
+  },
+  {
+    "question": "ozek",
+    "answer": "narrow",
+    "type": "word"
+  },
+  {
+    "question": "grd / zoprn",
+    "answer": "nasty",
+    "type": "word"
+  },
+  {
+    "question": "živčen",
+    "answer": "nervous",
+    "type": "word"
+  },
+  {
+    "question": "lep / prijeten",
+    "answer": "nice",
+    "type": "word"
+  },
+  {
+    "question": "hrupen",
+    "answer": "noisy",
+    "type": "word"
+  },
+  {
+    "question": "lasten",
+    "answer": "own",
+    "type": "word"
+  },
+  {
+    "question": "poseben",
+    "answer": "particular",
+    "type": "word"
+  },
+  {
+    "question": "igriv",
+    "answer": "playful",
+    "type": "word"
+  },
+  {
+    "question": "hitro",
+    "answer": "quickly",
+    "type": "word"
+  },
+  {
+    "question": "tih",
+    "answer": "quiet",
+    "type": "word"
+  },
+  {
+    "question": "tiho",
+    "answer": "quietly",
+    "type": "word"
+  },
+  {
+    "question": "precej visok",
+    "answer": "quite tall",
+    "type": "phrase"
+  },
+  {
+    "question": "redek",
+    "answer": "rare",
+    "type": "word"
+  }
+]

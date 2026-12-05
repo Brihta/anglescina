@@ -1,0 +1,28 @@
+# Brihta-ANG: Prosti čas in šport 1 (r5)
+# Vir: seznami besed G. Š., razvrstitev po temah.
+Naslov: Prosti čas in šport 1
+Emoji: ⚽
+Skupina: r5
+Vrstni red: 3014
+
+basketball = košarka
+climb trees = plezati po drevesih
+dice = igralna kocka
+fable = basen
+fishing rod = ribiška palica
+fly a kite = spuščati zmaja
+football = nogomet
+fun = zabava / razvedrilo
+game = igra
+go for a swim = iti na plavanje
+go for a walk = iti na sprehod
+guitar = kitara
+gym = telovadba / telesna vzgoja
+ice skate = drsanje
+joke = šala
+jump from tree to tree = skakati z drevesa na drevo
+karate = karate
+kite = papirnati zmaj
+Little Red Riding Hood = Rdeča kapica
+open-air = na prostem
+painting = slika

@@ -1,0 +1,152 @@
+[
+  {
+    "question": "vljuden",
+    "answer": "polite",
+    "type": "word"
+  },
+  {
+    "question": "ponosen",
+    "answer": "proud",
+    "type": "word"
+  },
+  {
+    "question": "točen",
+    "answer": "punctual",
+    "type": "word"
+  },
+  {
+    "question": "zmeden / zbegan",
+    "answer": "puzzled",
+    "type": "word"
+  },
+  {
+    "question": "tih / miren",
+    "answer": "quiet",
+    "type": "word"
+  },
+  {
+    "question": "pripravljen",
+    "answer": "ready",
+    "type": "word"
+  },
+  {
+    "question": "iznajdljiv",
+    "answer": "resourceful",
+    "type": "word"
+  },
+  {
+    "question": "žalosten",
+    "answer": "sad",
+    "type": "word"
+  },
+  {
+    "question": "prestrašen",
+    "answer": "scared",
+    "type": "word"
+  },
+  {
+    "question": "sebičen",
+    "answer": "selfish",
+    "type": "word"
+  },
+  {
+    "question": "resen",
+    "answer": "serious",
+    "type": "word"
+  },
+  {
+    "question": "kratek / nizek",
+    "answer": "short",
+    "type": "word"
+  },
+  {
+    "question": "sramežljiv",
+    "answer": "shy",
+    "type": "word"
+  },
+  {
+    "question": "neumen / smešen",
+    "answer": "silly",
+    "type": "word"
+  },
+  {
+    "question": "počasen",
+    "answer": "slow",
+    "type": "word"
+  },
+  {
+    "question": "majhen",
+    "answer": "small",
+    "type": "word"
+  },
+  {
+    "question": "pameten",
+    "answer": "smart",
+    "type": "word"
+  },
+  {
+    "question": "družaben",
+    "answer": "sociable",
+    "type": "word"
+  },
+  {
+    "question": "pod stresom",
+    "answer": "stressed out",
+    "type": "phrase"
+  },
+  {
+    "question": "strog",
+    "answer": "strict",
+    "type": "word"
+  },
+  {
+    "question": "močan",
+    "answer": "strong",
+    "type": "word"
+  },
+  {
+    "question": "zgovoren",
+    "answer": "talkative",
+    "type": "word"
+  },
+  {
+    "question": "visok",
+    "answer": "tall",
+    "type": "word"
+  },
+  {
+    "question": "suh / tanek / vitek",
+    "answer": "thin",
+    "type": "word"
+  },
+  {
+    "question": "zaupanja vreden",
+    "answer": "trustworthy",
+    "type": "word"
+  },
+  {
+    "question": "razumevajoč",
+    "answer": "understanding",
+    "type": "word"
+  },
+  {
+    "question": "nenavaden",
+    "answer": "unusual",
+    "type": "word"
+  },
+  {
+    "question": "bili smo pod stresom",
+    "answer": "we were stressed out",
+    "type": "phrase"
+  },
+  {
+    "question": "šibek",
+    "answer": "weak",
+    "type": "word"
+  },
+  {
+    "question": "divji",
+    "answer": "wild",
+    "type": "word"
+  }
+]

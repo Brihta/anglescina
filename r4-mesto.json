@@ -1,0 +1,57 @@
+[
+  {
+    "question": "trg / tržnica",
+    "answer": "market",
+    "type": "word"
+  },
+  {
+    "question": "Grem / Odhajam na tržnico.",
+    "answer": "I'm going to the market.",
+    "type": "sentence"
+  },
+  {
+    "question": "naslov",
+    "answer": "address",
+    "type": "word"
+  },
+  {
+    "question": "pot / cesta / ulica",
+    "answer": "lane",
+    "type": "word"
+  },
+  {
+    "question": "policija",
+    "answer": "police",
+    "type": "word"
+  },
+  {
+    "question": "grad",
+    "answer": "castle",
+    "type": "word"
+  },
+  {
+    "question": "kraj / mesto",
+    "answer": "place",
+    "type": "word"
+  },
+  {
+    "question": "skavt",
+    "answer": "scout",
+    "type": "word"
+  },
+  {
+    "question": "blagajna (v trgovini)",
+    "answer": "cash desk",
+    "type": "phrase"
+  },
+  {
+    "question": "So pri izhodu.",
+    "answer": "They are at the gate.",
+    "type": "sentence"
+  },
+  {
+    "question": "mesto",
+    "answer": "town",
+    "type": "word"
+  }
+]

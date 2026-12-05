@@ -1,0 +1,157 @@
+[
+  {
+    "question": "košara",
+    "answer": "basket",
+    "type": "word"
+  },
+  {
+    "question": "postelja",
+    "answer": "bed",
+    "type": "word"
+  },
+  {
+    "question": "škatla",
+    "answer": "box",
+    "type": "word"
+  },
+  {
+    "question": "sveženj / butara",
+    "answer": "bundle",
+    "type": "word"
+  },
+  {
+    "question": "klet",
+    "answer": "cellar",
+    "type": "word"
+  },
+  {
+    "question": "stol",
+    "answer": "chair",
+    "type": "word"
+  },
+  {
+    "question": "kot / vogal",
+    "answer": "corner",
+    "type": "word"
+  },
+  {
+    "question": "hišica / koča",
+    "answer": "cottage",
+    "type": "word"
+  },
+  {
+    "question": "predal",
+    "answer": "drawer",
+    "type": "word"
+  },
+  {
+    "question": "tla",
+    "answer": "floor",
+    "type": "word"
+  },
+  {
+    "question": "hladilnik",
+    "answer": "fridge / refrigerator",
+    "type": "word"
+  },
+  {
+    "question": "vrt",
+    "answer": "garden",
+    "type": "word"
+  },
+  {
+    "question": "kavelj / obesiti / trnek",
+    "answer": "hook",
+    "type": "word"
+  },
+  {
+    "question": "likati",
+    "answer": "iron",
+    "type": "word"
+  },
+  {
+    "question": "ključavnica",
+    "answer": "keyhole",
+    "type": "word"
+  },
+  {
+    "question": "lestev",
+    "answer": "ladder",
+    "type": "word"
+  },
+  {
+    "question": "predpražnik / manjša preproga",
+    "answer": "mat",
+    "type": "word"
+  },
+  {
+    "question": "vžigalična škatla",
+    "answer": "matchbox",
+    "type": "word"
+  },
+  {
+    "question": "ogledalo / zrcalo",
+    "answer": "mirror",
+    "type": "word"
+  },
+  {
+    "question": "šipa / okensko steklo",
+    "answer": "pane",
+    "type": "word"
+  },
+  {
+    "question": "blazina",
+    "answer": "pillow",
+    "type": "word"
+  },
+  {
+    "question": "soba",
+    "answer": "room",
+    "type": "word"
+  },
+  {
+    "question": "polica",
+    "answer": "shelf",
+    "type": "word"
+  },
+  {
+    "question": "police",
+    "answer": "shelves",
+    "type": "word"
+  },
+  {
+    "question": "čist / urejen / pospravljen",
+    "answer": "tidy",
+    "type": "word"
+  },
+  {
+    "question": "past / mišelovka",
+    "answer": "trap",
+    "type": "word"
+  },
+  {
+    "question": "neurejen / v neredu / razmetan",
+    "answer": "untidy",
+    "type": "word"
+  },
+  {
+    "question": "garderobna omara",
+    "answer": "wardrobe",
+    "type": "word"
+  },
+  {
+    "question": "vrv za obešanje perila",
+    "answer": "washing line",
+    "type": "phrase"
+  },
+  {
+    "question": "okensko steklo",
+    "answer": "window pane",
+    "type": "phrase"
+  },
+  {
+    "question": "dvorišče",
+    "answer": "yard",
+    "type": "word"
+  }
+]

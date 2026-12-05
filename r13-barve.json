@@ -1,0 +1,107 @@
+[
+  {
+    "question": "rdeča",
+    "answer": "red",
+    "type": "word"
+  },
+  {
+    "question": "oranžna",
+    "answer": "orange",
+    "type": "word"
+  },
+  {
+    "question": "rumena",
+    "answer": "yellow",
+    "type": "word"
+  },
+  {
+    "question": "zelena",
+    "answer": "green",
+    "type": "word"
+  },
+  {
+    "question": "modra",
+    "answer": "blue",
+    "type": "word"
+  },
+  {
+    "question": "vijolična",
+    "answer": "purple",
+    "type": "word"
+  },
+  {
+    "question": "roza",
+    "answer": "pink",
+    "type": "word"
+  },
+  {
+    "question": "rjava",
+    "answer": "brown",
+    "type": "word"
+  },
+  {
+    "question": "siva",
+    "answer": "grey",
+    "type": "word"
+  },
+  {
+    "question": "bela",
+    "answer": "white",
+    "type": "word"
+  },
+  {
+    "question": "črna",
+    "answer": "black",
+    "type": "word"
+  },
+  {
+    "question": "barva",
+    "answer": "colour",
+    "type": "word"
+  },
+  {
+    "question": "najljubša barva",
+    "answer": "favourite colour",
+    "type": "phrase"
+  },
+  {
+    "question": "kvadrat",
+    "answer": "square",
+    "type": "word"
+  },
+  {
+    "question": "pravokotnik",
+    "answer": "rectangle",
+    "type": "word"
+  },
+  {
+    "question": "trikotnik",
+    "answer": "triangle",
+    "type": "word"
+  },
+  {
+    "question": "krog",
+    "answer": "circle",
+    "type": "word"
+  },
+  {
+    "question": "oval / elipsa",
+    "answer": "oval",
+    "type": "word"
+  },
+  {
+    "question": "srce",
+    "answer": "heart",
+    "type": "word"
+  },
+  {
+    "question": "zvezda",
+    "answer": "star",
+    "type": "word"
+  },
+  {
+    "question": "romb",
+    "answer": "diamond",
+    "type": "word"
+  }
+]

@@ -1,0 +1,44 @@
+# Brihta-ANG: Pogoste besede 2 (r5)
+# Vir: seznami besed G. Š., razvrstitev po temah.
+Naslov: Pogoste besede 2
+Emoji: 🧩
+Skupina: r5
+Vrstni red: 3020
+
+idea = ideja
+if = če
+in = v
+indeed = seveda / vsekakor
+inside = znotraj / notri / v
+just = ravno / točno
+lead = svinec
+let's = dajmo
+luck = sreča
+mess = nered / zmešnjava
+middle = sredina
+more = več / še / bolj
+much = zelo / veliko
+near = blizu / pri / v bližini
+net = mreža
+none = nobeden / nihče
+north / the North = sever
+nothing = nič / ničesar
+of course = seveda
+off = stran / proč
+outside = zunaj / ven
+over = nad
+peace = mir
+pin = bucika / igla / pripeti
+plan = načrt
+point = točka / pika
+pop = pok
+print = sled / odtis
+pull up = povleči k sebi / potegniti gor
+right = desen / desno / prav
+rod = (ribiška) palica
+rope = vrv
+run away = popihati jo / pobegniti / steči stran
+seat = sedež
+several = nekoliko / nekaj
+side = stran / bok
+some = nekaj

@@ -1,0 +1,35 @@
+# Brihta-ANG: Glagoli 2 (r6)
+# Vir: seznami besed G. Š., razvrstitev po temah.
+Naslov: Glagoli 2
+Emoji: 🏃
+Skupina: r6
+Vrstni red: 4017
+
+listen = poslušati
+live = živeti
+look = gledati / pogledati
+make = narediti
+meet = srečati
+miss = pogrešati
+need = potrebovati
+nibble = grizljati
+nod = pokimati
+paint = slikati
+point = pokazati
+pull = vleči
+push = potisniti
+say = reči
+scratch = praskati
+see = videti
+send = poslati
+smell = vohati
+speak / talk = govoriti
+start = začeti
+take = vzeti
+throw = vreči
+touch = dotakniti se
+visit = obiskati
+walk = hoditi
+wash = umiti / prati / oprati
+wave = pomahati
+wink = pomežikniti

@@ -1,0 +1,127 @@
+[
+  {
+    "question": "Madžarska",
+    "answer": "Hungary",
+    "type": "word"
+  },
+  {
+    "question": "sem iz",
+    "answer": "I am from",
+    "type": "phrase"
+  },
+  {
+    "question": "govorim",
+    "answer": "I speak",
+    "type": "phrase"
+  },
+  {
+    "question": "Irska",
+    "answer": "Ireland",
+    "type": "word"
+  },
+  {
+    "question": "irski / Irec",
+    "answer": "Irish",
+    "type": "word"
+  },
+  {
+    "question": "italijanščina / italijanski / Italijan",
+    "answer": "Italian",
+    "type": "word"
+  },
+  {
+    "question": "Italija",
+    "answer": "Italy",
+    "type": "word"
+  },
+  {
+    "question": "Ljubljana",
+    "answer": "Ljubljana",
+    "type": "word"
+  },
+  {
+    "question": "London",
+    "answer": "London",
+    "type": "word"
+  },
+  {
+    "question": "narodnost",
+    "answer": "nationality",
+    "type": "word"
+  },
+  {
+    "question": "Nova Zelandija",
+    "answer": "New Zealand",
+    "type": "phrase"
+  },
+  {
+    "question": "Novozelandec",
+    "answer": "New Zealander",
+    "type": "phrase"
+  },
+  {
+    "question": "Ottawa",
+    "answer": "Ottawa",
+    "type": "word"
+  },
+  {
+    "question": "Rim",
+    "answer": "Rome",
+    "type": "word"
+  },
+  {
+    "question": "jadrati",
+    "answer": "sail",
+    "type": "word"
+  },
+  {
+    "question": "Slovenija",
+    "answer": "Slovenia",
+    "type": "word"
+  },
+  {
+    "question": "slovenski / Slovenec / slovenščina",
+    "answer": "Slovenian",
+    "type": "word"
+  },
+  {
+    "question": "Savinjska dolina",
+    "answer": "the Savinja Valley",
+    "type": "phrase"
+  },
+  {
+    "question": "ZDA",
+    "answer": "the USA",
+    "type": "phrase"
+  },
+  {
+    "question": "Dunaj",
+    "answer": "Vienna",
+    "type": "word"
+  },
+  {
+    "question": "obiskovalec iz tujine",
+    "answer": "visitor from abroad",
+    "type": "phrase"
+  },
+  {
+    "question": "Washington",
+    "answer": "Washington D.C.",
+    "type": "sentence"
+  },
+  {
+    "question": "pot / smer",
+    "answer": "way",
+    "type": "word"
+  },
+  {
+    "question": "Wellington",
+    "answer": "Wellington",
+    "type": "word"
+  },
+  {
+    "question": "Zagreb",
+    "answer": "Zagreb",
+    "type": "word"
+  }
+]

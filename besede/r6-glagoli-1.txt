@@ -1,0 +1,35 @@
+# Brihta-ANG: Glagoli 1 (r6)
+# Vir: seznami besed G. Š., razvrstitev po temah.
+Naslov: Glagoli 1
+Emoji: 🏃
+Skupina: r6
+Vrstni red: 4017
+
+add = dodati
+ask = vprašati / prositi
+bend = upogniti
+bite = ugrizniti
+blow = pihati
+borrow = izposoditi si
+buy = kupiti
+catch = ujeti
+chat = klepetati
+collect = zbirati
+come = priti
+compare = primerjati
+crunch = hrustati
+cut = rezati
+dig = kopati
+dive = potapljati se / skočiti na glavo
+do = delati
+dream = sanjati
+get = dobiti
+go = iti
+guard = varovati
+happen = zgoditi se
+have = imeti
+hear = slišati
+heat = pogreti
+help = pomagati / pomoč
+hop = skakati / poskakovati
+kick = brcniti

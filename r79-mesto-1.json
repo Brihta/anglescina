@@ -1,0 +1,112 @@
+[
+  {
+    "question": "letališče",
+    "answer": "airport",
+    "type": "word"
+  },
+  {
+    "question": "reševalno vozilo",
+    "answer": "ambulance",
+    "type": "word"
+  },
+  {
+    "question": "pekarna",
+    "answer": "bakery",
+    "type": "word"
+  },
+  {
+    "question": "banka",
+    "answer": "bank",
+    "type": "word"
+  },
+  {
+    "question": "blok",
+    "answer": "block of flats",
+    "type": "phrase"
+  },
+  {
+    "question": "knjigarna",
+    "answer": "book shop",
+    "type": "phrase"
+  },
+  {
+    "question": "most",
+    "answer": "bridge",
+    "type": "word"
+  },
+  {
+    "question": "avtobusna postaja",
+    "answer": "bus station",
+    "type": "phrase"
+  },
+  {
+    "question": "avtobusno postajališče",
+    "answer": "bus stop",
+    "type": "phrase"
+  },
+  {
+    "question": "kavarna",
+    "answer": "cafe",
+    "type": "word"
+  },
+  {
+    "question": "glavno mesto",
+    "answer": "capital city",
+    "type": "phrase"
+  },
+  {
+    "question": "grad",
+    "answer": "castle",
+    "type": "word"
+  },
+  {
+    "question": "cerkev",
+    "answer": "church",
+    "type": "word"
+  },
+  {
+    "question": "kino",
+    "answer": "cinema",
+    "type": "word"
+  },
+  {
+    "question": "mesto",
+    "answer": "city / town",
+    "type": "word"
+  },
+  {
+    "question": "prehod",
+    "answer": "crossing",
+    "type": "word"
+  },
+  {
+    "question": "okrožje / okoliš / predel",
+    "answer": "district",
+    "type": "word"
+  },
+  {
+    "question": "cvetličarna",
+    "answer": "florist",
+    "type": "word"
+  },
+  {
+    "question": "zunanje ministrstvo",
+    "answer": "foreign office",
+    "type": "phrase"
+  },
+  {
+    "question": "bolnišnica",
+    "answer": "hospital",
+    "type": "word"
+  },
+  {
+    "question": "hotel",
+    "answer": "hotel",
+    "type": "word"
+  },
+  {
+    "question": "knjižnica",
+    "answer": "library",
+    "type": "word"
+  }
+]

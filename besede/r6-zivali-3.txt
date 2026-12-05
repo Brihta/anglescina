@@ -1,0 +1,38 @@
+# Brihta-ANG: Živali 3 (r6)
+# Vir: seznami besed G. Š., razvrstitev po temah.
+Naslov: Živali 3
+Emoji: 🐾
+Skupina: r6
+Vrstni red: 4009
+
+lizard = kuščar
+look for food = iskati hrano
+lynx = ris
+mane = griva
+mice = miši
+mosquito = komar
+mountain lion / puma = puma
+mouse = miš
+nest = gnezdo
+newt = pupek
+ostrich = noj
+owl = sova
+ox = vol
+oxen = voli
+panda = panda
+panther = panter
+parrot = papiga
+paw = šapa
+peacock = pav
+penguin = pingvin
+pet = hišni ljubljenček
+pet shop = trgovina z malimi živalmi
+pig = prašič
+pigeon = golob
+piranha = piranja
+puppy = kuža / mladiček
+rabbit = zajec
+rat = podgana
+rhino = nosorog
+scales = luske
+scorpion = škorpijon

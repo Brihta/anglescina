@@ -1,0 +1,177 @@
+[
+  {
+    "question": "Pozdravljen. / Zdravo. / Živijo!",
+    "answer": "Hello.",
+    "type": "sentence"
+  },
+  {
+    "question": "Živijo. / Zdravo. / Ojla!",
+    "answer": "Hi.",
+    "type": "sentence"
+  },
+  {
+    "question": "Dobro jutro.",
+    "answer": "Good morning.",
+    "type": "sentence"
+  },
+  {
+    "question": "Dober dan.",
+    "answer": "Good afternoon.",
+    "type": "sentence"
+  },
+  {
+    "question": "Dober večer.",
+    "answer": "Good evening.",
+    "type": "sentence"
+  },
+  {
+    "question": "Lahko noč.",
+    "answer": "Good night.",
+    "type": "sentence"
+  },
+  {
+    "question": "Adijo.",
+    "answer": "Bye.",
+    "type": "sentence"
+  },
+  {
+    "question": "Adijo. / Papa. / Zbogom.",
+    "answer": "Bye-bye.",
+    "type": "sentence"
+  },
+  {
+    "question": "Na svidenje. / Zbogom.",
+    "answer": "Goodbye.",
+    "type": "sentence"
+  },
+  {
+    "question": "Se vidiva. / Adijo! / Na svidenje.",
+    "answer": "See you.",
+    "type": "sentence"
+  },
+  {
+    "question": "Se vidiva jutri.",
+    "answer": "See you tomorrow.",
+    "type": "sentence"
+  },
+  {
+    "question": "Želim ti lep dan. / Lep dan!",
+    "answer": "Have a nice day.",
+    "type": "sentence"
+  },
+  {
+    "question": "Dobro spi.",
+    "answer": "Sleep well.",
+    "type": "sentence"
+  },
+  {
+    "question": "Kaj boš vzel/vzela s seboj?",
+    "answer": "What are you going to take with you?",
+    "type": "sentence"
+  },
+  {
+    "question": "Ne.",
+    "answer": "No.",
+    "type": "sentence"
+  },
+  {
+    "question": "Končano.",
+    "answer": "Over.",
+    "type": "sentence"
+  },
+  {
+    "question": "Pozor! / Mirno! / Posluh!",
+    "answer": "Attention!",
+    "type": "sentence"
+  },
+  {
+    "question": "Vrnil/Vrnila sem se. / Prišel/Prišla sem.",
+    "answer": "I'm back.",
+    "type": "sentence"
+  },
+  {
+    "question": "Kako lepo ime!",
+    "answer": "What a beautiful name! / What a lovely name!",
+    "type": "sentence"
+  },
+  {
+    "question": "Nikomur ne odpirajte vrat.",
+    "answer": "Don't open the door to anyone.",
+    "type": "sentence"
+  },
+  {
+    "question": "To je lahko.",
+    "answer": "It's easy.",
+    "type": "sentence"
+  },
+  {
+    "question": "V redu sem.",
+    "answer": "I'm fine.",
+    "type": "sentence"
+  },
+  {
+    "question": "Veseli smo, da si tukaj / da si z nami.",
+    "answer": "We're glad you're here.",
+    "type": "sentence"
+  },
+  {
+    "question": "Srečno!",
+    "answer": "Good luck!",
+    "type": "sentence"
+  },
+  {
+    "question": "Super! / Fantastično!",
+    "answer": "Great!",
+    "type": "sentence"
+  },
+  {
+    "question": "Pomagaj mi, prosim.",
+    "answer": "Help me, please.",
+    "type": "sentence"
+  },
+  {
+    "question": "Na pomoč!",
+    "answer": "Help!",
+    "type": "sentence"
+  },
+  {
+    "question": "Prispeli smo.",
+    "answer": "Here we are.",
+    "type": "sentence"
+  },
+  {
+    "question": "Kako si? / Kako se imaš?",
+    "answer": "How are you?",
+    "type": "sentence"
+  },
+  {
+    "question": "Pridruži se nam in boš videl(a).",
+    "answer": "Join us and you'll see.",
+    "type": "sentence"
+  },
+  {
+    "question": "Zaslišali so trkanje po vratih.",
+    "answer": "They heard a knock at the door.",
+    "type": "sentence"
+  },
+  {
+    "question": "Poglej!",
+    "answer": "Look!",
+    "type": "sentence"
+  },
+  {
+    "question": "Smem tudi jaz poskusiti?",
+    "answer": "May I try it too?",
+    "type": "sentence"
+  },
+  {
+    "question": "Pokaži na sliko.",
+    "answer": "Point to a picture.",
+    "type": "sentence"
+  },
+  {
+    "question": "Pritisni na ta gumb.",
+    "answer": "Press this button.",
+    "type": "sentence"
+  }
+]

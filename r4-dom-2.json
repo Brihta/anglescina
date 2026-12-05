@@ -1,0 +1,177 @@
+[
+  {
+    "question": "štedilnik",
+    "answer": "cooker",
+    "type": "word"
+  },
+  {
+    "question": "omara / omarica / kredenca",
+    "answer": "cupboard",
+    "type": "word"
+  },
+  {
+    "question": "pisalna miza / šolska miza / šolska klop",
+    "answer": "desk",
+    "type": "word"
+  },
+  {
+    "question": "pomivalni stroj",
+    "answer": "dishwasher",
+    "type": "word"
+  },
+  {
+    "question": "hladilnik",
+    "answer": "fridge",
+    "type": "word"
+  },
+  {
+    "question": "svetilka / luč",
+    "answer": "lamp",
+    "type": "word"
+  },
+  {
+    "question": "rastlina / cvetlični lonček",
+    "answer": "plant",
+    "type": "word"
+  },
+  {
+    "question": "polica",
+    "answer": "shelf",
+    "type": "word"
+  },
+  {
+    "question": "kavč / zofa",
+    "answer": "sofa",
+    "type": "word"
+  },
+  {
+    "question": "miza",
+    "answer": "table",
+    "type": "word"
+  },
+  {
+    "question": "vaza",
+    "answer": "vase",
+    "type": "word"
+  },
+  {
+    "question": "omara za oblačila / omara za obleke",
+    "answer": "wardrobe",
+    "type": "word"
+  },
+  {
+    "question": "umivalnik",
+    "answer": "washbasin",
+    "type": "word"
+  },
+  {
+    "question": "pralni stroj",
+    "answer": "washing machine",
+    "type": "phrase"
+  },
+  {
+    "question": "skedenj / hlev",
+    "answer": "barn",
+    "type": "word"
+  },
+  {
+    "question": "koča / hišica / podeželska hiša",
+    "answer": "cottage",
+    "type": "word"
+  },
+  {
+    "question": "kmečka hiša / kmetija",
+    "answer": "farmhouse",
+    "type": "word"
+  },
+  {
+    "question": "iglu",
+    "answer": "igloo",
+    "type": "word"
+  },
+  {
+    "question": "šotor",
+    "answer": "tent",
+    "type": "word"
+  },
+  {
+    "question": "za",
+    "answer": "behind",
+    "type": "word"
+  },
+  {
+    "question": "med",
+    "answer": "between",
+    "type": "word"
+  },
+  {
+    "question": "v / doma",
+    "answer": "in",
+    "type": "word"
+  },
+  {
+    "question": "na",
+    "answer": "on",
+    "type": "word"
+  },
+  {
+    "question": "pod",
+    "answer": "under",
+    "type": "word"
+  },
+  {
+    "question": "v predsobi",
+    "answer": "in the hall",
+    "type": "phrase"
+  },
+  {
+    "question": "v moji spalnici",
+    "answer": "in my bedroom",
+    "type": "phrase"
+  },
+  {
+    "question": "v garaži",
+    "answer": "in the garage",
+    "type": "phrase"
+  },
+  {
+    "question": "v kleti",
+    "answer": "in the cellar",
+    "type": "phrase"
+  },
+  {
+    "question": "na vrtu",
+    "answer": "in the garden",
+    "type": "phrase"
+  },
+  {
+    "question": "na podstrešju",
+    "answer": "in the attic",
+    "type": "phrase"
+  },
+  {
+    "question": "v dnevni sobi",
+    "answer": "in the living room",
+    "type": "phrase"
+  },
+  {
+    "question": "v jedilnici",
+    "answer": "in the dining room",
+    "type": "phrase"
+  },
+  {
+    "question": "tla",
+    "answer": "floor",
+    "type": "word"
+  },
+  {
+    "question": "ogledalo / zrcalo",
+    "answer": "mirror",
+    "type": "word"
+  },
+  {
+    "question": "slika",
+    "answer": "picture",
+    "type": "word"
+  }
+]

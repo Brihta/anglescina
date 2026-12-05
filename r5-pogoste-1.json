@@ -1,0 +1,187 @@
+[
+  {
+    "question": "veliko / mnogo",
+    "answer": "a lot of",
+    "type": "phrase"
+  },
+  {
+    "question": "nasvet",
+    "answer": "advice",
+    "type": "word"
+  },
+  {
+    "question": "ponovno / znova / zopet",
+    "answer": "again",
+    "type": "word"
+  },
+  {
+    "question": "vsi",
+    "answer": "all",
+    "type": "word"
+  },
+  {
+    "question": "povsod",
+    "answer": "all over / everywhere",
+    "type": "phrase"
+  },
+  {
+    "question": "v redu / dobro / prav",
+    "answer": "all right",
+    "type": "phrase"
+  },
+  {
+    "question": "skoraj",
+    "answer": "almost",
+    "type": "word"
+  },
+  {
+    "question": "drug / še eden več",
+    "answer": "another",
+    "type": "word"
+  },
+  {
+    "question": "značka / priponka",
+    "answer": "badge",
+    "type": "word"
+  },
+  {
+    "question": "tablica / košček / ploščica",
+    "answer": "bar",
+    "type": "word"
+  },
+  {
+    "question": "bos / bosonog",
+    "answer": "barefoot",
+    "type": "word"
+  },
+  {
+    "question": "zvonec",
+    "answer": "bell",
+    "type": "word"
+  },
+  {
+    "question": "klop",
+    "answer": "bench",
+    "type": "word"
+  },
+  {
+    "question": "oba",
+    "answer": "both",
+    "type": "word"
+  },
+  {
+    "question": "ampak / toda / samo",
+    "answer": "but",
+    "type": "word"
+  },
+  {
+    "question": "morem / znam",
+    "answer": "can",
+    "type": "word"
+  },
+  {
+    "question": "skrbeti (za kaj)",
+    "answer": "care",
+    "type": "word"
+  },
+  {
+    "question": "gost / stranka",
+    "answer": "customer",
+    "type": "word"
+  },
+  {
+    "question": "striči lase",
+    "answer": "cut hair",
+    "type": "phrase"
+  },
+  {
+    "question": "ples",
+    "answer": "dance",
+    "type": "word"
+  },
+  {
+    "question": "kopati luknje",
+    "answer": "dig holes",
+    "type": "phrase"
+  },
+  {
+    "question": "vsak / posamezen",
+    "answer": "each",
+    "type": "word"
+  },
+  {
+    "question": "konec",
+    "answer": "end",
+    "type": "word"
+  },
+  {
+    "question": "vsakdo / vsi",
+    "answer": "everybody",
+    "type": "word"
+  },
+  {
+    "question": "kmetija",
+    "answer": "farm",
+    "type": "word"
+  },
+  {
+    "question": "v redu / dobro",
+    "answer": "fine",
+    "type": "word"
+  },
+  {
+    "question": "plavutke",
+    "answer": "flippers",
+    "type": "word"
+  },
+  {
+    "question": "plavati na površju",
+    "answer": "float",
+    "type": "word"
+  },
+  {
+    "question": "stopinja / sled",
+    "answer": "footprint",
+    "type": "word"
+  },
+  {
+    "question": "za",
+    "answer": "for",
+    "type": "word"
+  },
+  {
+    "question": "spredaj / sprednji",
+    "answer": "front",
+    "type": "word"
+  },
+  {
+    "question": "priti ven",
+    "answer": "get out",
+    "type": "phrase"
+  },
+  {
+    "question": "tukaj / tu",
+    "answer": "here",
+    "type": "word"
+  },
+  {
+    "question": "skriti (se)",
+    "answer": "hide",
+    "type": "word"
+  },
+  {
+    "question": "sebe / se / sam",
+    "answer": "himself",
+    "type": "word"
+  },
+  {
+    "question": "kako",
+    "answer": "how",
+    "type": "word"
+  },
+  {
+    "question": "objeti (se)",
+    "answer": "hug",
+    "type": "word"
+  }
+]

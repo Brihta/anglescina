@@ -1,0 +1,20 @@
+# Brihta-ANG: Tehnologija (r6)
+# Vir: seznami besed G. Š., razvrstitev po temah.
+Naslov: Tehnologija
+Emoji: 💻
+Skupina: r6
+Vrstni red: 4018
+
+camera = fotoaparat
+computer / desktop computer = računalnik
+digital photo camera = digitalni fotoaparat
+e-reader = e-bralnik
+headphones = slušalke
+laptop = prenosnik / notesnik
+mobile phone = mobilni telefon
+music system = glasbeni stolp
+radio = radio
+smartphone = pametni telefon
+surf the Internet = brskati po internetu
+tablet = tablica
+television = televizija

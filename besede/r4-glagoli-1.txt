@@ -1,0 +1,39 @@
+# Brihta-ANG: Glagoli 1 (r4)
+# Vir: seznami besed G. Š., razvrstitev po temah.
+Naslov: Glagoli 1
+Emoji: 🏃
+Skupina: r4
+Vrstni red: 2017
+
+beware = paziti se / čuvati se
+call = imenovati / klicati / poklicati
+check = preveriti / vprašati
+climb = plezati / splezati
+close = zapreti
+come = priti
+count = šteti / prešteti
+create = ustvariti / napraviti
+cut = rezati / odrezati
+draw = risati / narisati
+find = najti
+fly away = odleteti
+have = imeti
+help = pomagati
+join = pridružiti se / priključiti se
+knock = trkati / potrkati / trkanje
+listen = poslušati
+look = gledati / pogledati / izgledati
+make = narediti
+march = korakati / marširati
+may = smeti
+pick up = pobrati
+pin = pripeti
+come back = vrniti se
+count down = odštevati
+cut out = izrezati
+press = pritisniti
+read = brati / prebrati
+say = reči / povedati / praviti
+see = videti / razumeti
+shut = zapreti / zaprt
+sit = sedeti

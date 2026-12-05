@@ -1,0 +1,17 @@
+# Brihta-ANG: Narava in vreme (r13)
+# Vir: seznami besed G. Š., razvrstitev po temah.
+Naslov: Narava in vreme
+Emoji: 🌳
+Skupina: r13
+Vrstni red: 1010
+
+weather = vreme
+What's the weather like today? = Kakšno je vreme danes?
+It's sunny. = Sončno je.
+It's rainy. = Deževno je.
+It's foggy. = Megleno je.
+It's windy. = Vetrovno je.
+It's stormy. = Nevihtno je.
+It's snowy. = Sneži.
+It's hot. = Vroče je.
+It's cold. = Mrzlo je.

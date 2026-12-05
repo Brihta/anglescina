@@ -1,0 +1,162 @@
+[
+  {
+    "question": "nasmehniti se / smehljati se",
+    "answer": "smile",
+    "type": "word"
+  },
+  {
+    "question": "govoriti / pogovarjati se",
+    "answer": "speak / talk",
+    "type": "word"
+  },
+  {
+    "question": "stati",
+    "answer": "stand",
+    "type": "word"
+  },
+  {
+    "question": "ostati / čakati",
+    "answer": "stay",
+    "type": "word"
+  },
+  {
+    "question": "ustaviti se",
+    "answer": "stop",
+    "type": "word"
+  },
+  {
+    "question": "vzeti / peljati",
+    "answer": "take",
+    "type": "word"
+  },
+  {
+    "question": "povedati / reči",
+    "answer": "tell",
+    "type": "word"
+  },
+  {
+    "question": "ti / te (množina od this)",
+    "answer": "these",
+    "type": "word"
+  },
+  {
+    "question": "zavezati",
+    "answer": "tie",
+    "type": "word"
+  },
+  {
+    "question": "poskusiti",
+    "answer": "try",
+    "type": "word"
+  },
+  {
+    "question": "obiskati / obisk",
+    "answer": "visit",
+    "type": "word"
+  },
+  {
+    "question": "oditi",
+    "answer": "walk away",
+    "type": "phrase"
+  },
+  {
+    "question": "mahati / pomahati",
+    "answer": "wave",
+    "type": "word"
+  },
+  {
+    "question": "spraševati se / premišljevati / razmišljati",
+    "answer": "wonder",
+    "type": "word"
+  },
+  {
+    "question": "razmišljati / kaj storiti",
+    "answer": "wonder what to do",
+    "type": "phrase"
+  },
+  {
+    "question": "pisati / napisati",
+    "answer": "write",
+    "type": "word"
+  },
+  {
+    "question": "moči / znati / lahko",
+    "answer": "can",
+    "type": "word"
+  },
+  {
+    "question": "dati / dajati",
+    "answer": "give",
+    "type": "word"
+  },
+  {
+    "question": "iti",
+    "answer": "go",
+    "type": "word"
+  },
+  {
+    "question": "živeti",
+    "answer": "live",
+    "type": "word"
+  },
+  {
+    "question": "potrebovati / rabiti",
+    "answer": "need",
+    "type": "word"
+  },
+  {
+    "question": "pričeti / začeti",
+    "answer": "start",
+    "type": "word"
+  },
+  {
+    "question": "plavati",
+    "answer": "swim",
+    "type": "word"
+  },
+  {
+    "question": "hoditi / iti peš / sprehajati se",
+    "answer": "walk",
+    "type": "word"
+  },
+  {
+    "question": "prinesti",
+    "answer": "bring",
+    "type": "word"
+  },
+  {
+    "question": "končati / dokončati",
+    "answer": "finish",
+    "type": "word"
+  },
+  {
+    "question": "pozabiti",
+    "answer": "forget",
+    "type": "word"
+  },
+  {
+    "question": "skočiti / skakati",
+    "answer": "jump",
+    "type": "word"
+  },
+  {
+    "question": "poskočiti / skočiti",
+    "answer": "jump up",
+    "type": "phrase"
+  },
+  {
+    "question": "smejati se",
+    "answer": "laugh",
+    "type": "word"
+  },
+  {
+    "question": "stati v vrsti",
+    "answer": "stand in a row",
+    "type": "phrase"
+  },
+  {
+    "question": "teči / bežati",
+    "answer": "run",
+    "type": "word"
+  }
+]

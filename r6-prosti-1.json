@@ -1,0 +1,167 @@
+[
+  {
+    "question": "harmonika",
+    "answer": "accordion",
+    "type": "word"
+  },
+  {
+    "question": "aerobika",
+    "answer": "aerobics",
+    "type": "word"
+  },
+  {
+    "question": "krožek za pravice živali",
+    "answer": "Animal Rights Club",
+    "type": "phrase"
+  },
+  {
+    "question": "likovni tečaj",
+    "answer": "art classes",
+    "type": "phrase"
+  },
+  {
+    "question": "astronomski krožek",
+    "answer": "Astronomy Club",
+    "type": "phrase"
+  },
+  {
+    "question": "žoga",
+    "answer": "ball",
+    "type": "word"
+  },
+  {
+    "question": "balet",
+    "answer": "ballet",
+    "type": "word"
+  },
+  {
+    "question": "košarka / košarkarska žoga",
+    "answer": "basketball",
+    "type": "word"
+  },
+  {
+    "question": "zgoščenke",
+    "answer": "CDs",
+    "type": "word"
+  },
+  {
+    "question": "krožek navijačic",
+    "answer": "Cheerleading Club",
+    "type": "phrase"
+  },
+  {
+    "question": "šahovski krožek",
+    "answer": "Chess Club",
+    "type": "phrase"
+  },
+  {
+    "question": "klarinet",
+    "answer": "clarinet",
+    "type": "word"
+  },
+  {
+    "question": "plezalni krožek",
+    "answer": "Climbing Club",
+    "type": "phrase"
+  },
+  {
+    "question": "krožek / klub",
+    "answer": "club",
+    "type": "word"
+  },
+  {
+    "question": "stripi",
+    "answer": "comics",
+    "type": "word"
+  },
+  {
+    "question": "plesati",
+    "answer": "dance",
+    "type": "word"
+  },
+  {
+    "question": "plesni tečaj",
+    "answer": "dance classes",
+    "type": "phrase"
+  },
+  {
+    "question": "debatni krožek",
+    "answer": "Debate Club",
+    "type": "phrase"
+  },
+  {
+    "question": "izvajati trike s kartami",
+    "answer": "do card tricks",
+    "type": "phrase"
+  },
+  {
+    "question": "reševati križanke",
+    "answer": "do crossword puzzles",
+    "type": "phrase"
+  },
+  {
+    "question": "delati preval / salto",
+    "answer": "do somersaults",
+    "type": "phrase"
+  },
+  {
+    "question": "dramski krožek",
+    "answer": "Drama Club",
+    "type": "phrase"
+  },
+  {
+    "question": "DVD",
+    "answer": "DVD",
+    "type": "word"
+  },
+  {
+    "question": "krožek modnega oblikovanja",
+    "answer": "Fashion Design Club",
+    "type": "phrase"
+  },
+  {
+    "question": "film",
+    "answer": "film",
+    "type": "word"
+  },
+  {
+    "question": "spuščati zmaja",
+    "answer": "fly a kite",
+    "type": "phrase"
+  },
+  {
+    "question": "prosti čas",
+    "answer": "free time",
+    "type": "phrase"
+  },
+  {
+    "question": "prostočasne dejavnosti",
+    "answer": "free time activities",
+    "type": "phrase"
+  },
+  {
+    "question": "tečaj francoščine",
+    "answer": "French classes",
+    "type": "phrase"
+  },
+  {
+    "question": "igra",
+    "answer": "game",
+    "type": "word"
+  },
+  {
+    "question": "igralna konzola",
+    "answer": "games console",
+    "type": "phrase"
+  },
+  {
+    "question": "iti kolesarit",
+    "answer": "go cycling",
+    "type": "phrase"
+  },
+  {
+    "question": "iti plesat",
+    "answer": "go dancing",
+    "type": "phrase"
+  }
+]

@@ -1,0 +1,47 @@
+# Brihta-ANG: Šola 2 (r4)
+# Vir: seznami besed G. Š., razvrstitev po temah.
+Naslov: Šola 2
+Emoji: 🏫
+Skupina: r4
+Vrstni red: 2000
+
+Slovene = slovenščina
+Sports = šport / športna vzgoja
+Music = glasba / glasbena vzgoja
+Art = likovna umetnost / likovna vzgoja
+Craft = ročna dela / tehnika / tehnična vzgoja
+Science = naravoslovje
+History = zgodovina
+after school = po pouku
+a bulletin board = oglasna deska
+Can I borrow your ruler? = Si lahko sposodim tvoje ravnilo?
+break = odmor
+at the break time = med odmorom
+calculate = računati
+calculator = kalkulator
+class = razred
+class teacher = razrednik / razredničarka
+essay = spis
+write an essay = napisati spis
+Do your homework. = Naredi domačo nalogo.
+learn = učiti se / naučiti se
+lesson = (šolska) ura
+Our next lesson is Slovene. = Naslednja ura je slovenščina.
+May I go to the loo? = Smem iti na stranišče?
+Maths can be fun too. = Tudi matematika je lahko zabavna.
+pupil = učenec / učenka
+school subjects = šolski predmeti
+school things = šolske potrebščine
+school time = pouk
+subject = predmet
+a school subject = šolski predmet
+task = naloga / vaja
+Can I use your ruler? = Ali lahko uporabim tvoje ravnilo?
+workbook = delovni zvezek
+paper = papir
+Fill in the missing letters. = Dopolni manjkajoče črke.
+Throw a dice and write. = Vrzi kocko in zapiši.
+Copy into your notebook. = Prepiši v zvezek.
+Read and colour. = Preberi in pobarvaj.
+Use the words in the box. = Uporabi besede iz okvirja.
+Circle. = Obkroži.

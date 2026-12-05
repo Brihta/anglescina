@@ -1,0 +1,202 @@
+[
+  {
+    "question": "prestrašen",
+    "answer": "frightened",
+    "type": "word"
+  },
+  {
+    "question": "strašljiv / grozljiv / strašen",
+    "answer": "frightening",
+    "type": "word"
+  },
+  {
+    "question": "poln",
+    "answer": "full",
+    "type": "word"
+  },
+  {
+    "question": "smešen / šaljiv / zabaven",
+    "answer": "funny",
+    "type": "word"
+  },
+  {
+    "question": "dober",
+    "answer": "good",
+    "type": "word"
+  },
+  {
+    "question": "lakomnost / pohlep / požrešnost",
+    "answer": "greed",
+    "type": "word"
+  },
+  {
+    "question": "lakomen / pohlepen",
+    "answer": "greedy",
+    "type": "word"
+  },
+  {
+    "question": "srečen / vesel / zadovoljen",
+    "answer": "happy",
+    "type": "word"
+  },
+  {
+    "question": "trd",
+    "answer": "hard",
+    "type": "word"
+  },
+  {
+    "question": "priden / delaven",
+    "answer": "hard-working",
+    "type": "word"
+  },
+  {
+    "question": "težek",
+    "answer": "heavy",
+    "type": "word"
+  },
+  {
+    "question": "ustrežljiv / koristen",
+    "answer": "helpful",
+    "type": "word"
+  },
+  {
+    "question": "visok",
+    "answer": "high",
+    "type": "word"
+  },
+  {
+    "question": "grozen",
+    "answer": "horrible",
+    "type": "word"
+  },
+  {
+    "question": "vroč",
+    "answer": "hot",
+    "type": "word"
+  },
+  {
+    "question": "pomemben / važen",
+    "answer": "important",
+    "type": "word"
+  },
+  {
+    "question": "nemogoče",
+    "answer": "impossible",
+    "type": "word"
+  },
+  {
+    "question": "inteligenten / pameten / bister",
+    "answer": "intelligent",
+    "type": "word"
+  },
+  {
+    "question": "naročje",
+    "answer": "lap",
+    "type": "word"
+  },
+  {
+    "question": "len",
+    "answer": "lazy",
+    "type": "word"
+  },
+  {
+    "question": "lahek",
+    "answer": "light",
+    "type": "word"
+  },
+  {
+    "question": "osamljen",
+    "answer": "lonely",
+    "type": "word"
+  },
+  {
+    "question": "dolg",
+    "answer": "long",
+    "type": "word"
+  },
+  {
+    "question": "glasen / hrupen",
+    "answer": "loud",
+    "type": "word"
+  },
+  {
+    "question": "ljubek / prikupen / srčkan",
+    "answer": "lovely",
+    "type": "word"
+  },
+  {
+    "question": "srečen",
+    "answer": "lucky",
+    "type": "word"
+  },
+  {
+    "question": "zakrpan / popravljen",
+    "answer": "mended",
+    "type": "word"
+  },
+  {
+    "question": "poreden / nagajiv / neubogljiv",
+    "answer": "naughty",
+    "type": "word"
+  },
+  {
+    "question": "nov",
+    "answer": "new",
+    "type": "word"
+  },
+  {
+    "question": "čeden / privlačen / prijeten",
+    "answer": "nice",
+    "type": "word"
+  },
+  {
+    "question": "star",
+    "answer": "old",
+    "type": "word"
+  },
+  {
+    "question": "izbirčen",
+    "answer": "picky",
+    "type": "word"
+  },
+  {
+    "question": "reven / siromašen / ubog",
+    "answer": "poor",
+    "type": "word"
+  },
+  {
+    "question": "najlepši / najbolj ljubek",
+    "answer": "prettiest",
+    "type": "word"
+  },
+  {
+    "question": "čeden / ljubek",
+    "answer": "pretty",
+    "type": "word"
+  },
+  {
+    "question": "ponosen",
+    "answer": "proud",
+    "type": "word"
+  },
+  {
+    "question": "čist / popoln / naraven",
+    "answer": "pure",
+    "type": "word"
+  },
+  {
+    "question": "hiter / nagel / uren",
+    "answer": "quick",
+    "type": "word"
+  },
+  {
+    "question": "miren / tih",
+    "answer": "quiet",
+    "type": "word"
+  },
+  {
+    "question": "resničen / pravi / pristen",
+    "answer": "real",
+    "type": "word"
+  }
+]

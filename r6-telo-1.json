@@ -1,0 +1,157 @@
+[
+  {
+    "question": "prehlad",
+    "answer": "a cold",
+    "type": "phrase"
+  },
+  {
+    "question": "kašelj",
+    "answer": "a cough",
+    "type": "phrase"
+  },
+  {
+    "question": "vročina",
+    "answer": "a fever",
+    "type": "phrase"
+  },
+  {
+    "question": "glavobol",
+    "answer": "a headache",
+    "type": "phrase"
+  },
+  {
+    "question": "bolečina v kolenu",
+    "answer": "a pain in my knee",
+    "type": "sentence"
+  },
+  {
+    "question": "izcedek iz nosu",
+    "answer": "a runny nose",
+    "type": "phrase"
+  },
+  {
+    "question": "boleč hrbet",
+    "answer": "a sore back",
+    "type": "phrase"
+  },
+  {
+    "question": "vneto grlo",
+    "answer": "a sore throat",
+    "type": "phrase"
+  },
+  {
+    "question": "bolečine v trebuhu",
+    "answer": "a stomach ache",
+    "type": "phrase"
+  },
+  {
+    "question": "povišana temperatura",
+    "answer": "a temperature",
+    "type": "phrase"
+  },
+  {
+    "question": "bolečina",
+    "answer": "ache",
+    "type": "word"
+  },
+  {
+    "question": "bolečina v ušesu",
+    "answer": "an earache",
+    "type": "phrase"
+  },
+  {
+    "question": "roka",
+    "answer": "arm",
+    "type": "word"
+  },
+  {
+    "question": "hrbet",
+    "answer": "back",
+    "type": "word"
+  },
+  {
+    "question": "bolečina v hrbtu",
+    "answer": "backache",
+    "type": "word"
+  },
+  {
+    "question": "plešast",
+    "answer": "bald",
+    "type": "word"
+  },
+  {
+    "question": "trebuh",
+    "answer": "belly / stomach",
+    "type": "word"
+  },
+  {
+    "question": "zadnjica",
+    "answer": "bottom",
+    "type": "word"
+  },
+  {
+    "question": "lici",
+    "answer": "cheeks",
+    "type": "word"
+  },
+  {
+    "question": "brada",
+    "answer": "chin",
+    "type": "word"
+  },
+  {
+    "question": "kratka pričeska na krtačko",
+    "answer": "crew cut",
+    "type": "phrase"
+  },
+  {
+    "question": "kodrast",
+    "answer": "curly",
+    "type": "word"
+  },
+  {
+    "question": "zobozdravnik",
+    "answer": "dentist",
+    "type": "word"
+  },
+  {
+    "question": "uho",
+    "answer": "ear",
+    "type": "word"
+  },
+  {
+    "question": "ušesa",
+    "answer": "ears",
+    "type": "word"
+  },
+  {
+    "question": "oko",
+    "answer": "eye",
+    "type": "word"
+  },
+  {
+    "question": "oči",
+    "answer": "eyes",
+    "type": "word"
+  },
+  {
+    "question": "obraz",
+    "answer": "face",
+    "type": "word"
+  },
+  {
+    "question": "obraz in telo",
+    "answer": "face and body",
+    "type": "phrase"
+  },
+  {
+    "question": "stopala",
+    "answer": "feet",
+    "type": "word"
+  },
+  {
+    "question": "prst",
+    "answer": "finger",
+    "type": "word"
+  }
+]

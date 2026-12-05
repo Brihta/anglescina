@@ -1,0 +1,47 @@
+# Brihta-ANG: Lastnosti in občutki 3 (r5)
+# Vir: seznami besed G. Š., razvrstitev po temah.
+Naslov: Lastnosti in občutki 3
+Emoji: 😊
+Skupina: r5
+Vrstni red: 3016
+
+rich = bogat / premožen
+sad = žalosten / otožen
+safe = varen
+scared = prestrašen / preplašen
+serious = resen / resnoben / premišljen
+short = kratek / majhen / majhne postave
+shut = zaprt
+shy = plah / boječ
+silly = prismojen / neumen
+slim = suh / ozek
+slow = počasen
+small = majhen / droben
+smart = pameten / bister
+soft = mehek
+soggy = razmočen / namočen
+soiled = umazan / popackan
+special = poseben / izjemen
+sticky = lepljiv
+straight = raven / gladek
+strange = čuden / nenavaden
+strong = močan / krepak
+stupid = neumen / zabit / bedast
+successful = uspešen
+sure = gotov / prepričan / seveda
+surprised = presenečen
+tall = visok / visoke postave
+tame = krotek / pohleven / udomačen
+thin = suh / vitek
+tiny = majcen / drobcen
+torn = raztrgan
+true = resničen / pravilen
+twisted = zavit / zvit / spleten
+uncomfortable = neudoben
+unusual = nenavaden
+wavy = valovit / kodrast
+weak = šibek / slaboten / brez moči
+wet = moker / deževen
+wide = širok
+wild = divji
+wonderful = čudovit

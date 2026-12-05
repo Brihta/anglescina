@@ -1,0 +1,44 @@
+# Brihta-ANG: Dom 2 (r6)
+# Vir: seznami besed G. Š., razvrstitev po temah.
+Naslov: Dom 2
+Emoji: 🏠
+Skupina: r6
+Vrstni red: 4011
+
+hall = hodnik / predsoba
+hanger = obešalnik
+hook = kljuka / obešalnik
+house = hiša
+iron = likalnik / železo / likati
+key = ključ
+keys = ključi
+kitchen = kuhinja
+ladder = lestev
+lamp = svetilka
+light = luč
+living room = dnevna soba
+magazine rack = stojalo za revije
+match = vžigalica
+mirror = ogledalo
+padlock = obešanka / ključavnica
+potted plant = lončnica
+rake = grablje
+relax chair / resting chair = počivalnik
+roof = streha
+room = soba
+rug = preproga / tepih
+shelf = polica
+shelves = police
+sleeping bag = spalna vreča
+swing = gugalnica
+table = miza
+table lamp = namizna svetilka
+tap = pipa
+tent = šotor
+torch = svetilka / bakla
+towel = brisača
+vase = vaza
+wall = zid / stena
+wardrobe = omara za obleke
+waste bin / waste-paper basket = koš za smeti
+window = okno

@@ -1,0 +1,29 @@
+# Brihta-ANG: Telo in zdravje (r13)
+# Vir: seznami besed G. Š., razvrstitev po temah.
+Naslov: Telo in zdravje
+Emoji: 🩺
+Skupina: r13
+Vrstni red: 1004
+
+body = telo
+head = glava
+hair = lasje
+face = obraz
+eye = oko
+eyes = oči
+ear = uho
+ears = ušesa
+nose = nos
+mouth = usta
+neck = vrat
+shoulders = rame
+arm = roka (od rame do zapestja)
+hand = roka (dlan)
+fingers = prsti (na roki)
+leg = noga
+legs = noge
+foot = stopalo
+toes = prsti na nogi
+tail = rep
+paw = šapa
+whiskers = brki (pri živalih)

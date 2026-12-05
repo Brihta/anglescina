@@ -1,0 +1,147 @@
+[
+  {
+    "question": "Mokro je.",
+    "answer": "It's wet.",
+    "type": "sentence"
+  },
+  {
+    "question": "jezero",
+    "answer": "lake",
+    "type": "word"
+  },
+  {
+    "question": "listje",
+    "answer": "leaves",
+    "type": "word"
+  },
+  {
+    "question": "narediti sneženega moža",
+    "answer": "make a snowman",
+    "type": "phrase"
+  },
+  {
+    "question": "javorjev list",
+    "answer": "maple leaf",
+    "type": "phrase"
+  },
+  {
+    "question": "travnik",
+    "answer": "meadow",
+    "type": "word"
+  },
+  {
+    "question": "blato",
+    "answer": "mud",
+    "type": "word"
+  },
+  {
+    "question": "blizu",
+    "answer": "near",
+    "type": "word"
+  },
+  {
+    "question": "sever",
+    "answer": "north",
+    "type": "word"
+  },
+  {
+    "question": "ocean",
+    "answer": "ocean",
+    "type": "word"
+  },
+  {
+    "question": "trgati rože",
+    "answer": "pick the flowers",
+    "type": "phrase"
+  },
+  {
+    "question": "rastlina / saditi",
+    "answer": "plant",
+    "type": "word"
+  },
+  {
+    "question": "ribnik",
+    "answer": "pond",
+    "type": "word"
+  },
+  {
+    "question": "lončnica",
+    "answer": "potted flower",
+    "type": "phrase"
+  },
+  {
+    "question": "luža",
+    "answer": "puddle",
+    "type": "word"
+  },
+  {
+    "question": "dež / deževati",
+    "answer": "rain",
+    "type": "word"
+  },
+  {
+    "question": "mavrica",
+    "answer": "rainbow",
+    "type": "word"
+  },
+  {
+    "question": "dežna kaplja",
+    "answer": "raindrop",
+    "type": "word"
+  },
+  {
+    "question": "deževen",
+    "answer": "rainy",
+    "type": "word"
+  },
+  {
+    "question": "reka",
+    "answer": "river",
+    "type": "word"
+  },
+  {
+    "question": "vrtnica",
+    "answer": "rose",
+    "type": "word"
+  },
+  {
+    "question": "savana",
+    "answer": "savannah",
+    "type": "word"
+  },
+  {
+    "question": "morje",
+    "answer": "sea",
+    "type": "word"
+  },
+  {
+    "question": "semena",
+    "answer": "seeds",
+    "type": "word"
+  },
+  {
+    "question": "senca",
+    "answer": "shade",
+    "type": "word"
+  },
+  {
+    "question": "plitev / plitko",
+    "answer": "shallow",
+    "type": "word"
+  },
+  {
+    "question": "sijati",
+    "answer": "shine",
+    "type": "word"
+  },
+  {
+    "question": "nebo",
+    "answer": "sky",
+    "type": "word"
+  },
+  {
+    "question": "pobočje",
+    "answer": "slope",
+    "type": "word"
+  }
+]

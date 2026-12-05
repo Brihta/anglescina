@@ -1,0 +1,41 @@
+# Brihta-ANG: Narava in vreme (r4)
+# Vir: seznami besed G. Š., razvrstitev po temah.
+Naslov: Narava in vreme
+Emoji: 🌳
+Skupina: r4
+Vrstni red: 2010
+
+island = otok
+ground = tla / zemlja
+Moon = Luna / mesec
+ocean floor / the ocean floor = morsko dno
+rain = deževati / dež
+space = vesolje
+stone = kamen
+sun = sonce
+tree = drevo
+bud = popek / brst
+grow = rasti / brsteti / poganjati
+shine = sijati
+woods = gozd
+cold = hladen / mrzel
+north = sever
+in the North = na severu
+North Pole = severni tečaj
+snowy = snežen / poln snega
+snowy winter = s snegom bogata zima
+cave = jama / votlina
+coal = premog / oglje
+leaf = list
+full moon = polna luna
+pond = ribnik / jezerce / mlaka
+seed = seme
+snow = sneg
+palm tree = palma
+fire = ogenj
+straw = slama
+wood = les
+air = zrak
+in the air = v zraku
+sky = nebo
+You touch the sky. = Dotakneš se neba.

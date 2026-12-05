@@ -1,0 +1,36 @@
+# Brihta-ANG: Šola 1 (r6)
+# Vir: seznami besed G. Š., razvrstitev po temah.
+Naslov: Šola 1
+Emoji: 🏫
+Skupina: r6
+Vrstni red: 4000
+
+absent = odsoten
+adjective = pridevnik
+book = knjiga
+books = knjige
+class = razred
+consonant = soglasnik
+diary = dnevnik
+dictionary = slovar
+draw = risati
+fountain pen = nalivno pero
+Geography = geografija
+globe = globus
+glue stick = lepilo v stiku
+how do you spell = kako se črkuje
+language = jezik
+learn = učiti se
+lessons = ure / učne ure
+letter = pismo / črka
+locker = omarica
+magazine = revija
+magazines = revije
+mistake = napaka
+Nobody is absent. = Nihče ni odsoten.
+noticeboard = oglasna deska
+odd one out = vsiljivec
+paintbrush = čopič
+pen = pero
+pencil = svinčnik
+pencil case = peresnica

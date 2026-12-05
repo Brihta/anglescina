@@ -1,0 +1,142 @@
+[
+  {
+    "question": "poroka",
+    "answer": "wedding",
+    "type": "word"
+  },
+  {
+    "question": "zvonec / zvonček / zvon",
+    "answer": "bell",
+    "type": "word"
+  },
+  {
+    "question": "rojstni dan",
+    "answer": "birthday",
+    "type": "word"
+  },
+  {
+    "question": "upihniti / ugasniti",
+    "answer": "blow out",
+    "type": "phrase"
+  },
+  {
+    "question": "božične voščilnice",
+    "answer": "Christmas cards",
+    "type": "phrase"
+  },
+  {
+    "question": "praznovati",
+    "answer": "celebrate",
+    "type": "word"
+  },
+  {
+    "question": "božič",
+    "answer": "Christmas",
+    "type": "word"
+  },
+  {
+    "question": "Želim ti vesel božič.",
+    "answer": "I wish you a merry Christmas.",
+    "type": "sentence"
+  },
+  {
+    "question": "božična voščilnica",
+    "answer": "Christmas card",
+    "type": "phrase"
+  },
+  {
+    "question": "božična večerja",
+    "answer": "Christmas dinner",
+    "type": "phrase"
+  },
+  {
+    "question": "božično drevo / novoletna jelka",
+    "answer": "Christmas tree",
+    "type": "phrase"
+  },
+  {
+    "question": "pisani okraski",
+    "answer": "colourful decorations",
+    "type": "phrase"
+  },
+  {
+    "question": "okrasiti",
+    "answer": "decorate",
+    "type": "word"
+  },
+  {
+    "question": "okraski",
+    "answer": "decorations",
+    "type": "word"
+  },
+  {
+    "question": "Kako lepi okraski!",
+    "answer": "What nice decorations!",
+    "type": "sentence"
+  },
+  {
+    "question": "vila",
+    "answer": "fairy",
+    "type": "word"
+  },
+  {
+    "question": "Božiček",
+    "answer": "Father Christmas",
+    "type": "phrase"
+  },
+  {
+    "question": "Pomagaj mi napisati božične voščilnice.",
+    "answer": "Help me write the Christmas cards.",
+    "type": "sentence"
+  },
+  {
+    "question": "žvenketati / zvončkljanje",
+    "answer": "jingle",
+    "type": "word"
+  },
+  {
+    "question": "vesel",
+    "answer": "merry",
+    "type": "word"
+  },
+  {
+    "question": "Vesel božič!",
+    "answer": "Merry Christmas!",
+    "type": "sentence"
+  },
+  {
+    "question": "poslati (po pošti) / oddati",
+    "answer": "post",
+    "type": "word"
+  },
+  {
+    "question": "darila",
+    "answer": "presents",
+    "type": "word"
+  },
+  {
+    "question": "božična darila",
+    "answer": "Christmas presents",
+    "type": "phrase"
+  },
+  {
+    "question": "Božiček / Dedek Mraz",
+    "answer": "Santa / Santa Claus",
+    "type": "word"
+  },
+  {
+    "question": "znamke",
+    "answer": "stamps",
+    "type": "word"
+  },
+  {
+    "question": "tradicija / izročilo",
+    "answer": "tradition",
+    "type": "word"
+  },
+  {
+    "question": "Gre za tradicijo.",
+    "answer": "It's a tradition.",
+    "type": "sentence"
+  }
+]

@@ -1,0 +1,19 @@
+# Brihta-ANG: Tehnologija (r4)
+# Vir: seznami besed G. Š., razvrstitev po temah.
+Naslov: Tehnologija
+Emoji: 💻
+Skupina: r4
+Vrstni red: 2018
+
+telephone = telefon
+ignition = vžig
+David speaking. = David pri telefonu.
+x-ray = rentgenska slika
+computer = računalnik
+cell phone = mobilni telefon / mobi / mobitel
+Your telephone is busy. = Vaš telefon je zaseden.
+TV = televizor / televizija
+news = novice
+computer mouse = računalniška miška
+mobile phone = mobilni telefon
+television = televizija / televizor

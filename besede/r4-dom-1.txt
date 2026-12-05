@@ -1,0 +1,42 @@
+# Brihta-ANG: Dom 1 (r4)
+# Vir: seznami besed G. Š., razvrstitev po temah.
+Naslov: Dom 1
+Emoji: 🏠
+Skupina: r4
+Vrstni red: 2011
+
+bottle = steklenica
+door = vrata
+window = okno
+house = hiša
+home = dom / doma
+Close the window. = Zapri okno.
+go home = iti domov
+Knock at the door. = Potrkaj na vrata.
+Open the door. = Odpri vrata.
+shut the door = zapreti vrata
+wall = zid / obzidje / stena
+box = škatla
+room = soba
+chimney = dimnik
+bed = postelja
+Blow out the light. = Ugasni luč.
+I'm home. = Doma sem.
+Go to your room. = Pojdi v svojo sobo.
+attic = podstrešje
+bathroom = kopalnica
+bedroom = spalnica / soba
+cellar = klet
+dining room = jedilnica
+garage = garaža
+hall = hodnik / predsoba / avla
+kitchen = kuhinja
+living room = dnevna soba
+pantry = shramba
+roof = streha
+toilet = stranišče / WC / straniščna školjka
+yard = dvorišče
+armchair = naslanjač / fotelj
+bath = kad / banja
+carpet = preproga
+chair = stol

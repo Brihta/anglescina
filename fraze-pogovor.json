@@ -1,0 +1,32 @@
+[
+  {
+    "question": "telefonska številka",
+    "answer": "phone number",
+    "type": "phrase"
+  },
+  {
+    "question": "Kdo kliče?",
+    "answer": "Who's speaking?",
+    "type": "sentence"
+  },
+  {
+    "question": "Veseli me, da sem te spoznal/-a.",
+    "answer": "It was nice meeting you.",
+    "type": "sentence"
+  },
+  {
+    "question": "Tukaj mi je zelo všeč.",
+    "answer": "I like this place very much.",
+    "type": "sentence"
+  },
+  {
+    "question": "Vreme je danes zelo lepo.",
+    "answer": "The weather is very nice today.",
+    "type": "sentence"
+  },
+  {
+    "question": "grozno vreme",
+    "answer": "terrible weather",
+    "type": "phrase"
+  }
+]

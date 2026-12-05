@@ -1,0 +1,39 @@
+# Brihta-ANG: Glagoli 2 (r4)
+# Vir: seznami besed G. Š., razvrstitev po temah.
+Naslov: Glagoli 2
+Emoji: 🏃
+Skupina: r4
+Vrstni red: 2017
+
+smile = nasmehniti se / smehljati se
+speak / talk = govoriti / pogovarjati se
+stand = stati
+stay = ostati / čakati
+stop = ustaviti se
+take = vzeti / peljati
+tell = povedati / reči
+these = ti / te (množina od this)
+tie = zavezati
+try = poskusiti
+visit = obiskati / obisk
+walk away = oditi
+wave = mahati / pomahati
+wonder = spraševati se / premišljevati / razmišljati
+wonder what to do = razmišljati / kaj storiti
+write = pisati / napisati
+can = moči / znati / lahko
+give = dati / dajati
+go = iti
+live = živeti
+need = potrebovati / rabiti
+start = pričeti / začeti
+swim = plavati
+walk = hoditi / iti peš / sprehajati se
+bring = prinesti
+finish = končati / dokončati
+forget = pozabiti
+jump = skočiti / skakati
+jump up = poskočiti / skočiti
+laugh = smejati se
+stand in a row = stati v vrsti
+run = teči / bežati

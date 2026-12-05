@@ -1,0 +1,18 @@
+# Brihta-ANG: Števila (r79)
+# Vir: seznami besed G. Š., razvrstitev po temah.
+Naslov: Števila
+Emoji: 🔢
+Skupina: r79
+Vrstni red: 5002
+
+circle = krog
+cube = kocka
+half = pol / polovica
+halves = polovice
+number = številka
+numbered = oštevilčen
+pair = par
+pairs = pari
+rectangle = pravokotnik
+split = razdeliti / prepoloviti
+triangle = trikotnik

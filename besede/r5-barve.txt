@@ -1,0 +1,26 @@
+# Brihta-ANG: Barve in oblike (r5)
+# Vir: seznami besed G. Š., razvrstitev po temah.
+Naslov: Barve in oblike
+Emoji: 🎨
+Skupina: r5
+Vrstni red: 3001
+
+black = črn / črna barva
+blue = moder / modra barva
+brown = rjav / rjava barva
+colour = barva
+gold = zlato
+golden = zlat / zlato rumen
+green = zelen / zelena barva
+grey = siv
+orange = oranžen / oranžna barva / pomaranča
+pink = roza / rožnat / rožnata barva
+polka dot = pikčast vzorec
+purple = škrlaten / vijoličasto rdeč
+red = rdeč / rdeča barva
+round = okrogel / okoli / okrog
+spot = pika / lisa
+stripe = proga / trak / črta
+violet = vijoličast
+white = bel / bela barva
+yellow = rumen / rumena barva

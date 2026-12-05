@@ -1,0 +1,152 @@
+[
+  {
+    "question": "močna bolečina",
+    "answer": "a sharp pain",
+    "type": "phrase"
+  },
+  {
+    "question": "Ahilova tetiva",
+    "answer": "Achilles tendon",
+    "type": "phrase"
+  },
+  {
+    "question": "gleženj",
+    "answer": "ankle",
+    "type": "word"
+  },
+  {
+    "question": "roka",
+    "answer": "arm",
+    "type": "word"
+  },
+  {
+    "question": "brada",
+    "answer": "beard",
+    "type": "word"
+  },
+  {
+    "question": "žulj / mehur",
+    "answer": "blister",
+    "type": "word"
+  },
+  {
+    "question": "telo",
+    "answer": "body",
+    "type": "word"
+  },
+  {
+    "question": "kost",
+    "answer": "bone",
+    "type": "word"
+  },
+  {
+    "question": "črevesje",
+    "answer": "bowels",
+    "type": "word"
+  },
+  {
+    "question": "prsi",
+    "answer": "breast",
+    "type": "word"
+  },
+  {
+    "question": "umiti si zobe",
+    "answer": "brush your teeth",
+    "type": "phrase"
+  },
+  {
+    "question": "kašljati",
+    "answer": "cough",
+    "type": "word"
+  },
+  {
+    "question": "odmerek",
+    "answer": "dosage",
+    "type": "word"
+  },
+  {
+    "question": "uho",
+    "answer": "ear",
+    "type": "word"
+  },
+  {
+    "question": "komolec",
+    "answer": "elbow",
+    "type": "word"
+  },
+  {
+    "question": "oko",
+    "answer": "eye",
+    "type": "word"
+  },
+  {
+    "question": "obrvi",
+    "answer": "eyebrows",
+    "type": "word"
+  },
+  {
+    "question": "trepalnice",
+    "answer": "eyelashes",
+    "type": "word"
+  },
+  {
+    "question": "obraz",
+    "answer": "face",
+    "type": "word"
+  },
+  {
+    "question": "umetno zobovje / proteza",
+    "answer": "false teeth",
+    "type": "phrase"
+  },
+  {
+    "question": "stopala",
+    "answer": "feet",
+    "type": "word"
+  },
+  {
+    "question": "vročičen",
+    "answer": "feverish",
+    "type": "word"
+  },
+  {
+    "question": "plomba (zobna)",
+    "answer": "filling",
+    "type": "word"
+  },
+  {
+    "question": "prst",
+    "answer": "finger",
+    "type": "word"
+  },
+  {
+    "question": "noht",
+    "answer": "fingernail",
+    "type": "word"
+  },
+  {
+    "question": "stopalo",
+    "answer": "foot",
+    "type": "word"
+  },
+  {
+    "question": "lasje",
+    "answer": "hair",
+    "type": "word"
+  },
+  {
+    "question": "roka / dlan",
+    "answer": "hand",
+    "type": "word"
+  },
+  {
+    "question": "glava",
+    "answer": "head",
+    "type": "word"
+  },
+  {
+    "question": "srce",
+    "answer": "heart",
+    "type": "word"
+  }
+]

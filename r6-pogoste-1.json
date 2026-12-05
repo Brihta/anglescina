@@ -1,0 +1,147 @@
+[
+  {
+    "question": "nad",
+    "answer": "above",
+    "type": "word"
+  },
+  {
+    "question": "nad škatlo",
+    "answer": "above the box",
+    "type": "phrase"
+  },
+  {
+    "question": "prositi za pomoč",
+    "answer": "ask for help",
+    "type": "phrase"
+  },
+  {
+    "question": "stran / drugje",
+    "answer": "away",
+    "type": "word"
+  },
+  {
+    "question": "nahrbtnik",
+    "answer": "backpack",
+    "type": "word"
+  },
+  {
+    "question": "nazaj / vzvratno",
+    "answer": "backwards",
+    "type": "word"
+  },
+  {
+    "question": "torba",
+    "answer": "bag",
+    "type": "word"
+  },
+  {
+    "question": "za",
+    "answer": "behind",
+    "type": "word"
+  },
+  {
+    "question": "za škatlo",
+    "answer": "behind the box",
+    "type": "phrase"
+  },
+  {
+    "question": "klop",
+    "answer": "bench",
+    "type": "word"
+  },
+  {
+    "question": "med",
+    "answer": "between",
+    "type": "word"
+  },
+  {
+    "question": "lok",
+    "answer": "bow",
+    "type": "word"
+  },
+  {
+    "question": "brenčanje",
+    "answer": "buzz",
+    "type": "word"
+  },
+  {
+    "question": "nositi človeka",
+    "answer": "carry a person",
+    "type": "phrase"
+  },
+  {
+    "question": "plezati na drevo",
+    "answer": "climb a tree",
+    "type": "phrase"
+  },
+  {
+    "question": "plezati po drevesih",
+    "answer": "climb trees",
+    "type": "phrase"
+  },
+  {
+    "question": "nabirati oreščke",
+    "answer": "collect nuts",
+    "type": "phrase"
+  },
+  {
+    "question": "kopati luknje",
+    "answer": "dig holes",
+    "type": "phrase"
+  },
+  {
+    "question": "punčke / lutke",
+    "answer": "dolls",
+    "type": "word"
+  },
+  {
+    "question": "dolžnost",
+    "answer": "duty",
+    "type": "word"
+  },
+  {
+    "question": "kuverta / ovojnica",
+    "answer": "envelope",
+    "type": "word"
+  },
+  {
+    "question": "daleč od",
+    "answer": "far from",
+    "type": "phrase"
+  },
+  {
+    "question": "daleč od škatle",
+    "answer": "far from the box",
+    "type": "phrase"
+  },
+  {
+    "question": "nogometna žoga / nogomet",
+    "answer": "football",
+    "type": "word"
+  },
+  {
+    "question": "kozarec / steklo",
+    "answer": "glass",
+    "type": "word"
+  },
+  {
+    "question": "iti spat",
+    "answer": "go to bed",
+    "type": "phrase"
+  },
+  {
+    "question": "v",
+    "answer": "in",
+    "type": "word"
+  },
+  {
+    "question": "pred",
+    "answer": "in front of",
+    "type": "phrase"
+  },
+  {
+    "question": "pred škatlo",
+    "answer": "in front of the box",
+    "type": "sentence"
+  }
+]

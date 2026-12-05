@@ -1,0 +1,172 @@
+[
+  {
+    "question": "izjava",
+    "answer": "statement",
+    "type": "word"
+  },
+  {
+    "question": "moč",
+    "answer": "strength",
+    "type": "word"
+  },
+  {
+    "question": "strogi pogoji",
+    "answer": "strict terms",
+    "type": "phrase"
+  },
+  {
+    "question": "naročnina",
+    "answer": "subscription",
+    "type": "word"
+  },
+  {
+    "question": "uspeh",
+    "answer": "success",
+    "type": "word"
+  },
+  {
+    "question": "trpeti",
+    "answer": "suffer",
+    "type": "word"
+  },
+  {
+    "question": "trpel",
+    "answer": "suffered",
+    "type": "word"
+  },
+  {
+    "question": "trpljenje",
+    "answer": "suffering",
+    "type": "word"
+  },
+  {
+    "question": "domnevati",
+    "answer": "suppose",
+    "type": "word"
+  },
+  {
+    "question": "osumljenec",
+    "answer": "suspect",
+    "type": "word"
+  },
+  {
+    "question": "sumljivo",
+    "answer": "suspiciously",
+    "type": "word"
+  },
+  {
+    "question": "zbadljivka",
+    "answer": "teaser",
+    "type": "word"
+  },
+  {
+    "question": "izraz / rok",
+    "answer": "term",
+    "type": "word"
+  },
+  {
+    "question": "pričati",
+    "answer": "testify",
+    "type": "word"
+  },
+  {
+    "question": "pričanje",
+    "answer": "testifying",
+    "type": "word"
+  },
+  {
+    "question": "pričevanje",
+    "answer": "testimony",
+    "type": "word"
+  },
+  {
+    "question": "trend",
+    "answer": "trend",
+    "type": "word"
+  },
+  {
+    "question": "zaupati",
+    "answer": "trust",
+    "type": "word"
+  },
+  {
+    "question": "resnica",
+    "answer": "truth",
+    "type": "word"
+  },
+  {
+    "question": "malo prilagoditi",
+    "answer": "tweak",
+    "type": "word"
+  },
+  {
+    "question": "grdota",
+    "answer": "ugliness",
+    "type": "word"
+  },
+  {
+    "question": "brezpogojen",
+    "answer": "unconditional",
+    "type": "word"
+  },
+  {
+    "question": "nekonvencionalen",
+    "answer": "unconventional",
+    "type": "word"
+  },
+  {
+    "question": "neprimerljiv",
+    "answer": "unmatched",
+    "type": "word"
+  },
+  {
+    "question": "neopazno",
+    "answer": "unnoticed",
+    "type": "word"
+  },
+  {
+    "question": "vzgoja",
+    "answer": "upbringing",
+    "type": "word"
+  },
+  {
+    "question": "prosto delovno mesto",
+    "answer": "vacancy",
+    "type": "word"
+  },
+  {
+    "question": "proti",
+    "answer": "versus",
+    "type": "word"
+  },
+  {
+    "question": "žrtev",
+    "answer": "victim",
+    "type": "word"
+  },
+  {
+    "question": "kršitelji",
+    "answer": "violators",
+    "type": "word"
+  },
+  {
+    "question": "nasilje",
+    "answer": "violence",
+    "type": "word"
+  },
+  {
+    "question": "nalog (sodni)",
+    "answer": "warrant",
+    "type": "word"
+  },
+  {
+    "question": "zadrževanje",
+    "answer": "withholding",
+    "type": "word"
+  },
+  {
+    "question": "s spoštovanjem",
+    "answer": "yours sincerely",
+    "type": "phrase"
+  }
+]

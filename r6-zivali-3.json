@@ -1,0 +1,157 @@
+[
+  {
+    "question": "kuščar",
+    "answer": "lizard",
+    "type": "word"
+  },
+  {
+    "question": "iskati hrano",
+    "answer": "look for food",
+    "type": "phrase"
+  },
+  {
+    "question": "ris",
+    "answer": "lynx",
+    "type": "word"
+  },
+  {
+    "question": "griva",
+    "answer": "mane",
+    "type": "word"
+  },
+  {
+    "question": "miši",
+    "answer": "mice",
+    "type": "word"
+  },
+  {
+    "question": "komar",
+    "answer": "mosquito",
+    "type": "word"
+  },
+  {
+    "question": "puma",
+    "answer": "mountain lion / puma",
+    "type": "phrase"
+  },
+  {
+    "question": "miš",
+    "answer": "mouse",
+    "type": "word"
+  },
+  {
+    "question": "gnezdo",
+    "answer": "nest",
+    "type": "word"
+  },
+  {
+    "question": "pupek",
+    "answer": "newt",
+    "type": "word"
+  },
+  {
+    "question": "noj",
+    "answer": "ostrich",
+    "type": "word"
+  },
+  {
+    "question": "sova",
+    "answer": "owl",
+    "type": "word"
+  },
+  {
+    "question": "vol",
+    "answer": "ox",
+    "type": "word"
+  },
+  {
+    "question": "voli",
+    "answer": "oxen",
+    "type": "word"
+  },
+  {
+    "question": "panda",
+    "answer": "panda",
+    "type": "word"
+  },
+  {
+    "question": "panter",
+    "answer": "panther",
+    "type": "word"
+  },
+  {
+    "question": "papiga",
+    "answer": "parrot",
+    "type": "word"
+  },
+  {
+    "question": "šapa",
+    "answer": "paw",
+    "type": "word"
+  },
+  {
+    "question": "pav",
+    "answer": "peacock",
+    "type": "word"
+  },
+  {
+    "question": "pingvin",
+    "answer": "penguin",
+    "type": "word"
+  },
+  {
+    "question": "hišni ljubljenček",
+    "answer": "pet",
+    "type": "word"
+  },
+  {
+    "question": "trgovina z malimi živalmi",
+    "answer": "pet shop",
+    "type": "phrase"
+  },
+  {
+    "question": "prašič",
+    "answer": "pig",
+    "type": "word"
+  },
+  {
+    "question": "golob",
+    "answer": "pigeon",
+    "type": "word"
+  },
+  {
+    "question": "piranja",
+    "answer": "piranha",
+    "type": "word"
+  },
+  {
+    "question": "kuža / mladiček",
+    "answer": "puppy",
+    "type": "word"
+  },
+  {
+    "question": "zajec",
+    "answer": "rabbit",
+    "type": "word"
+  },
+  {
+    "question": "podgana",
+    "answer": "rat",
+    "type": "word"
+  },
+  {
+    "question": "nosorog",
+    "answer": "rhino",
+    "type": "word"
+  },
+  {
+    "question": "luske",
+    "answer": "scales",
+    "type": "word"
+  },
+  {
+    "question": "škorpijon",
+    "answer": "scorpion",
+    "type": "word"
+  }
+]

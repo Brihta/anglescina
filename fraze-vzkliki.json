@@ -1,0 +1,72 @@
+[
+  {
+    "question": "O, sneži!",
+    "answer": "Oh, it's snowing!",
+    "type": "sentence"
+  },
+  {
+    "question": "Res?",
+    "answer": "Really?",
+    "type": "sentence"
+  },
+  {
+    "question": "Neverjetno!",
+    "answer": "Unbelievable!",
+    "type": "sentence"
+  },
+  {
+    "question": "Uau!",
+    "answer": "Wow!",
+    "type": "sentence"
+  },
+  {
+    "question": "Juhu!",
+    "answer": "Whoopee!",
+    "type": "sentence"
+  },
+  {
+    "question": "Fantastično!",
+    "answer": "Fantastic!",
+    "type": "sentence"
+  },
+  {
+    "question": "Oh, kako lepo!",
+    "answer": "Oh, isn't it lovely!",
+    "type": "sentence"
+  },
+  {
+    "question": "Ojoj!",
+    "answer": "Oh dear!",
+    "type": "sentence"
+  },
+  {
+    "question": "Kakšna smola!",
+    "answer": "Hard luck!",
+    "type": "sentence"
+  },
+  {
+    "question": "Ne že spet!",
+    "answer": "Not again!",
+    "type": "sentence"
+  },
+  {
+    "question": "Daj no!",
+    "answer": "Come on!",
+    "type": "sentence"
+  },
+  {
+    "question": "Ne ljubi se mi.",
+    "answer": "I don't feel like it.",
+    "type": "sentence"
+  },
+  {
+    "question": "Niti slučajno!",
+    "answer": "No way!",
+    "type": "sentence"
+  },
+  {
+    "question": "Pozabi!",
+    "answer": "Forget it!",
+    "type": "sentence"
+  }
+]

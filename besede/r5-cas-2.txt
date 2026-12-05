@@ -1,0 +1,33 @@
+# Brihta-ANG: Čas in koledar 2 (r5)
+# Vir: seznami besed G. Š., razvrstitev po temah.
+Naslov: Čas in koledar 2
+Emoji: 📅
+Skupina: r5
+Vrstni red: 3003
+
+night = noč
+November = november
+now = zdaj
+o'clock = ura (npr. ob štirih)
+October = oktober
+once = enkrat / nekoč
+Saturday = sobota
+season = letni čas
+September = september
+since = odkar
+soon = kmalu
+spring = pomlad
+springtime = pomlad / spomladanski čas
+summer = poletje
+Sunday = nedelja
+Thursday = četrtek
+time = čas
+today = danes
+tomorrow = jutri
+tonight = nocoj / drevi
+Tuesday = torek
+until = do
+Wednesday = sreda
+week = teden
+winter = zima
+year = leto

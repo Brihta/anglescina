@@ -1,0 +1,177 @@
+[
+  {
+    "question": "umivalnik (korito) / pomivalno korito",
+    "answer": "sink",
+    "type": "word"
+  },
+  {
+    "question": "po hiši / naokrog po hiši",
+    "answer": "around the house",
+    "type": "phrase"
+  },
+  {
+    "question": "okopati se",
+    "answer": "have a bath",
+    "type": "phrase"
+  },
+  {
+    "question": "za omaro",
+    "answer": "behind the wardrobe",
+    "type": "phrase"
+  },
+  {
+    "question": "stanovanjski blok / stolpnica",
+    "answer": "block of flats",
+    "type": "phrase"
+  },
+  {
+    "question": "opeka",
+    "answer": "brick",
+    "type": "word"
+  },
+  {
+    "question": "vhodna vrata",
+    "answer": "front door",
+    "type": "phrase"
+  },
+  {
+    "question": "Ali so vhodna vrata zaprta?",
+    "answer": "Is the front door shut?",
+    "type": "sentence"
+  },
+  {
+    "question": "stanovanje",
+    "answer": "flat",
+    "type": "word"
+  },
+  {
+    "question": "pohištvo",
+    "answer": "furniture",
+    "type": "word"
+  },
+  {
+    "question": "Ljubo doma, kdor ga ima.",
+    "answer": "Home, sweet home.",
+    "type": "sentence"
+  },
+  {
+    "question": "Povsod je lepo, doma je najlepše.",
+    "answer": "There's no place like home.",
+    "type": "sentence"
+  },
+  {
+    "question": "v omari",
+    "answer": "in the wardrobe",
+    "type": "phrase"
+  },
+  {
+    "question": "postlati posteljo",
+    "answer": "make the bed",
+    "type": "phrase"
+  },
+  {
+    "question": "zraven omare",
+    "answer": "next to the wardrobe",
+    "type": "phrase"
+  },
+  {
+    "question": "na omari",
+    "answer": "on the wardrobe",
+    "type": "phrase"
+  },
+  {
+    "question": "spuščen / zagrnjen",
+    "answer": "pulled down",
+    "type": "phrase"
+  },
+  {
+    "question": "Ali so žaluzije spuščene?",
+    "answer": "Are the shades pulled down?",
+    "type": "sentence"
+  },
+  {
+    "question": "žaluzije / senčila",
+    "answer": "shades",
+    "type": "word"
+  },
+  {
+    "question": "pod omaro",
+    "answer": "under the wardrobe",
+    "type": "phrase"
+  },
+  {
+    "question": "wc / stranišče",
+    "answer": "WC",
+    "type": "word"
+  },
+  {
+    "question": "knjižna polica",
+    "answer": "bookshelf",
+    "type": "word"
+  },
+  {
+    "question": "koš za papir / koš za smeti",
+    "answer": "waste-paper basket",
+    "type": "phrase"
+  },
+  {
+    "question": "knjižna omara",
+    "answer": "bookcase",
+    "type": "word"
+  },
+  {
+    "question": "kot",
+    "answer": "corner",
+    "type": "word"
+  },
+  {
+    "question": "v kotu",
+    "answer": "in the corner",
+    "type": "phrase"
+  },
+  {
+    "question": "stranišče",
+    "answer": "loo",
+    "type": "word"
+  },
+  {
+    "question": "nered / razmetanost",
+    "answer": "mess",
+    "type": "word"
+  },
+  {
+    "question": "Ne razmetavaj. / Ne packaj.",
+    "answer": "Don't make a mess.",
+    "type": "sentence"
+  },
+  {
+    "question": "sredina",
+    "answer": "middle",
+    "type": "word"
+  },
+  {
+    "question": "v sredini",
+    "answer": "in the middle",
+    "type": "phrase"
+  },
+  {
+    "question": "(majhna) preproga",
+    "answer": "rug",
+    "type": "word"
+  },
+  {
+    "question": "Pospravi svojo sobo.",
+    "answer": "Tidy your room.",
+    "type": "sentence"
+  },
+  {
+    "question": "na steni",
+    "answer": "on the wall",
+    "type": "phrase"
+  },
+  {
+    "question": "likalnik",
+    "answer": "iron / an iron",
+    "type": "word"
+  }
+]

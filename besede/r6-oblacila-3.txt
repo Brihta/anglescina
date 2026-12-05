@@ -1,0 +1,36 @@
+# Brihta-ANG: Oblačila 3 (r6)
+# Vir: seznami besed G. Š., razvrstitev po temah.
+Naslov: Oblačila 3
+Emoji: 👕
+Skupina: r6
+Vrstni red: 4007
+
+sleeve = rokav
+slippers = copati
+sneakers = športni copati / superge
+socks = nogavice
+sports bag = športna torba
+sports kit = športna oprema
+suit = obleka (moška)
+sunglasses = sončna očala
+suspenders = naramnice (za hlače)
+sweatshirt = pulover iz trenirke
+swimming trunks / swimming-trunks = kopalne hlače
+swimsuit = kopalke
+T-shirt = majica s kratkimi rokavi
+tennis shoes = športni čevlji / športni copati
+tie = kravata
+tights = hlačne nogavice
+tracksuit = trenirka
+trainers = športni copati / superge / športni čevlji
+trouser suit = ženska obleka s hlačami
+trousers = hlače
+underpants = spodnje hlače
+uniform = uniforma
+unisex clothes = oblačila za oba spola
+vest = spodnja majica
+waistcoat = telovnik
+wallet = denarnica
+watch = gledati / ročna ura
+zip = zadrga
+zip the zip = zapeti zadrgo

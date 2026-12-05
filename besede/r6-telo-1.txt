@@ -1,0 +1,38 @@
+# Brihta-ANG: Telo in zdravje 1 (r6)
+# Vir: seznami besed G. Š., razvrstitev po temah.
+Naslov: Telo in zdravje 1
+Emoji: 🩺
+Skupina: r6
+Vrstni red: 4004
+
+a cold = prehlad
+a cough = kašelj
+a fever = vročina
+a headache = glavobol
+a pain in my knee = bolečina v kolenu
+a runny nose = izcedek iz nosu
+a sore back = boleč hrbet
+a sore throat = vneto grlo
+a stomach ache = bolečine v trebuhu
+a temperature = povišana temperatura
+ache = bolečina
+an earache = bolečina v ušesu
+arm = roka
+back = hrbet
+backache = bolečina v hrbtu
+bald = plešast
+belly / stomach = trebuh
+bottom = zadnjica
+cheeks = lici
+chin = brada
+crew cut = kratka pričeska na krtačko
+curly = kodrast
+dentist = zobozdravnik
+ear = uho
+ears = ušesa
+eye = oko
+eyes = oči
+face = obraz
+face and body = obraz in telo
+feet = stopala
+finger = prst

@@ -1,0 +1,36 @@
+# Brihta-ANG: Lastnosti in občutki 1 (r6)
+# Vir: seznami besed G. Š., razvrstitev po temah.
+Naslov: Lastnosti in občutki 1
+Emoji: 😊
+Skupina: r6
+Vrstni red: 4016
+
+amusing = zabaven
+angry = jezen
+beautiful = lep
+big = velik
+boastful = bahav
+bored = zdolgočasen
+boring = dolgočasen
+bossy = ukazovalen
+brave = pogumen
+caring = skrben
+cheap = poceni
+chubby = debelušen / zajeten
+creative = ustvarjalen
+curious = radoveden
+cute = ljubek / srčkan
+dangerous = nevaren
+dark = temen
+depressed = potrt / depresiven
+diligent = priden / marljiv
+dirty = umazan
+encouraging = spodbuden
+enthusiastic = navdušen
+expensive = drag
+fair = pravičen / pošten / svetel (lasje)
+fast = hiter
+fat / thick = debel
+feeling = čustvo
+flexible = prilagodljiv
+friendly / kind = prijazen

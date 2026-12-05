@@ -1,0 +1,21 @@
+# Brihta-ANG: Vzkliki (fraze)
+# Vir: seznami besed G. Š., razvrstitev po temah.
+Naslov: Vzkliki
+Emoji: 😮
+Skupina: fraze
+Vrstni red: 6037
+
+Oh, it's snowing! = O, sneži!
+Really? = Res?
+Unbelievable! = Neverjetno!
+Wow! = Uau!
+Whoopee! = Juhu!
+Fantastic! = Fantastično!
+Oh, isn't it lovely! = Oh, kako lepo!
+Oh dear! = Ojoj!
+Hard luck! = Kakšna smola!
+Not again! = Ne že spet!
+Come on! = Daj no!
+I don't feel like it. = Ne ljubi se mi.
+No way! = Niti slučajno!
+Forget it! = Pozabi!

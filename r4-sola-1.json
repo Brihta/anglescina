@@ -1,0 +1,202 @@
+[
+  {
+    "question": "knjiga",
+    "answer": "book",
+    "type": "word"
+  },
+  {
+    "question": "angleščina",
+    "answer": "English",
+    "type": "word"
+  },
+  {
+    "question": "matematika",
+    "answer": "Maths",
+    "type": "word"
+  },
+  {
+    "question": "voščenke / barvice",
+    "answer": "crayons",
+    "type": "word"
+  },
+  {
+    "question": "seznam",
+    "answer": "list",
+    "type": "word"
+  },
+  {
+    "question": "število / številka",
+    "answer": "number",
+    "type": "word"
+  },
+  {
+    "question": "škarje",
+    "answer": "scissors",
+    "type": "word"
+  },
+  {
+    "question": "Poslušaj.",
+    "answer": "Listen.",
+    "type": "sentence"
+  },
+  {
+    "question": "Poj.",
+    "answer": "Sing.",
+    "type": "sentence"
+  },
+  {
+    "question": "Pobarvaj.",
+    "answer": "Colour.",
+    "type": "sentence"
+  },
+  {
+    "question": "Piši.",
+    "answer": "Write.",
+    "type": "sentence"
+  },
+  {
+    "question": "Reži.",
+    "answer": "Cut.",
+    "type": "sentence"
+  },
+  {
+    "question": "Beri.",
+    "answer": "Read.",
+    "type": "sentence"
+  },
+  {
+    "question": "Riši.",
+    "answer": "Draw.",
+    "type": "sentence"
+  },
+  {
+    "question": "abeceda",
+    "answer": "alphabet",
+    "type": "word"
+  },
+  {
+    "question": "angleška abeceda",
+    "answer": "the English alphabet",
+    "type": "phrase"
+  },
+  {
+    "question": "vprašanje",
+    "answer": "question",
+    "type": "word"
+  },
+  {
+    "question": "kviz",
+    "answer": "quiz",
+    "type": "word"
+  },
+  {
+    "question": "črkovati",
+    "answer": "spell",
+    "type": "word"
+  },
+  {
+    "question": "šolska torba",
+    "answer": "schoolbag / satchel",
+    "type": "word"
+  },
+  {
+    "question": "torba / vreča",
+    "answer": "bag",
+    "type": "word"
+  },
+  {
+    "question": "domača naloga",
+    "answer": "homework",
+    "type": "word"
+  },
+  {
+    "question": "šola",
+    "answer": "school",
+    "type": "word"
+  },
+  {
+    "question": "knjiga pravljic / slikanica",
+    "answer": "storybook",
+    "type": "word"
+  },
+  {
+    "question": "pogrešati / (gospa) učiteljica",
+    "answer": "miss",
+    "type": "word"
+  },
+  {
+    "question": "tabla",
+    "answer": "blackboard",
+    "type": "word"
+  },
+  {
+    "question": "luč",
+    "answer": "light",
+    "type": "word"
+  },
+  {
+    "question": "plakat",
+    "answer": "poster",
+    "type": "word"
+  },
+  {
+    "question": "učiteljeva miza / kateder",
+    "answer": "teacher's desk",
+    "type": "phrase"
+  },
+  {
+    "question": "učilnica / razred",
+    "answer": "classroom",
+    "type": "word"
+  },
+  {
+    "question": "barvica",
+    "answer": "coloured pencil",
+    "type": "phrase"
+  },
+  {
+    "question": "šestilo",
+    "answer": "compasses",
+    "type": "word"
+  },
+  {
+    "question": "radirka",
+    "answer": "eraser",
+    "type": "word"
+  },
+  {
+    "question": "flomaster",
+    "answer": "felt-tip pen",
+    "type": "phrase"
+  },
+  {
+    "question": "zvezek",
+    "answer": "notebook",
+    "type": "word"
+  },
+  {
+    "question": "pisalo / kemični svinčnik / (nalivno) pero",
+    "answer": "pen",
+    "type": "word"
+  },
+  {
+    "question": "svinčnik",
+    "answer": "pencil",
+    "type": "word"
+  },
+  {
+    "question": "šilček",
+    "answer": "pencil sharpener",
+    "type": "phrase"
+  },
+  {
+    "question": "peresnica / puščica",
+    "answer": "pencil-case",
+    "type": "word"
+  },
+  {
+    "question": "ravnilo",
+    "answer": "ruler",
+    "type": "word"
+  }
+]

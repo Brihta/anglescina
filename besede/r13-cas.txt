@@ -1,0 +1,39 @@
+# Brihta-ANG: Čas in koledar (r13)
+# Vir: seznami besed G. Š., razvrstitev po temah.
+Naslov: Čas in koledar
+Emoji: 📅
+Skupina: r13
+Vrstni red: 1003
+
+days of the week = dnevi v tednu
+day = dan
+week = teden
+Monday = ponedeljek
+Tuesday = torek
+Wednesday = sreda
+Thursday = četrtek
+Friday = petek
+Saturday = sobota
+Sunday = nedelja
+yesterday = včeraj
+today = danes
+tomorrow = jutri
+What day is it today? = Kateri dan je danes?
+It's Monday. = Danes je ponedeljek.
+months of the year = meseci v letu
+January = januar
+February = februar
+March = marec
+April = april
+May = maj
+June = junij
+July = julij
+August = avgust
+September = september
+October = oktober
+November = november
+December = december
+spring = pomlad
+summer = poletje
+autumn = jesen
+winter = zima

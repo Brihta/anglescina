@@ -1,0 +1,177 @@
+[
+  {
+    "question": "oprostiti / odpustiti / opravičiti",
+    "answer": "excuse",
+    "type": "word"
+  },
+  {
+    "question": "zaspati",
+    "answer": "fall asleep",
+    "type": "phrase"
+  },
+  {
+    "question": "predstavljati si / domnevati / zamišljati si",
+    "answer": "fancy",
+    "type": "word"
+  },
+  {
+    "question": "nahraniti / hraniti / krmiti",
+    "answer": "feed",
+    "type": "word"
+  },
+  {
+    "question": "boriti se / bojevati se",
+    "answer": "fight",
+    "type": "word"
+  },
+  {
+    "question": "najti / poiskati",
+    "answer": "find",
+    "type": "word"
+  },
+  {
+    "question": "leteti / letati / muha",
+    "answer": "fly",
+    "type": "word"
+  },
+  {
+    "question": "dobiti / kupiti / nabaviti",
+    "answer": "get",
+    "type": "word"
+  },
+  {
+    "question": "vstati",
+    "answer": "get out of bed",
+    "type": "phrase"
+  },
+  {
+    "question": "dati / nuditi / podariti",
+    "answer": "give",
+    "type": "word"
+  },
+  {
+    "question": "bleščati se / svetiti se",
+    "answer": "glitter",
+    "type": "word"
+  },
+  {
+    "question": "iti",
+    "answer": "go",
+    "type": "word"
+  },
+  {
+    "question": "vrniti se / iti nazaj",
+    "answer": "go back",
+    "type": "phrase"
+  },
+  {
+    "question": "uganiti / ugibati",
+    "answer": "guess",
+    "type": "word"
+  },
+  {
+    "question": "obesiti",
+    "answer": "hang",
+    "type": "word"
+  },
+  {
+    "question": "sovražiti / ne marati",
+    "answer": "hate",
+    "type": "word"
+  },
+  {
+    "question": "slišati",
+    "answer": "hear",
+    "type": "word"
+  },
+  {
+    "question": "pomagati / pomoč",
+    "answer": "help",
+    "type": "word"
+  },
+  {
+    "question": "držati / prijeti",
+    "answer": "hold",
+    "type": "word"
+  },
+  {
+    "question": "skakati / poskakovati",
+    "answer": "hop",
+    "type": "word"
+  },
+  {
+    "question": "pohiteti",
+    "answer": "hurry up",
+    "type": "phrase"
+  },
+  {
+    "question": "skakati / skočiti",
+    "answer": "jump",
+    "type": "word"
+  },
+  {
+    "question": "držati",
+    "answer": "keep",
+    "type": "word"
+  },
+  {
+    "question": "poljubiti",
+    "answer": "kiss",
+    "type": "word"
+  },
+  {
+    "question": "klečati",
+    "answer": "kneel",
+    "type": "word"
+  },
+  {
+    "question": "vedeti / znati / poznati",
+    "answer": "know",
+    "type": "word"
+  },
+  {
+    "question": "smejati se",
+    "answer": "laugh",
+    "type": "word"
+  },
+  {
+    "question": "pustiti / dovoliti / spustiti",
+    "answer": "let",
+    "type": "word"
+  },
+  {
+    "question": "lizati / polizati",
+    "answer": "lick",
+    "type": "word"
+  },
+  {
+    "question": "rad imeti / ugajati / kakor",
+    "answer": "like",
+    "type": "word"
+  },
+  {
+    "question": "živeti / stanovati / prebivati",
+    "answer": "live",
+    "type": "word"
+  },
+  {
+    "question": "gledati / pogledati / zdeti se",
+    "answer": "look",
+    "type": "word"
+  },
+  {
+    "question": "izgubiti",
+    "answer": "lose",
+    "type": "word"
+  },
+  {
+    "question": "ljubiti / zelo rad imeti / oboževati",
+    "answer": "love",
+    "type": "word"
+  },
+  {
+    "question": "napraviti / narediti / izdelati",
+    "answer": "make",
+    "type": "word"
+  }
+]

@@ -1,0 +1,152 @@
+[
+  {
+    "question": "gleženj",
+    "answer": "ankle",
+    "type": "word"
+  },
+  {
+    "question": "roka",
+    "answer": "arm / hand",
+    "type": "word"
+  },
+  {
+    "question": "hrbet / zadaj",
+    "answer": "back",
+    "type": "word"
+  },
+  {
+    "question": "plešast",
+    "answer": "bald",
+    "type": "word"
+  },
+  {
+    "question": "brada",
+    "answer": "beard / chin",
+    "type": "word"
+  },
+  {
+    "question": "trebuh",
+    "answer": "belly",
+    "type": "word"
+  },
+  {
+    "question": "plavolas / svetlolas",
+    "answer": "blond",
+    "type": "word"
+  },
+  {
+    "question": "plavolasa / svetlolasa / plavolaska",
+    "answer": "blonde",
+    "type": "word"
+  },
+  {
+    "question": "telo",
+    "answer": "body",
+    "type": "word"
+  },
+  {
+    "question": "kost",
+    "answer": "bone",
+    "type": "word"
+  },
+  {
+    "question": "kosti",
+    "answer": "bones",
+    "type": "word"
+  },
+  {
+    "question": "lice",
+    "answer": "cheek",
+    "type": "word"
+  },
+  {
+    "question": "lici",
+    "answer": "cheeks",
+    "type": "word"
+  },
+  {
+    "question": "krtačka (frizura)",
+    "answer": "crew cut",
+    "type": "phrase"
+  },
+  {
+    "question": "kodrast",
+    "answer": "curly",
+    "type": "word"
+  },
+  {
+    "question": "uho",
+    "answer": "ear",
+    "type": "word"
+  },
+  {
+    "question": "ušesa",
+    "answer": "ears",
+    "type": "word"
+  },
+  {
+    "question": "komolec",
+    "answer": "elbow",
+    "type": "word"
+  },
+  {
+    "question": "oko",
+    "answer": "eye",
+    "type": "word"
+  },
+  {
+    "question": "oči",
+    "answer": "eyes",
+    "type": "word"
+  },
+  {
+    "question": "obraz / videz",
+    "answer": "face",
+    "type": "word"
+  },
+  {
+    "question": "svetlolas",
+    "answer": "fair",
+    "type": "word"
+  },
+  {
+    "question": "stopala / noge",
+    "answer": "feet",
+    "type": "word"
+  },
+  {
+    "question": "prst na roki",
+    "answer": "finger",
+    "type": "word"
+  },
+  {
+    "question": "stopalo / noga",
+    "answer": "foot",
+    "type": "word"
+  },
+  {
+    "question": "frufru (frizura)",
+    "answer": "fringe",
+    "type": "word"
+  },
+  {
+    "question": "očala",
+    "answer": "glasses",
+    "type": "word"
+  },
+  {
+    "question": "lasje",
+    "answer": "hair",
+    "type": "word"
+  },
+  {
+    "question": "kosmat / poraščen / dlakav",
+    "answer": "hairy",
+    "type": "word"
+  },
+  {
+    "question": "glava",
+    "answer": "head",
+    "type": "word"
+  }
+]

@@ -1,0 +1,172 @@
+[
+  {
+    "question": "igrati hokej",
+    "answer": "play hockey",
+    "type": "phrase"
+  },
+  {
+    "question": "lončarski tečaj",
+    "answer": "pottery classes",
+    "type": "phrase"
+  },
+  {
+    "question": "lopar",
+    "answer": "racket",
+    "type": "word"
+  },
+  {
+    "question": "brati note",
+    "answer": "read music",
+    "type": "phrase"
+  },
+  {
+    "question": "jahati / voziti (kolo)",
+    "answer": "ride",
+    "type": "word"
+  },
+  {
+    "question": "jahanje",
+    "answer": "riding",
+    "type": "word"
+  },
+  {
+    "question": "rolerji",
+    "answer": "rollerblades",
+    "type": "word"
+  },
+  {
+    "question": "tek",
+    "answer": "running",
+    "type": "word"
+  },
+  {
+    "question": "zapeti angleško pesem",
+    "answer": "sing an English song",
+    "type": "phrase"
+  },
+  {
+    "question": "smučati",
+    "answer": "ski",
+    "type": "word"
+  },
+  {
+    "question": "smučanje",
+    "answer": "skiing",
+    "type": "word"
+  },
+  {
+    "question": "metati žabice",
+    "answer": "skip stones",
+    "type": "phrase"
+  },
+  {
+    "question": "smuči",
+    "answer": "skis",
+    "type": "word"
+  },
+  {
+    "question": "snežna krogla",
+    "answer": "snow globe",
+    "type": "phrase"
+  },
+  {
+    "question": "pesem",
+    "answer": "song",
+    "type": "word"
+  },
+  {
+    "question": "stati na glavi",
+    "answer": "stand on my head",
+    "type": "phrase"
+  },
+  {
+    "question": "ostati doma in gledati televizijo",
+    "answer": "stay in and watch TV",
+    "type": "sentence"
+  },
+  {
+    "question": "sončiti se",
+    "answer": "sunbathe",
+    "type": "word"
+  },
+  {
+    "question": "plavati tukaj",
+    "answer": "swim here",
+    "type": "phrase"
+  },
+  {
+    "question": "preplavati dva kilometra",
+    "answer": "swim two kilometres",
+    "type": "phrase"
+  },
+  {
+    "question": "plavanje",
+    "answer": "swimming",
+    "type": "word"
+  },
+  {
+    "question": "plavutke za plavanje",
+    "answer": "swimming flippers",
+    "type": "phrase"
+  },
+  {
+    "question": "bazen",
+    "answer": "swimming pool",
+    "type": "phrase"
+  },
+  {
+    "question": "fotografirati",
+    "answer": "take photos",
+    "type": "phrase"
+  },
+  {
+    "question": "teniške žogice",
+    "answer": "tennis balls",
+    "type": "phrase"
+  },
+  {
+    "question": "tenis lopar / teniški lopar",
+    "answer": "tennis racket",
+    "type": "phrase"
+  },
+  {
+    "question": "gledališki krožek",
+    "answer": "Theatre Club",
+    "type": "phrase"
+  },
+  {
+    "question": "igrača",
+    "answer": "toy",
+    "type": "word"
+  },
+  {
+    "question": "trobenta",
+    "answer": "trumpet",
+    "type": "word"
+  },
+  {
+    "question": "violina",
+    "answer": "violin",
+    "type": "word"
+  },
+  {
+    "question": "žvižgati",
+    "answer": "whistle",
+    "type": "word"
+  },
+  {
+    "question": "migati",
+    "answer": "wiggle",
+    "type": "word"
+  },
+  {
+    "question": "blazina za telovadbo",
+    "answer": "workout mat",
+    "type": "phrase"
+  },
+  {
+    "question": "ksilofon",
+    "answer": "xylophone",
+    "type": "word"
+  }
+]

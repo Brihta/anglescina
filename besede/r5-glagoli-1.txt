@@ -1,0 +1,41 @@
+# Brihta-ANG: Glagoli 1 (r5)
+# Vir: seznami besed G. Š., razvrstitev po temah.
+Naslov: Glagoli 1
+Emoji: 🏃
+Skupina: r5
+Vrstni red: 3017
+
+act = ukrepati / delovati
+add = dodati
+ask = vprašati / prositi
+be = biti
+beat = udarjati / tolči / udariti
+become = postati
+bend = upogniti
+bite = gristi / ugrizniti
+blow = pihati
+borrow = izposoditi si
+bow = prikloniti se
+break = prelomiti / zlomiti
+bring = prinesti
+brush = krtačiti / ščetkati / krtača
+build = graditi / zgraditi / sezidati
+buy = kupiti
+carry = nositi / prenašati / odnesti
+carve = rezljati / klesati
+catch = ujeti
+change = spremeniti se / spreminjati se
+check = pregledati
+choose = izbrati
+clap = ploskati / plosniti
+climb = plezati / vzpenjati se / povzpeti se
+collect = zbirati
+come = priti / dospeti
+continue = nadaljevati
+cry = jokati / vpiti / kričati
+cut = rezati / striči
+decide = odločiti se / skleniti
+deliver = dostaviti / izročiti / raznašati
+die = umreti / poginiti (žival)
+dig = kopati
+do = delati / početi / narediti

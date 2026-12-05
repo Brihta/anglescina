@@ -1,0 +1,37 @@
+# Brihta-ANG: Pogoste besede 3 (r79)
+# Vir: seznami besed G. Š., razvrstitev po temah.
+Naslov: Pogoste besede 3
+Emoji: 🧩
+Skupina: r79
+Vrstni red: 5020
+
+hold on = drži se / počakaj
+I noticed = opazil sem
+in = v / notri
+in front of = spredaj / pred
+in what = v čem
+inside = notri
+inside voice = tih glas (v zaprtem prostoru)
+it's = it is (to je)
+jointly = skupno
+label = etiketa / nalepka / označiti
+laugh = smeh / smejati se
+leg = noga
+less = manj
+lift the hood = dvigni pokrov motorja
+look for shells = iskati školjke
+muttering = mrmranje
+needle = igla
+net = mreža
+noises = zvoki
+noticed = opazil
+obtained = pridobljen
+on = na
+open the door = odpreti vrata
+outside = zunaj
+package = paket
+page = stran
+perhaps = morda
+picked up = pobral
+picture = slika
+pocket knife = žepni nož

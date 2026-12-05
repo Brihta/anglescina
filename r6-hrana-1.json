@@ -1,0 +1,177 @@
+[
+  {
+    "question": "jabolko",
+    "answer": "apple",
+    "type": "word"
+  },
+  {
+    "question": "jabolčna pita",
+    "answer": "apple pie",
+    "type": "phrase"
+  },
+  {
+    "question": "jabolka",
+    "answer": "apples",
+    "type": "word"
+  },
+  {
+    "question": "speči",
+    "answer": "bake",
+    "type": "word"
+  },
+  {
+    "question": "peči kruh",
+    "answer": "bake bread",
+    "type": "phrase"
+  },
+  {
+    "question": "banana",
+    "answer": "banana",
+    "type": "word"
+  },
+  {
+    "question": "banane",
+    "answer": "bananas",
+    "type": "word"
+  },
+  {
+    "question": "fižol",
+    "answer": "beans",
+    "type": "word"
+  },
+  {
+    "question": "škatla za piškote",
+    "answer": "biscuit tin",
+    "type": "phrase"
+  },
+  {
+    "question": "piškoti",
+    "answer": "biscuits / cookies",
+    "type": "word"
+  },
+  {
+    "question": "robida",
+    "answer": "blackberry",
+    "type": "word"
+  },
+  {
+    "question": "borovnica",
+    "answer": "blueberry",
+    "type": "word"
+  },
+  {
+    "question": "steklenica vina",
+    "answer": "bottle of wine",
+    "type": "phrase"
+  },
+  {
+    "question": "skleda",
+    "answer": "bowl",
+    "type": "word"
+  },
+  {
+    "question": "kruh",
+    "answer": "bread",
+    "type": "word"
+  },
+  {
+    "question": "zajtrk",
+    "answer": "breakfast",
+    "type": "word"
+  },
+  {
+    "question": "brokoli",
+    "answer": "broccoli",
+    "type": "word"
+  },
+  {
+    "question": "maslo",
+    "answer": "butter",
+    "type": "word"
+  },
+  {
+    "question": "torta / kolač",
+    "answer": "cake",
+    "type": "word"
+  },
+  {
+    "question": "torte / kolači",
+    "answer": "cakes",
+    "type": "word"
+  },
+  {
+    "question": "bonbon",
+    "answer": "candy",
+    "type": "word"
+  },
+  {
+    "question": "korenje",
+    "answer": "carrot / carrots",
+    "type": "word"
+  },
+  {
+    "question": "sir",
+    "answer": "cheese",
+    "type": "word"
+  },
+  {
+    "question": "češnje",
+    "answer": "cherries",
+    "type": "word"
+  },
+  {
+    "question": "češnja",
+    "answer": "cherry",
+    "type": "word"
+  },
+  {
+    "question": "žvečiti",
+    "answer": "chew",
+    "type": "word"
+  },
+  {
+    "question": "ocvrt krompirček",
+    "answer": "chips",
+    "type": "word"
+  },
+  {
+    "question": "čokolada",
+    "answer": "chocolate",
+    "type": "word"
+  },
+  {
+    "question": "tablica čokolade",
+    "answer": "chocolate bar",
+    "type": "phrase"
+  },
+  {
+    "question": "čokoladni bonboni",
+    "answer": "chocolates",
+    "type": "word"
+  },
+  {
+    "question": "palčke za hrano",
+    "answer": "chopsticks",
+    "type": "word"
+  },
+  {
+    "question": "kakav",
+    "answer": "cocoa",
+    "type": "word"
+  },
+  {
+    "question": "kava",
+    "answer": "coffee",
+    "type": "word"
+  },
+  {
+    "question": "kokakola",
+    "answer": "coke / cola",
+    "type": "word"
+  },
+  {
+    "question": "kuhana hrana",
+    "answer": "cooked food",
+    "type": "phrase"
+  }
+]

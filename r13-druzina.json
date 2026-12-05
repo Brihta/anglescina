@@ -1,0 +1,57 @@
+[
+  {
+    "question": "družina",
+    "answer": "family",
+    "type": "word"
+  },
+  {
+    "question": "dedek",
+    "answer": "grandfather / grandpa",
+    "type": "word"
+  },
+  {
+    "question": "babica",
+    "answer": "grandmother / grandma",
+    "type": "word"
+  },
+  {
+    "question": "mama",
+    "answer": "mother / mum",
+    "type": "word"
+  },
+  {
+    "question": "oče",
+    "answer": "father",
+    "type": "word"
+  },
+  {
+    "question": "brat",
+    "answer": "brother",
+    "type": "word"
+  },
+  {
+    "question": "sestra",
+    "answer": "sister",
+    "type": "word"
+  },
+  {
+    "question": "teta",
+    "answer": "aunt",
+    "type": "word"
+  },
+  {
+    "question": "stric",
+    "answer": "uncle",
+    "type": "word"
+  },
+  {
+    "question": "dojenček",
+    "answer": "baby",
+    "type": "word"
+  },
+  {
+    "question": "ti",
+    "answer": "you",
+    "type": "word"
+  }
+]

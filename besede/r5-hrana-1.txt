@@ -1,0 +1,37 @@
+# Brihta-ANG: Hrana in pijača 1 (r5)
+# Vir: seznami besed G. Š., razvrstitev po temah.
+Naslov: Hrana in pijača 1
+Emoji: 🍎
+Skupina: r5
+Vrstni red: 3008
+
+add flour = dodati moko
+apple = jabolko
+apple tree = jablana
+bake = peči
+banana = banana
+bean / beans = fižol
+biscuit / cookie = piškot / keks
+blackberry = robida
+blueberry = borovnica
+bread = kruh
+breakfast = zajtrk
+broccoli = brokoli
+bun = kolaček / žemlja
+butter = maslo
+cake = kolač / pecivo / torta
+candyfloss = sladkorna pena
+carrot = korenček
+carrots = korenje / korenček
+cheese = sir
+chips = ocvrt krompirček (pomfri, čips)
+chocolate = čokolada
+coconut = kokosov oreh
+coffee = kava
+collect food = zbirati hrano
+corn = koruza / žito / zrnje
+cream = krema / nadev
+crunch = hrustljaj
+cucumber = kumara / kumarica
+cup = skodelica
+cupcake = kolaček

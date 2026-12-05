@@ -1,0 +1,40 @@
+# Brihta-ANG: Narava in vreme 1 (r79)
+# Vir: seznami besed G. Š., razvrstitev po temah.
+Naslov: Narava in vreme 1
+Emoji: 🌳
+Skupina: r79
+Vrstni red: 5010
+
+autumn = jesen
+bamboo = bambus
+breeze = vetrič
+bush = grm
+bushes = grmovje
+cloud = oblak
+cloudy = oblačno
+cool = hladen
+damp = vlažen
+Earth = Zemlja
+east = vzhod
+environment = okolje
+field = polje
+foggy = megleno
+forest = gozd
+grass = trava
+heat = vročina
+hill = hrib / grič
+igloo = iglu
+jungle = džungla
+lake = jezero
+land = dežela / kopno / pristati
+leaves = listi
+mountain = gora
+mountains = gore
+north = sever
+palm / palm tree = palma
+partly cloudy = delno oblačno
+plant = rastlina
+pollute = onesnaževati
+rain = dež
+recycle = reciklirati
+river = reka

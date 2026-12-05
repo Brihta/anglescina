@@ -1,0 +1,187 @@
+[
+  {
+    "question": "imeti rad / ljubiti",
+    "answer": "love",
+    "type": "word"
+  },
+  {
+    "question": "stvar / zadeva",
+    "answer": "matter",
+    "type": "word"
+  },
+  {
+    "question": "samo / edini",
+    "answer": "only",
+    "type": "word"
+  },
+  {
+    "question": "morda / mogoče",
+    "answer": "perhaps",
+    "type": "word"
+  },
+  {
+    "question": "fotografija / slika",
+    "answer": "photo",
+    "type": "word"
+  },
+  {
+    "question": "prosim",
+    "answer": "please",
+    "type": "word"
+  },
+  {
+    "question": "album izrezkov",
+    "answer": "scrapbook",
+    "type": "word"
+  },
+  {
+    "question": "naokrog",
+    "answer": "around",
+    "type": "word"
+  },
+  {
+    "question": "podreti (veter)",
+    "answer": "blow down",
+    "type": "phrase"
+  },
+  {
+    "question": "hiša iz opeke",
+    "answer": "a house of brick",
+    "type": "phrase"
+  },
+  {
+    "question": "dovolj / zadosti",
+    "answer": "enough",
+    "type": "word"
+  },
+  {
+    "question": "pasti v",
+    "answer": "fall into",
+    "type": "phrase"
+  },
+  {
+    "question": "daleč",
+    "answer": "far",
+    "type": "word"
+  },
+  {
+    "question": "nazadnje / končno",
+    "answer": "finally",
+    "type": "word"
+  },
+  {
+    "question": "skočiti dol",
+    "answer": "jump down",
+    "type": "phrase"
+  },
+  {
+    "question": "veselje / radost / užitek",
+    "answer": "pleasure",
+    "type": "word"
+  },
+  {
+    "question": "palica / drog",
+    "answer": "pole",
+    "type": "word"
+  },
+  {
+    "question": "steči proč / pobegniti",
+    "answer": "run away",
+    "type": "phrase"
+  },
+  {
+    "question": "počasi",
+    "answer": "slowly",
+    "type": "word"
+  },
+  {
+    "question": "še vedno / še",
+    "answer": "still",
+    "type": "word"
+  },
+  {
+    "question": "hiša iz slame",
+    "answer": "a house of straw",
+    "type": "phrase"
+  },
+  {
+    "question": "čvrsto / močno",
+    "answer": "tight",
+    "type": "word"
+  },
+  {
+    "question": "kje",
+    "answer": "where",
+    "type": "word"
+  },
+  {
+    "question": "hiša iz lesa",
+    "answer": "a house of wood",
+    "type": "phrase"
+  },
+  {
+    "question": "po",
+    "answer": "after",
+    "type": "word"
+  },
+  {
+    "question": "zvit (v klobčič)",
+    "answer": "curled up",
+    "type": "phrase"
+  },
+  {
+    "question": "učiteljeva miza / kateder",
+    "answer": "the teacher's desk",
+    "type": "phrase"
+  },
+  {
+    "question": "povsod",
+    "answer": "everywhere",
+    "type": "word"
+  },
+  {
+    "question": "na tleh",
+    "answer": "on the ground",
+    "type": "phrase"
+  },
+  {
+    "question": "če",
+    "answer": "if",
+    "type": "word"
+  },
+  {
+    "question": "presenečenje / presenetiti",
+    "answer": "surprise",
+    "type": "word"
+  },
+  {
+    "question": "skozi",
+    "answer": "through",
+    "type": "word"
+  },
+  {
+    "question": "zakaj",
+    "answer": "why",
+    "type": "word"
+  },
+  {
+    "question": "vojak",
+    "answer": "soldier",
+    "type": "word"
+  },
+  {
+    "question": "policist",
+    "answer": "police officer",
+    "type": "phrase"
+  },
+  {
+    "question": "kmet",
+    "answer": "farmer",
+    "type": "word"
+  },
+  {
+    "question": "učitelj / učiteljica",
+    "answer": "teacher",
+    "type": "word"
+  }
+]

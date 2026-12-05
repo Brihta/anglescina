@@ -1,0 +1,47 @@
+# Brihta-ANG: Lastnosti in občutki 2 (r5)
+# Vir: seznami besed G. Š., razvrstitev po temah.
+Naslov: Lastnosti in občutki 2
+Emoji: 😊
+Skupina: r5
+Vrstni red: 3016
+
+frightened = prestrašen
+frightening = strašljiv / grozljiv / strašen
+full = poln
+funny = smešen / šaljiv / zabaven
+good = dober
+greed = lakomnost / pohlep / požrešnost
+greedy = lakomen / pohlepen
+happy = srečen / vesel / zadovoljen
+hard = trd
+hard-working = priden / delaven
+heavy = težek
+helpful = ustrežljiv / koristen
+high = visok
+horrible = grozen
+hot = vroč
+important = pomemben / važen
+impossible = nemogoče
+intelligent = inteligenten / pameten / bister
+lap = naročje
+lazy = len
+light = lahek
+lonely = osamljen
+long = dolg
+loud = glasen / hrupen
+lovely = ljubek / prikupen / srčkan
+lucky = srečen
+mended = zakrpan / popravljen
+naughty = poreden / nagajiv / neubogljiv
+new = nov
+nice = čeden / privlačen / prijeten
+old = star
+picky = izbirčen
+poor = reven / siromašen / ubog
+prettiest = najlepši / najbolj ljubek
+pretty = čeden / ljubek
+proud = ponosen
+pure = čist / popoln / naraven
+quick = hiter / nagel / uren
+quiet = miren / tih
+real = resničen / pravi / pristen

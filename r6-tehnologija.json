@@ -1,0 +1,67 @@
+[
+  {
+    "question": "fotoaparat",
+    "answer": "camera",
+    "type": "word"
+  },
+  {
+    "question": "računalnik",
+    "answer": "computer / desktop computer",
+    "type": "word"
+  },
+  {
+    "question": "digitalni fotoaparat",
+    "answer": "digital photo camera",
+    "type": "phrase"
+  },
+  {
+    "question": "e-bralnik",
+    "answer": "e-reader",
+    "type": "word"
+  },
+  {
+    "question": "slušalke",
+    "answer": "headphones",
+    "type": "word"
+  },
+  {
+    "question": "prenosnik / notesnik",
+    "answer": "laptop",
+    "type": "word"
+  },
+  {
+    "question": "mobilni telefon",
+    "answer": "mobile phone",
+    "type": "phrase"
+  },
+  {
+    "question": "glasbeni stolp",
+    "answer": "music system",
+    "type": "phrase"
+  },
+  {
+    "question": "radio",
+    "answer": "radio",
+    "type": "word"
+  },
+  {
+    "question": "pametni telefon",
+    "answer": "smartphone",
+    "type": "word"
+  },
+  {
+    "question": "brskati po internetu",
+    "answer": "surf the Internet",
+    "type": "phrase"
+  },
+  {
+    "question": "tablica",
+    "answer": "tablet",
+    "type": "word"
+  },
+  {
+    "question": "televizija",
+    "answer": "television",
+    "type": "word"
+  }
+]

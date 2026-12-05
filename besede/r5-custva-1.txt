@@ -1,0 +1,47 @@
+# Brihta-ANG: Lastnosti in občutki 1 (r5)
+# Vir: seznami besed G. Š., razvrstitev po temah.
+Naslov: Lastnosti in občutki 1
+Emoji: 😊
+Skupina: r5
+Vrstni red: 3016
+
+alone = sam / sama
+angry = jezen / togoten
+asleep = speč
+bad = slab
+beautiful = lep / krasen / čudovit
+better = boljši / bolje
+big / great = velik
+brave = pogumen / hraber
+bright = svetel / pisan / živobarven
+busy = zaposlen / zaseden
+careful = previden / oprezen / pazljiv
+character = značaj
+clean = čist / snažen / čistiti
+comfortable = udoben
+cool = kul / super
+dangerous = nevaren
+dark = temen
+difficult = zapleten / težek
+dirty = umazan / nesnažen
+done for = zdelan
+dry = suh / sušen / posušiti se
+easily = z lahkoto / zlahka / brez težav
+easy = lahek / enostaven
+enormous = ogromen / velikanski
+expensive = drag
+faithful = zvest / zanesljiv
+famous = slaven / znamenit / slovit
+fantastic = čudovit / sanjski / izjemen
+fast = hiter / uren
+fat = debel / rejen / tolst
+fault = krivda
+favourite = najljubši
+feel = počutiti se
+feelings = čustva
+finished = končan / dokončan / gotov
+fixed up = oskrbljen / urejen
+fluffy = puhast
+fool = bedak / tepec / norec
+free = svoboden / prost
+friendly = prijazen

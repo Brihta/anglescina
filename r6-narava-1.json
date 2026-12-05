@@ -1,0 +1,147 @@
+[
+  {
+    "question": "jesen",
+    "answer": "autumn",
+    "type": "word"
+  },
+  {
+    "question": "veliki hribi",
+    "answer": "big hills",
+    "type": "phrase"
+  },
+  {
+    "question": "veja",
+    "answer": "branch",
+    "type": "word"
+  },
+  {
+    "question": "jama",
+    "answer": "cave",
+    "type": "word"
+  },
+  {
+    "question": "stopinj Celzija",
+    "answer": "centigrade",
+    "type": "word"
+  },
+  {
+    "question": "oblak",
+    "answer": "cloud",
+    "type": "word"
+  },
+  {
+    "question": "oblačen",
+    "answer": "cloudy",
+    "type": "word"
+  },
+  {
+    "question": "mrzel / hladen",
+    "answer": "cold",
+    "type": "word"
+  },
+  {
+    "question": "globok / globoko",
+    "answer": "deep",
+    "type": "word"
+  },
+  {
+    "question": "stopinje",
+    "answer": "degrees",
+    "type": "word"
+  },
+  {
+    "question": "puščava",
+    "answer": "desert",
+    "type": "word"
+  },
+  {
+    "question": "sivo / pusto (vreme)",
+    "answer": "dull",
+    "type": "word"
+  },
+  {
+    "question": "vzhod",
+    "answer": "east",
+    "type": "word"
+  },
+  {
+    "question": "poiskati senco",
+    "answer": "find some shade",
+    "type": "phrase"
+  },
+  {
+    "question": "roža / cvetlica",
+    "answer": "flower",
+    "type": "word"
+  },
+  {
+    "question": "rože",
+    "answer": "flowers",
+    "type": "word"
+  },
+  {
+    "question": "megla",
+    "answer": "fog",
+    "type": "word"
+  },
+  {
+    "question": "meglen",
+    "answer": "foggy",
+    "type": "word"
+  },
+  {
+    "question": "ledeno mrzel / ledeno mrzlo",
+    "answer": "freezing",
+    "type": "word"
+  },
+  {
+    "question": "trava",
+    "answer": "grass",
+    "type": "word"
+  },
+  {
+    "question": "seno",
+    "answer": "hay",
+    "type": "word"
+  },
+  {
+    "question": "vroč",
+    "answer": "hot",
+    "type": "word"
+  },
+  {
+    "question": "led",
+    "answer": "ice",
+    "type": "word"
+  },
+  {
+    "question": "leden",
+    "answer": "icy",
+    "type": "word"
+  },
+  {
+    "question": "na vzhodu",
+    "answer": "in the east",
+    "type": "phrase"
+  },
+  {
+    "question": "na severu",
+    "answer": "in the north",
+    "type": "phrase"
+  },
+  {
+    "question": "na jugu",
+    "answer": "in the south",
+    "type": "phrase"
+  },
+  {
+    "question": "na zahodu",
+    "answer": "in the west",
+    "type": "phrase"
+  },
+  {
+    "question": "Dežuje.",
+    "answer": "It's raining.",
+    "type": "sentence"
+  }
+]

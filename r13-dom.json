@@ -1,0 +1,37 @@
+[
+  {
+    "question": "hiša",
+    "answer": "house",
+    "type": "word"
+  },
+  {
+    "question": "prostori v hiši",
+    "answer": "rooms in the house",
+    "type": "phrase"
+  },
+  {
+    "question": "kuhinja",
+    "answer": "kitchen",
+    "type": "word"
+  },
+  {
+    "question": "spalnica",
+    "answer": "bedroom",
+    "type": "word"
+  },
+  {
+    "question": "kopalnica",
+    "answer": "bathroom",
+    "type": "word"
+  },
+  {
+    "question": "dnevna soba",
+    "answer": "living room",
+    "type": "phrase"
+  },
+  {
+    "question": "vrt",
+    "answer": "garden",
+    "type": "word"
+  }
+]

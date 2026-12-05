@@ -1,0 +1,18 @@
+# Brihta-ANG: Mesto (r4)
+# Vir: seznami besed G. Š., razvrstitev po temah.
+Naslov: Mesto
+Emoji: 🏙️
+Skupina: r4
+Vrstni red: 2012
+
+market = trg / tržnica
+I'm going to the market. = Grem / Odhajam na tržnico.
+address = naslov
+lane = pot / cesta / ulica
+police = policija
+castle = grad
+place = kraj / mesto
+scout = skavt
+cash desk = blagajna (v trgovini)
+They are at the gate. = So pri izhodu.
+town = mesto

@@ -1,0 +1,37 @@
+# Brihta-ANG: Pogoste besede 1 (r79)
+# Vir: seznami besed G. Š., razvrstitev po temah.
+Naslov: Pogoste besede 1
+Emoji: 🧩
+Skupina: r79
+Vrstni red: 5020
+
+above = nad
+accidentally = slučajno
+across = čez
+actually = pravzaprav
+all together = vsi skupaj
+along = vzdolž / skupaj
+also = tudi
+altogether = skupaj
+among / between = med
+answer = odgovor / odgovoriti
+apparently = očitno
+aquarium = akvarij
+argued = prepiral se
+around = okoli
+arranged = urejen
+as = kot
+at / by = ob / pri
+at home = doma
+attendant = spremljevalec
+begging = prosjačenje
+behaved = obnašal se
+behind = zadaj
+below = spodaj
+besides = poleg tega
+beyond = onstran
+blowtorch = plinski gorilnik
+bow = lok
+brat = razvajenec
+briefly = na kratko
+bubble = mehurček

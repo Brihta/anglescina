@@ -1,0 +1,42 @@
+# Brihta-ANG: Glagoli 4 (r5)
+# Vir: seznami besed G. Š., razvrstitev po temah.
+Naslov: Glagoli 4
+Emoji: 🏃
+Skupina: r5
+Vrstni red: 3017
+
+smell = vohati / (po)duhati
+smile = smejati se / nasmeh / nasmešek
+sort = razvrstiti / urediti
+speak = govoriti
+spin = vrteti se
+splash = pljuskati
+spy = odkriti / opaziti / skrivaj opazovati
+squash = zmečkati / sploščiti / stisniti
+stand = stati
+start = začeti
+stay = ostati
+steal = krasti
+stroll = sprehajati se
+suppose = domnevati / misliti
+take = vzeti / kupiti / (od)peljati
+talk = govoriti / pogovarjati se
+tell = povedati / naročiti / ukazati
+tell from = razlikovati
+throw = vreči / metati
+touch = dotakniti se
+trust = zaupati / verjeti
+try = poskusiti
+understand = razumeti
+untie = razvezati / odvezati
+visit = obiskati
+wait = čakati
+wake up = zbuditi se
+walk = hoditi / iti peš / sprehod
+want = želeti
+wash = umiti
+watch = opazovati
+wave = mahati / pomahati
+whistle = žvižgati
+wiggle = migati
+wink = pomežikniti

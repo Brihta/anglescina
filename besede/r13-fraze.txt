@@ -1,0 +1,13 @@
+# Brihta-ANG: Povedi (r13)
+# Vir: seznami besed G. Š., razvrstitev po temah.
+Naslov: Povedi
+Emoji: 💬
+Skupina: r13
+Vrstni red: 1021
+
+What's your favourite colour? = Katera je tvoja najljubša barva?
+How many? = Koliko?
+yes = da
+no = ne
+Cut and paste. = Izreži in prilepi.
+Match pictures with the correct words. = Poveži slike z ustreznimi besedami.

@@ -1,0 +1,19 @@
+# Brihta-ANG: Počitnice (fraze)
+# Vir: seznami besed G. Š., razvrstitev po temah.
+Naslov: Počitnice
+Emoji: 🏖️
+Skupina: fraze
+Vrstni red: 6030
+
+holiday = počitnice
+to the seaside = na morje
+in the mountains = v gorah
+motorbike = motor
+coach = avtobus (turistični)
+on foot = peš
+friendly = prijazen
+pets = domače živali
+do sport = ukvarjati se s športom
+go walking = pešačiti
+go sightseeing = ogledovati si znamenitosti
+relax = sprostiti se

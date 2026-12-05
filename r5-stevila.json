@@ -1,0 +1,142 @@
+[
+  {
+    "question": "osemnajst",
+    "answer": "eighteen",
+    "type": "word"
+  },
+  {
+    "question": "osemdeset",
+    "answer": "eighty",
+    "type": "word"
+  },
+  {
+    "question": "enajst",
+    "answer": "eleven",
+    "type": "word"
+  },
+  {
+    "question": "petnajst",
+    "answer": "fifteen",
+    "type": "word"
+  },
+  {
+    "question": "petdeset",
+    "answer": "fifty",
+    "type": "word"
+  },
+  {
+    "question": "pet",
+    "answer": "five",
+    "type": "word"
+  },
+  {
+    "question": "štirideset",
+    "answer": "forty",
+    "type": "word"
+  },
+  {
+    "question": "štirinajst",
+    "answer": "fourteen",
+    "type": "word"
+  },
+  {
+    "question": "koliko",
+    "answer": "how much",
+    "type": "phrase"
+  },
+  {
+    "question": "sto",
+    "answer": "hundred",
+    "type": "word"
+  },
+  {
+    "question": "milijon",
+    "answer": "million",
+    "type": "word"
+  },
+  {
+    "question": "devetnajst",
+    "answer": "nineteen",
+    "type": "word"
+  },
+  {
+    "question": "devetdeset",
+    "answer": "ninety",
+    "type": "word"
+  },
+  {
+    "question": "število / številka",
+    "answer": "number",
+    "type": "word"
+  },
+  {
+    "question": "eden",
+    "answer": "one",
+    "type": "word"
+  },
+  {
+    "question": "par",
+    "answer": "pair",
+    "type": "word"
+  },
+  {
+    "question": "sedemnajst",
+    "answer": "seventeen",
+    "type": "word"
+  },
+  {
+    "question": "sedemdeset",
+    "answer": "seventy",
+    "type": "word"
+  },
+  {
+    "question": "šest",
+    "answer": "six",
+    "type": "word"
+  },
+  {
+    "question": "šestnajst",
+    "answer": "sixteen",
+    "type": "word"
+  },
+  {
+    "question": "šestdeset",
+    "answer": "sixty",
+    "type": "word"
+  },
+  {
+    "question": "deset",
+    "answer": "ten",
+    "type": "word"
+  },
+  {
+    "question": "trinajst",
+    "answer": "thirteen",
+    "type": "word"
+  },
+  {
+    "question": "trideset",
+    "answer": "thirty",
+    "type": "word"
+  },
+  {
+    "question": "tri",
+    "answer": "three",
+    "type": "word"
+  },
+  {
+    "question": "dvanajst",
+    "answer": "twelve",
+    "type": "word"
+  },
+  {
+    "question": "dvajset",
+    "answer": "twenty",
+    "type": "word"
+  },
+  {
+    "question": "enaindvajset",
+    "answer": "twenty-one",
+    "type": "word"
+  }
+]

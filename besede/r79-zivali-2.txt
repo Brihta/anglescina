@@ -1,0 +1,40 @@
+# Brihta-ANG: Živali 2 (r79)
+# Vir: seznami besed G. Š., razvrstitev po temah.
+Naslov: Živali 2
+Emoji: 🐾
+Skupina: r79
+Vrstni red: 5009
+
+kitten = mucek
+ladybird = pikapolonica
+lion = lev
+lizard = kuščar
+monkey = opica
+mouse = miš
+nightingale = slavček
+octopus = hobotnica
+ostrich = noj
+owl = sova
+parrot = papiga
+paw = šapa
+penguin = pingvin
+pet = hišni ljubljenček
+pig = prašič
+rabbit = zajec
+rat = podgana
+rhino / rhinoceros = nosorog
+scales = luske
+scorpion = škorpijon
+shark = morski pes
+squirrel = veverica
+tail = rep
+tiger = tiger
+tortoise = kopenska želva
+turkey = puran
+turtle = želva
+unicorn = samorog
+vet / veterinarian = veterinar
+whale = kit
+wing = krilo
+zebra = zebra
+zookeeper = oskrbnik živalskega vrta

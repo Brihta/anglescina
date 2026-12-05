@@ -1,0 +1,92 @@
+[
+  {
+    "question": "šport",
+    "answer": "sport",
+    "type": "word"
+  },
+  {
+    "question": "športnik",
+    "answer": "athlete",
+    "type": "word"
+  },
+  {
+    "question": "smučanje",
+    "answer": "skiing",
+    "type": "word"
+  },
+  {
+    "question": "umetnostno drsanje",
+    "answer": "figure skating",
+    "type": "phrase"
+  },
+  {
+    "question": "kolesarjenje",
+    "answer": "cycling",
+    "type": "word"
+  },
+  {
+    "question": "jahanje",
+    "answer": "riding",
+    "type": "word"
+  },
+  {
+    "question": "jadranje",
+    "answer": "sailing",
+    "type": "word"
+  },
+  {
+    "question": "veslanje",
+    "answer": "rowing",
+    "type": "word"
+  },
+  {
+    "question": "gimnastika",
+    "answer": "gymnastics",
+    "type": "word"
+  },
+  {
+    "question": "atletika",
+    "answer": "athletics",
+    "type": "word"
+  },
+  {
+    "question": "tek",
+    "answer": "running",
+    "type": "word"
+  },
+  {
+    "question": "skoki",
+    "answer": "jumping",
+    "type": "word"
+  },
+  {
+    "question": "met",
+    "answer": "throwing",
+    "type": "word"
+  },
+  {
+    "question": "moštvo / ekipa",
+    "answer": "team",
+    "type": "word"
+  },
+  {
+    "question": "Se ukvarjaš s športom?",
+    "answer": "Do you do any sports?",
+    "type": "sentence"
+  },
+  {
+    "question": "Si dober/dobra v športu?",
+    "answer": "Are you good at sports?",
+    "type": "sentence"
+  },
+  {
+    "question": "dobiti medaljo",
+    "answer": "win a medal",
+    "type": "phrase"
+  },
+  {
+    "question": "olimpijske igre",
+    "answer": "Olympic Games",
+    "type": "phrase"
+  }
+]

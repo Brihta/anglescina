@@ -1,0 +1,38 @@
+# Brihta-ANG: Telo in zdravje 2 (r79)
+# Vir: seznami besed G. Š., razvrstitev po temah.
+Naslov: Telo in zdravje 2
+Emoji: 🩺
+Skupina: r79
+Vrstni red: 5004
+
+hurt = raniti / boleti / rana
+injure = poškodovati
+injured = poškodovan
+intestine = črevo
+knee = koleno
+liver = jetra
+lungs = pljuča
+moustache = brki
+mouth = usta
+muscle = mišica
+neck = vrat
+nose = nos
+prescription = recept (zdravniški)
+recover = okrevati
+recovering = okrevanje
+scars = brazgotine
+scratched = opraskan
+scratches = praske
+sharp teeth = ostri zobje
+shaving = britje
+shoulder = rama
+sneeze = kihati
+sore throat = vneto grlo
+stomach = želodec / trebuh
+teeth = zobje
+throat = grlo
+toe = prst na nogi
+tongue = jezik
+tooth = zob
+wig = lasulja
+wrist = zapestje

@@ -1,0 +1,38 @@
+# Brihta-ANG: Pogoste besede 4 (r79)
+# Vir: seznami besed G. Š., razvrstitev po temah.
+Naslov: Pogoste besede 4
+Emoji: 🧩
+Skupina: r79
+Vrstni red: 5020
+
+probably = verjetno
+ride a horse = jahati konja
+roll = zvitek
+rope = vrv
+rose = vrtnica
+rubbing = drgnjenje
+rucksack = nahrbtnik
+shall = naj
+should = moral bi
+snake = kača
+sold = prodano
+something else = nekaj drugega
+stalemate = zastoj / pat
+statue = kip
+stick = palica / nalepiti
+straight = naravnost / raven
+sword = meč
+take it outside = nesi ga ven
+tank = rezervoar
+through = skozi
+train = vlak / trenirati
+umbrella = dežnik
+under = pod
+up = gor
+vanished = izginil
+water = voda
+way = pot
+whom = koga
+treasure = zaklad
+witch = čarovnica
+wizard = čarovnik

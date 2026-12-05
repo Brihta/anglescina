@@ -1,0 +1,102 @@
+[
+  {
+    "question": "ime",
+    "answer": "name",
+    "type": "word"
+  },
+  {
+    "question": "priimek",
+    "answer": "surname",
+    "type": "word"
+  },
+  {
+    "question": "starost",
+    "answer": "age",
+    "type": "word"
+  },
+  {
+    "question": "datum rojstva",
+    "answer": "date of birth",
+    "type": "phrase"
+  },
+  {
+    "question": "kraj rojstva",
+    "answer": "place of birth",
+    "type": "phrase"
+  },
+  {
+    "question": "potni list",
+    "answer": "passport",
+    "type": "word"
+  },
+  {
+    "question": "prtljaga",
+    "answer": "luggage",
+    "type": "word"
+  },
+  {
+    "question": "To ni moje.",
+    "answer": "This is not mine.",
+    "type": "sentence"
+  },
+  {
+    "question": "darilo",
+    "answer": "present",
+    "type": "word"
+  },
+  {
+    "question": "spominek",
+    "answer": "souvenir",
+    "type": "word"
+  },
+  {
+    "question": "Sem na počitnicah.",
+    "answer": "I'm on holiday.",
+    "type": "sentence"
+  },
+  {
+    "question": "prijatelji",
+    "answer": "friends",
+    "type": "word"
+  },
+  {
+    "question": "sorodniki",
+    "answer": "relatives",
+    "type": "word"
+  },
+  {
+    "question": "Od kod prihajaš?",
+    "answer": "Where are you from?",
+    "type": "sentence"
+  },
+  {
+    "question": "moj mož",
+    "answer": "my husband",
+    "type": "phrase"
+  },
+  {
+    "question": "moja žena",
+    "answer": "my wife",
+    "type": "phrase"
+  },
+  {
+    "question": "moja hči",
+    "answer": "my daughter",
+    "type": "phrase"
+  },
+  {
+    "question": "moj sin",
+    "answer": "my son",
+    "type": "phrase"
+  },
+  {
+    "question": "čudovit",
+    "answer": "great",
+    "type": "word"
+  },
+  {
+    "question": "Bi šel/šla na sprehod?",
+    "answer": "Would you like to go for a walk?",
+    "type": "sentence"
+  }
+]

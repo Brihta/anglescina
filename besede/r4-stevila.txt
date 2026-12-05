@@ -1,0 +1,39 @@
+# Brihta-ANG: Števila (r4)
+# Vir: seznami besed G. Š., razvrstitev po temah.
+Naslov: Števila
+Emoji: 🔢
+Skupina: r4
+Vrstni red: 2002
+
+one = ena / eden / enica
+two = dva
+three = tri
+four = štiri
+five = pet
+six = šest
+seven = sedem
+eight = osem
+nine = devet
+ten = deset
+less = manj
+minus = minus / manj
+more = več
+plus = plus / in
+less than = manj kot
+more than = več kot
+What is five minus three? = Koliko je pet minus tri?
+zero = nič / ničla
+eleven = enajst
+twelve = dvanajst
+thirteen = trinajst
+fourteen = štirinajst
+fifteen = petnajst
+sixteen = šestnajst
+seventeen = sedemnajst
+eighteen = osemnajst
+nineteen = devetnajst
+twenty = dvajset
+half = pol / polovica
+half an hour = pol ure
+sec = sekunda
+Just a sec. = Samo trenutek.

@@ -1,0 +1,37 @@
+# Brihta-ANG: Telo in zdravje 1 (r79)
+# Vir: seznami besed G. Š., razvrstitev po temah.
+Naslov: Telo in zdravje 1
+Emoji: 🩺
+Skupina: r79
+Vrstni red: 5004
+
+a sharp pain = močna bolečina
+Achilles tendon = Ahilova tetiva
+ankle = gleženj
+arm = roka
+beard = brada
+blister = žulj / mehur
+body = telo
+bone = kost
+bowels = črevesje
+breast = prsi
+brush your teeth = umiti si zobe
+cough = kašljati
+dosage = odmerek
+ear = uho
+elbow = komolec
+eye = oko
+eyebrows = obrvi
+eyelashes = trepalnice
+face = obraz
+false teeth = umetno zobovje / proteza
+feet = stopala
+feverish = vročičen
+filling = plomba (zobna)
+finger = prst
+fingernail = noht
+foot = stopalo
+hair = lasje
+hand = roka / dlan
+head = glava
+heart = srce

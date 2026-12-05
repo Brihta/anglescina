@@ -1,0 +1,36 @@
+# Brihta-ANG: Šola 2 (r6)
+# Vir: seznami besed G. Š., razvrstitev po temah.
+Naslov: Šola 2
+Emoji: 🏫
+Skupina: r6
+Vrstni red: 4000
+
+plural = množina
+poster = plakat
+preposition = predlog
+pronunciation = izgovorjava
+quiz = kviz
+read = brati
+ruler = ravnilo
+say the English alphabet backwards = povedati angleško abecedo nazaj
+school = šola
+school bag = šolska torba
+school choir = šolski pevski zbor
+School Magazine Club = krožek šolskega časopisa
+school orchestra = šolski orkester
+School Radio Station Club = krožek šolskega radia
+schoolmate = sošolec
+set square = trikotnik (ravnilo)
+singular = ednina
+Slovene = slovenščina / slovenski
+spell = črkovati
+spell my name = črkovati svoje ime
+story = zgodba
+strict teacher = strog učitelj
+student = učenec / študent
+talk to your schoolmate = govoriti s sošolcem
+teach = učiti / poučevati
+use mobile phones in this area = uporabljati mobilne telefone na tem območju
+vowel = samoglasnik
+wear your shoes in class = nositi čevlje v razredu
+write = pisati

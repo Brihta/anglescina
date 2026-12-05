@@ -1,0 +1,122 @@
+[
+  {
+    "question": "moški",
+    "answer": "man",
+    "type": "word"
+  },
+  {
+    "question": "moški (množina)",
+    "answer": "men",
+    "type": "word"
+  },
+  {
+    "question": "mati / mama",
+    "answer": "mother",
+    "type": "word"
+  },
+  {
+    "question": "nečakinja",
+    "answer": "niece",
+    "type": "word"
+  },
+  {
+    "question": "starš",
+    "answer": "parent",
+    "type": "word"
+  },
+  {
+    "question": "ljudje",
+    "answer": "people",
+    "type": "word"
+  },
+  {
+    "question": "prosim",
+    "answer": "please",
+    "type": "word"
+  },
+  {
+    "question": "kraljica",
+    "answer": "queen",
+    "type": "word"
+  },
+  {
+    "question": "gospod",
+    "answer": "sir",
+    "type": "word"
+  },
+  {
+    "question": "sestra",
+    "answer": "sister",
+    "type": "word"
+  },
+  {
+    "question": "sin",
+    "answer": "son",
+    "type": "word"
+  },
+  {
+    "question": "tisti / to (tam)",
+    "answer": "that",
+    "type": "word"
+  },
+  {
+    "question": "ti / te (ti tukaj)",
+    "answer": "these",
+    "type": "word"
+  },
+  {
+    "question": "ta / to (tukaj)",
+    "answer": "this",
+    "type": "word"
+  },
+  {
+    "question": "tisti (tam)",
+    "answer": "those",
+    "type": "word"
+  },
+  {
+    "question": "stric",
+    "answer": "uncle",
+    "type": "word"
+  },
+  {
+    "question": "kdo",
+    "answer": "who",
+    "type": "word"
+  },
+  {
+    "question": "čigav",
+    "answer": "whose",
+    "type": "word"
+  },
+  {
+    "question": "Čigavo je?",
+    "answer": "Whose is it?",
+    "type": "sentence"
+  },
+  {
+    "question": "žena",
+    "answer": "wife",
+    "type": "word"
+  },
+  {
+    "question": "žene",
+    "answer": "wives",
+    "type": "word"
+  },
+  {
+    "question": "ženska",
+    "answer": "woman",
+    "type": "word"
+  },
+  {
+    "question": "ženske",
+    "answer": "women",
+    "type": "word"
+  },
+  {
+    "question": "ti / vi",
+    "answer": "you",
+    "type": "word"
+  }
+]

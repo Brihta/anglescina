@@ -1,0 +1,40 @@
+# Brihta-ANG: Prosti čas in šport 1 (r6)
+# Vir: seznami besed G. Š., razvrstitev po temah.
+Naslov: Prosti čas in šport 1
+Emoji: ⚽
+Skupina: r6
+Vrstni red: 4014
+
+accordion = harmonika
+aerobics = aerobika
+Animal Rights Club = krožek za pravice živali
+art classes = likovni tečaj
+Astronomy Club = astronomski krožek
+ball = žoga
+ballet = balet
+basketball = košarka / košarkarska žoga
+CDs = zgoščenke
+Cheerleading Club = krožek navijačic
+Chess Club = šahovski krožek
+clarinet = klarinet
+Climbing Club = plezalni krožek
+club = krožek / klub
+comics = stripi
+dance = plesati
+dance classes = plesni tečaj
+Debate Club = debatni krožek
+do card tricks = izvajati trike s kartami
+do crossword puzzles = reševati križanke
+do somersaults = delati preval / salto
+Drama Club = dramski krožek
+DVD = DVD
+Fashion Design Club = krožek modnega oblikovanja
+film = film
+fly a kite = spuščati zmaja
+free time = prosti čas
+free time activities = prostočasne dejavnosti
+French classes = tečaj francoščine
+game = igra
+games console = igralna konzola
+go cycling = iti kolesarit
+go dancing = iti plesat

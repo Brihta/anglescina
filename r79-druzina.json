@@ -1,0 +1,182 @@
+[
+  {
+    "question": "predniki",
+    "answer": "ancestors",
+    "type": "word"
+  },
+  {
+    "question": "teta",
+    "answer": "aunt",
+    "type": "word"
+  },
+  {
+    "question": "tete",
+    "answer": "aunts",
+    "type": "word"
+  },
+  {
+    "question": "fant",
+    "answer": "boyfriend",
+    "type": "word"
+  },
+  {
+    "question": "brat",
+    "answer": "brother",
+    "type": "word"
+  },
+  {
+    "question": "otroci",
+    "answer": "children",
+    "type": "word"
+  },
+  {
+    "question": "par",
+    "answer": "couple",
+    "type": "word"
+  },
+  {
+    "question": "bratranec / sestrična",
+    "answer": "cousin",
+    "type": "word"
+  },
+  {
+    "question": "hči",
+    "answer": "daughter",
+    "type": "word"
+  },
+  {
+    "question": "zaroka",
+    "answer": "engagement",
+    "type": "word"
+  },
+  {
+    "question": "oče",
+    "answer": "father",
+    "type": "word"
+  },
+  {
+    "question": "fant / tip",
+    "answer": "fella",
+    "type": "word"
+  },
+  {
+    "question": "prijatelj",
+    "answer": "friend",
+    "type": "word"
+  },
+  {
+    "question": "prijatelji",
+    "answer": "friends",
+    "type": "word"
+  },
+  {
+    "question": "dekle",
+    "answer": "girlfriend",
+    "type": "word"
+  },
+  {
+    "question": "dekleta",
+    "answer": "girls",
+    "type": "word"
+  },
+  {
+    "question": "dedek",
+    "answer": "granddad / grandfather",
+    "type": "word"
+  },
+  {
+    "question": "vnukinja",
+    "answer": "granddaughter",
+    "type": "word"
+  },
+  {
+    "question": "babica",
+    "answer": "grandmother",
+    "type": "word"
+  },
+  {
+    "question": "stari starši",
+    "answer": "grandparents",
+    "type": "word"
+  },
+  {
+    "question": "vnuk",
+    "answer": "grandson",
+    "type": "word"
+  },
+  {
+    "question": "prababica",
+    "answer": "great-grandmother",
+    "type": "word"
+  },
+  {
+    "question": "mama",
+    "answer": "mom",
+    "type": "word"
+  },
+  {
+    "question": "mati",
+    "answer": "mother",
+    "type": "word"
+  },
+  {
+    "question": "starši",
+    "answer": "parents",
+    "type": "word"
+  },
+  {
+    "question": "partner",
+    "answer": "partner",
+    "type": "word"
+  },
+  {
+    "question": "prijatelj po dopisovanju / dopisovalec",
+    "answer": "pen friend",
+    "type": "phrase"
+  },
+  {
+    "question": "sorodniki",
+    "answer": "relatives",
+    "type": "word"
+  },
+  {
+    "question": "sošolec",
+    "answer": "school friend",
+    "type": "phrase"
+  },
+  {
+    "question": "sestra",
+    "answer": "sister",
+    "type": "word"
+  },
+  {
+    "question": "sin",
+    "answer": "son",
+    "type": "word"
+  },
+  {
+    "question": "zakonca",
+    "answer": "spouses",
+    "type": "word"
+  },
+  {
+    "question": "stric",
+    "answer": "uncle",
+    "type": "word"
+  },
+  {
+    "question": "nas",
+    "answer": "us",
+    "type": "word"
+  },
+  {
+    "question": "obiskovalci",
+    "answer": "visitors",
+    "type": "word"
+  },
+  {
+    "question": "sebe",
+    "answer": "yourself",
+    "type": "word"
+  }
+]

@@ -1,50 +1,1787 @@
-[
-  {
-    "id": "english_words",
-    "name": "Vse besede",
-    "url": "english_words.json?v=c8cac3de",
-    "count": 201,
-    "inAll": false,
-    "emoji": "📚"
-  },
-  {
-    "id": "unit1",
-    "name": "Unit 1",
-    "url": "unit1.json?v=60109183",
-    "count": 153,
-    "inAll": true,
-    "emoji": "🙂"
-  },
-  {
-    "id": "unit2",
-    "name": "Unit 2",
-    "url": "unit2.json?v=ada33032",
-    "count": 169,
-    "inAll": true,
-    "emoji": "👕"
-  },
-  {
-    "id": "unit3",
-    "name": "Unit 3",
-    "url": "unit3.json?v=d2e1d02d",
-    "count": 245,
-    "inAll": true,
-    "emoji": "🐹"
-  },
-  {
-    "id": "unit4",
-    "name": "Unit 4",
-    "url": "unit4.json?v=1fb4543e",
-    "count": 259,
-    "inAll": true,
-    "emoji": "🍳"
-  },
-  {
-    "id": "unit5",
-    "name": "Unit 5",
-    "url": "unit5.json?v=84fd1b83",
-    "count": 202,
-    "inAll": true,
-    "emoji": "🏙️"
-  }
-]
+{
+  "groups": [
+    {
+      "id": "enote",
+      "name": "Unit 1 do 5",
+      "emoji": "📘"
+    },
+    {
+      "id": "r13",
+      "name": "1. do 3. razred",
+      "emoji": "🐣"
+    },
+    {
+      "id": "r4",
+      "name": "4. razred",
+      "emoji": "🦊"
+    },
+    {
+      "id": "r5",
+      "name": "5. razred",
+      "emoji": "🦉"
+    },
+    {
+      "id": "r6",
+      "name": "6. razred",
+      "emoji": "🐬"
+    },
+    {
+      "id": "r79",
+      "name": "7. do 9. razred",
+      "emoji": "🚀"
+    },
+    {
+      "id": "fraze",
+      "name": "Fraze za vsak dan",
+      "emoji": "💬"
+    }
+  ],
+  "sets": [
+    {
+      "id": "english_words",
+      "name": "Vse besede",
+      "url": "english_words.json?v=c8cac3de",
+      "count": 201,
+      "inAll": false,
+      "emoji": "📚",
+      "group": "enote"
+    },
+    {
+      "id": "unit1",
+      "name": "Unit 1",
+      "url": "unit1.json?v=60109183",
+      "count": 153,
+      "inAll": true,
+      "emoji": "🙂",
+      "group": "enote"
+    },
+    {
+      "id": "unit2",
+      "name": "Unit 2",
+      "url": "unit2.json?v=ada33032",
+      "count": 169,
+      "inAll": true,
+      "emoji": "👕",
+      "group": "enote"
+    },
+    {
+      "id": "unit3",
+      "name": "Unit 3",
+      "url": "unit3.json?v=d2e1d02d",
+      "count": 245,
+      "inAll": true,
+      "emoji": "🐹",
+      "group": "enote"
+    },
+    {
+      "id": "unit4",
+      "name": "Unit 4",
+      "url": "unit4.json?v=1fb4543e",
+      "count": 259,
+      "inAll": true,
+      "emoji": "🍳",
+      "group": "enote"
+    },
+    {
+      "id": "unit5",
+      "name": "Unit 5",
+      "url": "unit5.json?v=84fd1b83",
+      "count": 202,
+      "inAll": true,
+      "emoji": "🏙️",
+      "group": "enote"
+    },
+    {
+      "id": "r13-sola",
+      "name": "Šola",
+      "url": "r13-sola.json?v=bd3909b1",
+      "count": 10,
+      "inAll": true,
+      "emoji": "🏫",
+      "group": "r13"
+    },
+    {
+      "id": "r13-barve",
+      "name": "Barve in oblike",
+      "url": "r13-barve.json?v=309e1f13",
+      "count": 21,
+      "inAll": true,
+      "emoji": "🎨",
+      "group": "r13"
+    },
+    {
+      "id": "r13-stevila",
+      "name": "Števila",
+      "url": "r13-stevila.json?v=fdcbf7f8",
+      "count": 20,
+      "inAll": true,
+      "emoji": "🔢",
+      "group": "r13"
+    },
+    {
+      "id": "r13-cas",
+      "name": "Čas in koledar",
+      "url": "r13-cas.json?v=b948a945",
+      "count": 32,
+      "inAll": true,
+      "emoji": "📅",
+      "group": "r13"
+    },
+    {
+      "id": "r13-telo",
+      "name": "Telo in zdravje",
+      "url": "r13-telo.json?v=33537dc7",
+      "count": 22,
+      "inAll": true,
+      "emoji": "🩺",
+      "group": "r13"
+    },
+    {
+      "id": "r13-druzina",
+      "name": "Družina in ljudje",
+      "url": "r13-druzina.json?v=e54995ce",
+      "count": 11,
+      "inAll": true,
+      "emoji": "👪",
+      "group": "r13"
+    },
+    {
+      "id": "r13-oblacila",
+      "name": "Oblačila",
+      "url": "r13-oblacila.json?v=b9849e40",
+      "count": 18,
+      "inAll": true,
+      "emoji": "👕",
+      "group": "r13"
+    },
+    {
+      "id": "r13-hrana",
+      "name": "Hrana in pijača",
+      "url": "r13-hrana.json?v=0e44967f",
+      "count": 25,
+      "inAll": true,
+      "emoji": "🍎",
+      "group": "r13"
+    },
+    {
+      "id": "r13-zivali",
+      "name": "Živali",
+      "url": "r13-zivali.json?v=2f68e594",
+      "count": 33,
+      "inAll": true,
+      "emoji": "🐾",
+      "group": "r13"
+    },
+    {
+      "id": "r13-narava",
+      "name": "Narava in vreme",
+      "url": "r13-narava.json?v=acec80f4",
+      "count": 10,
+      "inAll": true,
+      "emoji": "🌳",
+      "group": "r13"
+    },
+    {
+      "id": "r13-dom",
+      "name": "Dom",
+      "url": "r13-dom.json?v=c38e1f2a",
+      "count": 7,
+      "inAll": true,
+      "emoji": "🏠",
+      "group": "r13"
+    },
+    {
+      "id": "r13-prazniki",
+      "name": "Prazniki",
+      "url": "r13-prazniki.json?v=c7bf62f2",
+      "count": 12,
+      "inAll": true,
+      "emoji": "🎄",
+      "group": "r13"
+    },
+    {
+      "id": "r13-custva",
+      "name": "Lastnosti in občutki",
+      "url": "r13-custva.json?v=1ddf43c1",
+      "count": 13,
+      "inAll": true,
+      "emoji": "😊",
+      "group": "r13"
+    },
+    {
+      "id": "r13-fraze",
+      "name": "Povedi",
+      "url": "r13-fraze.json?v=5ca2a2bc",
+      "count": 6,
+      "inAll": true,
+      "emoji": "💬",
+      "group": "r13"
+    },
+    {
+      "id": "r4-sola-1",
+      "name": "Šola 1",
+      "url": "r4-sola-1.json?v=19adee00",
+      "count": 40,
+      "inAll": true,
+      "emoji": "🏫",
+      "group": "r4"
+    },
+    {
+      "id": "r4-sola-2",
+      "name": "Šola 2",
+      "url": "r4-sola-2.json?v=66724fe4",
+      "count": 40,
+      "inAll": true,
+      "emoji": "🏫",
+      "group": "r4"
+    },
+    {
+      "id": "r4-barve",
+      "name": "Barve in oblike",
+      "url": "r4-barve.json?v=912daa47",
+      "count": 40,
+      "inAll": true,
+      "emoji": "🎨",
+      "group": "r4"
+    },
+    {
+      "id": "r4-stevila",
+      "name": "Števila",
+      "url": "r4-stevila.json?v=241f99dd",
+      "count": 32,
+      "inAll": true,
+      "emoji": "🔢",
+      "group": "r4"
+    },
+    {
+      "id": "r4-cas",
+      "name": "Čas in koledar",
+      "url": "r4-cas.json?v=0497aa79",
+      "count": 27,
+      "inAll": true,
+      "emoji": "📅",
+      "group": "r4"
+    },
+    {
+      "id": "r4-telo",
+      "name": "Telo in zdravje",
+      "url": "r4-telo.json?v=13700c48",
+      "count": 17,
+      "inAll": true,
+      "emoji": "🩺",
+      "group": "r4"
+    },
+    {
+      "id": "r4-druzina-1",
+      "name": "Družina in ljudje 1",
+      "url": "r4-druzina-1.json?v=23c3476b",
+      "count": 31,
+      "inAll": true,
+      "emoji": "👪",
+      "group": "r4"
+    },
+    {
+      "id": "r4-druzina-2",
+      "name": "Družina in ljudje 2",
+      "url": "r4-druzina-2.json?v=a089496a",
+      "count": 32,
+      "inAll": true,
+      "emoji": "👪",
+      "group": "r4"
+    },
+    {
+      "id": "r4-oblacila",
+      "name": "Oblačila",
+      "url": "r4-oblacila.json?v=c2407039",
+      "count": 21,
+      "inAll": true,
+      "emoji": "👕",
+      "group": "r4"
+    },
+    {
+      "id": "r4-hrana",
+      "name": "Hrana in pijača",
+      "url": "r4-hrana.json?v=8f616fe6",
+      "count": 36,
+      "inAll": true,
+      "emoji": "🍎",
+      "group": "r4"
+    },
+    {
+      "id": "r4-zivali-1",
+      "name": "Živali 1",
+      "url": "r4-zivali-1.json?v=aedc973e",
+      "count": 29,
+      "inAll": true,
+      "emoji": "🐾",
+      "group": "r4"
+    },
+    {
+      "id": "r4-zivali-2",
+      "name": "Živali 2",
+      "url": "r4-zivali-2.json?v=5cb6d528",
+      "count": 29,
+      "inAll": true,
+      "emoji": "🐾",
+      "group": "r4"
+    },
+    {
+      "id": "r4-zivali-3",
+      "name": "Živali 3",
+      "url": "r4-zivali-3.json?v=4e0e31a3",
+      "count": 29,
+      "inAll": true,
+      "emoji": "🐾",
+      "group": "r4"
+    },
+    {
+      "id": "r4-narava",
+      "name": "Narava in vreme",
+      "url": "r4-narava.json?v=f010aea7",
+      "count": 34,
+      "inAll": true,
+      "emoji": "🌳",
+      "group": "r4"
+    },
+    {
+      "id": "r4-dom-1",
+      "name": "Dom 1",
+      "url": "r4-dom-1.json?v=5eaa291c",
+      "count": 35,
+      "inAll": true,
+      "emoji": "🏠",
+      "group": "r4"
+    },
+    {
+      "id": "r4-dom-2",
+      "name": "Dom 2",
+      "url": "r4-dom-2.json?v=c0584b28",
+      "count": 35,
+      "inAll": true,
+      "emoji": "🏠",
+      "group": "r4"
+    },
+    {
+      "id": "r4-dom-3",
+      "name": "Dom 3",
+      "url": "r4-dom-3.json?v=f2e8a9bd",
+      "count": 35,
+      "inAll": true,
+      "emoji": "🏠",
+      "group": "r4"
+    },
+    {
+      "id": "r4-mesto",
+      "name": "Mesto",
+      "url": "r4-mesto.json?v=c7c38568",
+      "count": 11,
+      "inAll": true,
+      "emoji": "🏙️",
+      "group": "r4"
+    },
+    {
+      "id": "r4-potovanja",
+      "name": "Svet in potovanja",
+      "url": "r4-potovanja.json?v=bef6b1de",
+      "count": 39,
+      "inAll": true,
+      "emoji": "✈️",
+      "group": "r4"
+    },
+    {
+      "id": "r4-prosti-1",
+      "name": "Prosti čas in šport 1",
+      "url": "r4-prosti-1.json?v=81f11037",
+      "count": 35,
+      "inAll": true,
+      "emoji": "⚽",
+      "group": "r4"
+    },
+    {
+      "id": "r4-prosti-2",
+      "name": "Prosti čas in šport 2",
+      "url": "r4-prosti-2.json?v=4f76030f",
+      "count": 35,
+      "inAll": true,
+      "emoji": "⚽",
+      "group": "r4"
+    },
+    {
+      "id": "r4-prazniki",
+      "name": "Prazniki",
+      "url": "r4-prazniki.json?v=a466d251",
+      "count": 28,
+      "inAll": true,
+      "emoji": "🎄",
+      "group": "r4"
+    },
+    {
+      "id": "r4-custva-1",
+      "name": "Lastnosti in občutki 1",
+      "url": "r4-custva-1.json?v=6d879793",
+      "count": 38,
+      "inAll": true,
+      "emoji": "😊",
+      "group": "r4"
+    },
+    {
+      "id": "r4-custva-2",
+      "name": "Lastnosti in občutki 2",
+      "url": "r4-custva-2.json?v=d164772d",
+      "count": 39,
+      "inAll": true,
+      "emoji": "😊",
+      "group": "r4"
+    },
+    {
+      "id": "r4-glagoli-1",
+      "name": "Glagoli 1",
+      "url": "r4-glagoli-1.json?v=52882978",
+      "count": 32,
+      "inAll": true,
+      "emoji": "🏃",
+      "group": "r4"
+    },
+    {
+      "id": "r4-glagoli-2",
+      "name": "Glagoli 2",
+      "url": "r4-glagoli-2.json?v=31986acb",
+      "count": 32,
+      "inAll": true,
+      "emoji": "🏃",
+      "group": "r4"
+    },
+    {
+      "id": "r4-glagoli-3",
+      "name": "Glagoli 3",
+      "url": "r4-glagoli-3.json?v=fae0359d",
+      "count": 33,
+      "inAll": true,
+      "emoji": "🏃",
+      "group": "r4"
+    },
+    {
+      "id": "r4-tehnologija",
+      "name": "Tehnologija",
+      "url": "r4-tehnologija.json?v=fab6da61",
+      "count": 12,
+      "inAll": true,
+      "emoji": "💻",
+      "group": "r4"
+    },
+    {
+      "id": "r4-pogoste-1",
+      "name": "Pogoste besede 1",
+      "url": "r4-pogoste-1.json?v=cb97424c",
+      "count": 36,
+      "inAll": true,
+      "emoji": "🧩",
+      "group": "r4"
+    },
+    {
+      "id": "r4-pogoste-2",
+      "name": "Pogoste besede 2",
+      "url": "r4-pogoste-2.json?v=583e1b73",
+      "count": 37,
+      "inAll": true,
+      "emoji": "🧩",
+      "group": "r4"
+    },
+    {
+      "id": "r4-pogoste-3",
+      "name": "Pogoste besede 3",
+      "url": "r4-pogoste-3.json?v=2a0b8340",
+      "count": 37,
+      "inAll": true,
+      "emoji": "🧩",
+      "group": "r4"
+    },
+    {
+      "id": "r4-fraze-1",
+      "name": "Povedi 1",
+      "url": "r4-fraze-1.json?v=9dbb2256",
+      "count": 35,
+      "inAll": true,
+      "emoji": "💬",
+      "group": "r4"
+    },
+    {
+      "id": "r4-fraze-2",
+      "name": "Povedi 2",
+      "url": "r4-fraze-2.json?v=de5d42ea",
+      "count": 35,
+      "inAll": true,
+      "emoji": "💬",
+      "group": "r4"
+    },
+    {
+      "id": "r4-fraze-3",
+      "name": "Povedi 3",
+      "url": "r4-fraze-3.json?v=2245fe0e",
+      "count": 35,
+      "inAll": true,
+      "emoji": "💬",
+      "group": "r4"
+    },
+    {
+      "id": "r5-sola",
+      "name": "Šola",
+      "url": "r5-sola.json?v=8da940e2",
+      "count": 26,
+      "inAll": true,
+      "emoji": "🏫",
+      "group": "r5"
+    },
+    {
+      "id": "r5-barve",
+      "name": "Barve in oblike",
+      "url": "r5-barve.json?v=a717c71a",
+      "count": 19,
+      "inAll": true,
+      "emoji": "🎨",
+      "group": "r5"
+    },
+    {
+      "id": "r5-stevila",
+      "name": "Števila",
+      "url": "r5-stevila.json?v=657f2d88",
+      "count": 28,
+      "inAll": true,
+      "emoji": "🔢",
+      "group": "r5"
+    },
+    {
+      "id": "r5-cas-1",
+      "name": "Čas in koledar 1",
+      "url": "r5-cas-1.json?v=d4b885ce",
+      "count": 25,
+      "inAll": true,
+      "emoji": "📅",
+      "group": "r5"
+    },
+    {
+      "id": "r5-cas-2",
+      "name": "Čas in koledar 2",
+      "url": "r5-cas-2.json?v=924476c6",
+      "count": 26,
+      "inAll": true,
+      "emoji": "📅",
+      "group": "r5"
+    },
+    {
+      "id": "r5-telo-1",
+      "name": "Telo in zdravje 1",
+      "url": "r5-telo-1.json?v=8f151a13",
+      "count": 30,
+      "inAll": true,
+      "emoji": "🩺",
+      "group": "r5"
+    },
+    {
+      "id": "r5-telo-2",
+      "name": "Telo in zdravje 2",
+      "url": "r5-telo-2.json?v=7b4ba13d",
+      "count": 31,
+      "inAll": true,
+      "emoji": "🩺",
+      "group": "r5"
+    },
+    {
+      "id": "r5-druzina",
+      "name": "Družina in ljudje",
+      "url": "r5-druzina.json?v=a065c598",
+      "count": 31,
+      "inAll": true,
+      "emoji": "👪",
+      "group": "r5"
+    },
+    {
+      "id": "r5-poklici",
+      "name": "Poklici",
+      "url": "r5-poklici.json?v=6e7101c8",
+      "count": 26,
+      "inAll": true,
+      "emoji": "👩‍🚒",
+      "group": "r5"
+    },
+    {
+      "id": "r5-oblacila-1",
+      "name": "Oblačila 1",
+      "url": "r5-oblacila-1.json?v=76051862",
+      "count": 33,
+      "inAll": true,
+      "emoji": "👕",
+      "group": "r5"
+    },
+    {
+      "id": "r5-oblacila-2",
+      "name": "Oblačila 2",
+      "url": "r5-oblacila-2.json?v=f2e391ea",
+      "count": 33,
+      "inAll": true,
+      "emoji": "👕",
+      "group": "r5"
+    },
+    {
+      "id": "r5-hrana-1",
+      "name": "Hrana in pijača 1",
+      "url": "r5-hrana-1.json?v=f0a50f4b",
+      "count": 30,
+      "inAll": true,
+      "emoji": "🍎",
+      "group": "r5"
+    },
+    {
+      "id": "r5-hrana-2",
+      "name": "Hrana in pijača 2",
+      "url": "r5-hrana-2.json?v=86c36c6b",
+      "count": 30,
+      "inAll": true,
+      "emoji": "🍎",
+      "group": "r5"
+    },
+    {
+      "id": "r5-hrana-3",
+      "name": "Hrana in pijača 3",
+      "url": "r5-hrana-3.json?v=d1d4a819",
+      "count": 30,
+      "inAll": true,
+      "emoji": "🍎",
+      "group": "r5"
+    },
+    {
+      "id": "r5-hrana-4",
+      "name": "Hrana in pijača 4",
+      "url": "r5-hrana-4.json?v=3d354bbd",
+      "count": 31,
+      "inAll": true,
+      "emoji": "🍎",
+      "group": "r5"
+    },
+    {
+      "id": "r5-zivali-1",
+      "name": "Živali 1",
+      "url": "r5-zivali-1.json?v=c6b832f2",
+      "count": 34,
+      "inAll": true,
+      "emoji": "🐾",
+      "group": "r5"
+    },
+    {
+      "id": "r5-zivali-2",
+      "name": "Živali 2",
+      "url": "r5-zivali-2.json?v=d96d48b3",
+      "count": 35,
+      "inAll": true,
+      "emoji": "🐾",
+      "group": "r5"
+    },
+    {
+      "id": "r5-zivali-3",
+      "name": "Živali 3",
+      "url": "r5-zivali-3.json?v=9a33c790",
+      "count": 35,
+      "inAll": true,
+      "emoji": "🐾",
+      "group": "r5"
+    },
+    {
+      "id": "r5-narava-1",
+      "name": "Narava in vreme 1",
+      "url": "r5-narava-1.json?v=272a835a",
+      "count": 30,
+      "inAll": true,
+      "emoji": "🌳",
+      "group": "r5"
+    },
+    {
+      "id": "r5-narava-2",
+      "name": "Narava in vreme 2",
+      "url": "r5-narava-2.json?v=d8c4cfe7",
+      "count": 30,
+      "inAll": true,
+      "emoji": "🌳",
+      "group": "r5"
+    },
+    {
+      "id": "r5-dom",
+      "name": "Dom",
+      "url": "r5-dom.json?v=6d76966d",
+      "count": 31,
+      "inAll": true,
+      "emoji": "🏠",
+      "group": "r5"
+    },
+    {
+      "id": "r5-mesto-1",
+      "name": "Mesto 1",
+      "url": "r5-mesto-1.json?v=207fb54b",
+      "count": 28,
+      "inAll": true,
+      "emoji": "🏙️",
+      "group": "r5"
+    },
+    {
+      "id": "r5-mesto-2",
+      "name": "Mesto 2",
+      "url": "r5-mesto-2.json?v=2f5332ab",
+      "count": 28,
+      "inAll": true,
+      "emoji": "🏙️",
+      "group": "r5"
+    },
+    {
+      "id": "r5-potovanja",
+      "name": "Svet in potovanja",
+      "url": "r5-potovanja.json?v=1ac1fe45",
+      "count": 16,
+      "inAll": true,
+      "emoji": "✈️",
+      "group": "r5"
+    },
+    {
+      "id": "r5-prosti-1",
+      "name": "Prosti čas in šport 1",
+      "url": "r5-prosti-1.json?v=2e77b624",
+      "count": 21,
+      "inAll": true,
+      "emoji": "⚽",
+      "group": "r5"
+    },
+    {
+      "id": "r5-prosti-2",
+      "name": "Prosti čas in šport 2",
+      "url": "r5-prosti-2.json?v=10ccc766",
+      "count": 22,
+      "inAll": true,
+      "emoji": "⚽",
+      "group": "r5"
+    },
+    {
+      "id": "r5-prazniki",
+      "name": "Prazniki",
+      "url": "r5-prazniki.json?v=e1d39340",
+      "count": 25,
+      "inAll": true,
+      "emoji": "🎄",
+      "group": "r5"
+    },
+    {
+      "id": "r5-custva-1",
+      "name": "Lastnosti in občutki 1",
+      "url": "r5-custva-1.json?v=40937dee",
+      "count": 40,
+      "inAll": true,
+      "emoji": "😊",
+      "group": "r5"
+    },
+    {
+      "id": "r5-custva-2",
+      "name": "Lastnosti in občutki 2",
+      "url": "r5-custva-2.json?v=57238946",
+      "count": 40,
+      "inAll": true,
+      "emoji": "😊",
+      "group": "r5"
+    },
+    {
+      "id": "r5-custva-3",
+      "name": "Lastnosti in občutki 3",
+      "url": "r5-custva-3.json?v=7ab0f7a6",
+      "count": 40,
+      "inAll": true,
+      "emoji": "😊",
+      "group": "r5"
+    },
+    {
+      "id": "r5-glagoli-1",
+      "name": "Glagoli 1",
+      "url": "r5-glagoli-1.json?v=f9ce6b5b",
+      "count": 34,
+      "inAll": true,
+      "emoji": "🏃",
+      "group": "r5"
+    },
+    {
+      "id": "r5-glagoli-2",
+      "name": "Glagoli 2",
+      "url": "r5-glagoli-2.json?v=7a64fe61",
+      "count": 35,
+      "inAll": true,
+      "emoji": "🏃",
+      "group": "r5"
+    },
+    {
+      "id": "r5-glagoli-3",
+      "name": "Glagoli 3",
+      "url": "r5-glagoli-3.json?v=c30681db",
+      "count": 35,
+      "inAll": true,
+      "emoji": "🏃",
+      "group": "r5"
+    },
+    {
+      "id": "r5-glagoli-4",
+      "name": "Glagoli 4",
+      "url": "r5-glagoli-4.json?v=352f1c19",
+      "count": 35,
+      "inAll": true,
+      "emoji": "🏃",
+      "group": "r5"
+    },
+    {
+      "id": "r5-pogoste-1",
+      "name": "Pogoste besede 1",
+      "url": "r5-pogoste-1.json?v=25130a0d",
+      "count": 37,
+      "inAll": true,
+      "emoji": "🧩",
+      "group": "r5"
+    },
+    {
+      "id": "r5-pogoste-2",
+      "name": "Pogoste besede 2",
+      "url": "r5-pogoste-2.json?v=6bfa671d",
+      "count": 37,
+      "inAll": true,
+      "emoji": "🧩",
+      "group": "r5"
+    },
+    {
+      "id": "r5-pogoste-3",
+      "name": "Pogoste besede 3",
+      "url": "r5-pogoste-3.json?v=641b58f6",
+      "count": 37,
+      "inAll": true,
+      "emoji": "🧩",
+      "group": "r5"
+    },
+    {
+      "id": "r6-sola-1",
+      "name": "Šola 1",
+      "url": "r6-sola-1.json?v=614b6abc",
+      "count": 29,
+      "inAll": true,
+      "emoji": "🏫",
+      "group": "r6"
+    },
+    {
+      "id": "r6-sola-2",
+      "name": "Šola 2",
+      "url": "r6-sola-2.json?v=ef1210c1",
+      "count": 29,
+      "inAll": true,
+      "emoji": "🏫",
+      "group": "r6"
+    },
+    {
+      "id": "r6-barve",
+      "name": "Barve in oblike",
+      "url": "r6-barve.json?v=5bc175d7",
+      "count": 16,
+      "inAll": true,
+      "emoji": "🎨",
+      "group": "r6"
+    },
+    {
+      "id": "r6-stevila",
+      "name": "Števila",
+      "url": "r6-stevila.json?v=02422f3c",
+      "count": 34,
+      "inAll": true,
+      "emoji": "🔢",
+      "group": "r6"
+    },
+    {
+      "id": "r6-cas",
+      "name": "Čas in koledar",
+      "url": "r6-cas.json?v=75514df6",
+      "count": 10,
+      "inAll": true,
+      "emoji": "📅",
+      "group": "r6"
+    },
+    {
+      "id": "r6-telo-1",
+      "name": "Telo in zdravje 1",
+      "url": "r6-telo-1.json?v=b25f9ee2",
+      "count": 31,
+      "inAll": true,
+      "emoji": "🩺",
+      "group": "r6"
+    },
+    {
+      "id": "r6-telo-2",
+      "name": "Telo in zdravje 2",
+      "url": "r6-telo-2.json?v=07a559b4",
+      "count": 32,
+      "inAll": true,
+      "emoji": "🩺",
+      "group": "r6"
+    },
+    {
+      "id": "r6-druzina-1",
+      "name": "Družina in ljudje 1",
+      "url": "r6-druzina-1.json?v=040a217b",
+      "count": 23,
+      "inAll": true,
+      "emoji": "👪",
+      "group": "r6"
+    },
+    {
+      "id": "r6-druzina-2",
+      "name": "Družina in ljudje 2",
+      "url": "r6-druzina-2.json?v=cbb837a9",
+      "count": 24,
+      "inAll": true,
+      "emoji": "👪",
+      "group": "r6"
+    },
+    {
+      "id": "r6-poklici",
+      "name": "Poklici",
+      "url": "r6-poklici.json?v=c8d532c4",
+      "count": 22,
+      "inAll": true,
+      "emoji": "👩‍🚒",
+      "group": "r6"
+    },
+    {
+      "id": "r6-oblacila-1",
+      "name": "Oblačila 1",
+      "url": "r6-oblacila-1.json?v=d43bce05",
+      "count": 28,
+      "inAll": true,
+      "emoji": "👕",
+      "group": "r6"
+    },
+    {
+      "id": "r6-oblacila-2",
+      "name": "Oblačila 2",
+      "url": "r6-oblacila-2.json?v=506adb17",
+      "count": 28,
+      "inAll": true,
+      "emoji": "👕",
+      "group": "r6"
+    },
+    {
+      "id": "r6-oblacila-3",
+      "name": "Oblačila 3",
+      "url": "r6-oblacila-3.json?v=d7718ec7",
+      "count": 29,
+      "inAll": true,
+      "emoji": "👕",
+      "group": "r6"
+    },
+    {
+      "id": "r6-hrana-1",
+      "name": "Hrana in pijača 1",
+      "url": "r6-hrana-1.json?v=c45b0285",
+      "count": 35,
+      "inAll": true,
+      "emoji": "🍎",
+      "group": "r6"
+    },
+    {
+      "id": "r6-hrana-2",
+      "name": "Hrana in pijača 2",
+      "url": "r6-hrana-2.json?v=7e825e67",
+      "count": 36,
+      "inAll": true,
+      "emoji": "🍎",
+      "group": "r6"
+    },
+    {
+      "id": "r6-hrana-3",
+      "name": "Hrana in pijača 3",
+      "url": "r6-hrana-3.json?v=bb64148b",
+      "count": 36,
+      "inAll": true,
+      "emoji": "🍎",
+      "group": "r6"
+    },
+    {
+      "id": "r6-hrana-4",
+      "name": "Hrana in pijača 4",
+      "url": "r6-hrana-4.json?v=378240df",
+      "count": 36,
+      "inAll": true,
+      "emoji": "🍎",
+      "group": "r6"
+    },
+    {
+      "id": "r6-zivali-1",
+      "name": "Živali 1",
+      "url": "r6-zivali-1.json?v=c8085e91",
+      "count": 31,
+      "inAll": true,
+      "emoji": "🐾",
+      "group": "r6"
+    },
+    {
+      "id": "r6-zivali-2",
+      "name": "Živali 2",
+      "url": "r6-zivali-2.json?v=158292ae",
+      "count": 32,
+      "inAll": true,
+      "emoji": "🐾",
+      "group": "r6"
+    },
+    {
+      "id": "r6-zivali-3",
+      "name": "Živali 3",
+      "url": "r6-zivali-3.json?v=25cb66f3",
+      "count": 31,
+      "inAll": true,
+      "emoji": "🐾",
+      "group": "r6"
+    },
+    {
+      "id": "r6-zivali-4",
+      "name": "Živali 4",
+      "url": "r6-zivali-4.json?v=c06c1306",
+      "count": 32,
+      "inAll": true,
+      "emoji": "🐾",
+      "group": "r6"
+    },
+    {
+      "id": "r6-narava-1",
+      "name": "Narava in vreme 1",
+      "url": "r6-narava-1.json?v=0820fd7e",
+      "count": 29,
+      "inAll": true,
+      "emoji": "🌳",
+      "group": "r6"
+    },
+    {
+      "id": "r6-narava-2",
+      "name": "Narava in vreme 2",
+      "url": "r6-narava-2.json?v=e9bd2861",
+      "count": 29,
+      "inAll": true,
+      "emoji": "🌳",
+      "group": "r6"
+    },
+    {
+      "id": "r6-narava-3",
+      "name": "Narava in vreme 3",
+      "url": "r6-narava-3.json?v=283f2afa",
+      "count": 30,
+      "inAll": true,
+      "emoji": "🌳",
+      "group": "r6"
+    },
+    {
+      "id": "r6-dom-1",
+      "name": "Dom 1",
+      "url": "r6-dom-1.json?v=04187512",
+      "count": 36,
+      "inAll": true,
+      "emoji": "🏠",
+      "group": "r6"
+    },
+    {
+      "id": "r6-dom-2",
+      "name": "Dom 2",
+      "url": "r6-dom-2.json?v=f7ad91d8",
+      "count": 37,
+      "inAll": true,
+      "emoji": "🏠",
+      "group": "r6"
+    },
+    {
+      "id": "r6-mesto-1",
+      "name": "Mesto 1",
+      "url": "r6-mesto-1.json?v=4f4f1cac",
+      "count": 24,
+      "inAll": true,
+      "emoji": "🏙️",
+      "group": "r6"
+    },
+    {
+      "id": "r6-mesto-2",
+      "name": "Mesto 2",
+      "url": "r6-mesto-2.json?v=71e12ca1",
+      "count": 24,
+      "inAll": true,
+      "emoji": "🏙️",
+      "group": "r6"
+    },
+    {
+      "id": "r6-potovanja-1",
+      "name": "Svet in potovanja 1",
+      "url": "r6-potovanja-1.json?v=eb403710",
+      "count": 24,
+      "inAll": true,
+      "emoji": "✈️",
+      "group": "r6"
+    },
+    {
+      "id": "r6-potovanja-2",
+      "name": "Svet in potovanja 2",
+      "url": "r6-potovanja-2.json?v=299568f5",
+      "count": 25,
+      "inAll": true,
+      "emoji": "✈️",
+      "group": "r6"
+    },
+    {
+      "id": "r6-prosti-1",
+      "name": "Prosti čas in šport 1",
+      "url": "r6-prosti-1.json?v=79267056",
+      "count": 33,
+      "inAll": true,
+      "emoji": "⚽",
+      "group": "r6"
+    },
+    {
+      "id": "r6-prosti-2",
+      "name": "Prosti čas in šport 2",
+      "url": "r6-prosti-2.json?v=83d1822e",
+      "count": 33,
+      "inAll": true,
+      "emoji": "⚽",
+      "group": "r6"
+    },
+    {
+      "id": "r6-prosti-3",
+      "name": "Prosti čas in šport 3",
+      "url": "r6-prosti-3.json?v=c41543e7",
+      "count": 34,
+      "inAll": true,
+      "emoji": "⚽",
+      "group": "r6"
+    },
+    {
+      "id": "r6-prazniki",
+      "name": "Prazniki",
+      "url": "r6-prazniki.json?v=9264ce48",
+      "count": 7,
+      "inAll": true,
+      "emoji": "🎄",
+      "group": "r6"
+    },
+    {
+      "id": "r6-custva-1",
+      "name": "Lastnosti in občutki 1",
+      "url": "r6-custva-1.json?v=e67492a8",
+      "count": 29,
+      "inAll": true,
+      "emoji": "😊",
+      "group": "r6"
+    },
+    {
+      "id": "r6-custva-2",
+      "name": "Lastnosti in občutki 2",
+      "url": "r6-custva-2.json?v=8969a204",
+      "count": 29,
+      "inAll": true,
+      "emoji": "😊",
+      "group": "r6"
+    },
+    {
+      "id": "r6-custva-3",
+      "name": "Lastnosti in občutki 3",
+      "url": "r6-custva-3.json?v=f596c734",
+      "count": 30,
+      "inAll": true,
+      "emoji": "😊",
+      "group": "r6"
+    },
+    {
+      "id": "r6-glagoli-1",
+      "name": "Glagoli 1",
+      "url": "r6-glagoli-1.json?v=5fdc6879",
+      "count": 28,
+      "inAll": true,
+      "emoji": "🏃",
+      "group": "r6"
+    },
+    {
+      "id": "r6-glagoli-2",
+      "name": "Glagoli 2",
+      "url": "r6-glagoli-2.json?v=16df5b29",
+      "count": 28,
+      "inAll": true,
+      "emoji": "🏃",
+      "group": "r6"
+    },
+    {
+      "id": "r6-tehnologija",
+      "name": "Tehnologija",
+      "url": "r6-tehnologija.json?v=48cbf6e9",
+      "count": 13,
+      "inAll": true,
+      "emoji": "💻",
+      "group": "r6"
+    },
+    {
+      "id": "r6-pogoste-1",
+      "name": "Pogoste besede 1",
+      "url": "r6-pogoste-1.json?v=a17f0e8c",
+      "count": 29,
+      "inAll": true,
+      "emoji": "🧩",
+      "group": "r6"
+    },
+    {
+      "id": "r6-pogoste-2",
+      "name": "Pogoste besede 2",
+      "url": "r6-pogoste-2.json?v=ff5b25da",
+      "count": 29,
+      "inAll": true,
+      "emoji": "🧩",
+      "group": "r6"
+    },
+    {
+      "id": "r79-sola-1",
+      "name": "Šola 1",
+      "url": "r79-sola-1.json?v=e2b1450a",
+      "count": 36,
+      "inAll": true,
+      "emoji": "🏫",
+      "group": "r79"
+    },
+    {
+      "id": "r79-sola-2",
+      "name": "Šola 2",
+      "url": "r79-sola-2.json?v=108a1f2a",
+      "count": 36,
+      "inAll": true,
+      "emoji": "🏫",
+      "group": "r79"
+    },
+    {
+      "id": "r79-barve",
+      "name": "Barve in oblike",
+      "url": "r79-barve.json?v=f6838a5d",
+      "count": 15,
+      "inAll": true,
+      "emoji": "🎨",
+      "group": "r79"
+    },
+    {
+      "id": "r79-stevila",
+      "name": "Števila",
+      "url": "r79-stevila.json?v=a58ce799",
+      "count": 11,
+      "inAll": true,
+      "emoji": "🔢",
+      "group": "r79"
+    },
+    {
+      "id": "r79-cas",
+      "name": "Čas in koledar",
+      "url": "r79-cas.json?v=519e4d1c",
+      "count": 27,
+      "inAll": true,
+      "emoji": "📅",
+      "group": "r79"
+    },
+    {
+      "id": "r79-telo-1",
+      "name": "Telo in zdravje 1",
+      "url": "r79-telo-1.json?v=e1da2cb5",
+      "count": 30,
+      "inAll": true,
+      "emoji": "🩺",
+      "group": "r79"
+    },
+    {
+      "id": "r79-telo-2",
+      "name": "Telo in zdravje 2",
+      "url": "r79-telo-2.json?v=efe3e6cb",
+      "count": 31,
+      "inAll": true,
+      "emoji": "🩺",
+      "group": "r79"
+    },
+    {
+      "id": "r79-druzina",
+      "name": "Družina in ljudje",
+      "url": "r79-druzina.json?v=17538d11",
+      "count": 36,
+      "inAll": true,
+      "emoji": "👪",
+      "group": "r79"
+    },
+    {
+      "id": "r79-poklici",
+      "name": "Poklici",
+      "url": "r79-poklici.json?v=4f3bf838",
+      "count": 27,
+      "inAll": true,
+      "emoji": "👩‍🚒",
+      "group": "r79"
+    },
+    {
+      "id": "r79-oblacila-1",
+      "name": "Oblačila 1",
+      "url": "r79-oblacila-1.json?v=054cccc1",
+      "count": 22,
+      "inAll": true,
+      "emoji": "👕",
+      "group": "r79"
+    },
+    {
+      "id": "r79-oblacila-2",
+      "name": "Oblačila 2",
+      "url": "r79-oblacila-2.json?v=3ab6be0c",
+      "count": 22,
+      "inAll": true,
+      "emoji": "👕",
+      "group": "r79"
+    },
+    {
+      "id": "r79-hrana-1",
+      "name": "Hrana in pijača 1",
+      "url": "r79-hrana-1.json?v=b7f16e40",
+      "count": 36,
+      "inAll": true,
+      "emoji": "🍎",
+      "group": "r79"
+    },
+    {
+      "id": "r79-hrana-2",
+      "name": "Hrana in pijača 2",
+      "url": "r79-hrana-2.json?v=88ddc29a",
+      "count": 36,
+      "inAll": true,
+      "emoji": "🍎",
+      "group": "r79"
+    },
+    {
+      "id": "r79-hrana-3",
+      "name": "Hrana in pijača 3",
+      "url": "r79-hrana-3.json?v=67ab5590",
+      "count": 37,
+      "inAll": true,
+      "emoji": "🍎",
+      "group": "r79"
+    },
+    {
+      "id": "r79-zivali-1",
+      "name": "Živali 1",
+      "url": "r79-zivali-1.json?v=25daf273",
+      "count": 33,
+      "inAll": true,
+      "emoji": "🐾",
+      "group": "r79"
+    },
+    {
+      "id": "r79-zivali-2",
+      "name": "Živali 2",
+      "url": "r79-zivali-2.json?v=6883f6ea",
+      "count": 33,
+      "inAll": true,
+      "emoji": "🐾",
+      "group": "r79"
+    },
+    {
+      "id": "r79-narava-1",
+      "name": "Narava in vreme 1",
+      "url": "r79-narava-1.json?v=a87c329f",
+      "count": 33,
+      "inAll": true,
+      "emoji": "🌳",
+      "group": "r79"
+    },
+    {
+      "id": "r79-narava-2",
+      "name": "Narava in vreme 2",
+      "url": "r79-narava-2.json?v=d8f8c371",
+      "count": 33,
+      "inAll": true,
+      "emoji": "🌳",
+      "group": "r79"
+    },
+    {
+      "id": "r79-dom-1",
+      "name": "Dom 1",
+      "url": "r79-dom-1.json?v=f25317b2",
+      "count": 29,
+      "inAll": true,
+      "emoji": "🏠",
+      "group": "r79"
+    },
+    {
+      "id": "r79-dom-2",
+      "name": "Dom 2",
+      "url": "r79-dom-2.json?v=99f94d5c",
+      "count": 29,
+      "inAll": true,
+      "emoji": "🏠",
+      "group": "r79"
+    },
+    {
+      "id": "r79-dom-3",
+      "name": "Dom 3",
+      "url": "r79-dom-3.json?v=c05d359a",
+      "count": 30,
+      "inAll": true,
+      "emoji": "🏠",
+      "group": "r79"
+    },
+    {
+      "id": "r79-mesto-1",
+      "name": "Mesto 1",
+      "url": "r79-mesto-1.json?v=02a59ee0",
+      "count": 22,
+      "inAll": true,
+      "emoji": "🏙️",
+      "group": "r79"
+    },
+    {
+      "id": "r79-mesto-2",
+      "name": "Mesto 2",
+      "url": "r79-mesto-2.json?v=276e1ff9",
+      "count": 23,
+      "inAll": true,
+      "emoji": "🏙️",
+      "group": "r79"
+    },
+    {
+      "id": "r79-potovanja-1",
+      "name": "Svet in potovanja 1",
+      "url": "r79-potovanja-1.json?v=23f5b132",
+      "count": 26,
+      "inAll": true,
+      "emoji": "✈️",
+      "group": "r79"
+    },
+    {
+      "id": "r79-potovanja-2",
+      "name": "Svet in potovanja 2",
+      "url": "r79-potovanja-2.json?v=4a145ee1",
+      "count": 26,
+      "inAll": true,
+      "emoji": "✈️",
+      "group": "r79"
+    },
+    {
+      "id": "r79-prosti-1",
+      "name": "Prosti čas in šport 1",
+      "url": "r79-prosti-1.json?v=23960a75",
+      "count": 32,
+      "inAll": true,
+      "emoji": "⚽",
+      "group": "r79"
+    },
+    {
+      "id": "r79-prosti-2",
+      "name": "Prosti čas in šport 2",
+      "url": "r79-prosti-2.json?v=fe18e5a9",
+      "count": 33,
+      "inAll": true,
+      "emoji": "⚽",
+      "group": "r79"
+    },
+    {
+      "id": "r79-custva-1",
+      "name": "Lastnosti in občutki 1",
+      "url": "r79-custva-1.json?v=fba7bef5",
+      "count": 37,
+      "inAll": true,
+      "emoji": "😊",
+      "group": "r79"
+    },
+    {
+      "id": "r79-custva-2",
+      "name": "Lastnosti in občutki 2",
+      "url": "r79-custva-2.json?v=9d152e04",
+      "count": 37,
+      "inAll": true,
+      "emoji": "😊",
+      "group": "r79"
+    },
+    {
+      "id": "r79-custva-3",
+      "name": "Lastnosti in občutki 3",
+      "url": "r79-custva-3.json?v=76ed9f08",
+      "count": 38,
+      "inAll": true,
+      "emoji": "😊",
+      "group": "r79"
+    },
+    {
+      "id": "r79-glagoli-1",
+      "name": "Glagoli 1",
+      "url": "r79-glagoli-1.json?v=237f5ca8",
+      "count": 33,
+      "inAll": true,
+      "emoji": "🏃",
+      "group": "r79"
+    },
+    {
+      "id": "r79-glagoli-2",
+      "name": "Glagoli 2",
+      "url": "r79-glagoli-2.json?v=c79f71ca",
+      "count": 34,
+      "inAll": true,
+      "emoji": "🏃",
+      "group": "r79"
+    },
+    {
+      "id": "r79-tehnologija",
+      "name": "Tehnologija",
+      "url": "r79-tehnologija.json?v=05c9ef03",
+      "count": 13,
+      "inAll": true,
+      "emoji": "💻",
+      "group": "r79"
+    },
+    {
+      "id": "r79-pojmi-1",
+      "name": "Družba in pojmi 1",
+      "url": "r79-pojmi-1.json?v=adbc395f",
+      "count": 33,
+      "inAll": true,
+      "emoji": "🧭",
+      "group": "r79"
+    },
+    {
+      "id": "r79-pojmi-2",
+      "name": "Družba in pojmi 2",
+      "url": "r79-pojmi-2.json?v=b8e29f26",
+      "count": 34,
+      "inAll": true,
+      "emoji": "🧭",
+      "group": "r79"
+    },
+    {
+      "id": "r79-pojmi-3",
+      "name": "Družba in pojmi 3",
+      "url": "r79-pojmi-3.json?v=7b6d8a09",
+      "count": 34,
+      "inAll": true,
+      "emoji": "🧭",
+      "group": "r79"
+    },
+    {
+      "id": "r79-pojmi-4",
+      "name": "Družba in pojmi 4",
+      "url": "r79-pojmi-4.json?v=12b2f215",
+      "count": 34,
+      "inAll": true,
+      "emoji": "🧭",
+      "group": "r79"
+    },
+    {
+      "id": "r79-pojmi-5",
+      "name": "Družba in pojmi 5",
+      "url": "r79-pojmi-5.json?v=a5aaacb0",
+      "count": 34,
+      "inAll": true,
+      "emoji": "🧭",
+      "group": "r79"
+    },
+    {
+      "id": "r79-pojmi-6",
+      "name": "Družba in pojmi 6",
+      "url": "r79-pojmi-6.json?v=9324b3d1",
+      "count": 34,
+      "inAll": true,
+      "emoji": "🧭",
+      "group": "r79"
+    },
+    {
+      "id": "r79-pogoste-1",
+      "name": "Pogoste besede 1",
+      "url": "r79-pogoste-1.json?v=c7c0c0c4",
+      "count": 30,
+      "inAll": true,
+      "emoji": "🧩",
+      "group": "r79"
+    },
+    {
+      "id": "r79-pogoste-2",
+      "name": "Pogoste besede 2",
+      "url": "r79-pogoste-2.json?v=f7e34216",
+      "count": 30,
+      "inAll": true,
+      "emoji": "🧩",
+      "group": "r79"
+    },
+    {
+      "id": "r79-pogoste-3",
+      "name": "Pogoste besede 3",
+      "url": "r79-pogoste-3.json?v=eb57b58a",
+      "count": 30,
+      "inAll": true,
+      "emoji": "🧩",
+      "group": "r79"
+    },
+    {
+      "id": "r79-pogoste-4",
+      "name": "Pogoste besede 4",
+      "url": "r79-pogoste-4.json?v=f4c32005",
+      "count": 31,
+      "inAll": true,
+      "emoji": "🧩",
+      "group": "r79"
+    },
+    {
+      "id": "fraze-pozdravi-1",
+      "name": "Pozdravi in vljudnost 1",
+      "url": "fraze-pozdravi-1.json?v=73800faf",
+      "count": 20,
+      "inAll": true,
+      "emoji": "👋",
+      "group": "fraze"
+    },
+    {
+      "id": "fraze-pozdravi-2",
+      "name": "Pozdravi in vljudnost 2",
+      "url": "fraze-pozdravi-2.json?v=d9ad1b63",
+      "count": 21,
+      "inAll": true,
+      "emoji": "👋",
+      "group": "fraze"
+    },
+    {
+      "id": "fraze-osebno",
+      "name": "O meni",
+      "url": "fraze-osebno.json?v=f9ad8cb5",
+      "count": 20,
+      "inAll": true,
+      "emoji": "🙋",
+      "group": "fraze"
+    },
+    {
+      "id": "fraze-pot",
+      "name": "Na poti",
+      "url": "fraze-pot.json?v=65e238a4",
+      "count": 37,
+      "inAll": true,
+      "emoji": "🚌",
+      "group": "fraze"
+    },
+    {
+      "id": "fraze-zdravje",
+      "name": "Zdravje",
+      "url": "fraze-zdravje.json?v=a702be92",
+      "count": 26,
+      "inAll": true,
+      "emoji": "🩺",
+      "group": "fraze"
+    },
+    {
+      "id": "fraze-hotel",
+      "name": "Hotel in restavracija",
+      "url": "fraze-hotel.json?v=95986a85",
+      "count": 30,
+      "inAll": true,
+      "emoji": "🏨",
+      "group": "fraze"
+    },
+    {
+      "id": "fraze-ogledi-1",
+      "name": "Ogledi in nakupi 1",
+      "url": "fraze-ogledi-1.json?v=099cd3ba",
+      "count": 21,
+      "inAll": true,
+      "emoji": "🏛️",
+      "group": "fraze"
+    },
+    {
+      "id": "fraze-ogledi-2",
+      "name": "Ogledi in nakupi 2",
+      "url": "fraze-ogledi-2.json?v=cc788cbc",
+      "count": 21,
+      "inAll": true,
+      "emoji": "🏛️",
+      "group": "fraze"
+    },
+    {
+      "id": "fraze-pogovor",
+      "name": "Pogovor",
+      "url": "fraze-pogovor.json?v=02f49f5f",
+      "count": 6,
+      "inAll": true,
+      "emoji": "💬",
+      "group": "fraze"
+    },
+    {
+      "id": "fraze-glasba",
+      "name": "Glasba",
+      "url": "fraze-glasba.json?v=1e553d68",
+      "count": 17,
+      "inAll": true,
+      "emoji": "🎵",
+      "group": "fraze"
+    },
+    {
+      "id": "fraze-pocitnice",
+      "name": "Počitnice",
+      "url": "fraze-pocitnice.json?v=e4683e77",
+      "count": 12,
+      "inAll": true,
+      "emoji": "🏖️",
+      "group": "fraze"
+    },
+    {
+      "id": "fraze-sport",
+      "name": "Šport",
+      "url": "fraze-sport.json?v=6c4ed304",
+      "count": 18,
+      "inAll": true,
+      "emoji": "🏅",
+      "group": "fraze"
+    },
+    {
+      "id": "fraze-nogomet",
+      "name": "Nogomet",
+      "url": "fraze-nogomet.json?v=32a5e258",
+      "count": 29,
+      "inAll": true,
+      "emoji": "⚽",
+      "group": "fraze"
+    },
+    {
+      "id": "fraze-oder",
+      "name": "Gledališče",
+      "url": "fraze-oder.json?v=50444f98",
+      "count": 10,
+      "inAll": true,
+      "emoji": "🎭",
+      "group": "fraze"
+    },
+    {
+      "id": "fraze-hrana",
+      "name": "Hrana",
+      "url": "fraze-hrana.json?v=553d51d3",
+      "count": 26,
+      "inAll": true,
+      "emoji": "🍳",
+      "group": "fraze"
+    },
+    {
+      "id": "fraze-dom",
+      "name": "Dom",
+      "url": "fraze-dom.json?v=cd690edb",
+      "count": 22,
+      "inAll": true,
+      "emoji": "🏠",
+      "group": "fraze"
+    },
+    {
+      "id": "fraze-knjige",
+      "name": "Knjige in filmi",
+      "url": "fraze-knjige.json?v=e532183b",
+      "count": 30,
+      "inAll": true,
+      "emoji": "🎬",
+      "group": "fraze"
+    },
+    {
+      "id": "fraze-vzkliki",
+      "name": "Vzkliki",
+      "url": "fraze-vzkliki.json?v=68df6a3b",
+      "count": 14,
+      "inAll": true,
+      "emoji": "😮",
+      "group": "fraze"
+    }
+  ]
+}

@@ -1,0 +1,40 @@
+# Brihta-ANG: Živali 1 (r79)
+# Vir: seznami besed G. Š., razvrstitev po temah.
+Naslov: Živali 1
+Emoji: 🐾
+Skupina: r79
+Vrstni red: 5009
+
+alligator = aligator
+ant = mravlja
+barking = lajanje
+bat = netopir
+beak = kljun
+bear = medved
+bee = čebela
+bird = ptica
+butterfly = metulj
+cat = mačka
+cheetah = gepard
+cow = krava
+creatures = bitja
+crocodile = krokodil
+deer = jelen
+dog = pes
+dolphin = delfin
+donkey = osel
+duck = raca
+elephant = slon
+farm animal = domača žival
+fish = riba
+fly = muha / leteti
+frog = žaba
+giraffe = žirafa
+goldfish = zlata ribica
+goose = gos
+grasshopper = kobilica
+hippo = povodni konj
+horse = konj
+insect = žuželka
+jellyfish = meduza
+kangaroo = kenguru

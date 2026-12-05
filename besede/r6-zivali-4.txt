@@ -1,0 +1,39 @@
+# Brihta-ANG: Živali 4 (r6)
+# Vir: seznami besed G. Š., razvrstitev po temah.
+Naslov: Živali 4
+Emoji: 🐾
+Skupina: r6
+Vrstni red: 4009
+
+sea horse = morski konjiček
+shark = morski pes
+sheep = ovca / ovce
+shell = oklep / lupina
+sloth = lenivec
+snail = polž
+snake = kača
+snout = smrček / gobec
+squirrel = veverica
+stable = hlev
+stick insect = paličnjak
+stork = štorklja
+swallow = lastovka
+swan = labod
+tail = rep
+tame = udomačen / krotek
+tamed = udomačen
+tiger = tiger
+tortoise = kopenska želva
+train big cats = dresirati velike mačke
+trunk = trup / telo / rilec
+turkey = puran
+turtle = želva
+tusk = okel
+wasp = osa
+whale = kit
+whiskers = brki (živalski)
+wing = krilo / perut
+wolf = volk
+worms = črvi
+zebra = zebra
+zoo = živalski vrt

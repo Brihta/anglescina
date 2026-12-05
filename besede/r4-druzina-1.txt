@@ -1,0 +1,38 @@
+# Brihta-ANG: Družina in ljudje 1 (r4)
+# Vir: seznami besed G. Š., razvrstitev po temah.
+Naslov: Družina in ljudje 1
+Emoji: 👪
+Skupina: r4
+Vrstni red: 2005
+
+boy = fant / deček
+children = otroci
+friend = prijatelj / prijateljica
+girl = deklica / dekle
+name = ime
+mother = mati / mama
+he = on
+my best friend = moj najboljši prijatelj / moja najboljša prijateljica
+making friends / make friends = spoprijateljiti se
+Come and meet my friends. = Spoznaj moje prijatelje. / Naj ti predstavim svoje prijatelje.
+Nice to meet you! = Me veseli (da sva se spoznala).
+My name's (Sammy). = Ime mi je (Sammy). / Moje ime je (Sammy).
+What's your name? = Kako ti je ime?
+she = ona
+Sir = gospod / (gospod) učitelj
+they = onadva / oni
+father = oče
+Dad = oči / ati / očka
+Mum = mami / mama
+family = družina
+How old are you? = Koliko si star(a)?
+wife = žena
+sister = sestra
+brother = brat
+grandma / grandmother = babica / stara mama
+grandpa / grandfather = dedek / stari oče
+granddaughter = vnukinja
+baby = dojenček / otročiček
+son = sin
+parents = starši
+grandparents = stari starši

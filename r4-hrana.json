@@ -1,0 +1,182 @@
+[
+  {
+    "question": "čaj",
+    "answer": "tea",
+    "type": "word"
+  },
+  {
+    "question": "skodelica čaja",
+    "answer": "a cup of tea",
+    "type": "phrase"
+  },
+  {
+    "question": "Bi rad(a) skodelico čaja?",
+    "answer": "Would you like a cup of tea?",
+    "type": "sentence"
+  },
+  {
+    "question": "dober / izvrsten / slasten",
+    "answer": "yummy",
+    "type": "word"
+  },
+  {
+    "question": "banana",
+    "answer": "banana",
+    "type": "word"
+  },
+  {
+    "question": "hrana",
+    "answer": "food",
+    "type": "word"
+  },
+  {
+    "question": "Lačen sem.",
+    "answer": "I'm hungry.",
+    "type": "sentence"
+  },
+  {
+    "question": "mleko",
+    "answer": "milk",
+    "type": "word"
+  },
+  {
+    "question": "voda",
+    "answer": "water",
+    "type": "word"
+  },
+  {
+    "question": "pica",
+    "answer": "pizza",
+    "type": "word"
+  },
+  {
+    "question": "jajce",
+    "answer": "egg / an egg",
+    "type": "word"
+  },
+  {
+    "question": "jabolko",
+    "answer": "apple / an apple",
+    "type": "word"
+  },
+  {
+    "question": "sladoled",
+    "answer": "ice-cream / an ice-cream",
+    "type": "word"
+  },
+  {
+    "question": "sadje",
+    "answer": "fruits",
+    "type": "word"
+  },
+  {
+    "question": "torta",
+    "answer": "cake",
+    "type": "word"
+  },
+  {
+    "question": "korenje",
+    "answer": "carrot",
+    "type": "word"
+  },
+  {
+    "question": "korenčkova torta",
+    "answer": "carrot cake",
+    "type": "phrase"
+  },
+  {
+    "question": "korenčkova juha",
+    "answer": "carrot soup",
+    "type": "phrase"
+  },
+  {
+    "question": "kosilo / večerja",
+    "answer": "dinner",
+    "type": "word"
+  },
+  {
+    "question": "juha",
+    "answer": "soup",
+    "type": "word"
+  },
+  {
+    "question": "kuhati",
+    "answer": "cook",
+    "type": "word"
+  },
+  {
+    "question": "skuhati kosilo / večerjo",
+    "answer": "cook dinner",
+    "type": "phrase"
+  },
+  {
+    "question": "jesti",
+    "answer": "eat",
+    "type": "word"
+  },
+  {
+    "question": "kosilo",
+    "answer": "lunch",
+    "type": "word"
+  },
+  {
+    "question": "kositi",
+    "answer": "have lunch",
+    "type": "phrase"
+  },
+  {
+    "question": "Podaj mi sol, prosim., Izvoli.",
+    "answer": "Pass me the salt, please., Here you are.",
+    "type": "sentence"
+  },
+  {
+    "question": "Pice so gotove.",
+    "answer": "Pizzas are ready.",
+    "type": "sentence"
+  },
+  {
+    "question": "sol",
+    "answer": "salt",
+    "type": "word"
+  },
+  {
+    "question": "sladkor",
+    "answer": "sugar",
+    "type": "word"
+  },
+  {
+    "question": "steklenica soka",
+    "answer": "a bottle of juice",
+    "type": "phrase"
+  },
+  {
+    "question": "krof",
+    "answer": "doughnut",
+    "type": "word"
+  },
+  {
+    "question": "sok",
+    "answer": "juice",
+    "type": "word"
+  },
+  {
+    "question": "palačinka",
+    "answer": "pancake",
+    "type": "word"
+  },
+  {
+    "question": "sliva",
+    "answer": "plum",
+    "type": "word"
+  },
+  {
+    "question": "pomaranča",
+    "answer": "an orange",
+    "type": "phrase"
+  },
+  {
+    "question": "nož",
+    "answer": "knife",
+    "type": "word"
+  }
+]

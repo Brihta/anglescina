@@ -1,0 +1,33 @@
+# Brihta-ANG: Poklici (r5)
+# Vir: seznami besed G. Š., razvrstitev po temah.
+Naslov: Poklici
+Emoji: 👩‍🚒
+Skupina: r5
+Vrstni red: 3006
+
+artist = umetnik / umetnica
+assistant / shop assistant = prodajalka / prodajalec
+baker = pek
+caretaker = oskrbnik
+cashier = blagajnik / blagajničarka
+cleaner = čistilec
+clown = klovn / klovnesa
+cook = kuhar / kuharica / kuhati
+dentist = zobozdravnik / zobozdravnica
+doctor = zdravnik / zdravnica
+firefighter = gasilec
+gardener = vrtnar
+hairdresser = frizer / frizerka
+hunter = lovec
+job = služba / zaposlitev
+keeper = paznik / oskrbnik
+learner = učenec / učenka
+librarian = knjižničar / knjižničarka
+nurse = medicinska sestra
+police officer = policist / policistka
+secretary = tajnica / tajnik
+servant = služabnik / sluga
+server / waiter = natakar
+teacher = učitelj / učiteljica
+vet / veterinarian = veterinar / živinozdravnik
+work = delo / delati

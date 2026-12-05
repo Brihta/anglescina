@@ -1,0 +1,117 @@
+[
+  {
+    "question": "spomeniki",
+    "answer": "monuments",
+    "type": "word"
+  },
+  {
+    "question": "muzej",
+    "answer": "museum",
+    "type": "word"
+  },
+  {
+    "question": "operna hiša",
+    "answer": "opera house",
+    "type": "phrase"
+  },
+  {
+    "question": "park",
+    "answer": "park",
+    "type": "word"
+  },
+  {
+    "question": "pešec",
+    "answer": "pedestrian",
+    "type": "word"
+  },
+  {
+    "question": "prehod za pešce",
+    "answer": "pedestrian crossing",
+    "type": "phrase"
+  },
+  {
+    "question": "policijski avto",
+    "answer": "police car",
+    "type": "phrase"
+  },
+  {
+    "question": "pošta",
+    "answer": "post office",
+    "type": "phrase"
+  },
+  {
+    "question": "razglednica",
+    "answer": "postcard",
+    "type": "word"
+  },
+  {
+    "question": "recepcija",
+    "answer": "reception",
+    "type": "word"
+  },
+  {
+    "question": "cesta",
+    "answer": "road",
+    "type": "word"
+  },
+  {
+    "question": "trgovina",
+    "answer": "shop",
+    "type": "word"
+  },
+  {
+    "question": "nebotičnik",
+    "answer": "skyscraper",
+    "type": "word"
+  },
+  {
+    "question": "trg / kvadrat",
+    "answer": "square",
+    "type": "word"
+  },
+  {
+    "question": "ulica",
+    "answer": "street",
+    "type": "word"
+  },
+  {
+    "question": "supermarket",
+    "answer": "supermarket",
+    "type": "word"
+  },
+  {
+    "question": "tempelj",
+    "answer": "temple",
+    "type": "word"
+  },
+  {
+    "question": "stolp",
+    "answer": "tower",
+    "type": "word"
+  },
+  {
+    "question": "ura na stolpu",
+    "answer": "tower clock",
+    "type": "phrase"
+  },
+  {
+    "question": "promet",
+    "answer": "traffic",
+    "type": "word"
+  },
+  {
+    "question": "semafor",
+    "answer": "traffic lights",
+    "type": "phrase"
+  },
+  {
+    "question": "predor",
+    "answer": "tunnel",
+    "type": "word"
+  },
+  {
+    "question": "vas",
+    "answer": "village",
+    "type": "word"
+  }
+]

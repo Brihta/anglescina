@@ -1,0 +1,33 @@
+# Brihta-ANG: Zdravje (fraze)
+# Vir: seznami besed G. Š., razvrstitev po temah.
+Naslov: Zdravje
+Emoji: 🩺
+Skupina: fraze
+Vrstni red: 6025
+
+doctor = zdravnik
+ambulance = rešilec
+I am not feeling well. = Slabo se počutim.
+I have a toothache. = Boli me zob.
+I have a sore throat. = Boli me grlo.
+I have a headache. = Glava me boli.
+He has a temperature. = Vročino ima.
+accident = nesreča
+Help! = Na pomoč!
+Help me, please! = Pomagajte mi, prosim!
+Police! = Policija!
+telephone = telefon
+engine = motor (avtomobila)
+How do you keep fit? = Kako ohranjaš kondicijo?
+swimming = plavanje
+by swimming = s plavanjem
+jogging = tek (rekreativni)
+exercise = gibanje
+I do yoga. = Ukvarjam se z jogo.
+Laughing is healthy, too. = Tudi smeh je zdrav.
+vitamins = vitamini
+Congratulations! = Čestitam!
+How do you feel today? = Kako se počutiš danes?
+Bless you! = Na zdravje! (ko kdo kihne)
+An apple a day keeps the doctor away. = Eno jabolko na dan odžene zdravnika stran.
+Early to bed and early to rise makes a man healthy, wealthy and wise. = Zgodaj spat in zgodaj vstat, pa boš moder, zdrav, bogat.

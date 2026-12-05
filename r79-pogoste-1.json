@@ -1,0 +1,152 @@
+[
+  {
+    "question": "nad",
+    "answer": "above",
+    "type": "word"
+  },
+  {
+    "question": "slučajno",
+    "answer": "accidentally",
+    "type": "word"
+  },
+  {
+    "question": "čez",
+    "answer": "across",
+    "type": "word"
+  },
+  {
+    "question": "pravzaprav",
+    "answer": "actually",
+    "type": "word"
+  },
+  {
+    "question": "vsi skupaj",
+    "answer": "all together",
+    "type": "phrase"
+  },
+  {
+    "question": "vzdolž / skupaj",
+    "answer": "along",
+    "type": "word"
+  },
+  {
+    "question": "tudi",
+    "answer": "also",
+    "type": "word"
+  },
+  {
+    "question": "skupaj",
+    "answer": "altogether",
+    "type": "word"
+  },
+  {
+    "question": "med",
+    "answer": "among / between",
+    "type": "word"
+  },
+  {
+    "question": "odgovor / odgovoriti",
+    "answer": "answer",
+    "type": "word"
+  },
+  {
+    "question": "očitno",
+    "answer": "apparently",
+    "type": "word"
+  },
+  {
+    "question": "akvarij",
+    "answer": "aquarium",
+    "type": "word"
+  },
+  {
+    "question": "prepiral se",
+    "answer": "argued",
+    "type": "word"
+  },
+  {
+    "question": "okoli",
+    "answer": "around",
+    "type": "word"
+  },
+  {
+    "question": "urejen",
+    "answer": "arranged",
+    "type": "word"
+  },
+  {
+    "question": "kot",
+    "answer": "as",
+    "type": "word"
+  },
+  {
+    "question": "ob / pri",
+    "answer": "at / by",
+    "type": "word"
+  },
+  {
+    "question": "doma",
+    "answer": "at home",
+    "type": "phrase"
+  },
+  {
+    "question": "spremljevalec",
+    "answer": "attendant",
+    "type": "word"
+  },
+  {
+    "question": "prosjačenje",
+    "answer": "begging",
+    "type": "word"
+  },
+  {
+    "question": "obnašal se",
+    "answer": "behaved",
+    "type": "word"
+  },
+  {
+    "question": "zadaj",
+    "answer": "behind",
+    "type": "word"
+  },
+  {
+    "question": "spodaj",
+    "answer": "below",
+    "type": "word"
+  },
+  {
+    "question": "poleg tega",
+    "answer": "besides",
+    "type": "word"
+  },
+  {
+    "question": "onstran",
+    "answer": "beyond",
+    "type": "word"
+  },
+  {
+    "question": "plinski gorilnik",
+    "answer": "blowtorch",
+    "type": "word"
+  },
+  {
+    "question": "lok",
+    "answer": "bow",
+    "type": "word"
+  },
+  {
+    "question": "razvajenec",
+    "answer": "brat",
+    "type": "word"
+  },
+  {
+    "question": "na kratko",
+    "answer": "briefly",
+    "type": "word"
+  },
+  {
+    "question": "mehurček",
+    "answer": "bubble",
+    "type": "word"
+  }
+]

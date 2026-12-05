@@ -1,0 +1,19 @@
+# Brihta-ANG: Prazniki (r13)
+# Vir: seznami besed G. Š., razvrstitev po temah.
+Naslov: Prazniki
+Emoji: 🎄
+Skupina: r13
+Vrstni red: 1015
+
+Happy Halloween! = Vesela noč čarovnic!
+Trick or treat! = Sladkarije ali ponagajam!
+candy = sladkarije / bonboni
+pumpkin = buča
+ghost = duh
+witch = čarovnica
+broom = metla
+skeleton = okostnjak
+haunted house = hiša strahov
+black cat = črna mačka
+monster = pošast
+dragon = zmaj

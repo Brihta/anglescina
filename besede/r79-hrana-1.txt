@@ -1,0 +1,43 @@
+# Brihta-ANG: Hrana in pijača 1 (r79)
+# Vir: seznami besed G. Š., razvrstitev po temah.
+Naslov: Hrana in pijača 1
+Emoji: 🍎
+Skupina: r79
+Vrstni red: 5008
+
+apple = jabolko
+apple tree = jablana
+bacon = slanina
+bake = peči
+banana = banana
+beans = fižol
+beer = pivo
+berry = jagodičevje
+biscuits / cookies = piškoti
+blueberry = borovnica
+bread = kruh
+breakfast = zajtrk
+butter = maslo
+cabbage = zelje
+cake = torta
+carrot = korenček
+cereal = kosmiči
+cheese = sir
+cherry = češnja
+chicken = piščanec
+chips = čips / žetoni
+chocolate = čokolada
+cocoa = kakav
+coffee = kava
+coke = kokakola
+cream = smetana
+cucumber = kumara
+cuisines = kuhinje
+cup = skodelica
+dairy products = mlečni izdelki
+dessert = sladica
+dinner / supper = večerja
+dishes = jedi / posoda
+eat = jesti
+egg = jajce
+flavour = okus

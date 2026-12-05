@@ -1,0 +1,187 @@
+[
+  {
+    "question": "kaj",
+    "answer": "what",
+    "type": "word"
+  },
+  {
+    "question": "kdo",
+    "answer": "who",
+    "type": "word"
+  },
+  {
+    "question": "vrt",
+    "answer": "garden",
+    "type": "word"
+  },
+  {
+    "question": "poleg / zraven",
+    "answer": "next to",
+    "type": "phrase"
+  },
+  {
+    "question": "dežnik",
+    "answer": "umbrella",
+    "type": "word"
+  },
+  {
+    "question": "skupaj",
+    "answer": "altogether / together",
+    "type": "word"
+  },
+  {
+    "question": "kakor koli že",
+    "answer": "anyway",
+    "type": "word"
+  },
+  {
+    "question": "muha / leteti",
+    "answer": "fly",
+    "type": "word"
+  },
+  {
+    "question": "res",
+    "answer": "indeed",
+    "type": "word"
+  },
+  {
+    "question": "kralj",
+    "answer": "king",
+    "type": "word"
+  },
+  {
+    "question": "lisa / madež",
+    "answer": "patch",
+    "type": "word"
+  },
+  {
+    "question": "kraljica",
+    "answer": "queen",
+    "type": "word"
+  },
+  {
+    "question": "razbojnik / ropar / tat",
+    "answer": "robber",
+    "type": "word"
+  },
+  {
+    "question": "cikcak",
+    "answer": "zig-zag",
+    "type": "word"
+  },
+  {
+    "question": "najboljši doslej",
+    "answer": "the best ever",
+    "type": "phrase"
+  },
+  {
+    "question": "karta",
+    "answer": "card",
+    "type": "word"
+  },
+  {
+    "question": "počitnice",
+    "answer": "holidays",
+    "type": "word"
+  },
+  {
+    "question": "skakanje / poskakovanje",
+    "answer": "jumping",
+    "type": "word"
+  },
+  {
+    "question": "blizu",
+    "answer": "near",
+    "type": "word"
+  },
+  {
+    "question": "biseri",
+    "answer": "pearls",
+    "type": "word"
+  },
+  {
+    "question": "hitro",
+    "answer": "quickly",
+    "type": "word"
+  },
+  {
+    "question": "precej",
+    "answer": "quite",
+    "type": "word"
+  },
+  {
+    "question": "krog / obroč",
+    "answer": "ring",
+    "type": "word"
+  },
+  {
+    "question": "vrsta",
+    "answer": "row",
+    "type": "word"
+  },
+  {
+    "question": "vreča / žakelj",
+    "answer": "sack",
+    "type": "word"
+  },
+  {
+    "question": "zvezda",
+    "answer": "star",
+    "type": "word"
+  },
+  {
+    "question": "seveda",
+    "answer": "sure",
+    "type": "word"
+  },
+  {
+    "question": "stvar / predmet / reč",
+    "answer": "thing",
+    "type": "word"
+  },
+  {
+    "question": "misel / namen",
+    "answer": "thought",
+    "type": "word"
+  },
+  {
+    "question": "vrh",
+    "answer": "top",
+    "type": "word"
+  },
+  {
+    "question": "na vrhu drevesca",
+    "answer": "on top of the tree",
+    "type": "sentence"
+  },
+  {
+    "question": "prevelik",
+    "answer": "too big",
+    "type": "phrase"
+  },
+  {
+    "question": "album",
+    "answer": "album",
+    "type": "word"
+  },
+  {
+    "question": "skoraj",
+    "answer": "almost",
+    "type": "word"
+  },
+  {
+    "question": "košara",
+    "answer": "basket",
+    "type": "word"
+  },
+  {
+    "question": "močno / na vso moč",
+    "answer": "hard",
+    "type": "word"
+  },
+  {
+    "question": "vroče",
+    "answer": "hot",
+    "type": "word"
+  }
+]

@@ -1,0 +1,17 @@
+# Brihta-ANG: Šola (r13)
+# Vir: seznami besed G. Š., razvrstitev po temah.
+Naslov: Šola
+Emoji: 🏫
+Skupina: r13
+Vrstni red: 1000
+
+school bag = šolska torba
+pencil case = peresnica
+pencil = svinčnik
+pencil sharpener = šilček
+rubber = radirka
+ruler = ravnilo
+scissors = škarje
+notebook = zvezek
+teacher = učitelj / učiteljica
+children = otroci

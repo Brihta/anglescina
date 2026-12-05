@@ -1,0 +1,157 @@
+[
+  {
+    "question": "pečen",
+    "answer": "roast",
+    "type": "word"
+  },
+  {
+    "question": "žemljica",
+    "answer": "roll",
+    "type": "word"
+  },
+  {
+    "question": "salama",
+    "answer": "salami",
+    "type": "word"
+  },
+  {
+    "question": "sendvič",
+    "answer": "sandwich",
+    "type": "word"
+  },
+  {
+    "question": "zajemalka / kepica (sladoleda)",
+    "answer": "scoop",
+    "type": "word"
+  },
+  {
+    "question": "postreči",
+    "answer": "serve",
+    "type": "word"
+  },
+  {
+    "question": "postreči hrano",
+    "answer": "serve the food",
+    "type": "phrase"
+  },
+  {
+    "question": "prigrizek / malica",
+    "answer": "snack",
+    "type": "word"
+  },
+  {
+    "question": "juha",
+    "answer": "soup",
+    "type": "word"
+  },
+  {
+    "question": "špageti",
+    "answer": "spaghetti",
+    "type": "word"
+  },
+  {
+    "question": "namazati",
+    "answer": "spread",
+    "type": "word"
+  },
+  {
+    "question": "namazati z medom",
+    "answer": "spread with honey",
+    "type": "phrase"
+  },
+  {
+    "question": "potresti",
+    "answer": "sprinkle",
+    "type": "word"
+  },
+  {
+    "question": "potresti s kokosovo moko",
+    "answer": "sprinkle coconut flour",
+    "type": "phrase"
+  },
+  {
+    "question": "jagoda",
+    "answer": "strawberry",
+    "type": "word"
+  },
+  {
+    "question": "zavitek",
+    "answer": "strudel",
+    "type": "word"
+  },
+  {
+    "question": "sladkor",
+    "answer": "sugar",
+    "type": "word"
+  },
+  {
+    "question": "sladek / bombon",
+    "answer": "sweet",
+    "type": "word"
+  },
+  {
+    "question": "poskusiti",
+    "answer": "taste",
+    "type": "word"
+  },
+  {
+    "question": "poskusiti hrano",
+    "answer": "taste the food",
+    "type": "phrase"
+  },
+  {
+    "question": "čaj",
+    "answer": "tea",
+    "type": "word"
+  },
+  {
+    "question": "pločevinka",
+    "answer": "tin",
+    "type": "word"
+  },
+  {
+    "question": "paradižnik",
+    "answer": "tomato",
+    "type": "word"
+  },
+  {
+    "question": "vanilija",
+    "answer": "vanilla",
+    "type": "word"
+  },
+  {
+    "question": "zelenjava",
+    "answer": "vegetable",
+    "type": "word"
+  },
+  {
+    "question": "zelenjavno nabodalo",
+    "answer": "veggie stick",
+    "type": "phrase"
+  },
+  {
+    "question": "umiti jabolko",
+    "answer": "wash the apple",
+    "type": "phrase"
+  },
+  {
+    "question": "voda",
+    "answer": "water",
+    "type": "word"
+  },
+  {
+    "question": "vino",
+    "answer": "wine",
+    "type": "word"
+  },
+  {
+    "question": "jogurt",
+    "answer": "yoghurt",
+    "type": "word"
+  },
+  {
+    "question": "okusen / izvrsten / prima",
+    "answer": "yummy",
+    "type": "word"
+  }
+]

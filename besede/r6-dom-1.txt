@@ -1,0 +1,43 @@
+# Brihta-ANG: Dom 1 (r6)
+# Vir: seznami besed G. Š., razvrstitev po temah.
+Naslov: Dom 1
+Emoji: 🏠
+Skupina: r6
+Vrstni red: 4011
+
+at home = doma
+balcony = balkon
+bathroom = kopalnica
+bed = postelja
+bedding set = posteljnina
+bedroom = spalnica
+bin = koš
+blinds = žaluzije / rolete
+book shelves = knjižne police
+bookcase = knjižna omara
+box = škatla
+broom = metla
+brush = krtača
+bunk bed = pograd
+candle = sveča
+candlestick = svečnik
+carpet = preproga
+chest of drawers = predalnik
+clean = čist / čistiti
+cleaning his room = pospravljanje sobe
+clock = stenska ura
+comb = glavnik
+cooker = štedilnik
+cuckoo clock = ura s kukavico
+cupboard = omara
+desk = pisalna miza / miza
+dining room = jedilnica
+drawer = predal
+drawers = predali
+fence = ograja
+flat = stanovanje / raven / ravno
+furniture = pohištvo
+garden = vrt
+gate = vrata (vhodna) / velika vrata
+hairbrush = krtača za lase
+hairdryer = fen / sušilnik za lase

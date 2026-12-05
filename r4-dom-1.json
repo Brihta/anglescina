@@ -1,0 +1,177 @@
+[
+  {
+    "question": "steklenica",
+    "answer": "bottle",
+    "type": "word"
+  },
+  {
+    "question": "vrata",
+    "answer": "door",
+    "type": "word"
+  },
+  {
+    "question": "okno",
+    "answer": "window",
+    "type": "word"
+  },
+  {
+    "question": "hiša",
+    "answer": "house",
+    "type": "word"
+  },
+  {
+    "question": "dom / doma",
+    "answer": "home",
+    "type": "word"
+  },
+  {
+    "question": "Zapri okno.",
+    "answer": "Close the window.",
+    "type": "sentence"
+  },
+  {
+    "question": "iti domov",
+    "answer": "go home",
+    "type": "phrase"
+  },
+  {
+    "question": "Potrkaj na vrata.",
+    "answer": "Knock at the door.",
+    "type": "sentence"
+  },
+  {
+    "question": "Odpri vrata.",
+    "answer": "Open the door.",
+    "type": "sentence"
+  },
+  {
+    "question": "zapreti vrata",
+    "answer": "shut the door",
+    "type": "phrase"
+  },
+  {
+    "question": "zid / obzidje / stena",
+    "answer": "wall",
+    "type": "word"
+  },
+  {
+    "question": "škatla",
+    "answer": "box",
+    "type": "word"
+  },
+  {
+    "question": "soba",
+    "answer": "room",
+    "type": "word"
+  },
+  {
+    "question": "dimnik",
+    "answer": "chimney",
+    "type": "word"
+  },
+  {
+    "question": "postelja",
+    "answer": "bed",
+    "type": "word"
+  },
+  {
+    "question": "Ugasni luč.",
+    "answer": "Blow out the light.",
+    "type": "sentence"
+  },
+  {
+    "question": "Doma sem.",
+    "answer": "I'm home.",
+    "type": "sentence"
+  },
+  {
+    "question": "Pojdi v svojo sobo.",
+    "answer": "Go to your room.",
+    "type": "sentence"
+  },
+  {
+    "question": "podstrešje",
+    "answer": "attic",
+    "type": "word"
+  },
+  {
+    "question": "kopalnica",
+    "answer": "bathroom",
+    "type": "word"
+  },
+  {
+    "question": "spalnica / soba",
+    "answer": "bedroom",
+    "type": "word"
+  },
+  {
+    "question": "klet",
+    "answer": "cellar",
+    "type": "word"
+  },
+  {
+    "question": "jedilnica",
+    "answer": "dining room",
+    "type": "phrase"
+  },
+  {
+    "question": "garaža",
+    "answer": "garage",
+    "type": "word"
+  },
+  {
+    "question": "hodnik / predsoba / avla",
+    "answer": "hall",
+    "type": "word"
+  },
+  {
+    "question": "kuhinja",
+    "answer": "kitchen",
+    "type": "word"
+  },
+  {
+    "question": "dnevna soba",
+    "answer": "living room",
+    "type": "phrase"
+  },
+  {
+    "question": "shramba",
+    "answer": "pantry",
+    "type": "word"
+  },
+  {
+    "question": "streha",
+    "answer": "roof",
+    "type": "word"
+  },
+  {
+    "question": "stranišče / WC / straniščna školjka",
+    "answer": "toilet",
+    "type": "word"
+  },
+  {
+    "question": "dvorišče",
+    "answer": "yard",
+    "type": "word"
+  },
+  {
+    "question": "naslanjač / fotelj",
+    "answer": "armchair",
+    "type": "word"
+  },
+  {
+    "question": "kad / banja",
+    "answer": "bath",
+    "type": "word"
+  },
+  {
+    "question": "preproga",
+    "answer": "carpet",
+    "type": "word"
+  },
+  {
+    "question": "stol",
+    "answer": "chair",
+    "type": "word"
+  }
+]

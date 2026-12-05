@@ -1,0 +1,152 @@
+[
+  {
+    "question": "žele / želatina",
+    "answer": "jelly",
+    "type": "word"
+  },
+  {
+    "question": "sok",
+    "answer": "juice",
+    "type": "word"
+  },
+  {
+    "question": "kivi",
+    "answer": "kiwi",
+    "type": "word"
+  },
+  {
+    "question": "limona",
+    "answer": "lemon",
+    "type": "word"
+  },
+  {
+    "question": "limonada",
+    "answer": "lemonade",
+    "type": "word"
+  },
+  {
+    "question": "zelena solata",
+    "answer": "lettuce",
+    "type": "word"
+  },
+  {
+    "question": "kosilo / opoldanska malica",
+    "answer": "lunch",
+    "type": "word"
+  },
+  {
+    "question": "meso",
+    "answer": "meat",
+    "type": "word"
+  },
+  {
+    "question": "mleko",
+    "answer": "milk",
+    "type": "word"
+  },
+  {
+    "question": "mlečni napitek",
+    "answer": "milkshake",
+    "type": "word"
+  },
+  {
+    "question": "mafin / kolaček",
+    "answer": "muffin",
+    "type": "word"
+  },
+  {
+    "question": "žvečiti",
+    "answer": "munch",
+    "type": "word"
+  },
+  {
+    "question": "ponev",
+    "answer": "pan",
+    "type": "word"
+  },
+  {
+    "question": "palačinka",
+    "answer": "pancake",
+    "type": "word"
+  },
+  {
+    "question": "testenine",
+    "answer": "pasta",
+    "type": "word"
+  },
+  {
+    "question": "breskev",
+    "answer": "peach",
+    "type": "word"
+  },
+  {
+    "question": "kikiriki / arašidi",
+    "answer": "peanuts",
+    "type": "word"
+  },
+  {
+    "question": "hruška",
+    "answer": "pear",
+    "type": "word"
+  },
+  {
+    "question": "grah",
+    "answer": "peas",
+    "type": "word"
+  },
+  {
+    "question": "lupiti / olupiti",
+    "answer": "peel",
+    "type": "word"
+  },
+  {
+    "question": "olupiti banano",
+    "answer": "peel the banana",
+    "type": "phrase"
+  },
+  {
+    "question": "sadni kolač / pita",
+    "answer": "pie",
+    "type": "word"
+  },
+  {
+    "question": "ananas",
+    "answer": "pineapple",
+    "type": "word"
+  },
+  {
+    "question": "pica",
+    "answer": "pizza",
+    "type": "word"
+  },
+  {
+    "question": "sliva",
+    "answer": "plum",
+    "type": "word"
+  },
+  {
+    "question": "pokovka",
+    "answer": "popcorn",
+    "type": "word"
+  },
+  {
+    "question": "krompir",
+    "answer": "potato",
+    "type": "word"
+  },
+  {
+    "question": "naliti",
+    "answer": "pour",
+    "type": "word"
+  },
+  {
+    "question": "naliti mleko",
+    "answer": "pour milk",
+    "type": "phrase"
+  },
+  {
+    "question": "malina",
+    "answer": "raspberry",
+    "type": "word"
+  }
+]

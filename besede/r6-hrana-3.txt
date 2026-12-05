@@ -1,0 +1,43 @@
+# Brihta-ANG: Hrana in pijača 3 (r6)
+# Vir: seznami besed G. Š., razvrstitev po temah.
+Naslov: Hrana in pijača 3
+Emoji: 🍎
+Skupina: r6
+Vrstni red: 4008
+
+lunch = kosilo
+lunchbox = škatla za malico
+make pancakes = pripraviti palačinke
+mango = mango
+mashed potatoes = pire krompir
+meal = obrok
+meat = meso
+meat loaf = mesna štruca
+meatballs = mesne kroglice
+milk = mleko
+milkshake = mlečni napitek
+muffin = mafin
+mug = lonček / skodelica
+mushroom = goba
+nut = oreh
+pan = ponev
+pancake = palačinka
+pasta = testenine
+pastry = pecivo
+pea soup = grahova juha
+peach = breskev
+peaches = breskve
+pear = hruška
+pears = hruške
+peas = grah
+peel = olupiti
+pie = pita
+pineapple = ananas
+pizza = pica
+plate = krožnik
+plum = sliva
+pot = lonec
+potato / potatoes = krompir
+pour = naliti
+pumpkin soup = bučna juha
+raspberry = malina

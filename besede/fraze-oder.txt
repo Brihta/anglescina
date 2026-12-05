@@ -1,0 +1,17 @@
+# Brihta-ANG: Gledališče (fraze)
+# Vir: seznami besed G. Š., razvrstitev po temah.
+Naslov: Gledališče
+Emoji: 🎭
+Skupina: fraze
+Vrstni red: 6033
+
+actor = igralec
+actress = igralka
+stage = oder
+costumes = kostumi
+play = igra
+comedy = komedija
+audience = občinstvo
+interval = odmor
+office = pisarna
+factory = tovarna

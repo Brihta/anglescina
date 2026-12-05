@@ -1,0 +1,44 @@
+# Brihta-ANG: Hrana in pijača 3 (r79)
+# Vir: seznami besed G. Š., razvrstitev po temah.
+Naslov: Hrana in pijača 3
+Emoji: 🍎
+Skupina: r79
+Vrstni red: 5008
+
+pick fruit = obirati sadje
+pie = pita
+pizza = pica
+plate = krožnik
+plum = sliva
+pot = lonec
+potato = krompir
+rice = riž
+ripe = zrel
+salad = solata
+salami = salama
+salt = sol
+salty = slan
+sandwich = sendvič
+saucer = krožniček
+sausage = klobasa
+seasonings / spices = začimbe
+snack = malica
+soup = juha
+sour = kisel
+spaghetti = špageti
+spicy = pekoč / začinjen
+spoon = žlica
+stale = postan / zastarel
+steak = zrezek
+strawberry = jagoda
+sugar = sladkor
+sweets = sladkarije
+taste = okus / okusiti
+tasteful = okusen
+tea = čaj
+tomato = paradižnik
+uncooked = nekuhan
+vegetables = zelenjava
+vegetarian = vegetarijanec
+yoghurt = jogurt
+zucchini = bučke

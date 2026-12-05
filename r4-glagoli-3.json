@@ -1,0 +1,167 @@
+[
+  {
+    "question": "pospraviti / počistiti / pospravljen",
+    "answer": "tidy",
+    "type": "word"
+  },
+  {
+    "question": "dotakniti se",
+    "answer": "touch",
+    "type": "word"
+  },
+  {
+    "question": "obrniti se",
+    "answer": "turn around",
+    "type": "phrase"
+  },
+  {
+    "question": "zavrteti se",
+    "answer": "twirl",
+    "type": "word"
+  },
+  {
+    "question": "gristi / žvečiti / glodati",
+    "answer": "chew",
+    "type": "word"
+  },
+  {
+    "question": "vedeti / poznati",
+    "answer": "know",
+    "type": "word"
+  },
+  {
+    "question": "vleči / puliti",
+    "answer": "pull",
+    "type": "word"
+  },
+  {
+    "question": "izpuliti",
+    "answer": "pull up",
+    "type": "phrase"
+  },
+  {
+    "question": "razumeti",
+    "answer": "understand",
+    "type": "word"
+  },
+  {
+    "question": "pihati",
+    "answer": "blow",
+    "type": "word"
+  },
+  {
+    "question": "graditi / zgraditi / sezidati",
+    "answer": "build",
+    "type": "word"
+  },
+  {
+    "question": "opisati",
+    "answer": "describe",
+    "type": "word"
+  },
+  {
+    "question": "uživati",
+    "answer": "enjoy",
+    "type": "word"
+  },
+  {
+    "question": "pasti",
+    "answer": "fall",
+    "type": "word"
+  },
+  {
+    "question": "podreti se",
+    "answer": "fall down",
+    "type": "phrase"
+  },
+  {
+    "question": "prinesti / iti iskat",
+    "answer": "fetch",
+    "type": "word"
+  },
+  {
+    "question": "podati",
+    "answer": "pass",
+    "type": "word"
+  },
+  {
+    "question": "dati / postaviti / spraviti",
+    "answer": "put",
+    "type": "word"
+  },
+  {
+    "question": "pokazati",
+    "answer": "show",
+    "type": "word"
+  },
+  {
+    "question": "spati",
+    "answer": "sleep",
+    "type": "word"
+  },
+  {
+    "question": "vprašati",
+    "answer": "ask",
+    "type": "word"
+  },
+  {
+    "question": "verjeti",
+    "answer": "believe",
+    "type": "word"
+  },
+  {
+    "question": "pripadati",
+    "answer": "belong",
+    "type": "word"
+  },
+  {
+    "question": "sposoditi si",
+    "answer": "borrow",
+    "type": "word"
+  },
+  {
+    "question": "delati / početi / narediti",
+    "answer": "do",
+    "type": "word"
+  },
+  {
+    "question": "uganiti / ugibati",
+    "answer": "guess",
+    "type": "word"
+  },
+  {
+    "question": "slišati",
+    "answer": "hear",
+    "type": "word"
+  },
+  {
+    "question": "spomniti se",
+    "answer": "remember",
+    "type": "word"
+  },
+  {
+    "question": "kričati / vpiti / zavpiti",
+    "answer": "shout",
+    "type": "word"
+  },
+  {
+    "question": "razmišljati / misliti",
+    "answer": "think",
+    "type": "word"
+  },
+  {
+    "question": "proti",
+    "answer": "towards",
+    "type": "word"
+  },
+  {
+    "question": "uporabiti",
+    "answer": "use",
+    "type": "word"
+  },
+  {
+    "question": "žvižgati",
+    "answer": "whistle",
+    "type": "word"
+  }
+]

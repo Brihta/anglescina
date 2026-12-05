@@ -1,0 +1,87 @@
+[
+  {
+    "question": "stopala / noge",
+    "answer": "feet",
+    "type": "word"
+  },
+  {
+    "question": "prst (na roki)",
+    "answer": "finger",
+    "type": "word"
+  },
+  {
+    "question": "Stojiš na nogah.",
+    "answer": "You are standing on your feet.",
+    "type": "sentence"
+  },
+  {
+    "question": "slabo (biti slabo) / siliti na bruhanje",
+    "answer": "sick",
+    "type": "word"
+  },
+  {
+    "question": "Malo mi je slabo.",
+    "answer": "I'm a little sick.",
+    "type": "sentence"
+  },
+  {
+    "question": "palec",
+    "answer": "thumb",
+    "type": "word"
+  },
+  {
+    "question": "želodček / trebušček",
+    "answer": "tummy",
+    "type": "word"
+  },
+  {
+    "question": "stopalo / noga",
+    "answer": "foot",
+    "type": "word"
+  },
+  {
+    "question": "prsti",
+    "answer": "fingers",
+    "type": "word"
+  },
+  {
+    "question": "noga",
+    "answer": "leg",
+    "type": "word"
+  },
+  {
+    "question": "vrat",
+    "answer": "neck",
+    "type": "word"
+  },
+  {
+    "question": "prst (na nogi)",
+    "answer": "toe",
+    "type": "word"
+  },
+  {
+    "question": "roka",
+    "answer": "arm",
+    "type": "word"
+  },
+  {
+    "question": "obraz / lice",
+    "answer": "face",
+    "type": "word"
+  },
+  {
+    "question": "glava",
+    "answer": "head",
+    "type": "word"
+  },
+  {
+    "question": "rama",
+    "answer": "shoulder",
+    "type": "word"
+  },
+  {
+    "question": "nos",
+    "answer": "nose",
+    "type": "word"
+  }
+]

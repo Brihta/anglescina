@@ -1,0 +1,197 @@
+[
+  {
+    "question": "prestrašen",
+    "answer": "frightened",
+    "type": "word"
+  },
+  {
+    "question": "prijeten",
+    "answer": "pleasant",
+    "type": "word"
+  },
+  {
+    "question": "ponosen",
+    "answer": "proud",
+    "type": "word"
+  },
+  {
+    "question": "enak",
+    "answer": "same",
+    "type": "word"
+  },
+  {
+    "question": "preprost / enostaven",
+    "answer": "simple",
+    "type": "word"
+  },
+  {
+    "question": "preproste stvari",
+    "answer": "simple things",
+    "type": "phrase"
+  },
+  {
+    "question": "mehek",
+    "answer": "soft",
+    "type": "word"
+  },
+  {
+    "question": "presenečen",
+    "answer": "surprised",
+    "type": "word"
+  },
+  {
+    "question": "ogromen / velikanski / gromozanski",
+    "answer": "enormous",
+    "type": "word"
+  },
+  {
+    "question": "pameten / bister / prebrisan",
+    "answer": "clever",
+    "type": "word"
+  },
+  {
+    "question": "nevaren",
+    "answer": "dangerous",
+    "type": "word"
+  },
+  {
+    "question": "len",
+    "answer": "lazy",
+    "type": "word"
+  },
+  {
+    "question": "izbirčen / siten",
+    "answer": "fussy",
+    "type": "word"
+  },
+  {
+    "question": "prijazen",
+    "answer": "friendly",
+    "type": "word"
+  },
+  {
+    "question": "prijeten / udoben / topel",
+    "answer": "cosy",
+    "type": "word"
+  },
+  {
+    "question": "zaseden",
+    "answer": "busy",
+    "type": "word"
+  },
+  {
+    "question": "zanimiv",
+    "answer": "interesting",
+    "type": "word"
+  },
+  {
+    "question": "Kako zanimivo!",
+    "answer": "How interesting!",
+    "type": "sentence"
+  },
+  {
+    "question": "pameten / bister",
+    "answer": "smart",
+    "type": "word"
+  },
+  {
+    "question": "poseben",
+    "answer": "special",
+    "type": "word"
+  },
+  {
+    "question": "grozen / strašen",
+    "answer": "horrible",
+    "type": "word"
+  },
+  {
+    "question": "strašljiv / strah vzbujajoč",
+    "answer": "scary",
+    "type": "word"
+  },
+  {
+    "question": "Prestrašena sta.",
+    "answer": "They are afraid.",
+    "type": "sentence"
+  },
+  {
+    "question": "hudoben / slab",
+    "answer": "bad",
+    "type": "word"
+  },
+  {
+    "question": "pripravljen / gotov",
+    "answer": "ready",
+    "type": "word"
+  },
+  {
+    "question": "sladek / ljubek / srčkan",
+    "answer": "sweet",
+    "type": "word"
+  },
+  {
+    "question": "majcen / drobcen",
+    "answer": "tiny",
+    "type": "word"
+  },
+  {
+    "question": "pameten / moder",
+    "answer": "wise",
+    "type": "word"
+  },
+  {
+    "question": "narobe / napačen",
+    "answer": "wrong",
+    "type": "word"
+  },
+  {
+    "question": "Kaj je narobe?",
+    "answer": "What's wrong?",
+    "type": "sentence"
+  },
+  {
+    "question": "sijajen / super",
+    "answer": "brilliant",
+    "type": "word"
+  },
+  {
+    "question": "različen",
+    "answer": "different",
+    "type": "word"
+  },
+  {
+    "question": "umazan",
+    "answer": "dirty",
+    "type": "word"
+  },
+  {
+    "question": "prijazen / ljubezniv / skrben",
+    "answer": "kind",
+    "type": "word"
+  },
+  {
+    "question": "neurejen / razmetan",
+    "answer": "messy",
+    "type": "word"
+  },
+  {
+    "question": "neumen / trapast / smešen",
+    "answer": "silly",
+    "type": "word"
+  },
+  {
+    "question": "Sem pa res trapa.",
+    "answer": "Silly me.",
+    "type": "sentence"
+  },
+  {
+    "question": "res / resničen",
+    "answer": "true",
+    "type": "word"
+  },
+  {
+    "question": "dežnik",
+    "answer": "an umbrella",
+    "type": "phrase"
+  }
+]

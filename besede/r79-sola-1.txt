@@ -1,0 +1,43 @@
+# Brihta-ANG: Šola 1 (r79)
+# Vir: seznami besed G. Š., razvrstitev po temah.
+Naslov: Šola 1
+Emoji: 🏫
+Skupina: r79
+Vrstni red: 5000
+
+a double period = dvojna šolska ura / dvojna ura
+accuracy score = ocena točnosti
+adjective = pridevnik
+adverb = prislov
+Art = likovna umetnost
+article = članek
+books = knjige
+chapter = poglavje
+column = stolpec / steber
+complete the story = dokončaj zgodbo
+Computing = računalništvo
+Cookery = kuhanje
+diary = dnevnik
+dictionary = slovar
+draw = risati
+empty row = prazna vrstica
+English = angleščina
+fluency = tekočnost
+foreign language = tuji jezik
+French = francoščina
+French classes = tečaj francoščine
+Geography = geografija
+German = nemščina
+go to school = iti v šolo
+have lessons = imeti pouk
+headings = naslovi
+History = zgodovina
+I passed = opravil sem
+knowledge = znanje
+language = jezik
+learn / study = učiti se
+letter = pismo / črka
+Maths = matematika
+message board = oglasna deska
+Music = glasba
+note = opomba

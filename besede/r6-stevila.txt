@@ -1,0 +1,41 @@
+# Brihta-ANG: Števila (r6)
+# Vir: seznami besed G. Š., razvrstitev po temah.
+Naslov: Števila
+Emoji: 🔢
+Skupina: r6
+Vrstni red: 4002
+
+a hundred / one hundred = sto
+a pair of = par
+eight = osem
+eighteen = osemnajst
+eighty = osemdeset
+eleven = enajst
+fifteen = petnajst
+fifty = petdeset
+five = pet
+forty = štirideset
+four = štiri
+fourteen = štirinajst
+fractions = ulomki
+how many = koliko (števno)
+how much = koliko (neštevno)
+nine = devet
+nineteen = devetnajst
+ninety = devetdeset
+one = ena
+seven = sedem
+seventeen = sedemnajst
+seventy = sedemdeset
+six = šest
+sixteen = šestnajst
+sixty = šestdeset
+ten = deset
+thirteen = trinajst
+thirty = trideset
+thirty-four = štiriintrideset
+three = tri
+twelve = dvanajst
+twenty = dvajset
+twenty-one = enaindvajset
+two = dva

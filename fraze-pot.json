@@ -1,0 +1,187 @@
+[
+  {
+    "question": "letalo",
+    "answer": "plane",
+    "type": "word"
+  },
+  {
+    "question": "vozovnica",
+    "answer": "ticket",
+    "type": "word"
+  },
+  {
+    "question": "letališče",
+    "answer": "airport",
+    "type": "word"
+  },
+  {
+    "question": "potnik",
+    "answer": "passenger",
+    "type": "word"
+  },
+  {
+    "question": "prihod",
+    "answer": "arrival",
+    "type": "word"
+  },
+  {
+    "question": "odhod",
+    "answer": "departure",
+    "type": "word"
+  },
+  {
+    "question": "vhod",
+    "answer": "entrance",
+    "type": "word"
+  },
+  {
+    "question": "izhod",
+    "answer": "exit",
+    "type": "word"
+  },
+  {
+    "question": "sedež",
+    "answer": "seat",
+    "type": "word"
+  },
+  {
+    "question": "trajekt",
+    "answer": "ferry",
+    "type": "word"
+  },
+  {
+    "question": "kabina",
+    "answer": "cabin",
+    "type": "word"
+  },
+  {
+    "question": "rešilni jopič",
+    "answer": "life jacket",
+    "type": "phrase"
+  },
+  {
+    "question": "pristanišče",
+    "answer": "port",
+    "type": "word"
+  },
+  {
+    "question": "avto",
+    "answer": "car",
+    "type": "word"
+  },
+  {
+    "question": "avtocesta",
+    "answer": "motorway",
+    "type": "word"
+  },
+  {
+    "question": "ulica",
+    "answer": "street",
+    "type": "word"
+  },
+  {
+    "question": "naslov",
+    "answer": "address",
+    "type": "word"
+  },
+  {
+    "question": "trg",
+    "answer": "square",
+    "type": "word"
+  },
+  {
+    "question": "bencinska črpalka",
+    "answer": "petrol station",
+    "type": "phrase"
+  },
+  {
+    "question": "pošta",
+    "answer": "post office",
+    "type": "phrase"
+  },
+  {
+    "question": "banka",
+    "answer": "bank",
+    "type": "word"
+  },
+  {
+    "question": "restavracija",
+    "answer": "restaurant",
+    "type": "word"
+  },
+  {
+    "question": "policijska postaja",
+    "answer": "police station",
+    "type": "phrase"
+  },
+  {
+    "question": "bolnišnica",
+    "answer": "hospital",
+    "type": "word"
+  },
+  {
+    "question": "Pojdi naravnost.",
+    "answer": "Go straight ahead.",
+    "type": "sentence"
+  },
+  {
+    "question": "Zavij levo.",
+    "answer": "Turn left.",
+    "type": "sentence"
+  },
+  {
+    "question": "Zavij desno.",
+    "answer": "Turn right.",
+    "type": "sentence"
+  },
+  {
+    "question": "Hvala za pomoč.",
+    "answer": "Thank you for your help.",
+    "type": "sentence"
+  },
+  {
+    "question": "avtobus",
+    "answer": "bus",
+    "type": "word"
+  },
+  {
+    "question": "avtobusna postaja",
+    "answer": "bus stop",
+    "type": "phrase"
+  },
+  {
+    "question": "vozovnica za avtobus",
+    "answer": "bus ticket",
+    "type": "phrase"
+  },
+  {
+    "question": "podzemna železnica",
+    "answer": "underground",
+    "type": "word"
+  },
+  {
+    "question": "taksi",
+    "answer": "taxi",
+    "type": "word"
+  },
+  {
+    "question": "vlak",
+    "answer": "train",
+    "type": "word"
+  },
+  {
+    "question": "prvi vlak",
+    "answer": "the first train",
+    "type": "phrase"
+  },
+  {
+    "question": "zadnji vlak",
+    "answer": "the last train",
+    "type": "phrase"
+  },
+  {
+    "question": "Kje lahko kupim vozovnico?",
+    "answer": "Where can I buy a ticket?",
+    "type": "sentence"
+  }
+]

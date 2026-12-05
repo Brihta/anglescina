@@ -1,0 +1,42 @@
+# Brihta-ANG: Povedi 1 (r4)
+# Vir: seznami besed G. Š., razvrstitev po temah.
+Naslov: Povedi 1
+Emoji: 💬
+Skupina: r4
+Vrstni red: 2021
+
+Hello. = Pozdravljen. / Zdravo. / Živijo!
+Hi. = Živijo. / Zdravo. / Ojla!
+Good morning. = Dobro jutro.
+Good afternoon. = Dober dan.
+Good evening. = Dober večer.
+Good night. = Lahko noč.
+Bye. = Adijo.
+Bye-bye. = Adijo. / Papa. / Zbogom.
+Goodbye. = Na svidenje. / Zbogom.
+See you. = Se vidiva. / Adijo! / Na svidenje.
+See you tomorrow. = Se vidiva jutri.
+Have a nice day. = Želim ti lep dan. / Lep dan!
+Sleep well. = Dobro spi.
+What are you going to take with you? = Kaj boš vzel/vzela s seboj?
+No. = Ne.
+Over. = Končano.
+Attention! = Pozor! / Mirno! / Posluh!
+I'm back. = Vrnil/Vrnila sem se. / Prišel/Prišla sem.
+What a beautiful name! / What a lovely name! = Kako lepo ime!
+Don't open the door to anyone. = Nikomur ne odpirajte vrat.
+It's easy. = To je lahko.
+I'm fine. = V redu sem.
+We're glad you're here. = Veseli smo, da si tukaj / da si z nami.
+Good luck! = Srečno!
+Great! = Super! / Fantastično!
+Help me, please. = Pomagaj mi, prosim.
+Help! = Na pomoč!
+Here we are. = Prispeli smo.
+How are you? = Kako si? / Kako se imaš?
+Join us and you'll see. = Pridruži se nam in boš videl(a).
+They heard a knock at the door. = Zaslišali so trkanje po vratih.
+Look! = Poglej!
+May I try it too? = Smem tudi jaz poskusiti?
+Point to a picture. = Pokaži na sliko.
+Press this button. = Pritisni na ta gumb.

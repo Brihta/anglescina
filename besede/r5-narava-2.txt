@@ -1,0 +1,37 @@
+# Brihta-ANG: Narava in vreme 2 (r5)
+# Vir: seznami besed G. Š., razvrstitev po temah.
+Naslov: Narava in vreme 2
+Emoji: 🌳
+Skupina: r5
+Vrstni red: 3010
+
+patter = pljuskati (dež)
+plant = rastlina / saditi
+puddle = luža / mlaka
+rain = dež / deževati
+rainbow = mavrica
+raindrop = dežna kapljica
+rainy = deževen
+river = reka
+rock = kamen / skala
+rose = vrtnica
+rosebud = rožni popek
+sand = pesek
+shine = sijati
+sky = nebo
+snow = sneg / snežiti
+snowflake = snežinka
+snowy = snežen / zasnežen
+star = zvezda
+stick = steblo / veja / paličica
+storm = nevihta / neurje / vihar
+stormy = nevihten / viharen
+sun = sonce
+sunny = sončen
+sunshine = sončno vreme
+temperature = temperatura
+thunder = grmenje / grom
+tree = drevo
+weather = vreme
+wind = veter
+windy = vetroven

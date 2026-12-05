@@ -1,0 +1,137 @@
+[
+  {
+    "question": "igralec",
+    "answer": "actor",
+    "type": "word"
+  },
+  {
+    "question": "igralka",
+    "answer": "actress",
+    "type": "word"
+  },
+  {
+    "question": "astronavt",
+    "answer": "astronaut",
+    "type": "word"
+  },
+  {
+    "question": "pek",
+    "answer": "baker",
+    "type": "word"
+  },
+  {
+    "question": "voznik avtobusa",
+    "answer": "bus driver",
+    "type": "phrase"
+  },
+  {
+    "question": "hišnik",
+    "answer": "caretaker",
+    "type": "word"
+  },
+  {
+    "question": "klovn",
+    "answer": "clown",
+    "type": "word"
+  },
+  {
+    "question": "kuhar / kuhati",
+    "answer": "cook",
+    "type": "word"
+  },
+  {
+    "question": "zobozdravnik",
+    "answer": "dentist",
+    "type": "word"
+  },
+  {
+    "question": "urednik",
+    "answer": "editor",
+    "type": "word"
+  },
+  {
+    "question": "raziskovalec",
+    "answer": "explorer",
+    "type": "word"
+  },
+  {
+    "question": "vrtnar",
+    "answer": "gardener",
+    "type": "word"
+  },
+  {
+    "question": "frizer",
+    "answer": "hairdresser",
+    "type": "word"
+  },
+  {
+    "question": "lovec",
+    "answer": "hunter",
+    "type": "word"
+  },
+  {
+    "question": "knjižničar",
+    "answer": "librarian",
+    "type": "word"
+  },
+  {
+    "question": "mehanik",
+    "answer": "mechanic",
+    "type": "word"
+  },
+  {
+    "question": "menih",
+    "answer": "monk",
+    "type": "word"
+  },
+  {
+    "question": "medicinska sestra",
+    "answer": "nurse",
+    "type": "word"
+  },
+  {
+    "question": "poklic",
+    "answer": "occupation",
+    "type": "word"
+  },
+  {
+    "question": "pilot",
+    "answer": "pilot",
+    "type": "word"
+  },
+  {
+    "question": "policist",
+    "answer": "police officer / policeman",
+    "type": "phrase"
+  },
+  {
+    "question": "mornar",
+    "answer": "sailor",
+    "type": "word"
+  },
+  {
+    "question": "prodajalec",
+    "answer": "salesman / shop assistant",
+    "type": "word"
+  },
+  {
+    "question": "pastir",
+    "answer": "shepherd",
+    "type": "word"
+  },
+  {
+    "question": "pevec",
+    "answer": "singer",
+    "type": "word"
+  },
+  {
+    "question": "natakar",
+    "answer": "waiter",
+    "type": "word"
+  },
+  {
+    "question": "pisatelj",
+    "answer": "writer",
+    "type": "word"
+  }
+]

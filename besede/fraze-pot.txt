@@ -1,0 +1,44 @@
+# Brihta-ANG: Na poti (fraze)
+# Vir: seznami besed G. Š., razvrstitev po temah.
+Naslov: Na poti
+Emoji: 🚌
+Skupina: fraze
+Vrstni red: 6024
+
+plane = letalo
+ticket = vozovnica
+airport = letališče
+passenger = potnik
+arrival = prihod
+departure = odhod
+entrance = vhod
+exit = izhod
+seat = sedež
+ferry = trajekt
+cabin = kabina
+life jacket = rešilni jopič
+port = pristanišče
+car = avto
+motorway = avtocesta
+street = ulica
+address = naslov
+square = trg
+petrol station = bencinska črpalka
+post office = pošta
+bank = banka
+restaurant = restavracija
+police station = policijska postaja
+hospital = bolnišnica
+Go straight ahead. = Pojdi naravnost.
+Turn left. = Zavij levo.
+Turn right. = Zavij desno.
+Thank you for your help. = Hvala za pomoč.
+bus = avtobus
+bus stop = avtobusna postaja
+bus ticket = vozovnica za avtobus
+underground = podzemna železnica
+taxi = taksi
+train = vlak
+the first train = prvi vlak
+the last train = zadnji vlak
+Where can I buy a ticket? = Kje lahko kupim vozovnico?

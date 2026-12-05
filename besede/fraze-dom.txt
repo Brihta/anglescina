@@ -1,0 +1,29 @@
+# Brihta-ANG: Dom (fraze)
+# Vir: seznami besed G. Š., razvrstitev po temah.
+Naslov: Dom
+Emoji: 🏠
+Skupina: fraze
+Vrstni red: 6035
+
+in the centre = v centru
+in the country = na deželi
+house = hiša
+flat = stanovanje
+gate = vrtna vrata
+front door = vhodna vrata
+hall = hodnik
+kitchen = kuhinja
+living room = dnevna soba
+dining room = jedilnica
+bedroom = spalnica
+toilet = stranišče
+attic = podstrešje
+cellar = klet
+sofa = kavč
+coffee table = klubska mizica
+chest of drawers = predalnik
+wardrobe = garderobna omara
+dining table = jedilna miza
+wallpaper = tapeta
+paint = barva (za barvanje)
+tiles = ploščice

@@ -1,0 +1,41 @@
+# Brihta-ANG: Družba in pojmi 3 (r79)
+# Vir: seznami besed G. Š., razvrstitev po temah.
+Naslov: Družba in pojmi 3
+Emoji: 🧭
+Skupina: r79
+Vrstni red: 5019
+
+emulate = posnemati
+enemy = sovražnik
+envelope = ovojnica / kuverta
+equipment = oprema
+equivalent = enakovreden
+erased = izbrisan
+estranged = odtujen
+event = dogodek
+evidence = dokazi
+excuse = izgovor / opravičilo / opravičiti se
+execution = izvedba
+expired = potekel
+fact = dejstvo
+facts = dejstva
+failed = ni uspelo / spodletelo
+favour = usluga
+feature = značilnost / poteza
+ferocity = divjost
+fiend = zlobnež
+fired = odpuščen
+fluid = tekočina
+flunked = padel (na preizkusu)
+fool = norec
+forts = utrdbe
+fugitive = ubežnik
+general = splošen
+habits = navade
+he hired me = najel me je
+healer = zdravilec
+height = višina
+hereditary = deden
+hippopotamus = povodni konj
+hire = najeti
+homeless = brezdomec

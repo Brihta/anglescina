@@ -1,0 +1,182 @@
+[
+  {
+    "question": "riž",
+    "answer": "rice",
+    "type": "word"
+  },
+  {
+    "question": "žemlje",
+    "answer": "rolls",
+    "type": "word"
+  },
+  {
+    "question": "solata",
+    "answer": "salad",
+    "type": "word"
+  },
+  {
+    "question": "salama",
+    "answer": "salami",
+    "type": "word"
+  },
+  {
+    "question": "sol",
+    "answer": "salt",
+    "type": "word"
+  },
+  {
+    "question": "sendvič",
+    "answer": "sandwich",
+    "type": "word"
+  },
+  {
+    "question": "sendviči",
+    "answer": "sandwiches",
+    "type": "word"
+  },
+  {
+    "question": "klobasa",
+    "answer": "sausage",
+    "type": "word"
+  },
+  {
+    "question": "postreči / servirati",
+    "answer": "serve",
+    "type": "word"
+  },
+  {
+    "question": "prigrizek / malica",
+    "answer": "snack",
+    "type": "word"
+  },
+  {
+    "question": "juha",
+    "answer": "soup",
+    "type": "word"
+  },
+  {
+    "question": "špageti",
+    "answer": "spaghetti",
+    "type": "word"
+  },
+  {
+    "question": "špinača",
+    "answer": "spinach",
+    "type": "word"
+  },
+  {
+    "question": "žlica",
+    "answer": "spoon",
+    "type": "word"
+  },
+  {
+    "question": "namazati",
+    "answer": "spread",
+    "type": "word"
+  },
+  {
+    "question": "posuti / potresti",
+    "answer": "sprinkle",
+    "type": "word"
+  },
+  {
+    "question": "premešati",
+    "answer": "stir",
+    "type": "word"
+  },
+  {
+    "question": "jagoda",
+    "answer": "strawberry",
+    "type": "word"
+  },
+  {
+    "question": "jabolčni zavitek",
+    "answer": "strudel",
+    "type": "word"
+  },
+  {
+    "question": "večerja (manjša)",
+    "answer": "supper",
+    "type": "word"
+  },
+  {
+    "question": "sladkarije / bonboni",
+    "answer": "sweets",
+    "type": "word"
+  },
+  {
+    "question": "namizni prt",
+    "answer": "table cloth",
+    "type": "phrase"
+  },
+  {
+    "question": "poskusiti",
+    "answer": "taste",
+    "type": "word"
+  },
+  {
+    "question": "čaj",
+    "answer": "tea",
+    "type": "word"
+  },
+  {
+    "question": "čajna žlička",
+    "answer": "teaspoon",
+    "type": "word"
+  },
+  {
+    "question": "paradižnik",
+    "answer": "tomato",
+    "type": "word"
+  },
+  {
+    "question": "paradižniki",
+    "answer": "tomatoes",
+    "type": "word"
+  },
+  {
+    "question": "tradicionalni zajtrk",
+    "answer": "traditional breakfast",
+    "type": "phrase"
+  },
+  {
+    "question": "zelenjavna juha",
+    "answer": "vegetable soup",
+    "type": "phrase"
+  },
+  {
+    "question": "zelenjava",
+    "answer": "vegetables",
+    "type": "word"
+  },
+  {
+    "question": "voda",
+    "answer": "water",
+    "type": "word"
+  },
+  {
+    "question": "bidon",
+    "answer": "water bottle",
+    "type": "phrase"
+  },
+  {
+    "question": "lubenica",
+    "answer": "watermelon",
+    "type": "word"
+  },
+  {
+    "question": "jogurt",
+    "answer": "yoghurt",
+    "type": "word"
+  },
+  {
+    "question": "fuj / zoprn",
+    "answer": "yucky",
+    "type": "word"
+  },
+  {
+    "question": "njami / okusen",
+    "answer": "yummy",
+    "type": "word"
+  }
+]

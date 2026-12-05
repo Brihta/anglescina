@@ -1,0 +1,192 @@
+[
+  {
+    "question": "majhen",
+    "answer": "small / little",
+    "type": "word"
+  },
+  {
+    "question": "žalosten / nesrečen",
+    "answer": "sad",
+    "type": "word"
+  },
+  {
+    "question": "lep / čudovit / krasen",
+    "answer": "beautiful",
+    "type": "word"
+  },
+  {
+    "question": "izreden / krasen / sijajen",
+    "answer": "great",
+    "type": "word"
+  },
+  {
+    "question": "prijeten / lep / lepo",
+    "answer": "nice",
+    "type": "word"
+  },
+  {
+    "question": "nor / prismojen",
+    "answer": "crazy",
+    "type": "word"
+  },
+  {
+    "question": "sam",
+    "answer": "alone",
+    "type": "word"
+  },
+  {
+    "question": "speč",
+    "answer": "asleep",
+    "type": "word"
+  },
+  {
+    "question": "najboljši",
+    "answer": "best",
+    "type": "word"
+  },
+  {
+    "question": "kul / dober / super",
+    "answer": "cool",
+    "type": "word"
+  },
+  {
+    "question": "lahek / enostaven",
+    "answer": "easy",
+    "type": "word"
+  },
+  {
+    "question": "najljubši",
+    "answer": "favourite",
+    "type": "word"
+  },
+  {
+    "question": "zabaven / smešen",
+    "answer": "funny",
+    "type": "word"
+  },
+  {
+    "question": "vesel / zadovoljen",
+    "answer": "glad",
+    "type": "word"
+  },
+  {
+    "question": "dober",
+    "answer": "good",
+    "type": "word"
+  },
+  {
+    "question": "lep / čudovit / ljubek",
+    "answer": "lovely",
+    "type": "word"
+  },
+  {
+    "question": "velik",
+    "answer": "big",
+    "type": "word"
+  },
+  {
+    "question": "vesel / srečen / zadovoljen",
+    "answer": "happy",
+    "type": "word"
+  },
+  {
+    "question": "star",
+    "answer": "old",
+    "type": "word"
+  },
+  {
+    "question": "dolg",
+    "answer": "long",
+    "type": "word"
+  },
+  {
+    "question": "glasen / glasno / hrupen",
+    "answer": "loud",
+    "type": "word"
+  },
+  {
+    "question": "prestrašen / boječ",
+    "answer": "afraid",
+    "type": "word"
+  },
+  {
+    "question": "Bojim se pajkov. / Strah me je pajkov.",
+    "answer": "I'm afraid of spiders.",
+    "type": "sentence"
+  },
+  {
+    "question": "živobarven / pisan / bleščeč",
+    "answer": "bright",
+    "type": "word"
+  },
+  {
+    "question": "znan / slaven",
+    "answer": "famous",
+    "type": "word"
+  },
+  {
+    "question": "lačen",
+    "answer": "hungry",
+    "type": "word"
+  },
+  {
+    "question": "utrujen / izčrpan",
+    "answer": "tired",
+    "type": "word"
+  },
+  {
+    "question": "hiter / hitro",
+    "answer": "fast",
+    "type": "word"
+  },
+  {
+    "question": "počasen",
+    "answer": "slow",
+    "type": "word"
+  },
+  {
+    "question": "debel",
+    "answer": "fat",
+    "type": "word"
+  },
+  {
+    "question": "suh / tanek",
+    "answer": "thin",
+    "type": "word"
+  },
+  {
+    "question": "mlad",
+    "answer": "young",
+    "type": "word"
+  },
+  {
+    "question": "nov",
+    "answer": "new",
+    "type": "word"
+  },
+  {
+    "question": "visok",
+    "answer": "tall",
+    "type": "word"
+  },
+  {
+    "question": "nizek / kratek / majhen (po velikosti)",
+    "answer": "short",
+    "type": "word"
+  },
+  {
+    "question": "zaprt",
+    "answer": "closed",
+    "type": "word"
+  },
+  {
+    "question": "pogumen / hraber / junaški",
+    "answer": "brave",
+    "type": "word"
+  },
+  {
+    "question": "suh",
+    "answer": "dry",
+    "type": "word"
+  }
+]

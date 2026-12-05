@@ -1,0 +1,41 @@
+# Brihta-ANG: Družba in pojmi 5 (r79)
+# Vir: seznami besed G. Š., razvrstitev po temah.
+Naslov: Družba in pojmi 5
+Emoji: 🧭
+Skupina: r79
+Vrstni red: 5019
+
+presented = predstavljen
+press card = novinarska izkaznica
+propose / suggest = predlagati
+provide = preskrbeti
+public = javnost
+punishment = kazen
+purchase = nakup
+purpose = namen
+rang = zvonil
+rather = raje
+receive = prejeti
+received = prejel
+referring = nanašajoč se
+regret = obžalovanje
+render = upodobiti
+reply = odgovor / odgovoriti
+resolved = razrešen
+responsibility = odgovornost
+restricted = omejen
+revenge = maščevanje
+reviews = ocene
+revoked = preklican
+rules = pravila
+sacrifice = žrtvovanje
+sale = prodaja / razprodaja
+sense = smisel / čut
+separated = ločen
+sign = znak
+skills = spretnosti / veščine
+snapped = izgubil živce
+sound = zvok / ton
+spaces = prostori / presledki
+speech = govor
+spend = porabiti

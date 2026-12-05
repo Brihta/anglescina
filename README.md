@@ -1,6 +1,6 @@
 # Brihta · Angleščina (brihta.github.io/anglescina)
 
-Vadnica angleških besed za učence. Domov → enota → način vadbe:
+Vadnica angleških besed za učence od 1. do 9. razreda. Domov → razred → tema → način vadbe:
 
 | Način | Kaj dela |
 |---|---|
@@ -63,6 +63,11 @@ It is snowing. = Sneži.
 - Nov nabor: nova datoteka, npr. `besede/unit6.txt` (ime z malimi črkami, brez presledkov).
   Na domači strani se pojavi sam in gre v »Vse enote«. Neobvezne glave: `Emoji:` (sličica na
   ploščici), `Vrstni red: 0` (prej), `Vse enote: ne`.
+- Vsak nabor spada v skupino (razred) z glavo `Skupina: r5`. Skupine so v `besede/skupine.txt`
+  (`id = ime = emoji`, v vrstnem redu na domači strani). Brez glave gre nabor v `enote` (Unit 1 do 5).
+  Napačni odgovori v kvizu so iz istega razreda; »Vse besede« združi vse teme razreda.
+- Razredi 1. do 9. (datoteke `r13-*`, `r4-*`, `r5-*`, `r6-*`, `r79-*`, `fraze-*`) so iz seznamov kolega
+  G. Š. (december 2026), razvrščeni po temah; velike teme so razdeljene na dele do 40 besed.
 - Besede, zveze in povedi aplikacija loči sama (pika, klicaj ali vprašaj na koncu pomeni poved).
 
 Nato:

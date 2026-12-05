@@ -1,0 +1,102 @@
+[
+  {
+    "question": "da",
+    "answer": "yes",
+    "type": "word"
+  },
+  {
+    "question": "ne",
+    "answer": "no",
+    "type": "word"
+  },
+  {
+    "question": "prosim",
+    "answer": "please",
+    "type": "word"
+  },
+  {
+    "question": "hvala",
+    "answer": "thank you",
+    "type": "phrase"
+  },
+  {
+    "question": "najlepša hvala",
+    "answer": "thank you very much",
+    "type": "phrase"
+  },
+  {
+    "question": "ni za kaj",
+    "answer": "you're welcome",
+    "type": "phrase"
+  },
+  {
+    "question": "Žal mi je.",
+    "answer": "I'm sorry.",
+    "type": "sentence"
+  },
+  {
+    "question": "oprostite",
+    "answer": "excuse me",
+    "type": "phrase"
+  },
+  {
+    "question": "živijo",
+    "answer": "hello",
+    "type": "word"
+  },
+  {
+    "question": "dobro jutro",
+    "answer": "good morning",
+    "type": "phrase"
+  },
+  {
+    "question": "dober dan",
+    "answer": "good afternoon",
+    "type": "phrase"
+  },
+  {
+    "question": "dober večer",
+    "answer": "good evening",
+    "type": "phrase"
+  },
+  {
+    "question": "lahko noč",
+    "answer": "good night",
+    "type": "phrase"
+  },
+  {
+    "question": "na svidenje",
+    "answer": "goodbye",
+    "type": "word"
+  },
+  {
+    "question": "Kako si?",
+    "answer": "How are you?",
+    "type": "sentence"
+  },
+  {
+    "question": "Izvolite.",
+    "answer": "Here you are.",
+    "type": "sentence"
+  },
+  {
+    "question": "kdo?",
+    "answer": "who?",
+    "type": "sentence"
+  },
+  {
+    "question": "kaj?",
+    "answer": "what?",
+    "type": "sentence"
+  },
+  {
+    "question": "kje?",
+    "answer": "where?",
+    "type": "sentence"
+  },
+  {
+    "question": "kdaj?",
+    "answer": "when?",
+    "type": "sentence"
+  }
+]

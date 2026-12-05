@@ -1,0 +1,39 @@
+# Brihta-ANG: Živali 2 (r6)
+# Vir: seznami besed G. Š., razvrstitev po temah.
+Naslov: Živali 2
+Emoji: 🐾
+Skupina: r6
+Vrstni red: 4009
+
+feed = nahraniti
+fight with claws = boriti se s kremplji
+fin = plavut
+fish = riba / ribe
+fish bowl = akvarij (okrogel)
+fish tank = akvarij
+flippers = plavutke
+fly = muha
+fly around = letati naokoli
+fox = lisica
+geese = gosi
+gills = škrge
+giraffe = žirafa
+goat = koza
+goldfish = zlata ribica
+goose = gos
+gorilla = gorila
+guinea pig = morski prašiček
+hamster = hrček
+hippopotamus = povodni konj
+hive = panj
+home aquarium = domači akvarij
+hoofs = kopita
+horns = rogovi
+horse = konj
+hump = grba
+insect = žuželka
+jellyfish = meduza
+kangaroo = kenguru
+kennel = pasja uta
+koala = koala
+lion = lev

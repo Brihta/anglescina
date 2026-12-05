@@ -1,0 +1,37 @@
+# Brihta-ANG: Lastnosti in občutki 3 (r6)
+# Vir: seznami besed G. Š., razvrstitev po temah.
+Naslov: Lastnosti in občutki 3
+Emoji: 😊
+Skupina: r6
+Vrstni red: 4016
+
+polite = vljuden
+proud = ponosen
+punctual = točen
+puzzled = zmeden / zbegan
+quiet = tih / miren
+ready = pripravljen
+resourceful = iznajdljiv
+sad = žalosten
+scared = prestrašen
+selfish = sebičen
+serious = resen
+short = kratek / nizek
+shy = sramežljiv
+silly = neumen / smešen
+slow = počasen
+small = majhen
+smart = pameten
+sociable = družaben
+stressed out = pod stresom
+strict = strog
+strong = močan
+talkative = zgovoren
+tall = visok
+thin = suh / tanek / vitek
+trustworthy = zaupanja vreden
+understanding = razumevajoč
+unusual = nenavaden
+we were stressed out = bili smo pod stresom
+weak = šibek
+wild = divji

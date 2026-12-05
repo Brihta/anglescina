@@ -1,0 +1,177 @@
+[
+  {
+    "question": "vohati / (po)duhati",
+    "answer": "smell",
+    "type": "word"
+  },
+  {
+    "question": "smejati se / nasmeh / nasmešek",
+    "answer": "smile",
+    "type": "word"
+  },
+  {
+    "question": "razvrstiti / urediti",
+    "answer": "sort",
+    "type": "word"
+  },
+  {
+    "question": "govoriti",
+    "answer": "speak",
+    "type": "word"
+  },
+  {
+    "question": "vrteti se",
+    "answer": "spin",
+    "type": "word"
+  },
+  {
+    "question": "pljuskati",
+    "answer": "splash",
+    "type": "word"
+  },
+  {
+    "question": "odkriti / opaziti / skrivaj opazovati",
+    "answer": "spy",
+    "type": "word"
+  },
+  {
+    "question": "zmečkati / sploščiti / stisniti",
+    "answer": "squash",
+    "type": "word"
+  },
+  {
+    "question": "stati",
+    "answer": "stand",
+    "type": "word"
+  },
+  {
+    "question": "začeti",
+    "answer": "start",
+    "type": "word"
+  },
+  {
+    "question": "ostati",
+    "answer": "stay",
+    "type": "word"
+  },
+  {
+    "question": "krasti",
+    "answer": "steal",
+    "type": "word"
+  },
+  {
+    "question": "sprehajati se",
+    "answer": "stroll",
+    "type": "word"
+  },
+  {
+    "question": "domnevati / misliti",
+    "answer": "suppose",
+    "type": "word"
+  },
+  {
+    "question": "vzeti / kupiti / (od)peljati",
+    "answer": "take",
+    "type": "word"
+  },
+  {
+    "question": "govoriti / pogovarjati se",
+    "answer": "talk",
+    "type": "word"
+  },
+  {
+    "question": "povedati / naročiti / ukazati",
+    "answer": "tell",
+    "type": "word"
+  },
+  {
+    "question": "razlikovati",
+    "answer": "tell from",
+    "type": "phrase"
+  },
+  {
+    "question": "vreči / metati",
+    "answer": "throw",
+    "type": "word"
+  },
+  {
+    "question": "dotakniti se",
+    "answer": "touch",
+    "type": "word"
+  },
+  {
+    "question": "zaupati / verjeti",
+    "answer": "trust",
+    "type": "word"
+  },
+  {
+    "question": "poskusiti",
+    "answer": "try",
+    "type": "word"
+  },
+  {
+    "question": "razumeti",
+    "answer": "understand",
+    "type": "word"
+  },
+  {
+    "question": "razvezati / odvezati",
+    "answer": "untie",
+    "type": "word"
+  },
+  {
+    "question": "obiskati",
+    "answer": "visit",
+    "type": "word"
+  },
+  {
+    "question": "čakati",
+    "answer": "wait",
+    "type": "word"
+  },
+  {
+    "question": "zbuditi se",
+    "answer": "wake up",
+    "type": "phrase"
+  },
+  {
+    "question": "hoditi / iti peš / sprehod",
+    "answer": "walk",
+    "type": "word"
+  },
+  {
+    "question": "želeti",
+    "answer": "want",
+    "type": "word"
+  },
+  {
+    "question": "umiti",
+    "answer": "wash",
+    "type": "word"
+  },
+  {
+    "question": "opazovati",
+    "answer": "watch",
+    "type": "word"
+  },
+  {
+    "question": "mahati / pomahati",
+    "answer": "wave",
+    "type": "word"
+  },
+  {
+    "question": "žvižgati",
+    "answer": "whistle",
+    "type": "word"
+  },
+  {
+    "question": "migati",
+    "answer": "wiggle",
+    "type": "word"
+  },
+  {
+    "question": "pomežikniti",
+    "answer": "wink",
+    "type": "word"
+  }
+]

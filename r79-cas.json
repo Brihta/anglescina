@@ -1,0 +1,137 @@
+[
+  {
+    "question": "po",
+    "answer": "after",
+    "type": "word"
+  },
+  {
+    "question": "popoldne / popoldan",
+    "answer": "afternoon",
+    "type": "word"
+  },
+  {
+    "question": "pozneje",
+    "answer": "afterwards",
+    "type": "word"
+  },
+  {
+    "question": "že",
+    "answer": "already",
+    "type": "word"
+  },
+  {
+    "question": "april",
+    "answer": "April",
+    "type": "word"
+  },
+  {
+    "question": "avgust",
+    "answer": "August",
+    "type": "word"
+  },
+  {
+    "question": "pred",
+    "answer": "before",
+    "type": "word"
+  },
+  {
+    "question": "december",
+    "answer": "December",
+    "type": "word"
+  },
+  {
+    "question": "večer",
+    "answer": "evening",
+    "type": "word"
+  },
+  {
+    "question": "februar",
+    "answer": "February",
+    "type": "word"
+  },
+  {
+    "question": "ura",
+    "answer": "hour",
+    "type": "word"
+  },
+  {
+    "question": "januar",
+    "answer": "January",
+    "type": "word"
+  },
+  {
+    "question": "julij",
+    "answer": "July",
+    "type": "word"
+  },
+  {
+    "question": "junij",
+    "answer": "June",
+    "type": "word"
+  },
+  {
+    "question": "pozen",
+    "answer": "late",
+    "type": "word"
+  },
+  {
+    "question": "marec",
+    "answer": "March",
+    "type": "word"
+  },
+  {
+    "question": "maj",
+    "answer": "May",
+    "type": "word"
+  },
+  {
+    "question": "minuta",
+    "answer": "minute",
+    "type": "word"
+  },
+  {
+    "question": "jutro",
+    "answer": "morning",
+    "type": "word"
+  },
+  {
+    "question": "november",
+    "answer": "November",
+    "type": "word"
+  },
+  {
+    "question": "oktober",
+    "answer": "October",
+    "type": "word"
+  },
+  {
+    "question": "četrt",
+    "answer": "quarter",
+    "type": "word"
+  },
+  {
+    "question": "nedavno",
+    "answer": "recently",
+    "type": "word"
+  },
+  {
+    "question": "september",
+    "answer": "September",
+    "type": "word"
+  },
+  {
+    "question": "nenadoma",
+    "answer": "suddenly",
+    "type": "word"
+  },
+  {
+    "question": "do",
+    "answer": "until",
+    "type": "word"
+  },
+  {
+    "question": "medtem ko",
+    "answer": "while",
+    "type": "word"
+  }
+]

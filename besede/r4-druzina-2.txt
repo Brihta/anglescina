@@ -1,0 +1,39 @@
+# Brihta-ANG: Družina in ljudje 2 (r4)
+# Vir: seznami besed G. Š., razvrstitev po temah.
+Naslov: Družina in ljudje 2
+Emoji: 👪
+Skupina: r4
+Vrstni red: 2005
+
+a family album / family album = družinski album
+aunt = teta
+baby brother = bratec
+her little brother = njen bratec
+child / kid = otrok
+I'm an only child. = Sem edinec / edinka.
+cousin = bratranec / sestrična
+daddy = očka
+daughter = hči / hčerka
+family member = družinski član
+family tree = družinsko drevo
+great grandpa = pradedek
+How many brothers and sisters have you got? = Koliko bratov in sester imaš?
+husband = mož / soprog
+Do you know her older sister? = Ali poznaš njeno starejšo sestro?
+me = jaz / mene
+member = član
+You're a member of our family. = Ti si član naše družine.
+older = starejši
+an only child = edinec / edinka
+people = ljudje
+There are seven people in our family. = V naši družini je sedem ljudi.
+a photo of my family = fotografija moje družine
+Tell me about your family. = Povej mi kaj o svoji družini.
+uncle / an uncle = stric
+us = nas / nam
+younger = mlajši
+Do you know her younger sister? = Ali poznaš njeno mlajšo sestro?
+baby sister = sestrica
+granny = babica
+mummy = mamica / mami
+schoolmate = sošolec / sošolka

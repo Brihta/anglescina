@@ -1,0 +1,25 @@
+# Brihta-ANG: Šport (fraze)
+# Vir: seznami besed G. Š., razvrstitev po temah.
+Naslov: Šport
+Emoji: 🏅
+Skupina: fraze
+Vrstni red: 6031
+
+sport = šport
+athlete = športnik
+skiing = smučanje
+figure skating = umetnostno drsanje
+cycling = kolesarjenje
+riding = jahanje
+sailing = jadranje
+rowing = veslanje
+gymnastics = gimnastika
+athletics = atletika
+running = tek
+jumping = skoki
+throwing = met
+team = moštvo / ekipa
+Do you do any sports? = Se ukvarjaš s športom?
+Are you good at sports? = Si dober/dobra v športu?
+win a medal = dobiti medaljo
+Olympic Games = olimpijske igre

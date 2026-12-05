@@ -1,0 +1,43 @@
+# Brihta-ANG: Hrana in pijača 2 (r79)
+# Vir: seznami besed G. Š., razvrstitev po temah.
+Naslov: Hrana in pijača 2
+Emoji: 🍎
+Skupina: r79
+Vrstni red: 5008
+
+flour = moka
+food = hrana
+fried clams = ocvrte školjke
+fruit = sadje
+garlic = česen
+grape / grapes = grozdje
+grapefruit = grenivka
+ham = šunka
+have breakfast = zajtrkovati
+honey = med
+ice cream = sladoled
+ingredients = sestavine
+it was delicious = bilo je okusno
+jam = marmelada
+juice = sok
+lemon = limona
+lettuce = zelena solata
+lunch = kosilo
+mango = mango
+meat = meso
+milk = mleko
+mineral water = mineralna voda
+mushroom = goba
+mustard = gorčica
+napkin = prtiček
+noodles = rezanci
+onion = čebula
+oven = pečica
+pan = ponev
+parsley = peteršilj
+pasta = testenine
+peach = breskev
+pear = hruška
+peas = grah
+peel = olupiti / lupina
+pepper = poper / paprika

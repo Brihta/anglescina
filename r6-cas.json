@@ -1,0 +1,52 @@
+[
+  {
+    "question": "budilka",
+    "answer": "alarm clock",
+    "type": "phrase"
+  },
+  {
+    "question": "dan",
+    "answer": "day",
+    "type": "word"
+  },
+  {
+    "question": "popoldne",
+    "answer": "in the afternoon",
+    "type": "phrase"
+  },
+  {
+    "question": "zvečer",
+    "answer": "in the evening",
+    "type": "phrase"
+  },
+  {
+    "question": "zjutraj",
+    "answer": "in the morning",
+    "type": "phrase"
+  },
+  {
+    "question": "mesec",
+    "answer": "month",
+    "type": "word"
+  },
+  {
+    "question": "jutro",
+    "answer": "morning",
+    "type": "word"
+  },
+  {
+    "question": "navadno / ponavadi",
+    "answer": "usually",
+    "type": "word"
+  },
+  {
+    "question": "teden",
+    "answer": "week",
+    "type": "word"
+  },
+  {
+    "question": "Katerega smo danes?",
+    "answer": "What's the date today?",
+    "type": "sentence"
+  }
+]

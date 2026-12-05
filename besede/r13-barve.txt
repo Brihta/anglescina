@@ -1,0 +1,28 @@
+# Brihta-ANG: Barve in oblike (r13)
+# Vir: seznami besed G. Š., razvrstitev po temah.
+Naslov: Barve in oblike
+Emoji: 🎨
+Skupina: r13
+Vrstni red: 1001
+
+red = rdeča
+orange = oranžna
+yellow = rumena
+green = zelena
+blue = modra
+purple = vijolična
+pink = roza
+brown = rjava
+grey = siva
+white = bela
+black = črna
+colour = barva
+favourite colour = najljubša barva
+square = kvadrat
+rectangle = pravokotnik
+triangle = trikotnik
+circle = krog
+oval = oval / elipsa
+heart = srce
+star = zvezda
+diamond = romb

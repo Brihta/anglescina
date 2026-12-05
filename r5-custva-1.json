@@ -1,0 +1,202 @@
+[
+  {
+    "question": "sam / sama",
+    "answer": "alone",
+    "type": "word"
+  },
+  {
+    "question": "jezen / togoten",
+    "answer": "angry",
+    "type": "word"
+  },
+  {
+    "question": "speč",
+    "answer": "asleep",
+    "type": "word"
+  },
+  {
+    "question": "slab",
+    "answer": "bad",
+    "type": "word"
+  },
+  {
+    "question": "lep / krasen / čudovit",
+    "answer": "beautiful",
+    "type": "word"
+  },
+  {
+    "question": "boljši / bolje",
+    "answer": "better",
+    "type": "word"
+  },
+  {
+    "question": "velik",
+    "answer": "big / great",
+    "type": "word"
+  },
+  {
+    "question": "pogumen / hraber",
+    "answer": "brave",
+    "type": "word"
+  },
+  {
+    "question": "svetel / pisan / živobarven",
+    "answer": "bright",
+    "type": "word"
+  },
+  {
+    "question": "zaposlen / zaseden",
+    "answer": "busy",
+    "type": "word"
+  },
+  {
+    "question": "previden / oprezen / pazljiv",
+    "answer": "careful",
+    "type": "word"
+  },
+  {
+    "question": "značaj",
+    "answer": "character",
+    "type": "word"
+  },
+  {
+    "question": "čist / snažen / čistiti",
+    "answer": "clean",
+    "type": "word"
+  },
+  {
+    "question": "udoben",
+    "answer": "comfortable",
+    "type": "word"
+  },
+  {
+    "question": "kul / super",
+    "answer": "cool",
+    "type": "word"
+  },
+  {
+    "question": "nevaren",
+    "answer": "dangerous",
+    "type": "word"
+  },
+  {
+    "question": "temen",
+    "answer": "dark",
+    "type": "word"
+  },
+  {
+    "question": "zapleten / težek",
+    "answer": "difficult",
+    "type": "word"
+  },
+  {
+    "question": "umazan / nesnažen",
+    "answer": "dirty",
+    "type": "word"
+  },
+  {
+    "question": "zdelan",
+    "answer": "done for",
+    "type": "phrase"
+  },
+  {
+    "question": "suh / sušen / posušiti se",
+    "answer": "dry",
+    "type": "word"
+  },
+  {
+    "question": "z lahkoto / zlahka / brez težav",
+    "answer": "easily",
+    "type": "word"
+  },
+  {
+    "question": "lahek / enostaven",
+    "answer": "easy",
+    "type": "word"
+  },
+  {
+    "question": "ogromen / velikanski",
+    "answer": "enormous",
+    "type": "word"
+  },
+  {
+    "question": "drag",
+    "answer": "expensive",
+    "type": "word"
+  },
+  {
+    "question": "zvest / zanesljiv",
+    "answer": "faithful",
+    "type": "word"
+  },
+  {
+    "question": "slaven / znamenit / slovit",
+    "answer": "famous",
+    "type": "word"
+  },
+  {
+    "question": "čudovit / sanjski / izjemen",
+    "answer": "fantastic",
+    "type": "word"
+  },
+  {
+    "question": "hiter / uren",
+    "answer": "fast",
+    "type": "word"
+  },
+  {
+    "question": "debel / rejen / tolst",
+    "answer": "fat",
+    "type": "word"
+  },
+  {
+    "question": "krivda",
+    "answer": "fault",
+    "type": "word"
+  },
+  {
+    "question": "najljubši",
+    "answer": "favourite",
+    "type": "word"
+  },
+  {
+    "question": "počutiti se",
+    "answer": "feel",
+    "type": "word"
+  },
+  {
+    "question": "čustva",
+    "answer": "feelings",
+    "type": "word"
+  },
+  {
+    "question": "končan / dokončan / gotov",
+    "answer": "finished",
+    "type": "word"
+  },
+  {
+    "question": "oskrbljen / urejen",
+    "answer": "fixed up",
+    "type": "phrase"
+  },
+  {
+    "question": "puhast",
+    "answer": "fluffy",
+    "type": "word"
+  },
+  {
+    "question": "bedak / tepec / norec",
+    "answer": "fool",
+    "type": "word"
+  },
+  {
+    "question": "svoboden / prost",
+    "answer": "free",
+    "type": "word"
+  },
+  {
+    "question": "prijazen",
+    "answer": "friendly",
+    "type": "word"
+  }
+]

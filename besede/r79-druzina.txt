@@ -1,0 +1,43 @@
+# Brihta-ANG: Družina in ljudje (r79)
+# Vir: seznami besed G. Š., razvrstitev po temah.
+Naslov: Družina in ljudje
+Emoji: 👪
+Skupina: r79
+Vrstni red: 5005
+
+ancestors = predniki
+aunt = teta
+aunts = tete
+boyfriend = fant
+brother = brat
+children = otroci
+couple = par
+cousin = bratranec / sestrična
+daughter = hči
+engagement = zaroka
+father = oče
+fella = fant / tip
+friend = prijatelj
+friends = prijatelji
+girlfriend = dekle
+girls = dekleta
+granddad / grandfather = dedek
+granddaughter = vnukinja
+grandmother = babica
+grandparents = stari starši
+grandson = vnuk
+great-grandmother = prababica
+mom = mama
+mother = mati
+parents = starši
+partner = partner
+pen friend = prijatelj po dopisovanju / dopisovalec
+relatives = sorodniki
+school friend = sošolec
+sister = sestra
+son = sin
+spouses = zakonca
+uncle = stric
+us = nas
+visitors = obiskovalci
+yourself = sebe

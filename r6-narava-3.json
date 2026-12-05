@@ -1,0 +1,152 @@
+[
+  {
+    "question": "sneg / snežiti",
+    "answer": "snow",
+    "type": "word"
+  },
+  {
+    "question": "snežen",
+    "answer": "snowy",
+    "type": "word"
+  },
+  {
+    "question": "zemlja / prst",
+    "answer": "soil",
+    "type": "word"
+  },
+  {
+    "question": "jug",
+    "answer": "south",
+    "type": "word"
+  },
+  {
+    "question": "pomlad",
+    "answer": "spring",
+    "type": "word"
+  },
+  {
+    "question": "zvezda",
+    "answer": "star",
+    "type": "word"
+  },
+  {
+    "question": "para",
+    "answer": "steam",
+    "type": "word"
+  },
+  {
+    "question": "nevihta",
+    "answer": "storm",
+    "type": "word"
+  },
+  {
+    "question": "nevihten",
+    "answer": "stormy",
+    "type": "word"
+  },
+  {
+    "question": "poletje",
+    "answer": "summer",
+    "type": "word"
+  },
+  {
+    "question": "sonce",
+    "answer": "sun",
+    "type": "word"
+  },
+  {
+    "question": "sončen",
+    "answer": "sunny",
+    "type": "word"
+  },
+  {
+    "question": "sončno vreme",
+    "answer": "sunshine",
+    "type": "word"
+  },
+  {
+    "question": "močvirje",
+    "answer": "swamp",
+    "type": "word"
+  },
+  {
+    "question": "temperatura",
+    "answer": "temperature",
+    "type": "word"
+  },
+  {
+    "question": "grmenje",
+    "answer": "thunder",
+    "type": "word"
+  },
+  {
+    "question": "drevo",
+    "answer": "tree",
+    "type": "word"
+  },
+  {
+    "question": "dolina",
+    "answer": "valley",
+    "type": "word"
+  },
+  {
+    "question": "vodna para",
+    "answer": "vapour",
+    "type": "word"
+  },
+  {
+    "question": "topel / toplo",
+    "answer": "warm",
+    "type": "word"
+  },
+  {
+    "question": "kroženje vode",
+    "answer": "water cycle",
+    "type": "phrase"
+  },
+  {
+    "question": "vreme",
+    "answer": "weather",
+    "type": "word"
+  },
+  {
+    "question": "zahod",
+    "answer": "west",
+    "type": "word"
+  },
+  {
+    "question": "moker",
+    "answer": "wet",
+    "type": "word"
+  },
+  {
+    "question": "Kakšno je vreme?",
+    "answer": "What's the weather like?",
+    "type": "sentence"
+  },
+  {
+    "question": "veter",
+    "answer": "wind",
+    "type": "word"
+  },
+  {
+    "question": "vetroven",
+    "answer": "windy",
+    "type": "word"
+  },
+  {
+    "question": "zima",
+    "answer": "winter",
+    "type": "word"
+  },
+  {
+    "question": "gozdnat / lesen",
+    "answer": "woody",
+    "type": "word"
+  },
+  {
+    "question": "volna",
+    "answer": "wool",
+    "type": "word"
+  }
+]

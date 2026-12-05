@@ -1,0 +1,36 @@
+# Brihta-ANG: Narava in vreme 2 (r6)
+# Vir: seznami besed G. Š., razvrstitev po temah.
+Naslov: Narava in vreme 2
+Emoji: 🌳
+Skupina: r6
+Vrstni red: 4010
+
+It's wet. = Mokro je.
+lake = jezero
+leaves = listje
+make a snowman = narediti sneženega moža
+maple leaf = javorjev list
+meadow = travnik
+mud = blato
+near = blizu
+north = sever
+ocean = ocean
+pick the flowers = trgati rože
+plant = rastlina / saditi
+pond = ribnik
+potted flower = lončnica
+puddle = luža
+rain = dež / deževati
+rainbow = mavrica
+raindrop = dežna kaplja
+rainy = deževen
+river = reka
+rose = vrtnica
+savannah = savana
+sea = morje
+seeds = semena
+shade = senca
+shallow = plitev / plitko
+shine = sijati
+sky = nebo
+slope = pobočje

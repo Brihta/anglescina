@@ -1,0 +1,35 @@
+# Brihta-ANG: Prazniki (r4)
+# Vir: seznami besed G. Š., razvrstitev po temah.
+Naslov: Prazniki
+Emoji: 🎄
+Skupina: r4
+Vrstni red: 2015
+
+wedding = poroka
+bell = zvonec / zvonček / zvon
+birthday = rojstni dan
+blow out = upihniti / ugasniti
+Christmas cards = božične voščilnice
+celebrate = praznovati
+Christmas = božič
+I wish you a merry Christmas. = Želim ti vesel božič.
+Christmas card = božična voščilnica
+Christmas dinner = božična večerja
+Christmas tree = božično drevo / novoletna jelka
+colourful decorations = pisani okraski
+decorate = okrasiti
+decorations = okraski
+What nice decorations! = Kako lepi okraski!
+fairy = vila
+Father Christmas = Božiček
+Help me write the Christmas cards. = Pomagaj mi napisati božične voščilnice.
+jingle = žvenketati / zvončkljanje
+merry = vesel
+Merry Christmas! = Vesel božič!
+post = poslati (po pošti) / oddati
+presents = darila
+Christmas presents = božična darila
+Santa / Santa Claus = Božiček / Dedek Mraz
+stamps = znamke
+tradition = tradicija / izročilo
+It's a tradition. = Gre za tradicijo.

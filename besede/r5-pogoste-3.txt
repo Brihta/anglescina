@@ -1,0 +1,44 @@
+# Brihta-ANG: Pogoste besede 3 (r5)
+# Vir: seznami besed G. Š., razvrstitev po temah.
+Naslov: Pogoste besede 3
+Emoji: 🧩
+Skupina: r5
+Vrstni red: 3020
+
+somewhere = nekje
+sound = glas / zvok
+south / the South = jug
+step = stopinja / korak
+strength = moč
+suddenly = nenadoma
+take care of = skrbeti za / oskrbovati
+tank = zbiralnik / rezervoar
+tap = rahel udarec / potrkati
+the East = vzhod
+the West / west = zahod
+there = tam
+thing = stvar / reč
+thought = misel / premišljevanje
+through = skozi / čez / po
+throw away = vreči stran / zavreči
+tiptoe = hoditi po prstih
+together = skupaj
+too = tudi / prav tako / pre-
+top = vrh
+trim = pristriči (lase)
+turn = poteza / vrsta / krog
+umbrella = dežnik
+up = gor
+watch out = paziti (se)
+well = dobro
+what = kaj / koliko
+when = ko / kdaj
+where = kje
+which = kateri
+whisper = šelest / šepetati
+who = kdo
+whose = čigav
+why = zakaj
+with = s / z
+without = brez
+wool = volna

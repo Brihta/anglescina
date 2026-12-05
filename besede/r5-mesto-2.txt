@@ -1,0 +1,35 @@
+# Brihta-ANG: Mesto 2 (r5)
+# Vir: seznami besed G. Š., razvrstitev po temah.
+Naslov: Mesto 2
+Emoji: 🏙️
+Skupina: r5
+Vrstni red: 3012
+
+lane = pot / ulica
+left = levi / levo
+library = knjižnica
+mail / post office = pošta
+museum = muzej
+music shop = glasbena trgovina
+office = pisarna / urad
+opposite = nasproti
+Paris = Pariz
+park = park
+place = kraj / mesto
+police station = policijska postaja
+post = poslati (po pošti)
+restaurant = restavracija
+road = cesta
+Rome = Rim
+route = pot / cesta
+send = poslati
+shop = trgovina
+sign = prometni znak
+sports centre = športni center
+stamps = znamke
+supermarket = samopostrežna trgovina
+town = mesto
+traffic lights = semafor
+video library = videoteka
+village = vas
+way = pot

@@ -1,0 +1,39 @@
+# Brihta-ANG: Telo in zdravje 2 (r6)
+# Vir: seznami besed G. Š., razvrstitev po temah.
+Naslov: Telo in zdravje 2
+Emoji: 🩺
+Skupina: r6
+Vrstni red: 4004
+
+flu = gripa
+foot = stopalo
+fringe = frufru
+hair = lasje
+hairstyle = pričeska / frizura
+hand = roka / dlan
+head = glava
+illness = bolezen
+knee = koleno
+leg = noga
+mouth = usta
+nail polish = lak za nohte
+neck = vrat
+nose = nos
+parts of the body = deli telesa
+pigtails = kitke / repki
+plait = kita
+plasters = obliži
+ponytail = konjski rep / čop
+shoulder = rama
+sick = bolan
+straight = raven (lasje)
+teeth = zobje
+thumb = palec
+tissue = papirnati robček
+toe = prst na nogi
+toes = prsti na nogah
+tongue = jezik
+tooth = zob
+toothache = zobobol
+touch my toes = dotakniti se prstov na nogah
+wavy = valovit

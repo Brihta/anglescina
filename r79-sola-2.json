@@ -1,0 +1,182 @@
+[
+  {
+    "question": "zapiski / opombe",
+    "answer": "notes",
+    "type": "word"
+  },
+  {
+    "question": "samostalnik",
+    "answer": "noun",
+    "type": "word"
+  },
+  {
+    "question": "športna vzgoja",
+    "answer": "P.E.",
+    "type": "sentence"
+  },
+  {
+    "question": "svinčnik",
+    "answer": "pencil",
+    "type": "word"
+  },
+  {
+    "question": "špricanje pouka",
+    "answer": "playing truant",
+    "type": "phrase"
+  },
+  {
+    "question": "množina",
+    "answer": "plural",
+    "type": "word"
+  },
+  {
+    "question": "pokaži na sliko",
+    "answer": "point to a picture",
+    "type": "phrase"
+  },
+  {
+    "question": "plakat",
+    "answer": "poster",
+    "type": "word"
+  },
+  {
+    "question": "predlog",
+    "answer": "preposition",
+    "type": "word"
+  },
+  {
+    "question": "zaimek",
+    "answer": "pronoun",
+    "type": "word"
+  },
+  {
+    "question": "izgovorjava",
+    "answer": "pronunciation",
+    "type": "word"
+  },
+  {
+    "question": "vprašanje / vprašati",
+    "answer": "question",
+    "type": "word"
+  },
+  {
+    "question": "vprašanja",
+    "answer": "questions",
+    "type": "word"
+  },
+  {
+    "question": "prebrati / brati",
+    "answer": "read",
+    "type": "word"
+  },
+  {
+    "question": "ponoviti",
+    "answer": "repeat",
+    "type": "word"
+  },
+  {
+    "question": "učenjak",
+    "answer": "scholar",
+    "type": "word"
+  },
+  {
+    "question": "šola",
+    "answer": "school",
+    "type": "word"
+  },
+  {
+    "question": "šolski pevski zbor",
+    "answer": "school choir",
+    "type": "phrase"
+  },
+  {
+    "question": "šolski orkester",
+    "answer": "school orchestra",
+    "type": "phrase"
+  },
+  {
+    "question": "znanost / naravoslovje",
+    "answer": "science",
+    "type": "word"
+  },
+  {
+    "question": "stavek",
+    "answer": "sentence",
+    "type": "word"
+  },
+  {
+    "question": "stavki",
+    "answer": "sentences",
+    "type": "word"
+  },
+  {
+    "question": "slovenščina",
+    "answer": "Slovene",
+    "type": "word"
+  },
+  {
+    "question": "črkovati",
+    "answer": "spell",
+    "type": "word"
+  },
+  {
+    "question": "indeks",
+    "answer": "subscript",
+    "type": "word"
+  },
+  {
+    "question": "odštevanje",
+    "answer": "subtraction",
+    "type": "word"
+  },
+  {
+    "question": "naloga",
+    "answer": "task",
+    "type": "word"
+  },
+  {
+    "question": "naloge",
+    "answer": "tasks",
+    "type": "word"
+  },
+  {
+    "question": "učitelj",
+    "answer": "teacher",
+    "type": "word"
+  },
+  {
+    "question": "tehnika",
+    "answer": "Technology",
+    "type": "word"
+  },
+  {
+    "question": "vozni red / urnik",
+    "answer": "timetable",
+    "type": "word"
+  },
+  {
+    "question": "tema",
+    "answer": "topic",
+    "type": "word"
+  },
+  {
+    "question": "prehoden",
+    "answer": "transitive",
+    "type": "word"
+  },
+  {
+    "question": "glagol",
+    "answer": "verb",
+    "type": "word"
+  },
+  {
+    "question": "iti peš v šolo",
+    "answer": "walk to school",
+    "type": "phrase"
+  },
+  {
+    "question": "pisati",
+    "answer": "write",
+    "type": "word"
+  }
+]

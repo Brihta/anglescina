@@ -1,0 +1,142 @@
+[
+  {
+    "question": "dodati",
+    "answer": "add",
+    "type": "word"
+  },
+  {
+    "question": "vprašati / prositi",
+    "answer": "ask",
+    "type": "word"
+  },
+  {
+    "question": "upogniti",
+    "answer": "bend",
+    "type": "word"
+  },
+  {
+    "question": "ugrizniti",
+    "answer": "bite",
+    "type": "word"
+  },
+  {
+    "question": "pihati",
+    "answer": "blow",
+    "type": "word"
+  },
+  {
+    "question": "izposoditi si",
+    "answer": "borrow",
+    "type": "word"
+  },
+  {
+    "question": "kupiti",
+    "answer": "buy",
+    "type": "word"
+  },
+  {
+    "question": "ujeti",
+    "answer": "catch",
+    "type": "word"
+  },
+  {
+    "question": "klepetati",
+    "answer": "chat",
+    "type": "word"
+  },
+  {
+    "question": "zbirati",
+    "answer": "collect",
+    "type": "word"
+  },
+  {
+    "question": "priti",
+    "answer": "come",
+    "type": "word"
+  },
+  {
+    "question": "primerjati",
+    "answer": "compare",
+    "type": "word"
+  },
+  {
+    "question": "hrustati",
+    "answer": "crunch",
+    "type": "word"
+  },
+  {
+    "question": "rezati",
+    "answer": "cut",
+    "type": "word"
+  },
+  {
+    "question": "kopati",
+    "answer": "dig",
+    "type": "word"
+  },
+  {
+    "question": "potapljati se / skočiti na glavo",
+    "answer": "dive",
+    "type": "word"
+  },
+  {
+    "question": "delati",
+    "answer": "do",
+    "type": "word"
+  },
+  {
+    "question": "sanjati",
+    "answer": "dream",
+    "type": "word"
+  },
+  {
+    "question": "dobiti",
+    "answer": "get",
+    "type": "word"
+  },
+  {
+    "question": "iti",
+    "answer": "go",
+    "type": "word"
+  },
+  {
+    "question": "varovati",
+    "answer": "guard",
+    "type": "word"
+  },
+  {
+    "question": "zgoditi se",
+    "answer": "happen",
+    "type": "word"
+  },
+  {
+    "question": "imeti",
+    "answer": "have",
+    "type": "word"
+  },
+  {
+    "question": "slišati",
+    "answer": "hear",
+    "type": "word"
+  },
+  {
+    "question": "pogreti",
+    "answer": "heat",
+    "type": "word"
+  },
+  {
+    "question": "pomagati / pomoč",
+    "answer": "help",
+    "type": "word"
+  },
+  {
+    "question": "skakati / poskakovati",
+    "answer": "hop",
+    "type": "word"
+  },
+  {
+    "question": "brcniti",
+    "answer": "kick",
+    "type": "word"
+  }
+]

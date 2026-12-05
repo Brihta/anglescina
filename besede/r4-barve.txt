@@ -1,0 +1,47 @@
+# Brihta-ANG: Barve in oblike (r4)
+# Vir: seznami besed G. Š., razvrstitev po temah.
+Naslov: Barve in oblike
+Emoji: 🎨
+Skupina: r4
+Vrstni red: 2001
+
+colour = barva / barvati / pobarvati
+spot = pika
+black = črna / črn
+blue = modra / moder
+brown = rjava / rjav
+gold = zlata / zlat
+green = zelena / zelen
+grey = siva / siv
+orange = oranžna / oranžen / pomaranča
+pink = roza / rožnata / rožnat
+purple = vijolična / škrlaten / vijoličasto rdeč
+red = rdeča / rdeč
+silver = srebrna / srebrn
+white = bela / bel
+yellow = rumena / rumen
+What colour is your parrot? = Kakšne barve je tvoja papiga?
+stripe = proga / črta
+violet = vijoličast / vijoličasta barva
+colourful = pisan / živobarven
+dark brown = temnorjav
+round / circular = okrogel
+as white as snow = bel kot sneg
+as black as coal = črn kot oglje
+shape = lik / oblika
+circle = krog
+rectangle = pravokotnik
+square = kvadrat / kvadraten
+triangle = trikotnik
+a big circle = velik krog
+a small circle = majhen krog
+a big square = velik kvadrat
+a small square = majhen kvadrat
+a big rectangle = velik pravokotnik
+a small rectangle = majhen pravokotnik
+a big triangle = velik trikotnik
+a small triangle = majhen trikotnik
+oval = ovalen / jajčast
+rectangular = pravokoten
+round things = okrogle stvari
+triangular = trikoten

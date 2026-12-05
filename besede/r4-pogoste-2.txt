@@ -1,0 +1,44 @@
+# Brihta-ANG: Pogoste besede 2 (r4)
+# Vir: seznami besed G. Š., razvrstitev po temah.
+Naslov: Pogoste besede 2
+Emoji: 🧩
+Skupina: r4
+Vrstni red: 2020
+
+what = kaj
+who = kdo
+garden = vrt
+next to = poleg / zraven
+umbrella = dežnik
+altogether / together = skupaj
+anyway = kakor koli že
+fly = muha / leteti
+indeed = res
+king = kralj
+patch = lisa / madež
+queen = kraljica
+robber = razbojnik / ropar / tat
+zig-zag = cikcak
+the best ever = najboljši doslej
+card = karta
+holidays = počitnice
+jumping = skakanje / poskakovanje
+near = blizu
+pearls = biseri
+quickly = hitro
+quite = precej
+ring = krog / obroč
+row = vrsta
+sack = vreča / žakelj
+star = zvezda
+sure = seveda
+thing = stvar / predmet / reč
+thought = misel / namen
+top = vrh
+on top of the tree = na vrhu drevesca
+too big = prevelik
+album = album
+almost = skoraj
+basket = košara
+hard = močno / na vso moč
+hot = vroče

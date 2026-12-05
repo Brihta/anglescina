@@ -1,0 +1,38 @@
+# Brihta-ANG: Telo in zdravje 2 (r5)
+# Vir: seznami besed G. Š., razvrstitev po temah.
+Naslov: Telo in zdravje 2
+Emoji: 🩺
+Skupina: r5
+Vrstni red: 3004
+
+healthy = zdrav
+heart = srce
+hurt = poškodovan / ranjen
+injection / shot = injekcija
+knee = koleno
+leg = noga
+legs = noge
+moustache = brki
+mouth = usta
+neck = vrat
+nose = nos
+operate = operirati
+patient = bolnik / pacient
+paw = šapa / taca
+pigtail = repek
+pigtails = repki (čopki)
+plait = kita
+ponytail = čop
+shoulder = rama
+shoulder-length = do ramen (lasje)
+sick = bolan
+stomach = trebuh / želodec
+teeth = zobje
+thumb = palec
+toe = prst na nogi
+toes = prsti na nogah
+tongue = jezik
+tooth = zob
+torso = trup
+tummy = želodček / trebušček
+x-ray picture = rentgenska slika

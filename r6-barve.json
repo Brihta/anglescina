@@ -1,0 +1,82 @@
+[
+  {
+    "question": "bež barva",
+    "answer": "beige",
+    "type": "word"
+  },
+  {
+    "question": "črn",
+    "answer": "black",
+    "type": "word"
+  },
+  {
+    "question": "moder",
+    "answer": "blue",
+    "type": "word"
+  },
+  {
+    "question": "rjav",
+    "answer": "brown",
+    "type": "word"
+  },
+  {
+    "question": "barva",
+    "answer": "colour",
+    "type": "word"
+  },
+  {
+    "question": "zlat",
+    "answer": "gold",
+    "type": "word"
+  },
+  {
+    "question": "zelen",
+    "answer": "green",
+    "type": "word"
+  },
+  {
+    "question": "siv",
+    "answer": "grey",
+    "type": "word"
+  },
+  {
+    "question": "pomaranča / oranžna",
+    "answer": "orange",
+    "type": "word"
+  },
+  {
+    "question": "roza",
+    "answer": "pink",
+    "type": "word"
+  },
+  {
+    "question": "vijoličen",
+    "answer": "purple",
+    "type": "word"
+  },
+  {
+    "question": "rdeč",
+    "answer": "red",
+    "type": "word"
+  },
+  {
+    "question": "srebrn",
+    "answer": "silver",
+    "type": "word"
+  },
+  {
+    "question": "črta / proga",
+    "answer": "stripe",
+    "type": "word"
+  },
+  {
+    "question": "bel",
+    "answer": "white",
+    "type": "word"
+  },
+  {
+    "question": "rumen / rumena",
+    "answer": "yellow",
+    "type": "word"
+  }
+]

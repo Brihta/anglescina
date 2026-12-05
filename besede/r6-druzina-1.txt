@@ -1,0 +1,30 @@
+# Brihta-ANG: Družina in ljudje 1 (r6)
+# Vir: seznami besed G. Š., razvrstitev po temah.
+Naslov: Družina in ljudje 1
+Emoji: 👪
+Skupina: r6
+Vrstni red: 4005
+
+alone = sam
+aunt = teta
+baby = dojenček
+boy = deček / fant
+brother = brat
+child = otrok
+children = otroci
+company = družba
+cousin = bratranec / sestrična
+daughter = hči
+father = oče
+friend = prijatelj
+girl = deklica
+good friend = dober prijatelj
+grandparents = stari starši
+happy family = srečna družina
+her = njen / njo
+hug = objem / objeti
+husband = mož
+it = to / ono
+keep company = delati družbo
+kiss = poljubiti
+loving = ljubeč

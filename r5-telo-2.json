@@ -1,0 +1,157 @@
+[
+  {
+    "question": "zdrav",
+    "answer": "healthy",
+    "type": "word"
+  },
+  {
+    "question": "srce",
+    "answer": "heart",
+    "type": "word"
+  },
+  {
+    "question": "poškodovan / ranjen",
+    "answer": "hurt",
+    "type": "word"
+  },
+  {
+    "question": "injekcija",
+    "answer": "injection / shot",
+    "type": "word"
+  },
+  {
+    "question": "koleno",
+    "answer": "knee",
+    "type": "word"
+  },
+  {
+    "question": "noga",
+    "answer": "leg",
+    "type": "word"
+  },
+  {
+    "question": "noge",
+    "answer": "legs",
+    "type": "word"
+  },
+  {
+    "question": "brki",
+    "answer": "moustache",
+    "type": "word"
+  },
+  {
+    "question": "usta",
+    "answer": "mouth",
+    "type": "word"
+  },
+  {
+    "question": "vrat",
+    "answer": "neck",
+    "type": "word"
+  },
+  {
+    "question": "nos",
+    "answer": "nose",
+    "type": "word"
+  },
+  {
+    "question": "operirati",
+    "answer": "operate",
+    "type": "word"
+  },
+  {
+    "question": "bolnik / pacient",
+    "answer": "patient",
+    "type": "word"
+  },
+  {
+    "question": "šapa / taca",
+    "answer": "paw",
+    "type": "word"
+  },
+  {
+    "question": "repek",
+    "answer": "pigtail",
+    "type": "word"
+  },
+  {
+    "question": "repki (čopki)",
+    "answer": "pigtails",
+    "type": "word"
+  },
+  {
+    "question": "kita",
+    "answer": "plait",
+    "type": "word"
+  },
+  {
+    "question": "čop",
+    "answer": "ponytail",
+    "type": "word"
+  },
+  {
+    "question": "rama",
+    "answer": "shoulder",
+    "type": "word"
+  },
+  {
+    "question": "do ramen (lasje)",
+    "answer": "shoulder-length",
+    "type": "word"
+  },
+  {
+    "question": "bolan",
+    "answer": "sick",
+    "type": "word"
+  },
+  {
+    "question": "trebuh / želodec",
+    "answer": "stomach",
+    "type": "word"
+  },
+  {
+    "question": "zobje",
+    "answer": "teeth",
+    "type": "word"
+  },
+  {
+    "question": "palec",
+    "answer": "thumb",
+    "type": "word"
+  },
+  {
+    "question": "prst na nogi",
+    "answer": "toe",
+    "type": "word"
+  },
+  {
+    "question": "prsti na nogah",
+    "answer": "toes",
+    "type": "word"
+  },
+  {
+    "question": "jezik",
+    "answer": "tongue",
+    "type": "word"
+  },
+  {
+    "question": "zob",
+    "answer": "tooth",
+    "type": "word"
+  },
+  {
+    "question": "trup",
+    "answer": "torso",
+    "type": "word"
+  },
+  {
+    "question": "želodček / trebušček",
+    "answer": "tummy",
+    "type": "word"
+  },
+  {
+    "question": "rentgenska slika",
+    "answer": "x-ray picture",
+    "type": "phrase"
+  }
+]

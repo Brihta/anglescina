@@ -1,0 +1,42 @@
+# Brihta-ANG: Dom 2 (r4)
+# Vir: seznami besed G. Š., razvrstitev po temah.
+Naslov: Dom 2
+Emoji: 🏠
+Skupina: r4
+Vrstni red: 2011
+
+cooker = štedilnik
+cupboard = omara / omarica / kredenca
+desk = pisalna miza / šolska miza / šolska klop
+dishwasher = pomivalni stroj
+fridge = hladilnik
+lamp = svetilka / luč
+plant = rastlina / cvetlični lonček
+shelf = polica
+sofa = kavč / zofa
+table = miza
+vase = vaza
+wardrobe = omara za oblačila / omara za obleke
+washbasin = umivalnik
+washing machine = pralni stroj
+barn = skedenj / hlev
+cottage = koča / hišica / podeželska hiša
+farmhouse = kmečka hiša / kmetija
+igloo = iglu
+tent = šotor
+behind = za
+between = med
+in = v / doma
+on = na
+under = pod
+in the hall = v predsobi
+in my bedroom = v moji spalnici
+in the garage = v garaži
+in the cellar = v kleti
+in the garden = na vrtu
+in the attic = na podstrešju
+in the living room = v dnevni sobi
+in the dining room = v jedilnici
+floor = tla
+mirror = ogledalo / zrcalo
+picture = slika

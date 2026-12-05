@@ -1,0 +1,162 @@
+[
+  {
+    "question": "družinski album",
+    "answer": "a family album / family album",
+    "type": "phrase"
+  },
+  {
+    "question": "teta",
+    "answer": "aunt",
+    "type": "word"
+  },
+  {
+    "question": "bratec",
+    "answer": "baby brother",
+    "type": "phrase"
+  },
+  {
+    "question": "njen bratec",
+    "answer": "her little brother",
+    "type": "phrase"
+  },
+  {
+    "question": "otrok",
+    "answer": "child / kid",
+    "type": "word"
+  },
+  {
+    "question": "Sem edinec / edinka.",
+    "answer": "I'm an only child.",
+    "type": "sentence"
+  },
+  {
+    "question": "bratranec / sestrična",
+    "answer": "cousin",
+    "type": "word"
+  },
+  {
+    "question": "očka",
+    "answer": "daddy",
+    "type": "word"
+  },
+  {
+    "question": "hči / hčerka",
+    "answer": "daughter",
+    "type": "word"
+  },
+  {
+    "question": "družinski član",
+    "answer": "family member",
+    "type": "phrase"
+  },
+  {
+    "question": "družinsko drevo",
+    "answer": "family tree",
+    "type": "phrase"
+  },
+  {
+    "question": "pradedek",
+    "answer": "great grandpa",
+    "type": "phrase"
+  },
+  {
+    "question": "Koliko bratov in sester imaš?",
+    "answer": "How many brothers and sisters have you got?",
+    "type": "sentence"
+  },
+  {
+    "question": "mož / soprog",
+    "answer": "husband",
+    "type": "word"
+  },
+  {
+    "question": "Ali poznaš njeno starejšo sestro?",
+    "answer": "Do you know her older sister?",
+    "type": "sentence"
+  },
+  {
+    "question": "jaz / mene",
+    "answer": "me",
+    "type": "word"
+  },
+  {
+    "question": "član",
+    "answer": "member",
+    "type": "word"
+  },
+  {
+    "question": "Ti si član naše družine.",
+    "answer": "You're a member of our family.",
+    "type": "sentence"
+  },
+  {
+    "question": "starejši",
+    "answer": "older",
+    "type": "word"
+  },
+  {
+    "question": "edinec / edinka",
+    "answer": "an only child",
+    "type": "phrase"
+  },
+  {
+    "question": "ljudje",
+    "answer": "people",
+    "type": "word"
+  },
+  {
+    "question": "V naši družini je sedem ljudi.",
+    "answer": "There are seven people in our family.",
+    "type": "sentence"
+  },
+  {
+    "question": "fotografija moje družine",
+    "answer": "a photo of my family",
+    "type": "sentence"
+  },
+  {
+    "question": "Povej mi kaj o svoji družini.",
+    "answer": "Tell me about your family.",
+    "type": "sentence"
+  },
+  {
+    "question": "stric",
+    "answer": "uncle / an uncle",
+    "type": "word"
+  },
+  {
+    "question": "nas / nam",
+    "answer": "us",
+    "type": "word"
+  },
+  {
+    "question": "mlajši",
+    "answer": "younger",
+    "type": "word"
+  },
+  {
+    "question": "Ali poznaš njeno mlajšo sestro?",
+    "answer": "Do you know her younger sister?",
+    "type": "sentence"
+  },
+  {
+    "question": "sestrica",
+    "answer": "baby sister",
+    "type": "phrase"
+  },
+  {
+    "question": "babica",
+    "answer": "granny",
+    "type": "word"
+  },
+  {
+    "question": "mamica / mami",
+    "answer": "mummy",
+    "type": "word"
+  },
+  {
+    "question": "sošolec / sošolka",
+    "answer": "schoolmate",
+    "type": "word"
+  }
+]

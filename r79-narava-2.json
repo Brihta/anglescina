@@ -1,0 +1,167 @@
+[
+  {
+    "question": "skala / kamnina",
+    "answer": "rock",
+    "type": "word"
+  },
+  {
+    "question": "korenina",
+    "answer": "root",
+    "type": "word"
+  },
+  {
+    "question": "korenine",
+    "answer": "roots",
+    "type": "word"
+  },
+  {
+    "question": "zatočišče / zavetišče",
+    "answer": "sanctuary",
+    "type": "word"
+  },
+  {
+    "question": "pesek",
+    "answer": "sand",
+    "type": "word"
+  },
+  {
+    "question": "peščen",
+    "answer": "sandy",
+    "type": "word"
+  },
+  {
+    "question": "morje",
+    "answer": "sea",
+    "type": "word"
+  },
+  {
+    "question": "seme",
+    "answer": "seed",
+    "type": "word"
+  },
+  {
+    "question": "zavetje",
+    "answer": "shelter",
+    "type": "word"
+  },
+  {
+    "question": "pobočje",
+    "answer": "slope",
+    "type": "word"
+  },
+  {
+    "question": "sneg",
+    "answer": "snow",
+    "type": "word"
+  },
+  {
+    "question": "zemlja / prst",
+    "answer": "soil",
+    "type": "word"
+  },
+  {
+    "question": "jug",
+    "answer": "south",
+    "type": "word"
+  },
+  {
+    "question": "pomlad",
+    "answer": "spring",
+    "type": "word"
+  },
+  {
+    "question": "para",
+    "answer": "steam",
+    "type": "word"
+  },
+  {
+    "question": "kamen",
+    "answer": "stone",
+    "type": "word"
+  },
+  {
+    "question": "nevihta",
+    "answer": "storm",
+    "type": "word"
+  },
+  {
+    "question": "poletje",
+    "answer": "summer",
+    "type": "word"
+  },
+  {
+    "question": "sonce",
+    "answer": "sun",
+    "type": "word"
+  },
+  {
+    "question": "sončnica",
+    "answer": "sunflower",
+    "type": "word"
+  },
+  {
+    "question": "sonce / sončno vreme",
+    "answer": "sunshine",
+    "type": "word"
+  },
+  {
+    "question": "trnje",
+    "answer": "thorns",
+    "type": "word"
+  },
+  {
+    "question": "grom",
+    "answer": "thunder",
+    "type": "word"
+  },
+  {
+    "question": "pot / steza",
+    "answer": "trail",
+    "type": "word"
+  },
+  {
+    "question": "drevo",
+    "answer": "tree",
+    "type": "word"
+  },
+  {
+    "question": "tulipan",
+    "answer": "tulip",
+    "type": "word"
+  },
+  {
+    "question": "topel",
+    "answer": "warm",
+    "type": "word"
+  },
+  {
+    "question": "val",
+    "answer": "wave",
+    "type": "word"
+  },
+  {
+    "question": "vreme",
+    "answer": "weather",
+    "type": "word"
+  },
+  {
+    "question": "zahod",
+    "answer": "west",
+    "type": "word"
+  },
+  {
+    "question": "moker",
+    "answer": "wet",
+    "type": "word"
+  },
+  {
+    "question": "vetrovno",
+    "answer": "windy",
+    "type": "word"
+  },
+  {
+    "question": "zima",
+    "answer": "winter",
+    "type": "word"
+  }
+]

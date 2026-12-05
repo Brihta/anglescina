@@ -1,0 +1,40 @@
+# Brihta-ANG: Glagoli 3 (r4)
+# Vir: seznami besed G. Š., razvrstitev po temah.
+Naslov: Glagoli 3
+Emoji: 🏃
+Skupina: r4
+Vrstni red: 2017
+
+tidy = pospraviti / počistiti / pospravljen
+touch = dotakniti se
+turn around = obrniti se
+twirl = zavrteti se
+chew = gristi / žvečiti / glodati
+know = vedeti / poznati
+pull = vleči / puliti
+pull up = izpuliti
+understand = razumeti
+blow = pihati
+build = graditi / zgraditi / sezidati
+describe = opisati
+enjoy = uživati
+fall = pasti
+fall down = podreti se
+fetch = prinesti / iti iskat
+pass = podati
+put = dati / postaviti / spraviti
+show = pokazati
+sleep = spati
+ask = vprašati
+believe = verjeti
+belong = pripadati
+borrow = sposoditi si
+do = delati / početi / narediti
+guess = uganiti / ugibati
+hear = slišati
+remember = spomniti se
+shout = kričati / vpiti / zavpiti
+think = razmišljati / misliti
+towards = proti
+use = uporabiti
+whistle = žvižgati

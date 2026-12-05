@@ -1,0 +1,62 @@
+[
+  {
+    "question": "telefon",
+    "answer": "telephone",
+    "type": "word"
+  },
+  {
+    "question": "vžig",
+    "answer": "ignition",
+    "type": "word"
+  },
+  {
+    "question": "David pri telefonu.",
+    "answer": "David speaking.",
+    "type": "sentence"
+  },
+  {
+    "question": "rentgenska slika",
+    "answer": "x-ray",
+    "type": "word"
+  },
+  {
+    "question": "računalnik",
+    "answer": "computer",
+    "type": "word"
+  },
+  {
+    "question": "mobilni telefon / mobi / mobitel",
+    "answer": "cell phone",
+    "type": "phrase"
+  },
+  {
+    "question": "Vaš telefon je zaseden.",
+    "answer": "Your telephone is busy.",
+    "type": "sentence"
+  },
+  {
+    "question": "televizor / televizija",
+    "answer": "TV",
+    "type": "word"
+  },
+  {
+    "question": "novice",
+    "answer": "news",
+    "type": "word"
+  },
+  {
+    "question": "računalniška miška",
+    "answer": "computer mouse",
+    "type": "phrase"
+  },
+  {
+    "question": "mobilni telefon",
+    "answer": "mobile phone",
+    "type": "phrase"
+  },
+  {
+    "question": "televizija / televizor",
+    "answer": "television",
+    "type": "word"
+  }
+]

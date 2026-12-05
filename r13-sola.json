@@ -1,0 +1,52 @@
+[
+  {
+    "question": "šolska torba",
+    "answer": "school bag",
+    "type": "phrase"
+  },
+  {
+    "question": "peresnica",
+    "answer": "pencil case",
+    "type": "phrase"
+  },
+  {
+    "question": "svinčnik",
+    "answer": "pencil",
+    "type": "word"
+  },
+  {
+    "question": "šilček",
+    "answer": "pencil sharpener",
+    "type": "phrase"
+  },
+  {
+    "question": "radirka",
+    "answer": "rubber",
+    "type": "word"
+  },
+  {
+    "question": "ravnilo",
+    "answer": "ruler",
+    "type": "word"
+  },
+  {
+    "question": "škarje",
+    "answer": "scissors",
+    "type": "word"
+  },
+  {
+    "question": "zvezek",
+    "answer": "notebook",
+    "type": "word"
+  },
+  {
+    "question": "učitelj / učiteljica",
+    "answer": "teacher",
+    "type": "word"
+  },
+  {
+    "question": "otroci",
+    "answer": "children",
+    "type": "word"
+  }
+]

@@ -1,0 +1,36 @@
+# Brihta-ANG: Živali 3 (r4)
+# Vir: seznami besed G. Š., razvrstitev po temah.
+Naslov: Živali 3
+Emoji: 🐾
+Skupina: r4
+Vrstni red: 2009
+
+giraffe = žirafa
+I've got a pet. = Imam domačo žival.
+leopard = leopard
+pet = domača žival / hišni ljubljenček
+I've got lots of pets. = Imam veliko domačih živali.
+purr = presti (mačka)
+pussy = mucka
+pussy cat = muca / mucka / muci
+sheep = ovca / ovce
+a pet snake = kača kot hišni ljubljenček
+bunny = zajček
+nest = gnezdo
+hippo = povodni konj
+reindeer = severni jelen
+robin = taščica
+bear = medved
+bone = kost
+The dog is chewing a bone. = Pes gloda kost.
+cat flap = vratca za muco / vratca za mačko
+catch = loviti
+catch mice = loviti miši
+mice = miši
+tail = rep
+She's got a black tail. = Ima črn rep.
+dog house = pasja uta
+hedgehog = jež
+puppy = kužek
+through the cat flap = skozi vratca za mačko
+goose = gos

@@ -1,0 +1,24 @@
+# Brihta-ANG: Glasba (fraze)
+# Vir: seznami besed G. Š., razvrstitev po temah.
+Naslov: Glasba
+Emoji: 🎵
+Skupina: fraze
+Vrstni red: 6029
+
+music = glasba
+What sort of music do you like? = Kakšna glasba ti je všeč?
+classical music = klasična glasba
+folk songs = ljudske pesmi
+violin = violina
+electric guitar = električna kitara
+piano = klavir
+keyboard = klaviatura
+clarinet = klarinet
+trumpet = trobenta
+saxophone = saksofon
+percussion instruments = tolkala
+orchestra = orkester
+rhythm = ritem
+melody = melodija
+notes = note
+composer = skladatelj

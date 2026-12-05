@@ -1,0 +1,152 @@
+[
+  {
+    "question": "knjiga",
+    "answer": "book",
+    "type": "word"
+  },
+  {
+    "question": "Kakšne knjige rad bereš?",
+    "answer": "What sort of books do you read?",
+    "type": "sentence"
+  },
+  {
+    "question": "ilustrirane knjige",
+    "answer": "illustrated books",
+    "type": "phrase"
+  },
+  {
+    "question": "kriminalka",
+    "answer": "detective story",
+    "type": "phrase"
+  },
+  {
+    "question": "Berem knjigo o Avstraliji.",
+    "answer": "I am reading a book about Australia.",
+    "type": "sentence"
+  },
+  {
+    "question": "napet / razburljiv",
+    "answer": "exciting",
+    "type": "word"
+  },
+  {
+    "question": "srhljiv",
+    "answer": "spooky",
+    "type": "word"
+  },
+  {
+    "question": "smešen",
+    "answer": "funny",
+    "type": "word"
+  },
+  {
+    "question": "res dolgočasen",
+    "answer": "really boring",
+    "type": "phrase"
+  },
+  {
+    "question": "časopis",
+    "answer": "newspaper",
+    "type": "word"
+  },
+  {
+    "question": "revija",
+    "answer": "magazine",
+    "type": "word"
+  },
+  {
+    "question": "pisatelj",
+    "answer": "author",
+    "type": "word"
+  },
+  {
+    "question": "poglavje",
+    "answer": "chapter",
+    "type": "word"
+  },
+  {
+    "question": "knjižni molj",
+    "answer": "bookworm",
+    "type": "word"
+  },
+  {
+    "question": "film",
+    "answer": "film",
+    "type": "word"
+  },
+  {
+    "question": "Si že videl novi film?",
+    "answer": "Have you seen the new film?",
+    "type": "sentence"
+  },
+  {
+    "question": "filmski napovednik",
+    "answer": "trailer",
+    "type": "word"
+  },
+  {
+    "question": "režiser",
+    "answer": "director",
+    "type": "word"
+  },
+  {
+    "question": "posebni učinki",
+    "answer": "special effects",
+    "type": "phrase"
+  },
+  {
+    "question": "filmska glasba",
+    "answer": "film music",
+    "type": "phrase"
+  },
+  {
+    "question": "posneti film",
+    "answer": "make a film",
+    "type": "phrase"
+  },
+  {
+    "question": "barvni film",
+    "answer": "colour film",
+    "type": "phrase"
+  },
+  {
+    "question": "črno-bel",
+    "answer": "black and white",
+    "type": "phrase"
+  },
+  {
+    "question": "kratki film",
+    "answer": "short film",
+    "type": "phrase"
+  },
+  {
+    "question": "risani film",
+    "answer": "cartoon",
+    "type": "word"
+  },
+  {
+    "question": "grozljivka",
+    "answer": "horror film",
+    "type": "phrase"
+  },
+  {
+    "question": "dokumentarec",
+    "answer": "documentary",
+    "type": "word"
+  },
+  {
+    "question": "resnična zgodba",
+    "answer": "true story",
+    "type": "phrase"
+  },
+  {
+    "question": "Zelo sem se prestrašil/-a.",
+    "answer": "I was very frightened.",
+    "type": "sentence"
+  },
+  {
+    "question": "Bilo mi je dolgčas.",
+    "answer": "It bored me.",
+    "type": "sentence"
+  }
+]

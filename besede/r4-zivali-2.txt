@@ -1,0 +1,36 @@
+# Brihta-ANG: Živali 2 (r4)
+# Vir: seznami besed G. Š., razvrstitev po temah.
+Naslov: Živali 2
+Emoji: 🐾
+Skupina: r4
+Vrstni red: 2009
+
+hamster = hrček
+hen = kokoš
+horse = konj
+insect = žuželka / insekt
+kangaroo = kenguru
+ladybird / ladybug = pikapolonica
+lizard = kuščar
+monkey = opica
+mouse = miš
+newt = pupek
+pig = prašič / pujs
+queen bee = čebelja matica / matica (čebela) / čebela matica
+rhino = nosorog
+snake = kača
+spider = pajek
+tiger = tiger
+turtle = želva
+vampire bat = netopir vampir / veliki krvoses (netopir)
+whale = kit
+yak = jak
+zebra = zebra
+Lovely animals. = Ljubke živali.
+lion = lev
+So many animals! = Koliko živali!
+aquarium / fish tank = akvarij
+bird = ptica / ptič
+a pussy cat = muca / muci
+a pet crocodile = krokodil kot hišni ljubljenček
+farm = kmetija

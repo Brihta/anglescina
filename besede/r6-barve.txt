@@ -1,0 +1,23 @@
+# Brihta-ANG: Barve in oblike (r6)
+# Vir: seznami besed G. Š., razvrstitev po temah.
+Naslov: Barve in oblike
+Emoji: 🎨
+Skupina: r6
+Vrstni red: 4001
+
+beige = bež barva
+black = črn
+blue = moder
+brown = rjav
+colour = barva
+gold = zlat
+green = zelen
+grey = siv
+orange = pomaranča / oranžna
+pink = roza
+purple = vijoličen
+red = rdeč
+silver = srebrn
+stripe = črta / proga
+white = bel
+yellow = rumen / rumena

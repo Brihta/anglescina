@@ -1,0 +1,82 @@
+[
+  {
+    "question": "Afrika",
+    "answer": "Africa",
+    "type": "word"
+  },
+  {
+    "question": "Avstralija",
+    "answer": "Australia",
+    "type": "word"
+  },
+  {
+    "question": "čoln",
+    "answer": "boat",
+    "type": "word"
+  },
+  {
+    "question": "avto",
+    "answer": "car",
+    "type": "word"
+  },
+  {
+    "question": "kompas",
+    "answer": "compass",
+    "type": "word"
+  },
+  {
+    "question": "kolesariti",
+    "answer": "cycle",
+    "type": "word"
+  },
+  {
+    "question": "kolesarjenje",
+    "answer": "cycling",
+    "type": "word"
+  },
+  {
+    "question": "voziti",
+    "answer": "drive",
+    "type": "word"
+  },
+  {
+    "question": "voziti avto",
+    "answer": "drive a car",
+    "type": "phrase"
+  },
+  {
+    "question": "Islandija",
+    "answer": "Iceland",
+    "type": "word"
+  },
+  {
+    "question": "Japonska",
+    "answer": "Japan",
+    "type": "word"
+  },
+  {
+    "question": "jadro / jadrati",
+    "answer": "sail",
+    "type": "word"
+  },
+  {
+    "question": "jadranje",
+    "answer": "sailing",
+    "type": "word"
+  },
+  {
+    "question": "jadrnica",
+    "answer": "sailing boat",
+    "type": "phrase"
+  },
+  {
+    "question": "ladja",
+    "answer": "ship",
+    "type": "word"
+  },
+  {
+    "question": "tovornjak",
+    "answer": "truck",
+    "type": "word"
+  }
+]

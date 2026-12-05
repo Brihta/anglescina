@@ -1,0 +1,27 @@
+# Brihta-ANG: O meni (fraze)
+# Vir: seznami besed G. Š., razvrstitev po temah.
+Naslov: O meni
+Emoji: 🙋
+Skupina: fraze
+Vrstni red: 6023
+
+name = ime
+surname = priimek
+age = starost
+date of birth = datum rojstva
+place of birth = kraj rojstva
+passport = potni list
+luggage = prtljaga
+This is not mine. = To ni moje.
+present = darilo
+souvenir = spominek
+I'm on holiday. = Sem na počitnicah.
+friends = prijatelji
+relatives = sorodniki
+Where are you from? = Od kod prihajaš?
+my husband = moj mož
+my wife = moja žena
+my daughter = moja hči
+my son = moj sin
+great = čudovit
+Would you like to go for a walk? = Bi šel/šla na sprehod?

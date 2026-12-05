@@ -1,0 +1,40 @@
+# Brihta-ANG: Oblačila 2 (r5)
+# Vir: seznami besed G. Š., razvrstitev po temah.
+Naslov: Oblačila 2
+Emoji: 👕
+Skupina: r5
+Vrstni red: 3007
+
+put on = nadeti si / obleči / obuti
+pyjamas = pižama
+raincoat = dežni plašč
+ring = prstan
+sandal = sandala
+sandals = sandali
+scarf = šal
+shirt = srajca / športna majica
+shoe = čevelj
+shoes = čevlji
+shorts = kratke hlače
+ski jacket = smučarska bunda
+skirt = krilo
+sleepwear = nočno perilo
+slipper = copat
+sock = (kratka) nogavica
+socks = nogavice
+sunglasses = sončna očala
+sweater = pulover / pletena jopica
+T-shirt = majica s kratkimi rokavi
+take off = sleči / odložiti
+tennis shoe = športni copat
+tennis shoes = športni copati
+tie = kravata / zavezati kravato
+tights = hlačne nogavice / pajkice
+trainers = superge / športni copati
+trousers = hlače
+uniform = uniforma
+wear = nositi (na sebi) / imeti oblečeno
+woollen = volnen
+woolly = volnen / volnast
+woolly cap = volnena kapa
+zip = zadrga / zapreti zadrgo

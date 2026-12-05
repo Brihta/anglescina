@@ -1,0 +1,62 @@
+[
+  {
+    "question": "Vesela noč čarovnic!",
+    "answer": "Happy Halloween!",
+    "type": "sentence"
+  },
+  {
+    "question": "Sladkarije ali ponagajam!",
+    "answer": "Trick or treat!",
+    "type": "sentence"
+  },
+  {
+    "question": "sladkarije / bonboni",
+    "answer": "candy",
+    "type": "word"
+  },
+  {
+    "question": "buča",
+    "answer": "pumpkin",
+    "type": "word"
+  },
+  {
+    "question": "duh",
+    "answer": "ghost",
+    "type": "word"
+  },
+  {
+    "question": "čarovnica",
+    "answer": "witch",
+    "type": "word"
+  },
+  {
+    "question": "metla",
+    "answer": "broom",
+    "type": "word"
+  },
+  {
+    "question": "okostnjak",
+    "answer": "skeleton",
+    "type": "word"
+  },
+  {
+    "question": "hiša strahov",
+    "answer": "haunted house",
+    "type": "phrase"
+  },
+  {
+    "question": "črna mačka",
+    "answer": "black cat",
+    "type": "phrase"
+  },
+  {
+    "question": "pošast",
+    "answer": "monster",
+    "type": "word"
+  },
+  {
+    "question": "zmaj",
+    "answer": "dragon",
+    "type": "word"
+  }
+]

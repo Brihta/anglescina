@@ -1,0 +1,162 @@
+[
+  {
+    "question": "morski konjiček",
+    "answer": "sea horse",
+    "type": "phrase"
+  },
+  {
+    "question": "morski pes",
+    "answer": "shark",
+    "type": "word"
+  },
+  {
+    "question": "ovca / ovce",
+    "answer": "sheep",
+    "type": "word"
+  },
+  {
+    "question": "oklep / lupina",
+    "answer": "shell",
+    "type": "word"
+  },
+  {
+    "question": "lenivec",
+    "answer": "sloth",
+    "type": "word"
+  },
+  {
+    "question": "polž",
+    "answer": "snail",
+    "type": "word"
+  },
+  {
+    "question": "kača",
+    "answer": "snake",
+    "type": "word"
+  },
+  {
+    "question": "smrček / gobec",
+    "answer": "snout",
+    "type": "word"
+  },
+  {
+    "question": "veverica",
+    "answer": "squirrel",
+    "type": "word"
+  },
+  {
+    "question": "hlev",
+    "answer": "stable",
+    "type": "word"
+  },
+  {
+    "question": "paličnjak",
+    "answer": "stick insect",
+    "type": "phrase"
+  },
+  {
+    "question": "štorklja",
+    "answer": "stork",
+    "type": "word"
+  },
+  {
+    "question": "lastovka",
+    "answer": "swallow",
+    "type": "word"
+  },
+  {
+    "question": "labod",
+    "answer": "swan",
+    "type": "word"
+  },
+  {
+    "question": "rep",
+    "answer": "tail",
+    "type": "word"
+  },
+  {
+    "question": "udomačen / krotek",
+    "answer": "tame",
+    "type": "word"
+  },
+  {
+    "question": "udomačen",
+    "answer": "tamed",
+    "type": "word"
+  },
+  {
+    "question": "tiger",
+    "answer": "tiger",
+    "type": "word"
+  },
+  {
+    "question": "kopenska želva",
+    "answer": "tortoise",
+    "type": "word"
+  },
+  {
+    "question": "dresirati velike mačke",
+    "answer": "train big cats",
+    "type": "phrase"
+  },
+  {
+    "question": "trup / telo / rilec",
+    "answer": "trunk",
+    "type": "word"
+  },
+  {
+    "question": "puran",
+    "answer": "turkey",
+    "type": "word"
+  },
+  {
+    "question": "želva",
+    "answer": "turtle",
+    "type": "word"
+  },
+  {
+    "question": "okel",
+    "answer": "tusk",
+    "type": "word"
+  },
+  {
+    "question": "osa",
+    "answer": "wasp",
+    "type": "word"
+  },
+  {
+    "question": "kit",
+    "answer": "whale",
+    "type": "word"
+  },
+  {
+    "question": "brki (živalski)",
+    "answer": "whiskers",
+    "type": "word"
+  },
+  {
+    "question": "krilo / perut",
+    "answer": "wing",
+    "type": "word"
+  },
+  {
+    "question": "volk",
+    "answer": "wolf",
+    "type": "word"
+  },
+  {
+    "question": "črvi",
+    "answer": "worms",
+    "type": "word"
+  },
+  {
+    "question": "zebra",
+    "answer": "zebra",
+    "type": "word"
+  },
+  {
+    "question": "živalski vrt",
+    "answer": "zoo",
+    "type": "word"
+  }
+]

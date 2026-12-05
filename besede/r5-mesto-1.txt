@@ -1,0 +1,35 @@
+# Brihta-ANG: Mesto 1 (r5)
+# Vir: seznami besed G. Š., razvrstitev po temah.
+Naslov: Mesto 1
+Emoji: 🏙️
+Skupina: r5
+Vrstni red: 3012
+
+accident = nesreča / nezgoda
+across = čez / preko / na drugi strani
+airport = letališče
+along = vzdolž / po
+ambulance = rešilni avto
+baker's = pekarna
+bank = banka
+bookshop = knjigarna
+bridge = most
+building = stavba / zgradba
+castle = grad
+church = cerkev
+cinema = kino
+city = mesto / velemesto
+close by = blizu
+clothes shop = trgovina z oblačili
+country = dežela / podeželje
+cross = prečkati / iti čez
+crossing = križišče
+entrance = vhod
+far = daleč
+fire brigade = gasilska brigada / gasilci
+fire station = gasilski dom
+fire truck = gasilski avto
+gallery = galerija
+hairdresser's / hairdressing salon = frizerski salon
+hospital = bolnišnica / bolnica
+hotel = hotel

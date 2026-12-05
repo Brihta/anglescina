@@ -1,0 +1,32 @@
+# Brihta-ANG: Svet in potovanja 2 (r6)
+# Vir: seznami besed G. Š., razvrstitev po temah.
+Naslov: Svet in potovanja 2
+Emoji: ✈️
+Skupina: r6
+Vrstni red: 4013
+
+Hungary = Madžarska
+I am from = sem iz
+I speak = govorim
+Ireland = Irska
+Irish = irski / Irec
+Italian = italijanščina / italijanski / Italijan
+Italy = Italija
+Ljubljana = Ljubljana
+London = London
+nationality = narodnost
+New Zealand = Nova Zelandija
+New Zealander = Novozelandec
+Ottawa = Ottawa
+Rome = Rim
+sail = jadrati
+Slovenia = Slovenija
+Slovenian = slovenski / Slovenec / slovenščina
+the Savinja Valley = Savinjska dolina
+the USA = ZDA
+Vienna = Dunaj
+visitor from abroad = obiskovalec iz tujine
+Washington D.C. = Washington
+way = pot / smer
+Wellington = Wellington
+Zagreb = Zagreb

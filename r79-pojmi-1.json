@@ -1,0 +1,167 @@
+[
+  {
+    "question": "neke vrste / vrsta",
+    "answer": "a kind of",
+    "type": "phrase"
+  },
+  {
+    "question": "obtožba",
+    "answer": "accusation",
+    "type": "word"
+  },
+  {
+    "question": "obtožen",
+    "answer": "accused",
+    "type": "word"
+  },
+  {
+    "question": "dosežek",
+    "answer": "achievement",
+    "type": "word"
+  },
+  {
+    "question": "dejanje",
+    "answer": "act / deed",
+    "type": "word"
+  },
+  {
+    "question": "pregovor",
+    "answer": "adage",
+    "type": "word"
+  },
+  {
+    "question": "opravičilo",
+    "answer": "apology",
+    "type": "word"
+  },
+  {
+    "question": "prosilec / kandidat",
+    "answer": "applicant",
+    "type": "word"
+  },
+  {
+    "question": "oceniti",
+    "answer": "assess",
+    "type": "word"
+  },
+  {
+    "question": "domneven",
+    "answer": "assumed / supposed",
+    "type": "word"
+  },
+  {
+    "question": "poskus",
+    "answer": "attempt",
+    "type": "word"
+  },
+  {
+    "question": "dražba",
+    "answer": "auction",
+    "type": "word"
+  },
+  {
+    "question": "serija",
+    "answer": "batch",
+    "type": "word"
+  },
+  {
+    "question": "bitka / boj",
+    "answer": "battle",
+    "type": "word"
+  },
+  {
+    "question": "lep",
+    "answer": "beautiful",
+    "type": "word"
+  },
+  {
+    "question": "vedenje",
+    "answer": "behaviour",
+    "type": "word"
+  },
+  {
+    "question": "korist",
+    "answer": "benefit",
+    "type": "word"
+  },
+  {
+    "question": "izdati",
+    "answer": "betray",
+    "type": "word"
+  },
+  {
+    "question": "izdan",
+    "answer": "betrayed",
+    "type": "word"
+  },
+  {
+    "question": "račun",
+    "answer": "bill",
+    "type": "word"
+  },
+  {
+    "question": "krivi mene",
+    "answer": "blame me",
+    "type": "phrase"
+  },
+  {
+    "question": "obtoževanje",
+    "answer": "blaming",
+    "type": "word"
+  },
+  {
+    "question": "obveščen",
+    "answer": "briefed / informed",
+    "type": "word"
+  },
+  {
+    "question": "ujeti / zajeti",
+    "answer": "capture",
+    "type": "word"
+  },
+  {
+    "question": "ujet / ugrabljen",
+    "answer": "captured",
+    "type": "word"
+  },
+  {
+    "question": "določen / gotov",
+    "answer": "certain",
+    "type": "word"
+  },
+  {
+    "question": "spremeniti / drobiž",
+    "answer": "change",
+    "type": "word"
+  },
+  {
+    "question": "trditve",
+    "answer": "claims",
+    "type": "word"
+  },
+  {
+    "question": "namig / vodilo",
+    "answer": "clue",
+    "type": "word"
+  },
+  {
+    "question": "namigi",
+    "answer": "clues / cues",
+    "type": "word"
+  },
+  {
+    "question": "kovanec / žeton",
+    "answer": "coin",
+    "type": "word"
+  },
+  {
+    "question": "kovanci",
+    "answer": "coins",
+    "type": "word"
+  },
+  {
+    "question": "zavezati se",
+    "answer": "commit",
+    "type": "word"
+  }
+]

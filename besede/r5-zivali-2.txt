@@ -1,0 +1,42 @@
+# Brihta-ANG: Živali 2 (r5)
+# Vir: seznami besed G. Š., razvrstitev po temah.
+Naslov: Živali 2
+Emoji: 🐾
+Skupina: r5
+Vrstni red: 3009
+
+fox = lisica / lisjak
+frog = žaba
+geese = gosi
+giraffe = žirafa
+goat = koza
+goldfish = zlata ribica
+goose = gos / goska
+hamster = hrček
+hen = kokoš / kura
+hippo = povodni konj
+hippopotamus = povodni konj / nilski konj
+hoof = kopito
+hoofs = kopita
+horn = rog
+horns = rogovi
+horse = konj
+insect = žuželka / mrčes
+kangaroo = kenguru
+kitten = mucek / mucka
+koala = koala
+lay = nesti (jajca)
+lion = lev
+lizard = kuščar / martinček
+mane = griva
+mice = miši
+minnow = pezdirk (majhna rečna riba)
+monkey = opica
+mosquito = komar
+mountain goat = divja koza / gams
+mouse = miš
+ostrich = noj
+owl = sova
+panda = panda
+panther = panter
+parrot = papiga / papagaj

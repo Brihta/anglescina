@@ -1,0 +1,37 @@
+# Brihta-ANG: Narava in vreme 3 (r6)
+# Vir: seznami besed G. Š., razvrstitev po temah.
+Naslov: Narava in vreme 3
+Emoji: 🌳
+Skupina: r6
+Vrstni red: 4010
+
+snow = sneg / snežiti
+snowy = snežen
+soil = zemlja / prst
+south = jug
+spring = pomlad
+star = zvezda
+steam = para
+storm = nevihta
+stormy = nevihten
+summer = poletje
+sun = sonce
+sunny = sončen
+sunshine = sončno vreme
+swamp = močvirje
+temperature = temperatura
+thunder = grmenje
+tree = drevo
+valley = dolina
+vapour = vodna para
+warm = topel / toplo
+water cycle = kroženje vode
+weather = vreme
+west = zahod
+wet = moker
+What's the weather like? = Kakšno je vreme?
+wind = veter
+windy = vetroven
+winter = zima
+woody = gozdnat / lesen
+wool = volna

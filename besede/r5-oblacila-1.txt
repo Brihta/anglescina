@@ -1,0 +1,40 @@
+# Brihta-ANG: Oblačila 1 (r5)
+# Vir: seznami besed G. Š., razvrstitev po temah.
+Naslov: Oblačila 1
+Emoji: 👕
+Skupina: r5
+Vrstni red: 3007
+
+bathing suit / swimsuit / trunks = kopalke
+belt = pas
+blouse = bluza
+boot = škorenj / visok čevelj
+boots = škornji
+button = gumb / zapeti gumbe
+cap = kapa (s ščitnikom) / čepica
+catwalk = modna pista
+clothes = oblačila / obleka
+coat = plašč / suknjič
+dress = (ženska) obleka / obleči (se)
+dress up = lepo se obleči
+dressed = oblečen
+fashion = moda
+fashion show = modna revija
+footwear = obutev
+glove = rokavica
+gloves = rokavice
+handbag = (ročna) torbica
+hat = klobuk / klobuček
+headscarf = ruta
+headwear = pokrivalo
+hood = kapuca
+jacket = jopič / suknjič
+jeans = kavbojke
+long coat = dolg plašč
+mitten = palčnik / palčna rokavica
+mittens = palčniki
+necklace = verižica
+nightgown = spalna srajca
+nightshirt = moška pižama
+pullover = pulover
+put off = zavlačevati / motiti / sleči

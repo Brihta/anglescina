@@ -1,0 +1,132 @@
+[
+  {
+    "question": "Japonska",
+    "answer": "Japan",
+    "type": "word"
+  },
+  {
+    "question": "tovornjak",
+    "answer": "lorry",
+    "type": "word"
+  },
+  {
+    "question": "motor",
+    "answer": "motorbike",
+    "type": "word"
+  },
+  {
+    "question": "peš",
+    "answer": "on foot",
+    "type": "phrase"
+  },
+  {
+    "question": "čez krov",
+    "answer": "overboard",
+    "type": "word"
+  },
+  {
+    "question": "pristanišče",
+    "answer": "port",
+    "type": "word"
+  },
+  {
+    "question": "železnica / železniška proga",
+    "answer": "railway",
+    "type": "word"
+  },
+  {
+    "question": "železniška postaja",
+    "answer": "railway station",
+    "type": "phrase"
+  },
+  {
+    "question": "raketa",
+    "answer": "rocket",
+    "type": "word"
+  },
+  {
+    "question": "pot",
+    "answer": "route",
+    "type": "word"
+  },
+  {
+    "question": "jadrati / jadro / pluti",
+    "answer": "sail",
+    "type": "word"
+  },
+  {
+    "question": "jadra",
+    "answer": "sails",
+    "type": "word"
+  },
+  {
+    "question": "peščena plaža",
+    "answer": "sandy beach",
+    "type": "phrase"
+  },
+  {
+    "question": "Škotska",
+    "answer": "Scotland",
+    "type": "word"
+  },
+  {
+    "question": "morska obala",
+    "answer": "seaside",
+    "type": "word"
+  },
+  {
+    "question": "ladja",
+    "answer": "ship",
+    "type": "word"
+  },
+  {
+    "question": "Slovenija",
+    "answer": "Slovenia",
+    "type": "word"
+  },
+  {
+    "question": "spominek",
+    "answer": "souvenir",
+    "type": "word"
+  },
+  {
+    "question": "kovček",
+    "answer": "suitcase",
+    "type": "word"
+  },
+  {
+    "question": "taksi",
+    "answer": "taxi",
+    "type": "word"
+  },
+  {
+    "question": "šotor",
+    "answer": "tent",
+    "type": "word"
+  },
+  {
+    "question": "tipi",
+    "answer": "tepee",
+    "type": "word"
+  },
+  {
+    "question": "pnevmatika",
+    "answer": "tire",
+    "type": "word"
+  },
+  {
+    "question": "turist",
+    "answer": "tourist",
+    "type": "word"
+  },
+  {
+    "question": "kolo",
+    "answer": "wheel",
+    "type": "word"
+  },
+  {
+    "question": "svet",
+    "answer": "world",
+    "type": "word"
+  }
+]

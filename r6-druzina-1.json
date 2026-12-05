@@ -1,0 +1,117 @@
+[
+  {
+    "question": "sam",
+    "answer": "alone",
+    "type": "word"
+  },
+  {
+    "question": "teta",
+    "answer": "aunt",
+    "type": "word"
+  },
+  {
+    "question": "dojenček",
+    "answer": "baby",
+    "type": "word"
+  },
+  {
+    "question": "deček / fant",
+    "answer": "boy",
+    "type": "word"
+  },
+  {
+    "question": "brat",
+    "answer": "brother",
+    "type": "word"
+  },
+  {
+    "question": "otrok",
+    "answer": "child",
+    "type": "word"
+  },
+  {
+    "question": "otroci",
+    "answer": "children",
+    "type": "word"
+  },
+  {
+    "question": "družba",
+    "answer": "company",
+    "type": "word"
+  },
+  {
+    "question": "bratranec / sestrična",
+    "answer": "cousin",
+    "type": "word"
+  },
+  {
+    "question": "hči",
+    "answer": "daughter",
+    "type": "word"
+  },
+  {
+    "question": "oče",
+    "answer": "father",
+    "type": "word"
+  },
+  {
+    "question": "prijatelj",
+    "answer": "friend",
+    "type": "word"
+  },
+  {
+    "question": "deklica",
+    "answer": "girl",
+    "type": "word"
+  },
+  {
+    "question": "dober prijatelj",
+    "answer": "good friend",
+    "type": "phrase"
+  },
+  {
+    "question": "stari starši",
+    "answer": "grandparents",
+    "type": "word"
+  },
+  {
+    "question": "srečna družina",
+    "answer": "happy family",
+    "type": "phrase"
+  },
+  {
+    "question": "njen / njo",
+    "answer": "her",
+    "type": "word"
+  },
+  {
+    "question": "objem / objeti",
+    "answer": "hug",
+    "type": "word"
+  },
+  {
+    "question": "mož",
+    "answer": "husband",
+    "type": "word"
+  },
+  {
+    "question": "to / ono",
+    "answer": "it",
+    "type": "word"
+  },
+  {
+    "question": "delati družbo",
+    "answer": "keep company",
+    "type": "phrase"
+  },
+  {
+    "question": "poljubiti",
+    "answer": "kiss",
+    "type": "word"
+  },
+  {
+    "question": "ljubeč",
+    "answer": "loving",
+    "type": "word"
+  }
+]

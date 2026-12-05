@@ -1,0 +1,112 @@
+[
+  {
+    "question": "nahrbtnik",
+    "answer": "backpack",
+    "type": "word"
+  },
+  {
+    "question": "značka / broška",
+    "answer": "badge",
+    "type": "word"
+  },
+  {
+    "question": "značke",
+    "answer": "badges",
+    "type": "word"
+  },
+  {
+    "question": "torba / vrečka",
+    "answer": "bag",
+    "type": "word"
+  },
+  {
+    "question": "pas",
+    "answer": "belt",
+    "type": "word"
+  },
+  {
+    "question": "bluza",
+    "answer": "blouse",
+    "type": "word"
+  },
+  {
+    "question": "škornji",
+    "answer": "boots",
+    "type": "word"
+  },
+  {
+    "question": "modrček",
+    "answer": "bra",
+    "type": "word"
+  },
+  {
+    "question": "plašč",
+    "answer": "coat",
+    "type": "word"
+  },
+  {
+    "question": "obleka",
+    "answer": "dress / suit",
+    "type": "word"
+  },
+  {
+    "question": "japonke",
+    "answer": "flip flops",
+    "type": "phrase"
+  },
+  {
+    "question": "nogometni čevlji / kopačke",
+    "answer": "football boots",
+    "type": "phrase"
+  },
+  {
+    "question": "očala",
+    "answer": "glasses",
+    "type": "word"
+  },
+  {
+    "question": "klobuk",
+    "answer": "hat",
+    "type": "word"
+  },
+  {
+    "question": "jakna",
+    "answer": "jacket",
+    "type": "word"
+  },
+  {
+    "question": "kavbojke",
+    "answer": "jeans",
+    "type": "word"
+  },
+  {
+    "question": "pulover",
+    "answer": "jumper",
+    "type": "word"
+  },
+  {
+    "question": "spodnje hlače",
+    "answer": "knickers / underpants",
+    "type": "word"
+  },
+  {
+    "question": "spalna srajca",
+    "answer": "nightdress",
+    "type": "word"
+  },
+  {
+    "question": "hlače",
+    "answer": "pants / trousers",
+    "type": "word"
+  },
+  {
+    "question": "žep",
+    "answer": "pocket",
+    "type": "word"
+  },
+  {
+    "question": "torbica",
+    "answer": "purse",
+    "type": "word"
+  }
+]

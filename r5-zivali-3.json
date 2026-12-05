@@ -1,0 +1,177 @@
+[
+  {
+    "question": "pav",
+    "answer": "peacock",
+    "type": "word"
+  },
+  {
+    "question": "pingvin",
+    "answer": "penguin",
+    "type": "word"
+  },
+  {
+    "question": "bolnišnica za male živali",
+    "answer": "pet hospital",
+    "type": "phrase"
+  },
+  {
+    "question": "trgovina z malimi živalmi",
+    "answer": "pet shop",
+    "type": "phrase"
+  },
+  {
+    "question": "prašič / pujs",
+    "answer": "pig",
+    "type": "word"
+  },
+  {
+    "question": "piranja",
+    "answer": "piranha",
+    "type": "word"
+  },
+  {
+    "question": "plen / žrtev",
+    "answer": "prey",
+    "type": "word"
+  },
+  {
+    "question": "zajec / kunec",
+    "answer": "rabbit",
+    "type": "word"
+  },
+  {
+    "question": "podgana",
+    "answer": "rat",
+    "type": "word"
+  },
+  {
+    "question": "taščica",
+    "answer": "robin",
+    "type": "word"
+  },
+  {
+    "question": "luska",
+    "answer": "scale",
+    "type": "word"
+  },
+  {
+    "question": "morski pes",
+    "answer": "shark",
+    "type": "word"
+  },
+  {
+    "question": "ovca / ovce",
+    "answer": "sheep",
+    "type": "word"
+  },
+  {
+    "question": "želvji oklep / polževa hišica",
+    "answer": "shell",
+    "type": "word"
+  },
+  {
+    "question": "polž",
+    "answer": "snail",
+    "type": "word"
+  },
+  {
+    "question": "kača",
+    "answer": "snake",
+    "type": "word"
+  },
+  {
+    "question": "smrček / gobec",
+    "answer": "snout",
+    "type": "word"
+  },
+  {
+    "question": "štorklja",
+    "answer": "stork",
+    "type": "word"
+  },
+  {
+    "question": "lastovica",
+    "answer": "swallow",
+    "type": "word"
+  },
+  {
+    "question": "rep",
+    "answer": "tail",
+    "type": "word"
+  },
+  {
+    "question": "tiger",
+    "answer": "tiger",
+    "type": "word"
+  },
+  {
+    "question": "trup / rilec / slonov trobec",
+    "answer": "trunk",
+    "type": "word"
+  },
+  {
+    "question": "puran",
+    "answer": "turkey",
+    "type": "word"
+  },
+  {
+    "question": "želva",
+    "answer": "turtle",
+    "type": "word"
+  },
+  {
+    "question": "okel / čekan",
+    "answer": "tusk",
+    "type": "word"
+  },
+  {
+    "question": "racati",
+    "answer": "waddle",
+    "type": "word"
+  },
+  {
+    "question": "kit",
+    "answer": "whale",
+    "type": "word"
+  },
+  {
+    "question": "živalski brki",
+    "answer": "whiskers",
+    "type": "word"
+  },
+  {
+    "question": "krilo / perut",
+    "answer": "wing",
+    "type": "word"
+  },
+  {
+    "question": "volk",
+    "answer": "wolf",
+    "type": "word"
+  },
+  {
+    "question": "črv / glista",
+    "answer": "worm",
+    "type": "word"
+  },
+  {
+    "question": "črvi",
+    "answer": "worms",
+    "type": "word"
+  },
+  {
+    "question": "zebra",
+    "answer": "zebra",
+    "type": "word"
+  },
+  {
+    "question": "živalski vrt",
+    "answer": "zoo",
+    "type": "word"
+  },
+  {
+    "question": "oskrbnik v živalskem vrtu",
+    "answer": "zoo keeper",
+    "type": "phrase"
+  }
+]

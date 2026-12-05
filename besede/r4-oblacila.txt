@@ -1,0 +1,28 @@
+# Brihta-ANG: Oblačila (r4)
+# Vir: seznami besed G. Š., razvrstitev po temah.
+Naslov: Oblačila
+Emoji: 👕
+Skupina: r4
+Vrstni red: 2007
+
+button = gumb
+Pin it on your T-shirt. = Pripni ga na svojo majico.
+safety pin = varnostna zaponka
+shoe = čevelj
+tie his shoe = zavezati si čevelj
+dressed up = oblečen
+all dressed up in pink = cel oblečen v roza
+jeans = kavbojke
+pocket = žep
+put on = obuti si / obleči si
+put on shoes = obuti si čevlje
+shoes = čevlji
+boot = škorenj
+gloves = rokavice
+mittens = palčniki
+scarf = šal
+slippers = copati
+sneakers / trainers = superge / teniske
+sportswear = športna oblačila
+sunglasses = sončna očala
+jacket = jakna

@@ -1,0 +1,152 @@
+[
+  {
+    "question": "pljuskati (dež)",
+    "answer": "patter",
+    "type": "word"
+  },
+  {
+    "question": "rastlina / saditi",
+    "answer": "plant",
+    "type": "word"
+  },
+  {
+    "question": "luža / mlaka",
+    "answer": "puddle",
+    "type": "word"
+  },
+  {
+    "question": "dež / deževati",
+    "answer": "rain",
+    "type": "word"
+  },
+  {
+    "question": "mavrica",
+    "answer": "rainbow",
+    "type": "word"
+  },
+  {
+    "question": "dežna kapljica",
+    "answer": "raindrop",
+    "type": "word"
+  },
+  {
+    "question": "deževen",
+    "answer": "rainy",
+    "type": "word"
+  },
+  {
+    "question": "reka",
+    "answer": "river",
+    "type": "word"
+  },
+  {
+    "question": "kamen / skala",
+    "answer": "rock",
+    "type": "word"
+  },
+  {
+    "question": "vrtnica",
+    "answer": "rose",
+    "type": "word"
+  },
+  {
+    "question": "rožni popek",
+    "answer": "rosebud",
+    "type": "word"
+  },
+  {
+    "question": "pesek",
+    "answer": "sand",
+    "type": "word"
+  },
+  {
+    "question": "sijati",
+    "answer": "shine",
+    "type": "word"
+  },
+  {
+    "question": "nebo",
+    "answer": "sky",
+    "type": "word"
+  },
+  {
+    "question": "sneg / snežiti",
+    "answer": "snow",
+    "type": "word"
+  },
+  {
+    "question": "snežinka",
+    "answer": "snowflake",
+    "type": "word"
+  },
+  {
+    "question": "snežen / zasnežen",
+    "answer": "snowy",
+    "type": "word"
+  },
+  {
+    "question": "zvezda",
+    "answer": "star",
+    "type": "word"
+  },
+  {
+    "question": "steblo / veja / paličica",
+    "answer": "stick",
+    "type": "word"
+  },
+  {
+    "question": "nevihta / neurje / vihar",
+    "answer": "storm",
+    "type": "word"
+  },
+  {
+    "question": "nevihten / viharen",
+    "answer": "stormy",
+    "type": "word"
+  },
+  {
+    "question": "sonce",
+    "answer": "sun",
+    "type": "word"
+  },
+  {
+    "question": "sončen",
+    "answer": "sunny",
+    "type": "word"
+  },
+  {
+    "question": "sončno vreme",
+    "answer": "sunshine",
+    "type": "word"
+  },
+  {
+    "question": "temperatura",
+    "answer": "temperature",
+    "type": "word"
+  },
+  {
+    "question": "grmenje / grom",
+    "answer": "thunder",
+    "type": "word"
+  },
+  {
+    "question": "drevo",
+    "answer": "tree",
+    "type": "word"
+  },
+  {
+    "question": "vreme",
+    "answer": "weather",
+    "type": "word"
+  },
+  {
+    "question": "veter",
+    "answer": "wind",
+    "type": "word"
+  },
+  {
+    "question": "vetroven",
+    "answer": "windy",
+    "type": "word"
+  }
+]

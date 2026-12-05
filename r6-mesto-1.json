@@ -1,0 +1,122 @@
+[
+  {
+    "question": "naslov",
+    "answer": "address",
+    "type": "word"
+  },
+  {
+    "question": "po vsem svetu",
+    "answer": "all over the world",
+    "type": "phrase"
+  },
+  {
+    "question": "pekarna",
+    "answer": "baker's / bakery",
+    "type": "word"
+  },
+  {
+    "question": "banka",
+    "answer": "bank",
+    "type": "word"
+  },
+  {
+    "question": "knjigarna",
+    "answer": "bookshop",
+    "type": "word"
+  },
+  {
+    "question": "most",
+    "answer": "bridge",
+    "type": "word"
+  },
+  {
+    "question": "avtobus",
+    "answer": "bus",
+    "type": "word"
+  },
+  {
+    "question": "avtobusna postaja",
+    "answer": "bus station",
+    "type": "phrase"
+  },
+  {
+    "question": "avtobusno postajališče",
+    "answer": "bus stop",
+    "type": "phrase"
+  },
+  {
+    "question": "glavno mesto",
+    "answer": "capital / capital city",
+    "type": "word"
+  },
+  {
+    "question": "grad",
+    "answer": "castle",
+    "type": "word"
+  },
+  {
+    "question": "pokopališče",
+    "answer": "cemetery / graveyard",
+    "type": "word"
+  },
+  {
+    "question": "cerkev",
+    "answer": "church",
+    "type": "word"
+  },
+  {
+    "question": "kino",
+    "answer": "cinema",
+    "type": "word"
+  },
+  {
+    "question": "mesto",
+    "answer": "city / town",
+    "type": "word"
+  },
+  {
+    "question": "trgovina z oblačili",
+    "answer": "clothes shop",
+    "type": "phrase"
+  },
+  {
+    "question": "gasilski dom",
+    "answer": "fire station",
+    "type": "phrase"
+  },
+  {
+    "question": "galerija",
+    "answer": "gallery",
+    "type": "word"
+  },
+  {
+    "question": "grob",
+    "answer": "grave",
+    "type": "word"
+  },
+  {
+    "question": "bolnišnica",
+    "answer": "hospital",
+    "type": "word"
+  },
+  {
+    "question": "v mestu",
+    "answer": "in town",
+    "type": "phrase"
+  },
+  {
+    "question": "knjižnica",
+    "answer": "library",
+    "type": "word"
+  },
+  {
+    "question": "tržnica",
+    "answer": "market",
+    "type": "word"
+  },
+  {
+    "question": "muzej",
+    "answer": "museum",
+    "type": "word"
+  }
+]

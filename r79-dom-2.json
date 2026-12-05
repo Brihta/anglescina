@@ -1,0 +1,147 @@
+[
+  {
+    "question": "jedilnica",
+    "answer": "dining room",
+    "type": "phrase"
+  },
+  {
+    "question": "pomivalni stroj",
+    "answer": "dishwasher",
+    "type": "word"
+  },
+  {
+    "question": "vrata",
+    "answer": "door",
+    "type": "word"
+  },
+  {
+    "question": "kljuka",
+    "answer": "doorknob",
+    "type": "word"
+  },
+  {
+    "question": "spodaj",
+    "answer": "downstairs",
+    "type": "word"
+  },
+  {
+    "question": "vrtati / vrtalnik / sveder",
+    "answer": "drill",
+    "type": "word"
+  },
+  {
+    "question": "sušilniki",
+    "answer": "dryers",
+    "type": "word"
+  },
+  {
+    "question": "kmečka hiša",
+    "answer": "farm house",
+    "type": "phrase"
+  },
+  {
+    "question": "ograja",
+    "answer": "fence",
+    "type": "word"
+  },
+  {
+    "question": "stanovanje",
+    "answer": "flat",
+    "type": "word"
+  },
+  {
+    "question": "tla",
+    "answer": "floor",
+    "type": "word"
+  },
+  {
+    "question": "vilice",
+    "answer": "fork",
+    "type": "word"
+  },
+  {
+    "question": "garaža",
+    "answer": "garage",
+    "type": "word"
+  },
+  {
+    "question": "vrt",
+    "answer": "garden",
+    "type": "word"
+  },
+  {
+    "question": "obleči se",
+    "answer": "get dressed",
+    "type": "phrase"
+  },
+  {
+    "question": "vstati",
+    "answer": "get up",
+    "type": "phrase"
+  },
+  {
+    "question": "kozarec / steklo",
+    "answer": "glass",
+    "type": "word"
+  },
+  {
+    "question": "hodnik / veža",
+    "answer": "hall",
+    "type": "word"
+  },
+  {
+    "question": "kladivo",
+    "answer": "hammer",
+    "type": "word"
+  },
+  {
+    "question": "kopati se",
+    "answer": "have a bath",
+    "type": "phrase"
+  },
+  {
+    "question": "hiša",
+    "answer": "house",
+    "type": "word"
+  },
+  {
+    "question": "gospodinjstvo",
+    "answer": "household",
+    "type": "word"
+  },
+  {
+    "question": "železo / likalnik",
+    "answer": "iron",
+    "type": "word"
+  },
+  {
+    "question": "likanje",
+    "answer": "ironing",
+    "type": "word"
+  },
+  {
+    "question": "ključ",
+    "answer": "key",
+    "type": "word"
+  },
+  {
+    "question": "obeski za ključe",
+    "answer": "key rings",
+    "type": "phrase"
+  },
+  {
+    "question": "kuhinja",
+    "answer": "kitchen",
+    "type": "word"
+  },
+  {
+    "question": "nož",
+    "answer": "knife",
+    "type": "word"
+  },
+  {
+    "question": "svetilka",
+    "answer": "lamp",
+    "type": "word"
+  }
+]

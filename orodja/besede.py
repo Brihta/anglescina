@@ -13,7 +13,9 @@ Vsak nabor je ena datoteka `besede/<id>.txt` (id = ime datoteke, npr. unit6):
 - Vsaka vrstica: angleško = slovensko (s presledkoma okoli =).
 - Več pravilnih oblik loči s » / « (pokažejo se skupaj).
 - Neobvezne glave: `Naslov:`, `Vrstni red:` (število, manjše je prej),
-  `Vse enote: ne` (nabor ne gre v »Vse enote«), `Emoji:` (sličica na ploščici).
+  `Vse enote: ne` (nabor ne gre v »Vse besede« svoje skupine), `Emoji:` (sličica na ploščici),
+  `Skupina:` (id iz besede/skupine.txt, npr. r5; privzeto »enote«).
+- Skupine (razredi) so v besede/skupine.txt: `id = ime = emoji`, v vrstnem redu prikaza.
 
 Uporaba:
     python3 orodja/besede.py --preveri   # samo preveri
@@ -24,7 +26,8 @@ from pathlib import Path
 
 KOREN = Path(__file__).resolve().parent.parent
 MAPA = KOREN / "besede"
-GLAVE = {"naslov", "vrstni red", "vse enote", "emoji"}
+GLAVE = {"naslov", "vrstni red", "vse enote", "emoji", "skupina"}
+SKUPINE = MAPA / "skupine.txt"
 
 
 def vrsta(en):
@@ -38,7 +41,7 @@ def vrsta(en):
 
 def preberi(pot):
     napake, opozorila = [], []
-    glava = {"naslov": pot.stem, "vrstni red": "100", "vse enote": "da", "emoji": ""}
+    glava = {"naslov": pot.stem, "vrstni red": "100", "vse enote": "da", "emoji": "", "skupina": "enote"}
     besede = []
     for st, vrstica in enumerate(pot.read_text(encoding="utf-8").splitlines(), 1):
         s = vrstica.strip()
@@ -85,11 +88,25 @@ def preberi(pot):
         "order": red,
         "inAll": glava["vse enote"].lower() not in ("ne", "no"),
         "emoji": glava["emoji"],
+        "group": glava["skupina"],
         "items": [{"question": b["sl"], "answer": b["en"], "type": vrsta(b["en"])} for b in besede],
     }
     if not re.fullmatch(r"[a-z0-9_-]+", pot.stem):
         napake.append(f"{pot.name}: ime datoteke naj ima samo male črke, številke, - in _ (npr. unit6.txt)")
     return nabor, napake, opozorila
+
+
+def skupine():
+    out = []
+    for vr in SKUPINE.read_text(encoding="utf-8").splitlines():
+        vr = vr.strip()
+        if not vr or vr.startswith("#"):
+            continue
+        deli = [d.strip() for d in vr.split(" = ")]
+        if len(deli) != 3:
+            sys.exit(f"skupine.txt: pričakujem »id = ime = emoji«: {vr}")
+        out.append({"id": deli[0], "name": deli[1], "emoji": deli[2]})
+    return out
 
 
 def naravno(s):
@@ -98,12 +115,16 @@ def naravno(s):
 
 def main():
     samo_preveri = "--preveri" in sys.argv
-    datoteke = sorted(MAPA.glob("*.txt"), key=lambda p: naravno(p.stem))
+    datoteke = sorted((p for p in MAPA.glob("*.txt") if p != SKUPINE), key=lambda p: naravno(p.stem))
     nabori, napake = [], []
+    sk = skupine()
+    idji = [g["id"] for g in sk]
     for p in datoteke:
         n, nap, _ = preberi(p)
         nabori.append(n)
         napake += nap
+        if n["group"] not in idji:
+            napake.append(f"{p.name}: skupine »{n['group']}« ni v skupine.txt")
     for n in nabori:
         print(f"  {n['name']:<14} {len(n['items']):>4}  ({n['id']}.txt)")
     if napake:
@@ -114,7 +135,7 @@ def main():
     print(f"✅ {len(nabori)} naborov, {sum(len(n['items']) for n in nabori)} besed, brez napak.")
     if samo_preveri:
         return
-    nabori.sort(key=lambda n: (n["order"], naravno(n["id"])))
+    nabori.sort(key=lambda n: (idji.index(n["group"]), n["order"], naravno(n["id"])))
     seznam = []
     for n in nabori:
         vsebina = json.dumps(n["items"], ensure_ascii=False, indent=2) + "\n"
@@ -122,9 +143,11 @@ def main():
         # ?v= se spremeni samo, ko se spremenijo besede: brskalnik sme datoteko hraniti
         v = hashlib.sha1(vsebina.encode()).hexdigest()[:8]
         seznam.append({"id": n["id"], "name": n["name"], "url": f"{n['id']}.json?v={v}",
-                       "count": len(n["items"]), "inAll": n["inAll"], "emoji": n["emoji"]})
-    (KOREN / "nabori.json").write_text(json.dumps(seznam, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
-    print("Zapisano: nabori.json in", ", ".join(f"{n['id']}.json" for n in nabori))
+                       "count": len(n["items"]), "inAll": n["inAll"], "emoji": n["emoji"],
+                       "group": n["group"]})
+    izhod = {"groups": sk, "sets": seznam}
+    (KOREN / "nabori.json").write_text(json.dumps(izhod, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
+    print(f"Zapisano: nabori.json in {len(nabori)} datotek .json")
 
 
 if __name__ == "__main__":

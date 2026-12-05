@@ -1,0 +1,45 @@
+# Brihta-ANG: Lastnosti in občutki 3 (r79)
+# Vir: seznami besed G. Š., razvrstitev po temah.
+Naslov: Lastnosti in občutki 3
+Emoji: 😊
+Skupina: r79
+Vrstni red: 5016
+
+rude = nesramen
+rude way = nesramen način
+sad = žalosten
+safe = varen
+satisfaction = zadovoljstvo
+short = nizek / kratek
+shy = sramežljiv
+silly / stupid = neumen
+similar = podoben
+slow = počasen
+small = majhen
+smart = pameten
+smelly = smrdljiv
+stoic = stoičen
+straggly = razmršen
+strange = čuden
+strong = močan
+successful = uspešen
+sweet = sladek
+tall = visok
+teeny = drobcen
+terrified = prestrašen
+tight = tesen
+tiny = drobcen / majhen
+tired = utrujen
+tiredly = utrujeno
+true = res / resničen / resnično
+unhappily = nesrečno
+unusual = nenavaden
+upset = razburjen
+usual = običajen
+very similar = zelo podoben
+wavy = valovit
+weak = šibek / slaboten
+wicked = hudoben
+wide = širok
+wilful = svojeglav / nameren
+willing = pripravljen

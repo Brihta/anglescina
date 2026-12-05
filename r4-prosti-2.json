@@ -1,0 +1,177 @@
+[
+  {
+    "question": "plesanje / ples",
+    "answer": "dancing",
+    "type": "word"
+  },
+  {
+    "question": "flavta",
+    "answer": "flute",
+    "type": "word"
+  },
+  {
+    "question": "Rad/a bi medvedka.",
+    "answer": "I'd like a teddy bear.",
+    "type": "sentence"
+  },
+  {
+    "question": "zvončki",
+    "answer": "jingle bells",
+    "type": "phrase"
+  },
+  {
+    "question": "igrati (se)",
+    "answer": "play",
+    "type": "word"
+  },
+  {
+    "question": "zvok / zveneti",
+    "answer": "sound",
+    "type": "word"
+  },
+  {
+    "question": "igrača",
+    "answer": "toy",
+    "type": "word"
+  },
+  {
+    "question": "trgovina z igračami",
+    "answer": "toyshop",
+    "type": "word"
+  },
+  {
+    "question": "gledati / opazovati",
+    "answer": "watch",
+    "type": "word"
+  },
+  {
+    "question": "Gledam televizijo.",
+    "answer": "I'm watching TV.",
+    "type": "sentence"
+  },
+  {
+    "question": "nogomet / nogometna žoga",
+    "answer": "football",
+    "type": "word"
+  },
+  {
+    "question": "Igra nogomet.",
+    "answer": "He plays football.",
+    "type": "sentence"
+  },
+  {
+    "question": "plišasta igrača",
+    "answer": "a soft toy",
+    "type": "phrase"
+  },
+  {
+    "question": "igralna kocka",
+    "answer": "dice",
+    "type": "word"
+  },
+  {
+    "question": "shraniti",
+    "answer": "store",
+    "type": "word"
+  },
+  {
+    "question": "shraniti stare igrače",
+    "answer": "store old toys",
+    "type": "phrase"
+  },
+  {
+    "question": "gledati televizijo",
+    "answer": "watch TV",
+    "type": "phrase"
+  },
+  {
+    "question": "igrišče",
+    "answer": "playground",
+    "type": "word"
+  },
+  {
+    "question": "tobogan",
+    "answer": "slide",
+    "type": "word"
+  },
+  {
+    "question": "gugalnica / gugati se",
+    "answer": "swing",
+    "type": "word"
+  },
+  {
+    "question": "plezalni drog / plezalo",
+    "answer": "climbing pole",
+    "type": "phrase"
+  },
+  {
+    "question": "klop",
+    "answer": "bench",
+    "type": "word"
+  },
+  {
+    "question": "drog / prečka",
+    "answer": "bar",
+    "type": "word"
+  },
+  {
+    "question": "Splezaj na drog.",
+    "answer": "Climb the bar.",
+    "type": "sentence"
+  },
+  {
+    "question": "slepe miši (igra)",
+    "answer": "blind mouse",
+    "type": "phrase"
+  },
+  {
+    "question": "boben",
+    "answer": "drum",
+    "type": "word"
+  },
+  {
+    "question": "igralna konzola",
+    "answer": "game boy",
+    "type": "phrase"
+  },
+  {
+    "question": "skrivalnice",
+    "answer": "hide and seek",
+    "type": "phrase"
+  },
+  {
+    "question": "frnikole",
+    "answer": "marbles",
+    "type": "word"
+  },
+  {
+    "question": "poganjati",
+    "answer": "pump",
+    "type": "word"
+  },
+  {
+    "question": "Poganjaj gugalnico.",
+    "answer": "Pump the swing.",
+    "type": "sentence"
+  },
+  {
+    "question": "Pelji se s kolesom.",
+    "answer": "Ride your bike.",
+    "type": "sentence"
+  },
+  {
+    "question": "šolsko igrišče",
+    "answer": "school playground",
+    "type": "phrase"
+  },
+  {
+    "question": "prevesna gugalnica",
+    "answer": "see-saw",
+    "type": "word"
+  },
+  {
+    "question": "plezalo",
+    "answer": "climbing frame",
+    "type": "phrase"
+  }
+]

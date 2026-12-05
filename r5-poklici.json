@@ -1,0 +1,132 @@
+[
+  {
+    "question": "umetnik / umetnica",
+    "answer": "artist",
+    "type": "word"
+  },
+  {
+    "question": "prodajalka / prodajalec",
+    "answer": "assistant / shop assistant",
+    "type": "word"
+  },
+  {
+    "question": "pek",
+    "answer": "baker",
+    "type": "word"
+  },
+  {
+    "question": "oskrbnik",
+    "answer": "caretaker",
+    "type": "word"
+  },
+  {
+    "question": "blagajnik / blagajničarka",
+    "answer": "cashier",
+    "type": "word"
+  },
+  {
+    "question": "čistilec",
+    "answer": "cleaner",
+    "type": "word"
+  },
+  {
+    "question": "klovn / klovnesa",
+    "answer": "clown",
+    "type": "word"
+  },
+  {
+    "question": "kuhar / kuharica / kuhati",
+    "answer": "cook",
+    "type": "word"
+  },
+  {
+    "question": "zobozdravnik / zobozdravnica",
+    "answer": "dentist",
+    "type": "word"
+  },
+  {
+    "question": "zdravnik / zdravnica",
+    "answer": "doctor",
+    "type": "word"
+  },
+  {
+    "question": "gasilec",
+    "answer": "firefighter",
+    "type": "word"
+  },
+  {
+    "question": "vrtnar",
+    "answer": "gardener",
+    "type": "word"
+  },
+  {
+    "question": "frizer / frizerka",
+    "answer": "hairdresser",
+    "type": "word"
+  },
+  {
+    "question": "lovec",
+    "answer": "hunter",
+    "type": "word"
+  },
+  {
+    "question": "služba / zaposlitev",
+    "answer": "job",
+    "type": "word"
+  },
+  {
+    "question": "paznik / oskrbnik",
+    "answer": "keeper",
+    "type": "word"
+  },
+  {
+    "question": "učenec / učenka",
+    "answer": "learner",
+    "type": "word"
+  },
+  {
+    "question": "knjižničar / knjižničarka",
+    "answer": "librarian",
+    "type": "word"
+  },
+  {
+    "question": "medicinska sestra",
+    "answer": "nurse",
+    "type": "word"
+  },
+  {
+    "question": "policist / policistka",
+    "answer": "police officer",
+    "type": "phrase"
+  },
+  {
+    "question": "tajnica / tajnik",
+    "answer": "secretary",
+    "type": "word"
+  },
+  {
+    "question": "služabnik / sluga",
+    "answer": "servant",
+    "type": "word"
+  },
+  {
+    "question": "natakar",
+    "answer": "server / waiter",
+    "type": "word"
+  },
+  {
+    "question": "učitelj / učiteljica",
+    "answer": "teacher",
+    "type": "word"
+  },
+  {
+    "question": "veterinar / živinozdravnik",
+    "answer": "vet / veterinarian",
+    "type": "word"
+  },
+  {
+    "question": "delo / delati",
+    "answer": "work",
+    "type": "word"
+  }
+]

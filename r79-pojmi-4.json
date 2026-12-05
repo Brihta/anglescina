@@ -1,0 +1,172 @@
+[
+  {
+    "question": "čast",
+    "answer": "honor",
+    "type": "word"
+  },
+  {
+    "question": "čast / spoštovanje",
+    "answer": "honour",
+    "type": "word"
+  },
+  {
+    "question": "vpliv",
+    "answer": "impact / influence",
+    "type": "word"
+  },
+  {
+    "question": "v zaporu",
+    "answer": "in jail",
+    "type": "phrase"
+  },
+  {
+    "question": "podedovan",
+    "answer": "inherited",
+    "type": "word"
+  },
+  {
+    "question": "namesto tega",
+    "answer": "instead",
+    "type": "word"
+  },
+  {
+    "question": "zavarovan",
+    "answer": "insured",
+    "type": "word"
+  },
+  {
+    "question": "ustrahovati",
+    "answer": "intimidate",
+    "type": "word"
+  },
+  {
+    "question": "vdreti",
+    "answer": "intrude",
+    "type": "word"
+  },
+  {
+    "question": "vsiljivec",
+    "answer": "intruder",
+    "type": "word"
+  },
+  {
+    "question": "vključen",
+    "answer": "involved",
+    "type": "word"
+  },
+  {
+    "question": "težava / izdaja",
+    "answer": "issue",
+    "type": "word"
+  },
+  {
+    "question": "pomanjkanje",
+    "answer": "lack",
+    "type": "word"
+  },
+  {
+    "question": "zapuščina",
+    "answer": "legacy",
+    "type": "word"
+  },
+  {
+    "question": "svoboda",
+    "answer": "liberty",
+    "type": "word"
+  },
+  {
+    "question": "življenje",
+    "answer": "life",
+    "type": "word"
+  },
+  {
+    "question": "milica (vojaška)",
+    "answer": "militia",
+    "type": "word"
+  },
+  {
+    "question": "narod",
+    "answer": "nation",
+    "type": "word"
+  },
+  {
+    "question": "obvestilo / opaziti",
+    "answer": "notice",
+    "type": "word"
+  },
+  {
+    "question": "priložnost",
+    "answer": "occasion / opportunity",
+    "type": "word"
+  },
+  {
+    "question": "ponudba / ponuditi",
+    "answer": "offer",
+    "type": "word"
+  },
+  {
+    "question": "ponudil",
+    "answer": "offered",
+    "type": "word"
+  },
+  {
+    "question": "uraden",
+    "answer": "official",
+    "type": "word"
+  },
+  {
+    "question": "uradno",
+    "answer": "officially",
+    "type": "word"
+  },
+  {
+    "question": "v imenu",
+    "answer": "on behalf of",
+    "type": "phrase"
+  },
+  {
+    "question": "mnenje",
+    "answer": "opinion",
+    "type": "word"
+  },
+  {
+    "question": "zatiralski",
+    "answer": "oppressive",
+    "type": "word"
+  },
+  {
+    "question": "naročiti / naročilo / urediti",
+    "answer": "order",
+    "type": "word"
+  },
+  {
+    "question": "pregrada / delitev",
+    "answer": "partition",
+    "type": "word"
+  },
+  {
+    "question": "podaja / prehod / iti mimo",
+    "answer": "pass",
+    "type": "word"
+  },
+  {
+    "question": "pokroviteljsko ravnati",
+    "answer": "patronise",
+    "type": "word"
+  },
+  {
+    "question": "prebivalstvo",
+    "answer": "population",
+    "type": "word"
+  },
+  {
+    "question": "funt",
+    "answer": "pound",
+    "type": "word"
+  },
+  {
+    "question": "prisotnost",
+    "answer": "presence",
+    "type": "word"
+  }
+]

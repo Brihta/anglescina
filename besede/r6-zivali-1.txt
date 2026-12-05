@@ -1,0 +1,38 @@
+# Brihta-ANG: Živali 1 (r6)
+# Vir: seznami besed G. Š., razvrstitev po temah.
+Naslov: Živali 1
+Emoji: 🐾
+Skupina: r6
+Vrstni red: 4009
+
+animal = žival
+ant = mravlja
+antelope = antilopa
+bat = netopir
+beak = kljun
+bear = medved
+bird = ptica
+buffalo = bivol
+camel = kamela
+canary = kanarček
+cat = mačka
+chameleon = kameleon
+chamois = gams
+cheetah = gepard
+chicken = piščanec
+chimp / chimpanzee = šimpanz
+claw = krempelj
+cobra = kobra
+cow = krava
+crocodile = krokodil
+crow = vrana
+deer = jelen
+dog = pes
+dolphin = delfin
+donkey = osel
+duck = raca
+eagle = orel
+elephant = slon
+falcon = sokol
+farm = kmetija
+feathers = perje

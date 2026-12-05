@@ -1,0 +1,147 @@
+[
+  {
+    "question": "hrček",
+    "answer": "hamster",
+    "type": "word"
+  },
+  {
+    "question": "kokoš",
+    "answer": "hen",
+    "type": "word"
+  },
+  {
+    "question": "konj",
+    "answer": "horse",
+    "type": "word"
+  },
+  {
+    "question": "žuželka / insekt",
+    "answer": "insect",
+    "type": "word"
+  },
+  {
+    "question": "kenguru",
+    "answer": "kangaroo",
+    "type": "word"
+  },
+  {
+    "question": "pikapolonica",
+    "answer": "ladybird / ladybug",
+    "type": "word"
+  },
+  {
+    "question": "kuščar",
+    "answer": "lizard",
+    "type": "word"
+  },
+  {
+    "question": "opica",
+    "answer": "monkey",
+    "type": "word"
+  },
+  {
+    "question": "miš",
+    "answer": "mouse",
+    "type": "word"
+  },
+  {
+    "question": "pupek",
+    "answer": "newt",
+    "type": "word"
+  },
+  {
+    "question": "prašič / pujs",
+    "answer": "pig",
+    "type": "word"
+  },
+  {
+    "question": "čebelja matica / matica (čebela) / čebela matica",
+    "answer": "queen bee",
+    "type": "phrase"
+  },
+  {
+    "question": "nosorog",
+    "answer": "rhino",
+    "type": "word"
+  },
+  {
+    "question": "kača",
+    "answer": "snake",
+    "type": "word"
+  },
+  {
+    "question": "pajek",
+    "answer": "spider",
+    "type": "word"
+  },
+  {
+    "question": "tiger",
+    "answer": "tiger",
+    "type": "word"
+  },
+  {
+    "question": "želva",
+    "answer": "turtle",
+    "type": "word"
+  },
+  {
+    "question": "netopir vampir / veliki krvoses (netopir)",
+    "answer": "vampire bat",
+    "type": "phrase"
+  },
+  {
+    "question": "kit",
+    "answer": "whale",
+    "type": "word"
+  },
+  {
+    "question": "jak",
+    "answer": "yak",
+    "type": "word"
+  },
+  {
+    "question": "zebra",
+    "answer": "zebra",
+    "type": "word"
+  },
+  {
+    "question": "Ljubke živali.",
+    "answer": "Lovely animals.",
+    "type": "sentence"
+  },
+  {
+    "question": "lev",
+    "answer": "lion",
+    "type": "word"
+  },
+  {
+    "question": "Koliko živali!",
+    "answer": "So many animals!",
+    "type": "sentence"
+  },
+  {
+    "question": "akvarij",
+    "answer": "aquarium / fish tank",
+    "type": "word"
+  },
+  {
+    "question": "ptica / ptič",
+    "answer": "bird",
+    "type": "word"
+  },
+  {
+    "question": "muca / muci",
+    "answer": "a pussy cat",
+    "type": "phrase"
+  },
+  {
+    "question": "krokodil kot hišni ljubljenček",
+    "answer": "a pet crocodile",
+    "type": "phrase"
+  },
+  {
+    "question": "kmetija",
+    "answer": "farm",
+    "type": "word"
+  }
+]

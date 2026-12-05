@@ -1,0 +1,33 @@
+# Brihta-ANG: Svet in potovanja 2 (r79)
+# Vir: seznami besed G. Š., razvrstitev po temah.
+Naslov: Svet in potovanja 2
+Emoji: ✈️
+Skupina: r79
+Vrstni red: 5013
+
+Japan = Japonska
+lorry = tovornjak
+motorbike = motor
+on foot = peš
+overboard = čez krov
+port = pristanišče
+railway = železnica / železniška proga
+railway station = železniška postaja
+rocket = raketa
+route = pot
+sail = jadrati / jadro / pluti
+sails = jadra
+sandy beach = peščena plaža
+Scotland = Škotska
+seaside = morska obala
+ship = ladja
+Slovenia = Slovenija
+souvenir = spominek
+suitcase = kovček
+taxi = taksi
+tent = šotor
+tepee = tipi
+tire = pnevmatika
+tourist = turist
+wheel = kolo
+world = svet

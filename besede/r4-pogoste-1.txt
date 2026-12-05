@@ -1,0 +1,43 @@
+# Brihta-ANG: Pogoste besede 1 (r4)
+# Vir: seznami besed G. Š., razvrstitev po temah.
+Naslov: Pogoste besede 1
+Emoji: 🧩
+Skupina: r4
+Vrstni red: 2020
+
+welcome = dobrodošel / dobrodošli
+open = odprt / odpreti
+again = ponovno / zopet / še enkrat
+attention = pozornost
+back = nazaj
+creature = bitje
+dive = skok na glavo (v vodo)
+end = konec
+farewell = slovo
+fine = lepo / v redu
+gate = vrata (vrtna, v ograji) / vrata / izhod
+goodbye = zbogom / srečno / slovo
+greetings = pozdravi
+here = tu / tukaj
+hurray = hura
+like = imeti rad / marati / biti všeč
+luck = sreča
+meet = srečati (se) / spoznati (se) / dobiti se
+named = imenovan / po imenu
+of course = seveda / jasno
+off = stran / proč
+piece = kos / košček
+all alone = čisto sam
+climb a tree = splezati na drevo
+take a dive = skočiti na glavo (v vodo)
+my favourite book = moja najljubša knjiga
+down to the ground = do tal / na tla
+go marching = iti na pohod / marširati
+one by one = drug za drugim / eden po eden
+right = prav / pravilno / desno
+seat = sedež
+a small house = hišica / majhna hiša
+so = tako
+this = ta / to
+too = tudi / pre- / preveč
+well = dobro / vodnjak / no

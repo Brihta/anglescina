@@ -1,0 +1,37 @@
+# Brihta-ANG: Hotel in restavracija (fraze)
+# Vir: seznami besed G. Š., razvrstitev po temah.
+Naslov: Hotel in restavracija
+Emoji: 🏨
+Skupina: fraze
+Vrstni red: 6026
+
+hotel = hotel
+reception = recepcija
+room = soba
+single room = enoposteljna soba
+double room = dvoposteljna soba
+bathroom = kopalnica
+What time is breakfast? = Ob kateri uri je zajtrk?
+Wake me up, please. = Zbudi me, prosim.
+table = miza
+A table for three, please. = Mizo za tri, prosim.
+menu = jedilni list
+the bill = račun
+breakfast = zajtrk
+lunch = kosilo
+dinner = večerja
+soup = juha
+main course = glavna jed
+side dish = priloga
+fish = riba
+meat = meso
+fried = ocvrt
+boiled = kuhan
+vegetables = zelenjava
+dessert = sladica
+drinks = pijača
+coffee = kava
+a cup of tea = skodelica čaja
+a glass of mineral water = kozarec mineralne vode
+a glass of lemonade = kozarec limonade
+with ice = z ledom

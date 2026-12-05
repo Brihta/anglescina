@@ -1,0 +1,41 @@
+# Brihta-ANG: Družba in pojmi 2 (r79)
+# Vir: seznami besed G. Š., razvrstitev po temah.
+Naslov: Družba in pojmi 2
+Emoji: 🧭
+Skupina: r79
+Vrstni red: 5019
+
+compelling = prepričljiv
+conceal = prikriti
+concluded = sklenjen / zaključen
+confidential = zaupen
+consensual = sporazumen
+considering = upoštevajoč
+contempt = prezir
+contrition = kesanje
+conventional = konvencionalen
+cooperation = sodelovanje
+courtesy = vljudnost
+cover = pokrov / pokriti / pokrivati
+craft = obrt / ročna dela / spretnost
+cue / hint = namig
+current = trenuten
+currently = trenutno
+custody = skrbništvo
+customer = stranka
+deception = zavajanje
+declare = izjaviti
+dedicated = posvečen / predan
+defence = obramba
+defend = braniti
+defender = branilec
+department = oddelek
+depends = odvisno
+descent = spust
+descriptions = opisi
+desire = želja
+desperation = obup
+devoted = predan
+devotion = predanost / vdanost
+domestic = domač
+elevate = povzdigniti

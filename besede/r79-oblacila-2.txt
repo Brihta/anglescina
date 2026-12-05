@@ -1,0 +1,29 @@
+# Brihta-ANG: Oblačila 2 (r79)
+# Vir: seznami besed G. Š., razvrstitev po temah.
+Naslov: Oblačila 2
+Emoji: 👕
+Skupina: r79
+Vrstni red: 5007
+
+pyjamas = pižama
+sandals = sandali
+she got dressed = oblekla se je
+shirt = srajca
+shoes = čevlji
+shorts = kratke hlače
+skirt = krilo
+slippers = copati
+socks = nogavice
+sunglasses = sončna očala
+swimming costume / swimsuit = kopalke
+T-shirt = majica s kratkimi rokavi
+tie = kravata
+tights = hlačne nogavice
+trainers = superge
+trunks = kopalne hlačke
+underwear = spodnje perilo
+vest = telovnik / spodnja majica
+wallet = denarnica
+watch = ročna ura
+you get dressed = oblečeš se
+zip = zadrga

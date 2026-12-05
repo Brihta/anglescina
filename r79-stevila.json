@@ -1,0 +1,57 @@
+[
+  {
+    "question": "krog",
+    "answer": "circle",
+    "type": "word"
+  },
+  {
+    "question": "kocka",
+    "answer": "cube",
+    "type": "word"
+  },
+  {
+    "question": "pol / polovica",
+    "answer": "half",
+    "type": "word"
+  },
+  {
+    "question": "polovice",
+    "answer": "halves",
+    "type": "word"
+  },
+  {
+    "question": "številka",
+    "answer": "number",
+    "type": "word"
+  },
+  {
+    "question": "oštevilčen",
+    "answer": "numbered",
+    "type": "word"
+  },
+  {
+    "question": "par",
+    "answer": "pair",
+    "type": "word"
+  },
+  {
+    "question": "pari",
+    "answer": "pairs",
+    "type": "word"
+  },
+  {
+    "question": "pravokotnik",
+    "answer": "rectangle",
+    "type": "word"
+  },
+  {
+    "question": "razdeliti / prepoloviti",
+    "answer": "split",
+    "type": "word"
+  },
+  {
+    "question": "trikotnik",
+    "answer": "triangle",
+    "type": "word"
+  }
+]

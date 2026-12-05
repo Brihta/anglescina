@@ -1,0 +1,38 @@
+# Brihta-ANG: Dom (r5)
+# Vir: seznami besed G. Š., razvrstitev po temah.
+Naslov: Dom
+Emoji: 🏠
+Skupina: r5
+Vrstni red: 3011
+
+basket = košara
+bed = postelja
+box = škatla
+bundle = sveženj / butara
+cellar = klet
+chair = stol
+corner = kot / vogal
+cottage = hišica / koča
+drawer = predal
+floor = tla
+fridge / refrigerator = hladilnik
+garden = vrt
+hook = kavelj / obesiti / trnek
+iron = likati
+keyhole = ključavnica
+ladder = lestev
+mat = predpražnik / manjša preproga
+matchbox = vžigalična škatla
+mirror = ogledalo / zrcalo
+pane = šipa / okensko steklo
+pillow = blazina
+room = soba
+shelf = polica
+shelves = police
+tidy = čist / urejen / pospravljen
+trap = past / mišelovka
+untidy = neurejen / v neredu / razmetan
+wardrobe = garderobna omara
+washing line = vrv za obešanje perila
+window pane = okensko steklo
+yard = dvorišče

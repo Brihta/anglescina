@@ -1,0 +1,37 @@
+[
+  {
+    "question": "krsta",
+    "answer": "coffin",
+    "type": "word"
+  },
+  {
+    "question": "vila",
+    "answer": "fairy",
+    "type": "word"
+  },
+  {
+    "question": "darilo",
+    "answer": "gift / present",
+    "type": "word"
+  },
+  {
+    "question": "buča",
+    "answer": "pumpkin",
+    "type": "word"
+  },
+  {
+    "question": "dan reformacije",
+    "answer": "Reformation Day",
+    "type": "phrase"
+  },
+  {
+    "question": "dan spomina na mrtve",
+    "answer": "Remembrance Day",
+    "type": "phrase"
+  },
+  {
+    "question": "želja",
+    "answer": "wish",
+    "type": "word"
+  }
+]
