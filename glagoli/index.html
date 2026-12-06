@@ -159,14 +159,14 @@ function zacetek() {
       <div class="primer"><div class="karta">buy</div><div class="karta">bought</div><div class="karta">bought</div></div>
       <p class="drobno" style="margin:0">Ista oblika je lahko na dveh karticah. Vrstni red klikanja ni pomemben.</p>
       <label class="stikalo"><input type="checkbox" id="namig" ${namig ? 'checked' : ''}> Pokaži pomen (namig)</label>
-      <button class="velik-gumb modri" data-minuta="1">⏱ Izziv: koliko nepravilnih glagolov prepoznaš v 1 minuti?</button>
+      <button class="velik-gumb modri" data-minuta="1">⏱ Tekmovanje!</button>
       <button class="velik-gumb rumeni" data-minuta="0">🧩 Vadba: 10 družin, brez naglice</button>
       <p class="drobno" id="rekordi"></p>
       <p class="drobno">Prototip · 10 glagolov · na računalniku lahko izbiraš tudi s tipkami 1 do 9</p>
     </div>`;
   const cb = document.getElementById('namig');
   const rek = () => { const r = +localStorage.getItem('glagoli_minuta_' + (cb.checked ? 'namig' : 'brez')) || 0;
-    document.getElementById('rekordi').textContent = r ? `🏅 Tvoj rekord v izzivu ${cb.checked ? 'z namigom' : 'brez namiga'}: ${r} ${glagolov(r)} v 1 minuti` : ''; };
+    document.getElementById('rekordi').textContent = r ? `🏅 Tvoj rekord v tekmovanju ${cb.checked ? 'z namigom' : 'brez namiga'}: ${r} ${glagolov(r)} v 1 minuti` : ''; };
   cb.onchange = () => { localStorage.setItem('glagoli_namig', cb.checked ? '1' : '0'); rek(); };
   rek();
   app.querySelectorAll('[data-minuta]').forEach(b => b.onclick = () => igra(cb.checked, b.dataset.minuta === '1'));
