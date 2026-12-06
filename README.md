@@ -69,6 +69,11 @@ It is snowing. = Sneži.
   ni več (7. 12. 2026 so njene besede prestavljene v 5. razred, `r5-unit1-*` do `r5-unit5-*`, brez podvojenih).
   Napačni odgovori v kvizu so iz istega razreda; »Vse besede« združi vse teme razreda.
 - Na domači strani je pod »Izberi vajo« za razredi še kartica 🧩 Nepravilni glagoli (`glagoli/`, glej `glagoli/README.md`).
+- **Ploščice razreda (od 6. 12. 2026, Nino: 46 ploščic v 6. r je bilo preveč):** deli iste teme so ena ploščica
+  (»Oblačila 1/2/3« → Oblačila; »Unit 1: … (1/4)« → Unit 1: …; različni »Unit 1: …« → Unit 1). Na strani teme so
+  čipi »Deli:« (Vse, Del 1 …). Kjer ima razred Unite iz učbenika (5., 6.), so ti zgoraj pod »📘 Učbenik«, vse ostalo
+  pa v zloženi »📚 Knjižnici besed« (privzeto zaprta). Združevanje je samo na strani (`zdruziTeme` v `js/podatki.js`),
+  datoteke in statistika (po besedah) ostanejo iste. Novi del teme naj ima isto ime s številko na koncu.
 - Razredi 1. do 9. (datoteke `r13-*`, `r4-*`, `r5-*`, `r6-*`, `r79-*`, `fraze-*`) so iz seznamov kolega
   G. Š. (december 2026), razvrščeni po temah; velike teme so razdeljene na dele do 40 besed.
 - Besede, zveze in povedi aplikacija loči sama (pika, klicaj ali vprašaj na koncu pomeni poved).

@@ -96,22 +96,36 @@ function domov() {
 }
 
 // ── Razred (skupina tem) ──
-async function razred(id) {
-  const g = podatki.skupina(id);
-  if (!g) { location.hash = '#/'; return; }
-  app.innerHTML = `
-    <div class="naslov-vrstica"><a class="gumb-krog" href="#/" aria-label="Nazaj">⬅️</a><h1>${esc(g.emoji)} ${esc(g.ime)}</h1></div>
-    <h2 class="podnaslov">Izberi temo</h2>
-    <div class="enote">${g.nabori.map((n, i) => `
+// Deli iste teme so ena ploščica (podatki.zdruziTeme). Kjer so Uniti iz učbenika, so zgoraj,
+// ostale teme so v zložljivi »Knjižnici besed« (privzeto zaprta; stanje v brskalniku).
+const K_KNJIZNICA = id => 'anki_knjiznica_' + id;
+const ploscica = (n, i) => `
       <a class="enota" href="#/e/${encodeURIComponent(n.id)}" style="--barva:${BARVE_ENOT[i % BARVE_ENOT.length]}">
         <span class="enota-emoji">${esc(n.emoji)}</span>
         <span class="enota-ime">${esc(n.ime)}</span>
-        <span class="enota-st">${n.stevilo} besed</span>
+        <span class="enota-st">${n.stevilo} besed${n.jeTema ? ` · ${n.deli.length} deli` : ''}</span>
         <span class="trak" data-trak="${esc(n.id)}"><i class="znam"></i><i class="ucim"></i></span>
         <span class="enota-znam" data-znam="${esc(n.id)}">&nbsp;</span>
-      </a>`).join('')}
-    </div>`;
-  for (const n of g.nabori) {
+      </a>`;
+async function razred(id) {
+  const g = podatki.skupina(id);
+  if (!g) { location.hash = '#/'; return; }
+  const uniti = g.teme.filter(n => podatki.unitOd(n.ime) || (n.jeTema && /^Unit \d+$/.test(n.ime)));
+  const ostale = [...g.teme.filter(n => !uniti.includes(n)), ...(g.vse ? [g.vse] : [])];
+  const odprta = localStorage.getItem(K_KNJIZNICA(id)) === '1';
+  app.innerHTML = `
+    <div class="naslov-vrstica"><a class="gumb-krog" href="#/" aria-label="Nazaj">⬅️</a><h1>${esc(g.emoji)} ${esc(g.ime)}</h1></div>
+    ${uniti.length ? `
+    <h2 class="podnaslov">📘 Učbenik</h2>
+    <div class="enote">${uniti.map(ploscica).join('')}</div>
+    <details class="knjiznica"${odprta ? ' open' : ''}>
+      <summary class="podnaslov">📚 Knjižnica besed <span class="stevec">${ostale.length}</span><span class="tiho knjiznica-opis">vse teme razreda za vajo in ponavljanje</span></summary>
+      <div class="enote">${ostale.map((n, i) => ploscica(n, i + uniti.length)).join('')}</div>
+    </details>` : `
+    <h2 class="podnaslov">Izberi temo</h2>
+    <div class="enote">${ostale.map(ploscica).join('')}</div>`}`;
+  $('.knjiznica', app)?.addEventListener('toggle', e => localStorage.setItem(K_KNJIZNICA(id), e.target.open ? '1' : '0'));
+  for (const n of [...uniti, ...ostale]) {
     const z = st.znanje(brezPodvojenih(await podatki.besede(n.id)));
     const t = app.querySelector(`[data-trak="${CSS.escape(n.id)}"]`);
     if (!t) return;   // medtem je odprl drug zaslon
@@ -130,7 +144,9 @@ async function enota(id) {
   const stNapak = napake(vse).length;
   const v = vrste();
   app.innerHTML = `
-    <div class="naslov-vrstica"><a class="gumb-krog" href="#/r/${encodeURIComponent(n.skupina)}" aria-label="Nazaj">⬅️</a><h1>${esc(n.emoji)} ${esc(n.ime)}</h1></div>
+    <div class="naslov-vrstica"><a class="gumb-krog" href="${n.tema ? `#/e/${encodeURIComponent(n.tema)}` : `#/r/${encodeURIComponent(n.skupina)}`}" aria-label="Nazaj">⬅️</a><h1>${esc(n.emoji)} ${esc(n.ime)}</h1></div>
+    ${n.jeTema || n.tema ? `<div class="vrste deli-teme"><span class="tiho">Deli:</span>${[podatki.nabor(n.tema || n.id), ...(podatki.nabor(n.tema || n.id).deli.map(podatki.nabor))].map(d =>
+      `<a class="cip${d.id === n.id ? ' vklop' : ''}" href="#/e/${encodeURIComponent(d.id)}">${d.jeTema ? `Vse (${d.stevilo})` : `${esc(d.del)} (${d.stevilo})`}</a>`).join('')}</div>` : ''}
     <div class="ploskev znanje">
       <div class="trak velik"><i class="znam" style="width:${z.znam / z.vse * 100}%"></i><i class="ucim" style="width:${z.ucim / z.vse * 100}%"></i></div>
       <div class="legenda"><span><i class="pika znam"></i>🧠 Znam <b>${z.znam}</b></span><span><i class="pika ucim"></i>🌱 Učim se <b>${z.ucim}</b></span><span><i class="pika novo"></i>✨ Novo <b>${z.novo}</b></span></div>
