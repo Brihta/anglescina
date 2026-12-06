@@ -1,5 +1,8 @@
 # Nepravilni glagoli (samostojna enota, za vse razrede)
 
+Zgoraj je ista glava kot v aplikaciji (🔥 niz, točke, zvok, račun s prijavo in odjavo): modul na dnu index.html uvozi
+`../js/racun.js`, `stanje.js`, `dosezki.js`; slog glave in okna za prijavo je kopija iz `css/app.css` (polja za pisanje so zato `.polje`, ne `.okno`).
+
 Pas »🧩 Nepravilni glagoli« na domači strani (ne v razredu, da igrajo tudi 5. in 6. razred).
 Naslov: brihta.github.io/anglescina/glagoli/ (`?vse` odklene vse stopnje, za učitelja).
 

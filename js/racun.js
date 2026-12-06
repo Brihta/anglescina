@@ -176,7 +176,7 @@ function izbiraZivali() {
 
 export function odpri(pogled) {
   if (!pogled && ucenec) return oknoUcenec();
-  if (!pogled && ucitelj) { location.hash = '#/ucitelj'; return; }
+  if (!pogled && ucitelj) { location.href = new URL('../#/ucitelj', import.meta.url).href; return; }   // deluje tudi z glagoli/
   if (pogled === 'ucitelj') return oknoPrijavaUcitelj();
   oknoPrijavaUcenec();
 }
@@ -187,7 +187,7 @@ function oknoUcenec() {
     <h2>${esc(ucenec.display_name || ucenec.username)}</h2>
     <p class="tiho">Prijavljen/-a kot <b>${esc(ucenec.username)}</b>. Tvoj napredek se shranjuje in ga vidiš na vsaki napravi.</p>
     ${povezava !== 'ok' ? '<p class="napaka">⚠️ Trenutno ni povezave. Vadiš lahko naprej, shranim, ko bo povezava.</p>' : ''}
-    <a class="gumb gumb-svetel" href="#/napredek" id="oNapredek">📊 Moj napredek</a>
+    <a class="gumb gumb-svetel" href="${new URL('../#/napredek', import.meta.url).href}" id="oNapredek">📊 Moj napredek</a>
     <button class="gumb gumb-svetel" type="button" id="oOdjava">Odjava</button>
     <p class="drobno">Odjava te odjavi tudi na Šoli in v Brihta-MAT.</p>`);
   box.querySelector('#oNapredek').addEventListener('click', zapri);

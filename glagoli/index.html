@@ -9,7 +9,7 @@
 :root {
   --bg: #fff8ef; --surface: #fff; --ink: #1f2340; --muted: #6b6f8a; --line: #efe6d8;
   --accent: #2f6fed; --accent-ink: #1d4fc4; --good: #16a34a; --good-bg: #dcfce7;
-  --bad: #e11d48; --bad-bg: #ffe4e6; --sun: #ffb020;
+  --bad: #e11d48; --bad-bg: #ffe4e6; --sun: #ffb020; --line-2: #e4d9c7; --r-xl: 28px;
   --shadow: 0 1px 2px rgba(31,35,64,.05), 0 10px 30px -14px rgba(31,35,64,.28);
 }
 * { box-sizing: border-box; }
@@ -119,17 +119,17 @@ h2 { font-weight: 900; margin: 0; font-size: 1.35rem; }
 
 /* Pisanje: Dopolni in Mojster */
 .okna { display: grid; grid-template-columns: repeat(3, 1fr); gap: 8px; }
-.okno { background: var(--surface); border: 3px solid var(--line); border-radius: 18px; padding: 8px 6px 10px; display: flex; flex-direction: column;
+.polje { background: var(--surface); border: 3px solid var(--line); border-radius: 18px; padding: 8px 6px 10px; display: flex; flex-direction: column;
   align-items: center; gap: 4px; min-width: 0; box-shadow: var(--shadow); transition: border-color .2s, background .2s; }
-.okno small { font-size: .68rem; font-weight: 800; color: #a59d8c; text-transform: uppercase; letter-spacing: .03em; text-align: center; }
-.okno b { font-size: clamp(1.1rem, 5vw, 1.5rem); font-weight: 900; padding: 6px 0; overflow-wrap: anywhere; text-align: center; }
-.okno input { width: 100%; min-width: 0; border: 2px dashed #c9d6f5; background: #f5f8ff; border-radius: 12px; text-align: center; font: inherit;
+.polje small { font-size: .68rem; font-weight: 800; color: #a59d8c; text-transform: uppercase; letter-spacing: .03em; text-align: center; }
+.polje b { font-size: clamp(1.1rem, 5vw, 1.5rem); font-weight: 900; padding: 6px 0; overflow-wrap: anywhere; text-align: center; }
+.polje input { width: 100%; min-width: 0; border: 2px dashed #c9d6f5; background: #f5f8ff; border-radius: 12px; text-align: center; font: inherit;
   font-weight: 900; font-size: clamp(1.05rem, 4.8vw, 1.4rem); padding: 6px 4px; outline: none; color: var(--ink); }
-.okno input:focus { border-style: solid; border-color: var(--accent); background: #fff; }
-.okno.prav { border-color: var(--good); background: var(--good-bg); }
-.okno.prav input { border: 2px solid var(--good); background: #fff; color: var(--good); }
-.okno.narobe { border-color: var(--bad); background: var(--bad-bg); }
-.okno.narobe input { border: 2px solid var(--bad); background: #fff; color: var(--bad); text-decoration: line-through; }
+.polje input:focus { border-style: solid; border-color: var(--accent); background: #fff; }
+.polje.prav { border-color: var(--good); background: var(--good-bg); }
+.polje.prav input { border: 2px solid var(--good); background: #fff; color: var(--good); }
+.polje.narobe { border-color: var(--bad); background: var(--bad-bg); }
+.polje.narobe input { border: 2px solid var(--bad); background: #fff; color: var(--bad); text-decoration: line-through; }
 .popravek { font-weight: 900; color: var(--good); font-size: 1.15rem; }
 .popravek:empty { display: none; }
 .odziv { text-align: center; margin-top: 12px; font-weight: 800; min-height: 1.6em; }
@@ -179,9 +179,81 @@ h2 { font-weight: 900; margin: 0; font-size: 1.35rem; }
 .tekma-vrh { display: flex; gap: 12px; align-items: center; }
 .tekma-gumbi { display: flex; gap: 8px; }
 .tekma-gumbi .velik-gumb { flex: 1; }
+/* ── Glava in okno za prijavo: KOPIJA iz css/app.css (ista glava kot v aplikaciji; razred .okno je okno za prijavo) ── */
+.napaka { color: var(--bad); font-weight: 700; margin: 0; min-height: 1em; }
+/* ── Glava ── */
+.glava {
+  position: sticky; top: 0; z-index: 50; display: flex; align-items: center; gap: 12px;
+  padding: 10px max(16px, env(safe-area-inset-left)); padding-top: max(10px, env(safe-area-inset-top));
+  background: rgba(255,248,239,.88); backdrop-filter: blur(12px); -webkit-backdrop-filter: blur(12px);
+  border-bottom: 1.5px solid var(--line);
+}
+.znamka { display: flex; align-items: center; gap: 10px; text-decoration: none; color: var(--ink); font-size: 1.1rem; font-weight: 800; margin-right: auto; }
+.znamka img { border-radius: 50%; box-shadow: 0 3px 10px rgba(0,0,0,.15); }
+.znamka b { color: var(--accent); font-weight: 900; }
+.glava-desno { display: flex; align-items: center; gap: 8px; }
+.znacka {
+  display: inline-flex; align-items: center; gap: 5px; height: 38px; padding: 0 12px; border-radius: 999px;
+  background: var(--surface); border: 1.5px solid var(--line-2); font-weight: 800; color: var(--ink); text-decoration: none; white-space: nowrap;
+}
+.znacka.ugasnjen { filter: grayscale(1); opacity: .6; }
+.znacka .medalja { margin: -4px 0; }
+.gumb-ikona { width: 38px; height: 38px; border-radius: 50%; border: 1.5px solid var(--line-2); background: var(--surface); font-size: 1.05rem; }
+.gumb-racun {
+  display: inline-flex; align-items: center; gap: 7px; height: 38px; padding: 0 14px 0 6px; border-radius: 999px;
+  border: 0; background: var(--accent); color: #fff; font-weight: 800; max-width: 200px;
+  box-shadow: 0 6px 14px -6px rgba(47,111,237,.7);
+}
+.gumb-racun .avatar { width: 28px; height: 28px; border-radius: 50%; background: rgba(255,255,255,.9); display: grid; place-items: center; font-size: 1rem; }
+.gumb-racun .ime { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+/* ── Gumbi ── */
+.gumb {
+  display: inline-flex; align-items: center; justify-content: center; gap: 8px;
+  min-height: 52px; padding: 0 22px; border-radius: 16px; border: 0;
+  font-weight: 900; font-size: 1.05rem; text-decoration: none; transition: transform .12s, box-shadow .12s, filter .12s;
+}
+.gumb:active { transform: scale(.97); }
+.gumb:disabled { opacity: .55; cursor: default; transform: none; }
+.gumb-glavni { background: var(--accent); color: #fff; box-shadow: 0 8px 18px -8px rgba(47,111,237,.8); }
+.gumb-glavni:hover { filter: brightness(1.07); }
+.gumb-svetel { background: var(--surface); color: var(--ink); border: 2px solid var(--line-2); }
+.gumb-svetel:hover { border-color: var(--accent); }
+.povezava { background: none; border: 0; color: var(--accent-ink); font-weight: 800; text-decoration: underline; text-underline-offset: 3px; padding: 4px; }
+@keyframes noter { from { opacity: 0; transform: translateY(10px); } }
+.vnos { width: 100%; padding: 12px 14px; border: 2.5px solid var(--line-2); border-radius: 14px; background: #fff; font-weight: 700; }
+.vnos:focus { outline: none; border-color: var(--accent); box-shadow: 0 0 0 4px rgba(47,111,237,.15); }
+.okno-ozadje { position: fixed; inset: 0; z-index: 100; display: flex; align-items: flex-start; justify-content: center; padding: 6vh 14px; overflow-y: auto; background: rgba(31,35,64,.45); backdrop-filter: blur(4px); animation: prikaz .2s; }
+@keyframes prikaz { from { opacity: 0; } }
+.okno { position: relative; width: 100%; max-width: 410px; background: var(--surface); border-radius: var(--r-xl); padding: 28px 24px 22px; display: flex; flex-direction: column; gap: 10px; text-align: center; box-shadow: 0 30px 80px -20px rgba(31,35,64,.5); animation: noter .25s; }
+.okno h2 { font-size: 1.5rem; }
+.okno p { margin: 0; }
+.okno-x { position: absolute; top: 12px; right: 12px; width: 38px; height: 38px; border-radius: 50%; border: 0; background: #eef0f6; font-weight: 900; }
+.okno-velik { font-size: 3.2rem; line-height: 1; }
+.oznaka { text-align: left; font-weight: 800; font-size: .9rem; margin-top: 4px; }
+.zivali-mesta { display: flex; gap: 8px; justify-content: center; }
+.zivali-mesta span { width: 54px; height: 54px; border-radius: 16px; border: 2.5px dashed var(--line-2); display: grid; place-items: center; font-size: 1.9rem; }
+.zivali-mesta span.polno { border-style: solid; border-color: var(--accent); background: #e8f0ff; }
+.zivali { display: grid; grid-template-columns: repeat(6, 1fr); gap: 6px; margin-top: 10px; }
+.zivali button { aspect-ratio: 1; border-radius: 14px; border: 0; background: #f2f4f9; font-size: 1.7rem; }
+.zivali button:active { transform: scale(.9); }
+.zivali-vrsta { display: flex; justify-content: space-between; align-items: center; color: var(--muted); font-size: .88rem; font-weight: 700; }
+@media (max-width: 640px) { .gumb-racun .ime { display: none; } .gumb-racun { padding: 0 6px; } .znacka { padding: 0 10px; } .znamka span { display: none; } }
+body > main { padding-top: 14px; }
 </style>
 </head>
 <body>
+<header class="glava">
+  <a class="znamka" href="../" aria-label="Brihta angleščina, domov">
+    <img src="../slike/brihta.png" alt="" width="40" height="40">
+    <span>Brihta <b>Angleščina</b></span>
+  </a>
+  <div class="glava-desno">
+    <span class="znacka" id="gNiz"></span>
+    <a class="znacka" id="gTocke" href="../#/napredek"></a>
+    <button type="button" class="gumb-ikona" id="gZvok" aria-label="Zvok vklopi ali izklopi">🔊</button>
+    <button type="button" class="gumb-racun" id="gRacun"></button>
+  </div>
+</header>
 <main id="app"></main>
 
 <script src="glagoli.js"></script>
@@ -271,6 +343,7 @@ const posnetki = {};
 const nalozi = glagoli => glagoli.forEach(g => { if (!posnetki[g.f[0]]) { const a = new Audio(`zvok/${g.f[0]}.mp3`); a.preload = 'auto'; posnetki[g.f[0]] = a; } });
 let zadnjiPosnetek = null;
 function govori(oblike) {
+  if (localStorage.getItem('anki_tiho') === '1') return;   // 🔇 v glavi
   try {
     if (zadnjiPosnetek) { zadnjiPosnetek.pause(); zadnjiPosnetek.currentTime = 0; }
     nalozi(GLAGOLI.filter(g => g.f[0] === oblike[0]));
@@ -560,8 +633,8 @@ function pisanje(o) {
     if (!brezGibanja) n.animate([{ transform: 'scale(.85)', opacity: .3 }, { transform: 'scale(1.06)', opacity: 1, offset: .6 }, { transform: 'scale(1)' }], { duration: 380, easing: 'ease-out' });
     form.innerHTML = `
       <div class="okna">${[0, 1, 2].map(i => manjka.includes(i)
-        ? `<label class="okno"><small>${OZNAKE[i]}</small><input data-i="${i}" type="text" autocomplete="off" autocapitalize="none" autocorrect="off" spellcheck="false" enterkeyhint="next" aria-label="${OZNAKE[i]}"><span class="popravek"></span></label>`
-        : `<div class="okno dano"><small>${OZNAKE[i]}</small><b>${g.f[i]}</b></div>`).join('')}</div>
+        ? `<label class="polje"><small>${OZNAKE[i]}</small><input data-i="${i}" type="text" autocomplete="off" autocapitalize="none" autocorrect="off" spellcheck="false" enterkeyhint="next" aria-label="${OZNAKE[i]}"><span class="popravek"></span></label>`
+        : `<div class="polje dano"><small>${OZNAKE[i]}</small><b>${g.f[i]}</b></div>`).join('')}</div>
       <button class="velik-gumb modri" id="gumb" type="submit">Preveri ✓</button>
       <div class="odziv" id="odziv"></div>`;
     const prvi = form.querySelector('input');
@@ -623,7 +696,7 @@ function tekmaPisi() {
     <div class="trak"><i id="trak"></i></div>
     <div class="namig" id="namig"></div>
     <form id="pis" autocomplete="off" novalidate>
-      <div class="okna">${[0, 1, 2].map(i => `<label class="okno"><small>${OZNAKE[i]}</small><input data-i="${i}" type="text" autocomplete="off" autocapitalize="none" autocorrect="off" spellcheck="false" enterkeyhint="${i < 2 ? 'next' : 'done'}" aria-label="${OZNAKE[i]}"></label>`).join('')}</div>
+      <div class="okna">${[0, 1, 2].map(i => `<label class="polje"><small>${OZNAKE[i]}</small><input data-i="${i}" type="text" autocomplete="off" autocapitalize="none" autocorrect="off" spellcheck="false" enterkeyhint="${i < 2 ? 'next' : 'done'}" aria-label="${OZNAKE[i]}"></label>`).join('')}</div>
       <button class="velik-gumb modri" id="gumb" type="submit">Preveri ✓</button>
       <div class="odziv" id="odziv"></div>
     </form>`;
@@ -788,5 +861,33 @@ zacetek();
 sinhroniziraj().then(ok => { if (ok && app.querySelector('.sklop-kartica')) { izbraniSklop = null; zacetek(); } });
 </script>
 
+
+<script type="module">
+// Ista glava kot v aplikaciji (js/main.js, glava()): niz dni, točke, zvok, račun (prijava/odjava).
+import * as racun from '../js/racun.js';
+import * as st from '../js/stanje.js';
+import * as dz from '../js/dosezki.js';
+import { esc, medalja } from '../js/ui.js';
+import { jeTiho, nastaviTiho } from '../js/zvok.js';
+const $ = id => document.getElementById(id);
+function glava() {
+  const s = st.stanje(), niz = st.nizDni(), r = dz.rang(s.score);
+  const uc = racun.getUcenec(), ut = racun.getUcitelj();
+  $('gNiz').innerHTML = `🔥 <b>${niz}</b>`;
+  $('gNiz').title = niz ? `${niz} dni zapored vadiš` : 'Vadi danes in začni niz dni';
+  $('gNiz').classList.toggle('ugasnjen', !niz);
+  $('gTocke').innerHTML = `${medalja(r.barva, 22)} <b>${s.score}</b>`;
+  $('gTocke').title = `${r.ime} · ${s.score} točk`;
+  $('gRacun').innerHTML = ut ? `<span class="avatar">👨‍🏫</span><span class="ime">${esc(ut.username)}</span>`
+    : uc ? `<span class="avatar">${esc(uc.emoji || '🦉')}</span><span class="ime">${esc(uc.display_name || uc.username)}</span>`
+    : `<span class="avatar">👤</span><span class="ime">Prijava</span>`;
+  $('gZvok').textContent = jeTiho() ? '🔇' : '🔊';
+}
+racun.preklop(); st.nalozi(); racun.zazeni();
+st.naSpremembo(glava); racun.naSpremembo(glava);
+$('gRacun').addEventListener('click', () => racun.odpri());
+$('gZvok').addEventListener('click', () => { nastaviTiho(!jeTiho()); glava(); });
+glava();
+</script>
 </body>
 </html>
