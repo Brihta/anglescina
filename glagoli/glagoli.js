@@ -18,7 +18,7 @@ const GLAGOLI = [
   { f: ['burn', 'burnt', 'burnt'],                sl: 'opeči (se)',               lazne: ['burnen', 'barn', 'burnted'] },
   { f: ['burst', 'burst', 'burst'],               sl: 'počiti',                   lazne: ['bursted', 'barst', 'bursten'] },
   { f: ['buy', 'bought', 'bought'],               sl: 'kupiti',                   lazne: ['buyed', 'boughten', 'buyt'] },
-  { f: ['can', 'could', 'could'],                 sl: 'znati, moči',              lazne: ['canned', 'coulded', 'coulden'] },
+  { f: ['can', 'could', 'could'],                 sl: 'moči, lahko (I can)',      lazne: ['canned', 'coulded', 'coulden'] },
   { f: ['catch', 'caught', 'caught'],             sl: 'ujeti',                    lazne: ['catched', 'cought', 'caughten'] },
   { f: ['choose', 'chose', 'chosen'],             sl: 'izbrati',                  lazne: ['choosed', 'chosed', 'choosen'] },
   { f: ['come', 'came', 'come'],                  sl: 'priti',                    lazne: ['comed', 'camed', 'comen'] },
