@@ -138,6 +138,16 @@ h2 { font-weight: 900; margin: 0; font-size: 1.35rem; }
 .sporocilo { position: fixed; left: 50%; bottom: 24px; transform: translateX(-50%); background: var(--ink); color: #fff; padding: 10px 18px;
   border-radius: 14px; font-weight: 800; z-index: 30; box-shadow: var(--shadow); max-width: 90vw; text-align: center; }
 .odklep { background: #eaf1ff; border: 2px solid var(--accent); border-radius: 14px; padding: 8px 12px; font-weight: 900; color: var(--accent-ink); margin: 10px 0 0; }
+.mesto { background: #eaf1ff; border: 2px solid #c9d6f5; border-radius: 14px; padding: 8px 12px; font-weight: 800; margin: 12px 0 0; }
+.lestvica { list-style: none; padding: 0; margin: 0 0 10px; text-align: left; }
+.lestvica li { display: flex; align-items: center; gap: 10px; padding: 8px 10px; border-radius: 14px; border-bottom: 1px dashed var(--line); }
+.lestvica li.jaz { background: #fff4dc; border: 2px solid var(--sun); }
+.l-mesto { width: 2.2em; text-align: center; font-weight: 900; font-size: 1.15rem; }
+.l-emoji { font-size: 1.4rem; }
+.l-ime { flex: 1; font-weight: 800; min-width: 0; overflow-wrap: anywhere; }
+.l-ime small { color: var(--muted); font-weight: 700; }
+.l-tocke { font-size: 1.3rem; font-weight: 900; color: var(--accent-ink); }
+.vrh h1 { margin: 0; }
 </style>
 </head>
 <body>
@@ -163,13 +173,46 @@ const VSE = new URLSearchParams(location.search).has('vse');
 const glagoliSklopa = k => GLAGOLI.slice(k.od, k.do);
 const sklopMinute = () => SKLOPI.find(x => x.id === localStorage.getItem('glagoli_sklop')) || SKLOPI[0];
 
-const napredek = () => { try { return JSON.parse(localStorage.getItem('glagoli_napredek')) || {}; } catch (e) { return {}; } };
+// ── Brihta račun (isti kot na Šoli, v Brihta-MAT in na domači strani Brihte angleščina; localStorage je skupen) ──
+// Prijavljen učenec ima svoj napredek na napravi (ključi s pripono _<id>) in v bazi (supabase_glagoli.sql); gost brez pripone.
+const SUPA = { url: 'https://ldczgbajbarlgwqzcggh.supabase.co', key: 'sb_publishable_888IYcEb-nSmGO0d67hEwA_rBFuXnv8' };
+async function rpc(fn, params) {
+  try {
+    const r = await fetch(`${SUPA.url}/rest/v1/rpc/${fn}`, { method: 'POST',
+      headers: { apikey: SUPA.key, Authorization: `Bearer ${SUPA.key}`, 'Content-Type': 'application/json' }, body: JSON.stringify(params || {}) });
+    if (!r.ok) return null;
+    const b = await r.text();
+    return b ? JSON.parse(b) : null;
+  } catch (e) { return null; }
+}
+const preberi = k => { try { return JSON.parse(localStorage.getItem(k)); } catch (e) { return null; } };
+const UCENEC = (u => u && u.id && u.username ? u : null)(preberi('brihta_profile_v1'));
+const UCITELJ = (u => u && u.seja && new Date(u.potece) > new Date() ? u : null)(preberi('sola_ucitelj_v2'));
+const K = ime => ime + (UCENEC ? '_' + UCENEC.id : '');
+const esc = s => String(s ?? '').replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' })[c]);
+function lokalniRekordi() {
+  const o = {};
+  for (const n of ['namig', 'brez']) for (const k of SKLOPI) { const ime = `glagoli_minuta_${n}_${k.id}`, v = +localStorage.getItem(K(ime)) || 0; if (v) o[ime] = v; }
+  const p = +localStorage.getItem(K('glagoli_pisi')) || 0; if (p) o.glagoli_pisi = p;
+  return o;
+}
+// Pošlje napredek in rekorde, dobi združene (večja vrednost zmaga) in jih shrani na napravo.
+async function sinhroniziraj() {
+  if (!UCENEC) return false;
+  const r = await rpc('ang_glagoli_shrani', { p_student: UCENEC.id, p_napredek: napredek(), p_rekordi: lokalniRekordi() });
+  if (!r || !r.napredek) return false;
+  localStorage.setItem(K('glagoli_napredek'), JSON.stringify(r.napredek));
+  for (const [ime, v] of Object.entries(r.rekordi || {})) if (/^glagoli_[a-z0-9_]+$/.test(ime)) localStorage.setItem(K(ime), v);
+  return true;
+}
+
+const napredek = () => { try { return JSON.parse(localStorage.getItem(K('glagoli_napredek'))) || {}; } catch (e) { return {}; } };
 const zvezdeNa = (k, s) => (napredek()[k.id] || [])[s] || 0;
 const odklenjena = (k, s) => VSE || s === 0 || zvezdeNa(k, s - 1) >= 2;
 function shraniZvezde(k, s, z) {
   const n = napredek(), a = n[k.id] || [0, 0, 0, 0];
   if (z <= (a[s] || 0)) return false;
-  a[s] = z; n[k.id] = a; localStorage.setItem('glagoli_napredek', JSON.stringify(n));
+  a[s] = z; n[k.id] = a; localStorage.setItem(K('glagoli_napredek'), JSON.stringify(n));
   return true;
 }
 
@@ -259,7 +302,16 @@ function zacetek() {
           <span class="st-ikona">${odp ? s.ikona : '🔒'}</span><span class="st-ime">${si + 1}. ${s.ime}</span>
           <span class="st-zv">${'★'.repeat(z)}${'☆'.repeat(3 - z)}</span></button>`; }).join('')}</div>
     </section>`; }).join('')}
-    <div class="plosca" style="margin-top:18px">
+    <div class="plosca tekma" style="margin-top:18px">
+      <div style="font-size:2.4rem">✍️</div>
+      <h2>Napiši v 1 minuti</h2>
+      <p class="tiho" style="margin:6px 0 0">Dobiš slovensko besedo in napišeš vse tri oblike. Vseh 102 glagolov, premešano. Koliko jih zmoreš?</p>
+      <button class="velik-gumb modri" id="pisi">✍️ Začni</button>
+      ${UCENEC || UCITELJ ? '<button class="velik-gumb rumeni" id="lestvica">🏆 Lestvica</button>' : ''}
+      <p class="drobno" id="pisiRekord">${(r => r ? `🏅 Tvoj rekord: ${r} ${glagolov(r)} v 1 minuti` : '')(+localStorage.getItem(K('glagoli_pisi')) || 0)}</p>
+      ${UCENEC || UCITELJ ? '' : '<p class="drobno" style="margin:0">Na lestvico prideš, ko se <a href="../">prijaviš z Brihta računom</a>.</p>'}
+    </div>
+    <div class="plosca" style="margin-top:14px">
       <div style="font-size:2.4rem">⏱</div>
       <h2>Vaja dela mojstra!</h2>
       <p class="tiho" style="margin:6px 0 0">Koliko družin najdeš v 1 minuti? Napaka vzame 2 sekundi.</p>
@@ -268,7 +320,9 @@ function zacetek() {
       <button class="velik-gumb modri" id="minuta">⏱ Vaja dela mojstra!</button>
       <p class="drobno" id="rekordi"></p>
     </div>
-    <p class="drobno sredina">Napredek je shranjen na tej napravi. Na računalniku lahko kartice izbiraš tudi s tipkami 1 do 9.</p>`;
+    <p class="drobno sredina">${UCENEC ? `${esc(UCENEC.emoji || '🦉')} ${esc(UCENEC.display_name || UCENEC.username)}: napredek se shrani v tvoj Brihta račun.`
+      : 'Vadiš kot gost: napredek ostane na tej napravi. <a href="../">Prijava</a>'}
+      Na računalniku lahko kartice izbiraš tudi s tipkami 1 do 9.</p>`;
 
   app.querySelectorAll('.stopnja').forEach(b => b.onclick = () => {
     const k = ZEMLJEVID.find(x => x.id === b.dataset.k), s = +b.dataset.s;
@@ -276,13 +330,15 @@ function zacetek() {
     zacniStopnjo(k, s);
   });
   const cb = $('namig');
-  const rek = () => { const k = sklopMinute(), r = +localStorage.getItem('glagoli_minuta_' + (cb.checked ? 'namig' : 'brez') + '_' + k.id) || 0;
+  const rek = () => { const k = sklopMinute(), r = +localStorage.getItem(K('glagoli_minuta_' + (cb.checked ? 'namig' : 'brez') + '_' + k.id)) || 0;
     $('rekordi').textContent = r ? `🏅 Tvoj rekord (${k.ime}, ${cb.checked ? 'z namigom' : 'brez namiga'}): ${r} ${glagolov(r)} v 1 minuti` : ''; };
   app.querySelectorAll('[data-sklop]').forEach(b => b.onclick = () => {
     localStorage.setItem('glagoli_sklop', b.dataset.sklop);
     app.querySelectorAll('[data-sklop]').forEach(x => x.classList.toggle('izbran', x === b)); rek(); });
   cb.onchange = () => { localStorage.setItem('glagoli_namig', cb.checked ? '1' : '0'); rek(); };
   rek();
+  $('pisi').onclick = () => { scrollTo(0, 0); tekmaPisi(); };
+  $('lestvica')?.addEventListener('click', () => lestvica());
   $('minuta').onclick = () => igra({ k: sklopMinute(), namig: cb.checked, minuta: true, poVrsti: false, stopnja: null });
 }
 
@@ -515,13 +571,144 @@ function pisanje(o) {
   narisi();
 }
 
+// ── Tekmovanje: Napiši v 1 minuti (slovenska beseda → vse tri oblike, vseh 102 glagolov) ──
+// Polja ostanejo ista in fokus se premakne že v oddaji (dotik ali Enter), da tipkovnica na telefonu ostane odprta.
+// Napačen odgovor: pod poljem se pokaže prava družina, igra gre takoj naprej (ura teče).
+const TEKMA = 60;
+function tekmaPisi() {
+  let bag = [], g = null, tocke = 0, napake = 0, igralni = 0, zadnji = performance.now(), konecIgre = false;
+  const napacni = [];
+  const vzemi = () => { if (!bag.length) { bag = mesaj(GLAGOLI); if (bag[0] === g) bag.push(bag.shift()); } return bag.shift(); };
+  app.innerHTML = `
+    <div class="vrh">
+      <button class="cip" id="nazaj" aria-label="Nazaj">⬅</button>
+      <span class="cip" id="ura">⏱ <span id="cas">${TEKMA}</span> s</span>
+      <span class="razmik"></span>
+      <span class="cip">❌ <span id="napake">0</span></span>
+      <span class="cip" id="zbirka">✍️ <span id="ujeti">0</span></span>
+    </div>
+    <div class="trak"><i id="trak"></i></div>
+    <div class="namig" id="namig"></div>
+    <form id="pis" autocomplete="off" novalidate>
+      <div class="okna">${[0, 1, 2].map(i => `<label class="okno"><small>${OZNAKE[i]}</small><input data-i="${i}" type="text" autocomplete="off" autocapitalize="none" autocorrect="off" spellcheck="false" enterkeyhint="${i < 2 ? 'next' : 'done'}" aria-label="${OZNAKE[i]}"></label>`).join('')}</div>
+      <button class="velik-gumb modri" id="gumb" type="submit">Preveri ✓</button>
+      <div class="odziv" id="odziv"></div>
+    </form>`;
+  const form = $('pis'), vnosi = [...form.querySelectorAll('input')], odziv = $('odziv');
+  const ustavi = () => clearInterval(ura);
+  $('nazaj').onclick = () => { ustavi(); konecIgre = true; zacetek(); };
+  const ura = setInterval(() => {
+    const zdaj = performance.now(); igralni += (zdaj - zadnji) / 1000; zadnji = zdaj;
+    const ostane = Math.max(0, TEKMA - igralni);
+    $('cas').textContent = Math.ceil(ostane);
+    $('trak').style.width = (ostane / TEKMA * 100) + '%';
+    $('ura').classList.toggle('malo', ostane <= 10);
+    if (ostane <= 0 && !konecIgre) {
+      konecIgre = true; ustavi();
+      vnosi.forEach(v => { v.readOnly = true; v.blur(); });
+      konecTekme(tocke, napake, napacni);
+    }
+  }, 100);
+
+  function naslednji() {
+    g = vzemi();
+    const n = $('namig');
+    n.innerHTML = `<span class="lupa">✍️</span><div><div class="n1">Napiši vse tri oblike</div><div class="n2">${g.sl}</div></div>`;
+    if (!brezGibanja) n.animate([{ transform: 'scale(.92)', opacity: .5 }, { transform: 'scale(1)', opacity: 1 }], { duration: 200, easing: 'ease-out' });
+    vnosi.forEach(v => { v.value = ''; });
+    vnosi[0].focus({ preventScroll: true });
+  }
+
+  form.onsubmit = e => {
+    e.preventDefault();
+    if (konecIgre) return;
+    const prazen = vnosi.find(v => !v.value.trim());
+    if (prazen) { prazen.focus({ preventScroll: true }); if (vnosi.every(v => !v.value.trim())) tresi(prazen.parentElement); return; }
+    const ok = vnosi.every(v => pravilno(g, +v.dataset.i, v.value));
+    if (ok) {
+      tocke++; $('ujeti').textContent = tocke;
+      $('zbirka').classList.remove('bump'); void $('zbirka').offsetWidth; $('zbirka').classList.add('bump');
+      odziv.innerHTML = `<div class="bravo">✓ ${g.f.join(' › ')}</div>`;
+    } else {
+      napake++; $('napake').textContent = napake; napacni.push(g);
+      odziv.innerHTML = `<div class="napacno">✗ ${g.sl}: <b>${g.f.join(' › ')}</b></div>`;
+      govori(g.f);
+      tresi(form.querySelector('.okna'));
+    }
+    pokaziPop(odziv.firstChild);
+    naslednji();
+  };
+  naslednji();
+}
+
+function konecTekme(tocke, napake, napacni) {
+  const k = K('glagoli_pisi'), prej = +localStorage.getItem(k) || 0;
+  let rekord;
+  if (tocke > prej) { localStorage.setItem(k, tocke); rekord = prej ? `🎉 Nov rekord! Prej: ${prej}` : '🎉 Tvoj prvi rekord!'; }
+  else rekord = `Tvoj rekord: ${prej} ${glagolov(prej)}`;
+  const ponovi = [...new Set(napacni)];
+  app.innerHTML = `
+    <div class="plosca">
+      <div style="font-size:3rem">✍️</div>
+      <div class="stevec">${tocke}</div>
+      <p style="margin:0;font-weight:800">${glagolov(tocke)} v 1 minuti · ❌ ${napake}</p>
+      <p class="drobno" style="margin:6px 0 0">${rekord}</p>
+      <div id="mesto" class="mesto">${UCENEC ? '⏳ Shranjujem na lestvico …' : UCITELJ ? 'Kot učitelj nisi na lestvici.' : 'Na lestvico prideš, ko se <a href="../">prijaviš z Brihta računom</a>.'}</div>
+      ${ponovi.length ? `<p class="drobno" style="margin:12px 0 0;font-weight:800">Ponovi te glagole:</p>
+        <div class="seznam" style="margin-top:4px">${ponovi.map(g => `<div><b>${g.f.join(' › ')}</b><span class="tiho">${g.sl}</span></div>`).join('')}</div>` : ''}
+      <button class="velik-gumb modri" id="znova">🔁 Še enkrat</button>
+      ${UCENEC || UCITELJ ? '<button class="velik-gumb rumeni" id="lestvica">🏆 Lestvica</button>' : ''}
+      <button class="velik-gumb rumeni" id="domov">🗺 Vsi sklopi</button>
+    </div>`;
+  scrollTo(0, 0);
+  $('znova').onclick = () => tekmaPisi();
+  $('lestvica')?.addEventListener('click', () => lestvica());
+  $('domov').onclick = zacetek;
+  if (!UCENEC) return;
+  sinhroniziraj();
+  rpc('ang_glagoli_tekma', { p_student: UCENEC.id, p_tocke: tocke, p_napak: napake }).then(r => {
+    const m = $('mesto'); if (!m) return;
+    const t = r && r.teden && r.teden.jaz;
+    m.innerHTML = t ? `🏆 Ta teden si na <b>${t.mesto}. mestu</b> (tvoj najboljši: ${t.tocke})`
+      : r ? (tocke ? '✓ Shranjeno.' : 'Na lestvico prideš z vsaj enim glagolom.') : 'Lestvica trenutno ni dosegljiva.';
+  });
+}
+
+// ── Lestvica: ta teden (od ponedeljka) in vseh časov; vsak učenec enkrat, z najboljšim rezultatom ──
+async function lestvica(zavihek = 'teden') {
+  app.innerHTML = `
+    <div class="vrh"><button class="cip" id="nazaj" aria-label="Nazaj">⬅</button><h1 style="font-size:1.3rem">🏆 Lestvica: Napiši v 1 minuti</h1></div>
+    <div class="plosca"><p class="tiho">⏳ Nalagam …</p></div>`;
+  $('nazaj').onclick = zacetek;
+  const r = await rpc('ang_glagoli_lestvica', { p_student: UCENEC ? UCENEC.id : null, p_seja: UCITELJ ? UCITELJ.seja : null });
+  if (!$('nazaj')) return;
+  if (!r) { app.querySelector('.plosca').innerHTML = '<p class="tiho">Lestvica trenutno ni dosegljiva.</p>'; return; }
+  const izris = z => {
+    const d = r[z] || { top: [] };
+    const kolajna = m => m === 1 ? '🥇' : m === 2 ? '🥈' : m === 3 ? '🥉' : m + '.';
+    app.querySelector('.plosca').innerHTML = `
+      <div class="sklopi" style="margin:0 0 12px">${[['teden', 'Ta teden'], ['vse', 'Vseh časov']].map(([id, ime]) =>
+        `<button class="sklop${id === z ? ' izbran' : ''}" data-z="${id}">${ime}</button>`).join('')}</div>
+      ${d.top.length ? `<ol class="lestvica">${d.top.map(x => `<li class="${x.jaz ? 'jaz' : ''}">
+          <span class="l-mesto">${kolajna(x.mesto)}</span><span class="l-emoji">${esc(x.emoji || '🦉')}</span>
+          <span class="l-ime">${esc(x.ime)}${x.razred ? ` <small>${esc(x.razred)}</small>` : ''}</span><b class="l-tocke">${x.tocke}</b></li>`).join('')}</ol>`
+        : `<p class="tiho">${z === 'teden' ? 'Ta teden še nihče ni tekmoval. Bodi prvi!' : 'Še nihče ni tekmoval.'}</p>`}
+      ${d.jaz && !d.top.some(x => x.jaz) ? `<p class="mesto">Ti: <b>${d.jaz.mesto}. mesto</b> · ${d.jaz.tocke} ${glagolov(d.jaz.tocke)}</p>` : ''}
+      <p class="drobno">${d.igralcev || 0} ${(n => n % 100 === 1 ? 'tekmovalec' : n % 100 === 2 ? 'tekmovalca' : n % 100 === 3 || n % 100 === 4 ? 'tekmovalci' : 'tekmovalcev')(d.igralcev || 0)} · šteje najboljši rezultat vsakega</p>
+      <button class="velik-gumb modri" id="pisi">✍️ Tekmuj</button>`;
+    app.querySelectorAll('[data-z]').forEach(b => b.onclick = () => izris(b.dataset.z));
+    $('pisi').onclick = () => tekmaPisi();
+  };
+  izris(zavihek);
+}
+
 // ── Konec ──
 function konec(o, sekunde, napake, ujeti, najdene) {
   let zvezde, glavno, rekordBesedilo = '', gumbi;
   const nacin = o.namig ? 'namig' : 'brez';
   if (o.minuta) {
     zvezde = ujeti >= 12 ? 3 : ujeti >= 6 ? 2 : ujeti >= 1 ? 1 : 0;
-    const k = 'glagoli_minuta_' + nacin + '_' + o.k.id, prej = +localStorage.getItem(k) || 0;
+    const k = K('glagoli_minuta_' + nacin + '_' + o.k.id), prej = +localStorage.getItem(k) || 0;
     if (ujeti > prej) { localStorage.setItem(k, ujeti); rekordBesedilo = prej ? `🎉 Nov rekord! Prej: ${prej}` : '🎉 Tvoj prvi rekord!'; }
     else rekordBesedilo = `Tvoj rekord: ${prej} ${glagolov(prej)}`;
     rekordBesedilo += ' · 3 zvezdice: 12 glagolov ali več';
@@ -545,6 +732,7 @@ function konec(o, sekunde, napake, ujeti, najdene) {
     gumbi = (naprej ? `<button class="velik-gumb modri" id="naprej">➡ Naprej: ${STOPNJE[s + 1].ikona} ${STOPNJE[s + 1].ime}</button>` : '')
       + `<button class="velik-gumb ${naprej ? 'rumeni' : 'modri'}" id="znova">🔁 Še enkrat</button>`;
   }
+  sinhroniziraj();
   const seznam = [...new Set(najdene)];
   app.innerHTML = `
     <div class="plosca">
@@ -562,6 +750,7 @@ function konec(o, sekunde, napake, ujeti, najdene) {
 }
 
 zacetek();
+sinhroniziraj().then(ok => { if (ok && app.querySelector('.sklop-kartica')) zacetek(); });
 </script>
 
 </body>

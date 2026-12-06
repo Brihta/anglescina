@@ -14,7 +14,14 @@ Zvezdice: mreža 0 napak ⭐⭐⭐, do 2 ⭐⭐; pisanje do 1 ⭐⭐⭐, do 3 �
 Pisanje sprejme druge pravilne oblike (burned, dreamed, learned, smelled, lighted, mowed, gotten; pri be was ali were);
 velike črke, presledki in pika niso pomembni (`DRUGE`, `sprejemljive` v index.html).
 **Vaja dela mojstra!**: koliko družin v 1 minuti (ura med animacijo stoji, napaka −2 s), sklop izbere otrok, tudi »Vsi 102«.
-Napredek in rekordi so zaenkrat samo na napravi (localStorage `glagoli_napredek`, `glagoli_minuta_<namig|brez>_<sklop>`).
+**✍️ Napiši v 1 minuti** (tekmovanje): slovenska beseda → vse tri oblike, vseh 102 premešano; napačen odgovor pokaže pravo
+družino in igra gre takoj naprej. Polja ostanejo ista, fokus se premakne v oddaji (tipkovnica na telefonu ostane odprta).
+**🏆 Lestvica**: ta teden (od ponedeljka) in vseh časov, vsak učenec enkrat z najboljšim rezultatom, ime + razred.
+Vidi jo samo prijavljen učenec ali učitelj. Gost igra, a ne pride na lestvico.
+
+Napredek: na napravi (localStorage `glagoli_napredek`, `glagoli_minuta_<namig|brez>_<sklop>`, `glagoli_pisi`; prijavljen
+učenec ima ključe s pripono `_<id>`, da se otroci na skupni napravi ne pomešajo) in za prijavljenega še v bazi
+(`supabase_glagoli.sql`: `ang_glagoli_shrani` združi, večja vrednost zmaga; `ang_glagoli_tekma`, `ang_glagoli_lestvica`).
 
 - `glagoli.js`: 102 glagola (oblike, pomen, 3 lažne oblike). Lažna oblika ne sme biti prava oblika nobenega glagola
   (tudi ne druga pravilna, npr. learned, burned, hanged, lied, felled, founded).
