@@ -1,7 +1,7 @@
 # Glagolska družina (nepravilni glagoli)
 
 Igra za 7. razred: na mreži 3 × 3 poišči tri oblike nepravilnega glagola med lažnimi oblikami.
-**Tekmovanje** (koliko v 1 minuti; ura med animacijo stoji, napaka −2 s) in **Vadba** (10 družin).
+**Vaja dela mojstra** (koliko v 1 minuti; ura med animacijo stoji, napaka −2 s) in **Vadba** (10 družin).
 Sklopi po 20 glagolov po vrstnem redu šolskega plakata; rekordi so na napravi (localStorage), po sklopu in načinu.
 Naslov: brihta.github.io/anglescina/glagoli/ (s strani še ni povezave).
 

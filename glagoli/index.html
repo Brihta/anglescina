@@ -160,7 +160,7 @@ function zacetek() {
       <p class="drobno" style="margin:0">Ista oblika je lahko na dveh karticah. Vrstni red klikanja ni pomemben.</p>
       <div class="sklopi" role="group" aria-label="Sklop glagolov">${SKLOPI.map(k => `<button class="sklop${k.id === sklop().id ? ' izbran' : ''}" data-sklop="${k.id}">${k.ime}</button>`).join('')}</div>
       <label class="stikalo"><input type="checkbox" id="namig" ${namig ? 'checked' : ''}> Pokaži pomen (namig)</label>
-      <button class="velik-gumb modri" data-minuta="1">⏱ Tekmovanje!</button>
+      <button class="velik-gumb modri" data-minuta="1">⏱ Vaja dela mojstra!</button>
       <button class="velik-gumb rumeni" data-minuta="0">🧩 Vadba: 10 družin, brez naglice</button>
       <p class="drobno" id="rekordi"></p>
       <p class="drobno">102 nepravilna glagola · na računalniku lahko izbiraš tudi s tipkami 1 do 9</p>
