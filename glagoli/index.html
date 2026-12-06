@@ -339,6 +339,9 @@ const sek = s => s.toFixed(1).replace('.', ',');
 
 // Izgovorjava: vnaprej posneti MP3 (glas Emma, Kokoro; ~/Documents/Brihta-glas/posnemi.py),
 // zato vsi otroci na vseh napravah slišijo isti glas. Datoteka zvok/<infinitiv>.mp3.
+// Zvoki in točke iz aplikacije (modul na dnu strani nastavi window.brihtaAng): ding, napaka, zmaga,
+// točke za medaljo in niz dni 🔥 (Nino, 7. 12. 2026: igranje glagolov šteje kot vsaka vaja).
+const ang = (fn, ...a) => { try { window.brihtaAng?.[fn](...a); } catch (e) {} };
 const posnetki = {};
 const nalozi = glagoli => glagoli.forEach(g => { if (!posnetki[g.f[0]]) { const a = new Audio(`zvok/${g.f[0]}.mp3`); a.preload = 'auto'; posnetki[g.f[0]] = a; } });
 let zadnjiPosnetek = null;
@@ -533,7 +536,7 @@ async function igra(o) {
     const ok = o.poVrsti ? besede.every((b, i) => b === cilj.f[i]) : enakaDruzina(besede, cilj);
     if (ok) { await uspeh(); }
     else {
-      napake++; $('napake').textContent = napake;
+      napake++; $('napake').textContent = napake; ang('narobe');
       if (o.poVrsti && enakaDruzina(besede, cilj)) sporocilo('Prava družina, a ne po vrsti! Najprej infinitive.');
       if (minuta) { igralni += KAZEN; kazen(); }
       izbrane.forEach(k => { k.classList.remove('izbrana'); k.classList.add('narobe'); tresi(k); });
@@ -559,7 +562,8 @@ async function igra(o) {
     const sx = r0.left + r0.width / 2, sy = r0.top + r0.height / 2;
     const prave = izbrane, ostale = karte.filter(k => !prave.includes(k));
     prave.forEach(k => { k.classList.remove('izbrana'); k.classList.add('prav'); delete k.dataset.red; });
-    govori(cilj.f);
+    ang('prav'); ang('tocka', 1);
+    setTimeout(() => govori(cilj.f), 300);
     if (!brezGibanja) {
       await cakaj(minuta ? 120 : 220);
       ostale.forEach((k, i) => { const r = k.getBoundingClientRect();
@@ -656,7 +660,8 @@ function pisanje(o) {
       v.parentElement.classList.add(ok ? 'prav' : 'narobe');
       if (!ok) { vse = false; v.parentElement.querySelector('.popravek').textContent = g.f[i]; tresi(v.parentElement); }
     });
-    govori(g.f);
+    if (vse) { ang('prav'); ang('tocka', mojster ? 2 : 1); } else ang('narobe');
+    setTimeout(() => govori(g.f), 300);
     const odziv = $('odziv'), gumb = $('gumb');
     if (vse) {
       resenih++; najdene.push(g); $('ujeti').textContent = resenih;
@@ -732,13 +737,13 @@ function tekmaPisi() {
     if (prazen) { prazen.focus({ preventScroll: true }); if (vnosi.every(v => !v.value.trim())) tresi(prazen.parentElement); return; }
     const ok = vnosi.every(v => pravilno(g, +v.dataset.i, v.value));
     if (ok) {
-      tocke++; $('ujeti').textContent = tocke;
+      tocke++; $('ujeti').textContent = tocke; ang('prav'); ang('tocka', 2);
       $('zbirka').classList.remove('bump'); void $('zbirka').offsetWidth; $('zbirka').classList.add('bump');
       odziv.innerHTML = `<div class="bravo">✓ ${g.f.join(' › ')}</div>`;
     } else {
       napake++; $('napake').textContent = napake; napacni.push(g);
       odziv.innerHTML = `<div class="napacno">✗ ${g.sl}: <b>${g.f.join(' › ')}</b></div>`;
-      govori(g.f);
+      ang('narobe'); setTimeout(() => govori(g.f), 300);
       tresi(form.querySelector('.okna'));
     }
     pokaziPop(odziv.firstChild);
@@ -748,6 +753,7 @@ function tekmaPisi() {
 }
 
 function konecTekme(tocke, napake, napacni) {
+  if (tocke) ang('zmaga');
   const k = K('glagoli_pisi'), prej = +localStorage.getItem(k) || 0;
   let rekord;
   if (tocke > prej) { localStorage.setItem(k, tocke); rekord = prej ? `🎉 Nov rekord! Prej: ${prej}` : '🎉 Tvoj prvi rekord!'; }
@@ -810,6 +816,7 @@ async function lestvica(zavihek = 'teden') {
 
 // ── Konec ──
 function konec(o, sekunde, napake, ujeti, najdene) {
+  if (ujeti) ang('zmaga');
   let zvezde, glavno, rekordBesedilo = '', gumbi;
   const nacin = o.namig ? 'namig' : 'brez';
   if (o.minuta) {
@@ -868,7 +875,7 @@ import * as racun from '../js/racun.js';
 import * as st from '../js/stanje.js';
 import * as dz from '../js/dosezki.js';
 import { esc, medalja } from '../js/ui.js';
-import { jeTiho, nastaviTiho } from '../js/zvok.js';
+import { jeTiho, nastaviTiho, zvok } from '../js/zvok.js';
 const $ = id => document.getElementById(id);
 function glava() {
   const s = st.stanje(), niz = st.nizDni(), r = dz.rang(s.score);
@@ -888,6 +895,11 @@ st.naSpremembo(glava); racun.naSpremembo(glava);
 $('gRacun').addEventListener('click', () => racun.odpri());
 $('gZvok').addEventListener('click', () => { nastaviTiho(!jeTiho()); glava(); });
 glava();
+// Za igro (navaden skript zgoraj): zvoki in točke kot v drugih vajah.
+window.brihtaAng = {
+  prav: () => zvok.prav(), narobe: () => zvok.narobe(), zmaga: () => zvok.zmaga(),
+  tocka: n => { st.dnevnaVaja(); st.dodajTocke(n); glava(); },
+};
 </script>
 </body>
 </html>

@@ -2,6 +2,8 @@
 
 Zgoraj je ista glava kot v aplikaciji (🔥 niz, točke, zvok, račun s prijavo in odjavo): modul na dnu index.html uvozi
 `../js/racun.js`, `stanje.js`, `dosezki.js`; slog glave in okna za prijavo je kopija iz `css/app.css` (polja za pisanje so zato `.polje`, ne `.okno`).
+Igra šteje kot vaja (`window.brihtaAng`): pravilno = ding (`zvok.prav`) in točke za medaljo (mreža in Dopolni 1, Mojster in
+tekmovanje 2), napaka = nizek ton, konec = fanfara; vsaka točka šteje tudi v niz dni 🔥. Emma izgovori družino 0,3 s po dingu.
 
 Pas »🧩 Nepravilni glagoli« na domači strani (ne v razredu, da igrajo tudi 5. in 6. razred).
 Naslov: brihta.github.io/anglescina/glagoli/ (`?vse` odklene vse stopnje, za učitelja).
