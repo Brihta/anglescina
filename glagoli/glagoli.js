@@ -6,7 +6,7 @@
 // glas = besedilo za posnetek, kadar ga model sicer izgovori narobe (read → red, tear → tare).
 const GLAGOLI = [
   { f: ['be', 'was / were', 'been'],              sl: 'biti',                     lazne: ['beed', 'wased', 'wasen'] },
-  { f: ['beat', 'beat', 'beaten'],                sl: 'pretepsti',                lazne: ['beated', 'beet', 'beatten'] },
+  { f: ['beat', 'beat', 'beaten'],                sl: 'premagati, tepsti',        lazne: ['beated', 'beet', 'beatten'] },
   { f: ['become', 'became', 'become'],            sl: 'postati',                  lazne: ['becomed', 'becamed', 'becomen'] },
   { f: ['begin', 'began', 'begun'],               sl: 'začeti',                   lazne: ['beginned', 'begined', 'begon'] },
   { f: ['bet', 'bet', 'bet'],                     sl: 'staviti',                  lazne: ['bat', 'betten', 'bot'] },
