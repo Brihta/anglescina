@@ -1,4 +1,5 @@
-// Krog vprašanj: Kviz, Poslušaj, Črkuj in Moje napake.
+// Krog vprašanj: Kviz, Poslušaj, Slike, Črkuj in Moje napake.
+// Slike (za mlajše, brez branja): sliši angleško besedo in klikne pravo sliko (emoji iz besede/slike.txt).
 // Krog ima do 10 vprašanj; na koncu so zvezdice, točke in besede za vajo.
 import * as st from '../stanje.js';
 import * as dz from '../dosezki.js';
@@ -49,6 +50,57 @@ export function izrisIzbire(el, b, pool, podtip, onOdgovor) {
   $$('.moznost', el).forEach(g => g.addEventListener('click', () => izberiI(+g.dataset.i)));
   return { tipka: k => { if (/^[1-4]$/.test(k) && +k <= moznosti.length) izberiI(+k - 1); } };
 }
+
+// ── Slišiš in klikneš sliko ──
+// Napačne slike: druge besede s sliko (druga slika), najprej iz iste enote. Po odgovoru se pod
+// vsako sliko pokaže angleška beseda, da se otrok uči tudi iz napačnih.
+function napacneSlike(b, pool, n = 3) {
+  const ok = x => x.slika && x.slika !== b.slika && x.en.toLowerCase() !== b.en.toLowerCase();
+  const kand = premesaj(pool.filter(ok)).sort((a, c) => (a.unit === b.unit ? 0 : 1) - (c.unit === b.unit ? 0 : 1));
+  const out = [], videno = new Set([b.slika]);
+  for (const x of kand) {
+    if (videno.has(x.slika)) continue;
+    videno.add(x.slika); out.push(x);
+    if (out.length === n) break;
+  }
+  return out;
+}
+
+function izrisSlik(el, b, pool, onOdgovor) {
+  const moznosti = premesaj([b, ...napacneSlike(b, pool)]);
+  const govor = imaGovor();
+  el.innerHTML = `<div class="vpr-kartica">
+      <div class="vpr-navodilo">${govor ? '👂 Poslušaj in klikni pravo sliko' : '🖼️ Klikni pravo sliko'}</div>
+      ${govor ? `<div class="vpr-poslusaj"><button type="button" class="gumb-zvok velik" data-govori aria-label="Poslušaj">🔊</button>
+        <button type="button" class="gumb-zvok" data-pocasi title="Počasneje" aria-label="Počasneje">🐢</button></div>`
+        : `<div class="vpr-beseda">${esc(prviDel(b.en))}</div>`}
+    </div>
+    <div class="moznosti slike">
+      ${moznosti.map((m, i) => `<button type="button" class="moznost moznost-slika" data-i="${i}" aria-label="Slika ${i + 1}">
+        <span class="moznost-st">${i + 1}</span><span class="slika-emoji">${esc(m.slika)}</span><span class="slika-beseda">${esc(prviDel(m.en))}</span></button>`).join('')}
+    </div>`;
+  $$('[data-govori]', el).forEach(g => g.addEventListener('click', () => govori(b.en)));
+  $('[data-pocasi]', el)?.addEventListener('click', () => govori(b.en, { pocasi: true }));
+  if (govor) setTimeout(() => govori(b.en), 250);
+  let odgovorjeno = false;
+  const izberiI = i => {
+    if (odgovorjeno) return;
+    odgovorjeno = true;
+    const ok = moznosti[i] === b;
+    $('.moznosti', el).classList.add('odkrite');
+    $$('.moznost', el).forEach((g, j) => {
+      g.disabled = true;
+      if (moznosti[j] === b) g.classList.add('prav');
+      else if (j === i) g.classList.add('narobe');
+    });
+    onOdgovor(ok, { pravilno: `${b.slika} ${prviDel(b.en)}` });
+  };
+  $$('.moznost', el).forEach(g => g.addEventListener('click', () => izberiI(+g.dataset.i)));
+  return { tipka: k => { if (/^[1-4]$/.test(k) && +k <= moznosti.length) izberiI(+k - 1); } };
+}
+
+// Koliko besed s (različno) sliko ima nabor: način Slike potrebuje vsaj 4.
+export const steviloSlik = besede => new Set(besede.filter(b => b.slika).map(b => b.slika)).size;
 
 // ── Črkovanje ──
 function izrisPisanja(el, b, onOdgovor) {
@@ -108,6 +160,7 @@ export function zazeni(el, ctx) {
   const { nacin } = ctx;
   let kandidati = brezPodvojenih(ctx.besede);
   if (nacin === 'napake') kandidati = napake(kandidati);
+  if (nacin === 'slike') kandidati = kandidati.filter(b => b.slika);
   if (nacin === 'crkuj' || nacin === 'poslusaj') {
     const brezPovedi = kandidati.filter(b => b.type !== 'sentence');
     if (brezPovedi.length >= 4) kandidati = brezPovedi;
@@ -126,6 +179,10 @@ export function zazeni(el, ctx) {
     $('[data-nazaj]', el).addEventListener('click', ctx.nazaj);
     return pocisti;
   }
+  if (nacin === 'slike' && steviloSlik(kandidati) < 4) {
+    el.innerHTML = `<div class="prazno"><div class="prazno-ikona">🖼️</div><p>V tej temi je premalo besed s sliko. Izberi drugo temo.</p></div>`;
+    return pocisti;
+  }
   if (kandidati.length < 2) {
     el.innerHTML = `<div class="prazno"><div class="prazno-ikona">😕</div><p>Premalo besed. Izberi drugo enoto ali vklopi več vrst besed.</p></div>`;
     return pocisti;
@@ -139,6 +196,7 @@ export function zazeni(el, ctx) {
   const vprasanja = izbrane.map(b => {
     if (nacin === 'kviz') return { b, tip: 'izbira' };
     if (nacin === 'poslusaj') return { b, tip: 'slisi' };
+    if (nacin === 'slike') return { b, tip: 'slika' };
     if (nacin === 'crkuj') return { b, tip: 'pisi' };
     const box = st.zapis(b.key)?.box || 0;   // napake: težje, ko besedo že bolje poznaš
     if (box >= 2 && b.type !== 'sentence') return { b, tip: 'pisi' };
@@ -172,7 +230,8 @@ export function zazeni(el, ctx) {
     pike.forEach((p, k) => p.classList.toggle('zdaj', k === i));
     const { b, tip } = vprasanja[i];
     const cb = (ok, info) => odgovor(ok, info);
-    aktivno = tip === 'pisi' ? izrisPisanja(vpr, b, cb) : izrisIzbire(vpr, b, ctx.pool, tip, cb);
+    aktivno = tip === 'pisi' ? izrisPisanja(vpr, b, cb) : tip === 'slika' ? izrisSlik(vpr, b, ctx.pool, cb)
+      : izrisIzbire(vpr, b, ctx.pool, tip, cb);
     vpr.classList.remove('nov'); void vpr.offsetWidth; vpr.classList.add('nov');
   }
 
@@ -189,7 +248,7 @@ export function zazeni(el, ctx) {
       st.dodajTocke(dobil);
       zvok.prav();
       if (tip === 'pisi') povecaj('crkuj');
-      if (tip === 'slisi') povecaj('poslusaj');
+      if (tip === 'slisi' || tip === 'slika') povecaj('poslusaj');
       if (prej < st.ZNAM && zdaj >= st.ZNAM) znaneNove.push(b);
     } else {
       niz = 0; zgresene.push(b);

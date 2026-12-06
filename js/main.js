@@ -24,6 +24,7 @@ export const NACINI = [
   { id: 'kartice',  ime: 'Kartice',  ikona: '🃏', opis: 'Spoznaj nove besede',     barva: '#2f6fed', modul: kartice },
   { id: 'kviz',     ime: 'Kviz',     ikona: '🎯', opis: 'Izberi pravi prevod',     barva: '#7c3aed', modul: krog },
   { id: 'poslusaj', ime: 'Poslušaj', ikona: '👂', opis: 'Slišiš in izbereš',       barva: '#0ea5a4', modul: krog, govor: true },
+  { id: 'slike',    ime: 'Slike',    ikona: '🖼️', opis: 'Slišiš in klikneš sliko', barva: '#0284c7', modul: krog, slike: true },
   { id: 'crkuj',    ime: 'Črkuj',    ikona: '✍️', opis: 'Napiši po angleško',      barva: '#e5484d', modul: krog },
   { id: 'spajanje', ime: 'Spajanje', ikona: '🧩', opis: 'Poveži pare',             barva: '#f59e0b', modul: spajanje },
   { id: 'spomin',   ime: 'Spomin',   ikona: '🧠', opis: 'Poišči skrite pare',      barva: '#db2777', modul: spomin },
@@ -142,6 +143,7 @@ async function enota(id) {
   const vse = brezPodvojenih(await podatki.besede(id));
   const z = st.znanje(vse);
   const stNapak = napake(vse).length;
+  const imaSlike = krog.steviloSlik(vse) >= 4;
   const v = vrste();
   app.innerHTML = `
     <div class="naslov-vrstica"><a class="gumb-krog" href="${n.tema ? `#/e/${encodeURIComponent(n.tema)}` : `#/r/${encodeURIComponent(n.skupina)}`}" aria-label="Nazaj">⬅️</a><h1>${esc(n.emoji)} ${esc(n.ime)}</h1></div>
@@ -152,7 +154,7 @@ async function enota(id) {
       <div class="legenda"><span><i class="pika znam"></i>🧠 Znam <b>${z.znam}</b></span><span><i class="pika ucim"></i>🌱 Učim se <b>${z.ucim}</b></span><span><i class="pika novo"></i>✨ Novo <b>${z.novo}</b></span></div>
     </div>
     <h2 class="podnaslov">Kaj bomo delali?</h2>
-    <div class="nacini">${NACINI.filter(m => m.id !== 'napake' || stNapak).filter(m => !m.govor || imaGovor()).map(m => `
+    <div class="nacini">${NACINI.filter(m => m.id !== 'napake' || stNapak).filter(m => !m.govor || imaGovor()).filter(m => !m.slike || imaSlike).map(m => `
       <a class="nacin" href="#/e/${encodeURIComponent(id)}/${m.id}" style="--barva:${m.barva}">
         <span class="nacin-ikona">${m.ikona}</span>
         <span class="nacin-ime">${m.ime}${m.id === 'napake' ? ` <span class="stevec">${stNapak}</span>` : ''}</span>

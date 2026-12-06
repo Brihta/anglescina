@@ -204,6 +204,12 @@ a { color: var(--accent-ink); }
 .moznost.prav .moznost-st { background: var(--good); color: #fff; }
 .moznost.narobe { border-color: var(--bad); background: var(--bad-bg); box-shadow: 0 4px 0 #fda4af; animation: tresi .35s; }
 .moznost:disabled { cursor: default; }
+.moznosti.slike, .moznosti.slike.dolge { grid-template-columns: 1fr 1fr; }
+.moznost-slika { flex-direction: column; justify-content: center; position: relative; min-height: 140px; gap: 4px; }
+.moznost-slika .moznost-st { position: absolute; top: 8px; left: 8px; }
+.slika-emoji { font-size: clamp(3.6rem, 14vw, 5rem); line-height: 1.1; }
+.slika-beseda { font-weight: 900; font-size: 1.05rem; visibility: hidden; }
+.moznosti.odkrite .slika-beseda { visibility: visible; }
 @keyframes poskok { 50% { transform: scale(1.04); } }
 @keyframes tresi { 25% { transform: translateX(-6px); } 75% { transform: translateX(6px); } }
 .odziv { min-height: 0; }
@@ -385,6 +391,8 @@ a { color: var(--accent-ink); }
   .nacin-ikona, .enota-emoji { width: 50px; height: 50px; font-size: 1.6rem; }
   .igralna { padding: 14px; }
   .moznosti { grid-template-columns: 1fr; }
+  .moznosti.slike { grid-template-columns: 1fr 1fr; }
+  .moznost-slika { min-height: 120px; }
   .spajanje { grid-template-columns: repeat(3, 1fr); gap: 7px; }
   .ploscica { min-height: 64px; font-size: .85rem; }
   .spomin { grid-template-columns: repeat(4, 1fr); gap: 6px; }

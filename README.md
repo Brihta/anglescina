@@ -7,13 +7,14 @@ Vadnica angleških besed za učence od 1. do 9. razreda. Domov → razred → te
 | 🃏 Kartice | runde po 10 kartic, obrni, poslušaj, »Znam« / »Še vadim«; na koncu »Še 10« ali »Preveri v kvizu« |
 | 🎯 Kviz | izberi pravi prevod (SLO → EN ali EN → SLO) |
 | 👂 Poslušaj | sliši angleško besedo (britanski glas) in izbere zapis |
+| 🖼️ Slike | sliši angleško besedo in klikne pravo izmed 4 slik (za mlajše, brez branja); po odgovoru se pod slikami pokažejo besede. Samo v temah z vsaj 4 besedami s sliko |
 | ✍️ Črkuj | napiše angleško besedo; namig doda naslednjo črko |
 | 🧩 Spajanje | vse ploščice odkrite, poveži pare |
 | 🧠 Spomin | skrite karte, poišči pare (najboljši rezultat ostane na napravi) |
 | ⏱️ Tekma | pet ravni (medalje), ura teče |
 | 🔁 Moje napake | besede, ki jih je zgrešil; vsak krog težje (izbira → poslušanje → pisanje) |
 
-Kviz, Poslušaj, Črkuj in Napake so krogi do 10 vprašanj z zvezdicami na koncu.
+Kviz, Poslušaj, Slike, Črkuj in Napake so krogi do 10 vprašanj z zvezdicami na koncu.
 
 **Napredek po besedah** (Leitnerjeve škatle, `js/stanje.js`): pravilen odgovor → škatla +1, napačen → 0.
 Škatla 3 ali več = »znam«. Napake so besede, ki jih je zgrešil in jih še ne zna; izginejo, ko jih
