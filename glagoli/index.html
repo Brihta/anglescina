@@ -159,14 +159,14 @@ function zacetek() {
       <div class="primer"><div class="karta">buy</div><div class="karta">bought</div><div class="karta">bought</div></div>
       <p class="drobno" style="margin:0">Ista oblika je lahko na dveh karticah. Vrstni red klikanja ni pomemben.</p>
       <label class="stikalo"><input type="checkbox" id="namig" ${namig ? 'checked' : ''}> Pokaži pomen (namig)</label>
-      <button class="velik-gumb modri" data-minuta="1">⏱ Izziv: koliko družin v 60 sekundah?</button>
+      <button class="velik-gumb modri" data-minuta="1">⏱ Izziv: koliko nepravilnih glagolov prepoznaš v 1 minuti?</button>
       <button class="velik-gumb rumeni" data-minuta="0">🧩 Vadba: 10 družin, brez naglice</button>
       <p class="drobno" id="rekordi"></p>
       <p class="drobno">Prototip · 10 glagolov · na računalniku lahko izbiraš tudi s tipkami 1 do 9</p>
     </div>`;
   const cb = document.getElementById('namig');
   const rek = () => { const r = +localStorage.getItem('glagoli_minuta_' + (cb.checked ? 'namig' : 'brez')) || 0;
-    document.getElementById('rekordi').textContent = r ? `🏅 Tvoj rekord v izzivu ${cb.checked ? 'z namigom' : 'brez namiga'}: ${r} družin` : ''; };
+    document.getElementById('rekordi').textContent = r ? `🏅 Tvoj rekord v izzivu ${cb.checked ? 'z namigom' : 'brez namiga'}: ${r} ${glagolov(r)} v 1 minuti` : ''; };
   cb.onchange = () => { localStorage.setItem('glagoli_namig', cb.checked ? '1' : '0'); rek(); };
   rek();
   app.querySelectorAll('[data-minuta]').forEach(b => b.onclick = () => igra(cb.checked, b.dataset.minuta === '1'));
@@ -176,6 +176,8 @@ function zacetek() {
 // Vadba: 10 različnih družin, ura teče naprej. Izziv: 60 s, glagoli se ponavljajo v premešanem vrstnem redu.
 // Med animacijo uspeha ura stoji (šteje samo iskanje). Napaka v izzivu vzame 2 s.
 const MINUTA = 60, KAZEN = 2;
+// 1 nepravilen glagol, 2 nepravilna glagola, 3 nepravilni glagoli, 5 nepravilnih glagolov
+const glagolov = n => { const m = n % 100; return m === 1 ? 'nepravilen glagol' : m === 2 ? 'nepravilna glagola' : m === 3 || m === 4 ? 'nepravilni glagoli' : 'nepravilnih glagolov'; };
 async function igra(zNamigom, minuta) {
   let napake = 0, ujeti = 0, zaklenjeno = false, izbrane = [], pavza = false, igralni = 0, zadnji = performance.now(), konecIgre = false;
   const najdene = [];
@@ -318,8 +320,8 @@ function konec(zNamigom, minuta, sekunde, napake, ujeti, najdene) {
     zvezde = ujeti >= 12 ? 3 : ujeti >= 6 ? 2 : ujeti >= 1 ? 1 : 0;
     const k = 'glagoli_minuta_' + nacin, prej = +localStorage.getItem(k) || 0;
     if (ujeti > prej) { localStorage.setItem(k, ujeti); rekordBesedilo = prej ? `🎉 Nov rekord! Prej: ${prej}` : '🎉 Tvoj prvi rekord!'; }
-    else rekordBesedilo = `Tvoj rekord: ${prej} družin`;
-    glavno = `<div class="stevec">${ujeti}</div><p style="margin:0;font-weight:800">${ujeti === 1 ? 'družina' : ujeti === 2 ? 'družini' : ujeti <= 4 ? 'družine' : 'družin'} v 60 sekundah · ❌ ${napake}</p>`;
+    else rekordBesedilo = `Tvoj rekord: ${prej} ${glagolov(prej)}`;
+    glavno = `<div class="stevec">${ujeti}</div><p style="margin:0;font-weight:800">${glagolov(ujeti)} v 1 minuti · ❌ ${napake}</p>`;
   } else {
     zvezde = napake === 0 && sekunde < 60 ? 3 : napake <= 2 && sekunde < 120 ? 2 : 1;
     const k = 'glagoli_rekord_' + nacin, prej = +localStorage.getItem(k) || 0;
@@ -333,7 +335,7 @@ function konec(zNamigom, minuta, sekunde, napake, ujeti, najdene) {
       <div style="font-size:3rem">${minuta ? '⏱' : '🏆'}</div>
       ${glavno}
       <div class="zvezde">${'⭐'.repeat(zvezde)}${'☆'.repeat(3 - zvezde)}</div>
-      <p class="drobno" style="margin:0">${rekordBesedilo}${minuta ? ' · 3 zvezdice: 12 družin ali več' : ' · 3 zvezdice: brez napak in pod 60 s'}</p>
+      <p class="drobno" style="margin:0">${rekordBesedilo}${minuta ? ' · 3 zvezdice: 12 glagolov ali več' : ' · 3 zvezdice: brez napak in pod 60 s'}</p>
       <div class="seznam">${seznam.map(g => `<div><b>${g.f.join(' › ')}</b><span class="tiho">${g.sl}</span></div>`).join('')}</div>
       <button class="velik-gumb modri" id="znova">🔁 Še enkrat</button>
       <button class="velik-gumb rumeni" id="domov">🏠 Začetek</button>
