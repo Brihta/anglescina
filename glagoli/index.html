@@ -375,7 +375,8 @@ const DRUGE = { burnt: ['burned'], dreamt: ['dreamed'], learnt: ['learned'], sme
 const norm = s => s.toLowerCase().replace(/[’`]/g, "'").replace(/\s*\/\s*/g, '/').replace(/\s+/g, ' ').trim().replace(/[.!]+$/, '').trim();
 function sprejemljive(g, i) {
   const o = g.f[i];
-  if (o === 'was / were') return ['was', 'were', 'was/were', 'were/was', 'was or were', 'were or was'];
+  // was / were: sprejmi eno ali obe obliki, ločeni s / , presledkom, »or« ali »and« (»was were« je pravilno; Nino, 6. 12. 2026)
+  if (o === 'was / were') return ['was', 'were', ...['/', ' ', ', ', ',', ' or ', ' and '].flatMap(l => ['was' + l + 'were', 'were' + l + 'was'])];
   const s = [o, ...(DRUGE[o] || [])];
   if (g.f[0] === 'get' && i === 2) s.push('gotten');
   return s.map(norm);
