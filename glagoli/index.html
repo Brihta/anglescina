@@ -1,0 +1,349 @@
+<!DOCTYPE html>
+<html lang="sl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Glagolska družina · Brihta Angleščina</title>
+<link rel="stylesheet" href="../pisave/nunito.css">
+<style>
+:root {
+  --bg: #fff8ef; --surface: #fff; --ink: #1f2340; --muted: #6b6f8a; --line: #efe6d8;
+  --accent: #2f6fed; --accent-ink: #1d4fc4; --good: #16a34a; --good-bg: #dcfce7;
+  --bad: #e11d48; --bad-bg: #ffe4e6; --sun: #ffb020;
+  --shadow: 0 1px 2px rgba(31,35,64,.05), 0 10px 30px -14px rgba(31,35,64,.28);
+}
+* { box-sizing: border-box; }
+html, body { margin: 0; min-height: 100vh; }
+body { font-family: 'Nunito', system-ui, sans-serif; color: var(--ink); background: var(--bg); font-size: 17px;
+  background-image: radial-gradient(circle at 8% 12%, rgba(47,111,237,.07) 0 140px, transparent 141px),
+    radial-gradient(circle at 92% 30%, rgba(229,72,77,.06) 0 120px, transparent 121px),
+    radial-gradient(circle at 15% 85%, rgba(255,176,32,.08) 0 160px, transparent 161px);
+  background-attachment: fixed; -webkit-tap-highlight-color: transparent; }
+button { font: inherit; color: inherit; cursor: pointer; }
+main { max-width: 560px; margin: 0 auto; padding: 14px 14px 30px; }
+h1 { font-weight: 900; margin: 0; font-size: 1.6rem; }
+.tiho { color: var(--muted); }
+
+/* Zgornja vrstica */
+.vrh { display: flex; align-items: center; gap: 10px; margin-bottom: 10px; }
+.vrh .cip { background: var(--surface); border: 2px solid var(--line); border-radius: 99px; padding: 4px 12px; font-weight: 800; font-size: .95rem; box-shadow: var(--shadow); }
+.vrh .razmik { flex: 1; }
+#zbirka { position: relative; }
+#zbirka.bump { animation: bump .45s ease; }
+@keyframes bump { 40% { transform: scale(1.25); } }
+.pike { display: flex; gap: 5px; justify-content: center; margin: 4px 0 12px; }
+.pike i { width: 10px; height: 10px; border-radius: 50%; background: var(--line); transition: background .3s, transform .3s; }
+.pike i.ok { background: var(--good); }
+.pike i.zdaj { background: var(--sun); transform: scale(1.3); }
+
+/* Namig: kaj iščemo (dobro viden pas nad mrežo) */
+.namig { display: flex; align-items: center; justify-content: center; gap: 12px; margin: 0 0 14px;
+  background: var(--accent); color: #fff; border-radius: 20px; padding: 10px 16px; box-shadow: 0 10px 24px -12px rgba(47,111,237,.7); }
+.namig .lupa { font-size: 1.9rem; line-height: 1; }
+.namig .n1 { font-size: .85rem; font-weight: 800; opacity: .85; line-height: 1.1; }
+.namig .n2 { font-size: clamp(1.7rem, 7vw, 2.2rem); font-weight: 900; line-height: 1.05; }
+.namig.brez { background: #fff4dc; color: var(--ink); border: 2px solid var(--sun); box-shadow: none; }
+.namig.brez .n2 { font-size: 1.3rem; }
+
+/* Mreža */
+.mreza-ovoj { position: relative; }
+.mreza { display: grid; grid-template-columns: repeat(3, 1fr); gap: 10px; }
+.karta { aspect-ratio: 1.35; border: 3px solid var(--line); background: var(--surface); border-radius: 18px;
+  font-weight: 900; font-size: clamp(1.05rem, 4.6vw, 1.45rem); box-shadow: var(--shadow);
+  display: flex; align-items: center; justify-content: center; padding: 4px; position: relative;
+  transition: transform .15s, border-color .15s, background .15s; user-select: none; }
+.karta:hover { border-color: #c9d6f5; }
+.karta .st { position: absolute; top: 5px; left: 9px; font-size: .7rem; color: #b9b3a6; font-weight: 800; }
+.karta.izbrana { border-color: var(--accent); background: #eaf1ff; transform: translateY(-4px) scale(1.04); }
+.karta.prav { border-color: var(--good); background: var(--good-bg); }
+.karta.narobe { border-color: var(--bad); background: var(--bad-bg); }
+
+/* Družinska kartica */
+.druzina { position: absolute; left: 50%; top: 50%; transform: translate(-50%, -50%); z-index: 5;
+  background: linear-gradient(160deg, #fff 0%, #fff4dc 100%); border: 3px solid var(--sun); border-radius: 22px;
+  padding: 14px 20px; text-align: center; box-shadow: 0 20px 40px -14px rgba(31,35,64,.45); white-space: nowrap; }
+.druzina .oblike { font-size: clamp(1.2rem, 5.5vw, 1.7rem); font-weight: 900; }
+.druzina .oblike span { color: var(--sun); margin: 0 6px; }
+.druzina .pomen { color: var(--muted); font-weight: 800; margin-top: 2px; }
+.druzina .oznake { display: flex; justify-content: space-around; font-size: .7rem; color: #a59d8c; font-weight: 800; text-transform: uppercase; letter-spacing: .04em; }
+
+/* Zasloni */
+.plosca { background: var(--surface); border: 2px solid var(--line); border-radius: 26px; padding: 22px; box-shadow: var(--shadow); text-align: center; }
+.velik-gumb { display: block; width: 100%; border: none; border-radius: 18px; padding: 15px; font-weight: 900; font-size: 1.15rem; margin-top: 10px; box-shadow: var(--shadow); }
+.velik-gumb.modri { background: var(--accent); color: #fff; }
+.velik-gumb.rumeni { background: #fff4dc; border: 2px solid var(--sun); }
+.zvezde { font-size: 2.6rem; letter-spacing: 6px; margin: 6px 0; }
+.seznam { text-align: left; margin: 12px auto 0; max-width: 360px; font-size: .95rem; }
+.seznam div { display: flex; justify-content: space-between; border-bottom: 1px dashed var(--line); padding: 3px 0; }
+.seznam b { font-weight: 900; }
+.primer { display: flex; gap: 6px; justify-content: center; margin: 14px 0 6px; }
+.primer .karta { width: 86px; font-size: 1.05rem; aspect-ratio: 1.3; }
+.drobno { font-size: .85rem; color: var(--muted); }
+.stikalo { display: inline-flex; gap: 8px; align-items: center; font-weight: 800; margin: 12px 0 0; cursor: pointer; }
+.stikalo input { width: 20px; height: 20px; accent-color: var(--accent); }
+.trak { height: 8px; background: var(--line); border-radius: 99px; overflow: hidden; margin: 2px 0 12px; }
+.trak i { display: block; height: 100%; width: 100%; background: linear-gradient(90deg, var(--good), var(--sun)); transition: width .1s linear; }
+#ura.malo { color: var(--bad); border-color: var(--bad); }
+.minus { position: fixed; z-index: 20; color: var(--bad); font-weight: 900; pointer-events: none; }
+.stevec { font-size: 4.2rem; font-weight: 900; color: var(--accent-ink); line-height: 1; }
+</style>
+</head>
+<body>
+<main id="app"></main>
+
+<script>
+// Prototip: »Glagolska družina« (mehanika v slogu Kakoome). 10 glagolov, en sklop.
+// Vsak glagol: tri prave oblike, pomen, napačne oblike (tipične napake učencev).
+const GLAGOLI = [
+  { f: ['go', 'went', 'gone'],          sl: 'iti',       lazne: ['goed', 'wented', 'goned'] },
+  { f: ['do', 'did', 'done'],           sl: 'narediti',  lazne: ['doed', 'dided', 'doned'] },
+  { f: ['see', 'saw', 'seen'],          sl: 'videti',    lazne: ['seed', 'sawn', 'seened'] },
+  { f: ['buy', 'bought', 'bought'],     sl: 'kupiti',    lazne: ['buyed', 'boughten', 'buyt'] },
+  { f: ['bring', 'brought', 'brought'], sl: 'prinesti',  lazne: ['bringed', 'brang', 'brung'] },
+  { f: ['think', 'thought', 'thought'], sl: 'misliti',   lazne: ['thinked', 'thank', 'thunk'] },
+  { f: ['sing', 'sang', 'sung'],        sl: 'peti',      lazne: ['singed', 'sunged', 'songed'] },
+  { f: ['drink', 'drank', 'drunk'],     sl: 'piti',      lazne: ['drinked', 'dranked', 'drinken'] },
+  { f: ['break', 'broke', 'broken'],    sl: 'zlomiti',   lazne: ['breaked', 'broked', 'brake'] },
+  { f: ['cut', 'cut', 'cut'],           sl: 'rezati',    lazne: ['cutted', 'cuted', 'cutten'] },
+];
+
+const app = document.getElementById('app');
+const mesaj = a => { a = a.slice(); for (let i = a.length - 1; i > 0; i--) { const j = Math.random() * (i + 1) | 0; [a[i], a[j]] = [a[j], a[i]]; } return a; };
+const cakaj = ms => new Promise(r => setTimeout(r, ms));
+const brezGibanja = matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+// Izgovorjava: vnaprej posneti MP3 (glas Emma, Kokoro; ~/Documents/Brihta-glas/posnemi.py),
+// zato vsi otroci na vseh napravah slišijo isti glas. Datoteka zvok/<infinitiv>.mp3.
+const posnetki = {};
+GLAGOLI.forEach(g => { const a = new Audio(`zvok/${g.f[0]}.mp3`); a.preload = 'auto'; posnetki[g.f[0]] = a; });
+let zadnjiPosnetek = null;
+function govori(oblike) {
+  try {
+    if (zadnjiPosnetek) { zadnjiPosnetek.pause(); zadnjiPosnetek.currentTime = 0; }
+    const a = posnetki[oblike[0]];
+    if (!a) return;
+    zadnjiPosnetek = a; a.currentTime = 0;
+    a.play().catch(() => {});
+  } catch (e) {}
+}
+
+// Mreža 3 × 3: prava družina (3) + 3 napačne oblike tega glagola + 3 oblike drugih glagolov.
+// Preveri, da je na mreži samo ena prava trojka.
+function sestaviMrezo(cilj) {
+  for (;;) {
+    const drugi = mesaj(GLAGOLI.filter(g => g !== cilj)).slice(0, 3).map(g => g.f[Math.random() * 3 | 0]);
+    const karte = [...cilj.f, ...cilj.lazne, ...drugi];
+    if (steviloTrojk(karte) === 1) return mesaj(karte);
+  }
+}
+function steviloTrojk(karte) {
+  let n = 0;
+  for (const g of GLAGOLI) {
+    const ostane = karte.slice(); let ok = true;
+    for (const o of g.f) { const i = ostane.indexOf(o); if (i < 0) { ok = false; break; } ostane.splice(i, 1); }
+    if (ok) n++;
+  }
+  return n;
+}
+const enakaDruzina = (izbrane, cilj) => izbrane.slice().sort().join('|') === cilj.f.slice().sort().join('|');
+
+// ── Začetni zaslon ──
+function zacetek() {
+  const namig = localStorage.getItem('glagoli_namig') !== '0';
+  app.innerHTML = `
+    <div class="plosca">
+      <div style="font-size:3rem">🧩</div>
+      <h1>Glagolska družina</h1>
+      <p class="tiho" style="margin:6px 0 0">Vsak nepravilni glagol ima tri oblike. Na mreži poišči
+        <b>tri kartice, ki so ena družina</b>, čim hitreje. Pazi na vsiljivce!</p>
+      <div class="primer"><div class="karta">buy</div><div class="karta">bought</div><div class="karta">bought</div></div>
+      <p class="drobno" style="margin:0">Ista oblika je lahko na dveh karticah. Vrstni red klikanja ni pomemben.</p>
+      <label class="stikalo"><input type="checkbox" id="namig" ${namig ? 'checked' : ''}> Pokaži pomen (namig)</label>
+      <button class="velik-gumb modri" data-minuta="1">⏱ Izziv: koliko družin v 60 sekundah?</button>
+      <button class="velik-gumb rumeni" data-minuta="0">🧩 Vadba: 10 družin, brez naglice</button>
+      <p class="drobno" id="rekordi"></p>
+      <p class="drobno">Prototip · 10 glagolov · na računalniku lahko izbiraš tudi s tipkami 1 do 9</p>
+    </div>`;
+  const cb = document.getElementById('namig');
+  const rek = () => { const r = +localStorage.getItem('glagoli_minuta_' + (cb.checked ? 'namig' : 'brez')) || 0;
+    document.getElementById('rekordi').textContent = r ? `🏅 Tvoj rekord v izzivu ${cb.checked ? 'z namigom' : 'brez namiga'}: ${r} družin` : ''; };
+  cb.onchange = () => { localStorage.setItem('glagoli_namig', cb.checked ? '1' : '0'); rek(); };
+  rek();
+  app.querySelectorAll('[data-minuta]').forEach(b => b.onclick = () => igra(cb.checked, b.dataset.minuta === '1'));
+}
+
+// ── Igra ──
+// Vadba: 10 različnih družin, ura teče naprej. Izziv: 60 s, glagoli se ponavljajo v premešanem vrstnem redu.
+// Med animacijo uspeha ura stoji (šteje samo iskanje). Napaka v izzivu vzame 2 s.
+const MINUTA = 60, KAZEN = 2;
+async function igra(zNamigom, minuta) {
+  let napake = 0, ujeti = 0, zaklenjeno = false, izbrane = [], pavza = false, igralni = 0, zadnji = performance.now(), konecIgre = false;
+  const najdene = [];
+  let vreca = [];
+  const naslednji = prejsnji => {
+    if (!minuta) return vrsta[ujeti];
+    if (!vreca.length) { vreca = mesaj(GLAGOLI); if (vreca[0] === prejsnji) vreca.push(vreca.shift()); }
+    return vreca.shift();
+  };
+  const vrsta = mesaj(GLAGOLI);
+
+  app.innerHTML = `
+    <div class="vrh">
+      <button class="cip" id="nazaj" aria-label="Nazaj">⬅</button>
+      <span class="cip" id="ura">⏱ <span id="cas">${minuta ? MINUTA : '0,0'}</span> s</span>
+      <span class="razmik"></span>
+      <span class="cip">❌ <span id="napake">0</span></span>
+      <span class="cip" id="zbirka">🧩 <span id="ujeti">0</span>${minuta ? '' : '/' + vrsta.length}</span>
+    </div>
+    ${minuta ? '<div class="trak"><i id="trak"></i></div>' : `<div class="pike">${vrsta.map(() => '<i></i>').join('')}</div>`}
+    <div class="namig" id="namig"></div>
+    <div class="mreza-ovoj"><div class="mreza" id="mreza"></div></div>`;
+  const $ = id => document.getElementById(id);
+  const ustavi = () => { clearInterval(ura); document.onkeydown = null; };
+  $('nazaj').onclick = () => { ustavi(); zacetek(); };
+  const ura = setInterval(() => {
+    const zdaj = performance.now();
+    if (!pavza) igralni += (zdaj - zadnji) / 1000;
+    zadnji = zdaj;
+    if (minuta) {
+      const ostane = Math.max(0, MINUTA - igralni);
+      $('cas').textContent = Math.ceil(ostane);
+      $('trak').style.width = (ostane / MINUTA * 100) + '%';
+      $('ura').classList.toggle('malo', ostane <= 10);
+      if (ostane <= 0 && !pavza && !konecIgre) { konecIgre = true; ustavi(); konec(zNamigom, minuta, igralni, napake, ujeti, najdene); }
+    } else $('cas').textContent = igralni.toFixed(1).replace('.', ',');
+  }, 100);
+  const pike = [...app.querySelectorAll('.pike i')];
+
+  let cilj, karte;
+  function narisi(prihod) {
+    cilj = naslednji(cilj);
+    pike.forEach((p, i) => p.className = i < ujeti ? 'ok' : i === ujeti ? 'zdaj' : '');
+    const n = $('namig');
+    n.className = 'namig' + (zNamigom ? '' : ' brez');
+    n.innerHTML = zNamigom
+      ? `<span class="lupa">🔍</span><div><div class="n1">Poišči družino glagola</div><div class="n2">${cilj.sl}</div></div>`
+      : `<span class="lupa">🔍</span><div><div class="n2">Poišči družino!</div></div>`;
+    if (prihod && !brezGibanja) n.animate([{ transform: 'scale(.85)', opacity: .3 }, { transform: 'scale(1.06)', opacity: 1, offset: .6 }, { transform: 'scale(1)' }], { duration: 380, easing: 'ease-out' });
+    const besede = sestaviMrezo(cilj);
+    $('mreza').innerHTML = besede.map((b, i) => `<button class="karta" data-i="${i}"><span class="st">${i + 1}</span>${b}</button>`).join('');
+    karte = [...$('mreza').children];
+    karte.forEach(k => k.onclick = () => izberi(k));
+    izbrane = [];
+    if (prihod && !brezGibanja) karte.forEach((k, i) => k.animate(
+      [{ transform: 'scale(0) rotate(-8deg)', opacity: 0 }, { transform: 'scale(1.08)', opacity: 1, offset: .7 }, { transform: 'scale(1)' }],
+      { duration: 380, delay: i * 45, easing: 'ease-out', fill: 'backwards' }));
+  }
+
+  function izberi(k) {
+    if (zaklenjeno || konecIgre) return;
+    if (izbrane.includes(k)) { izbrane = izbrane.filter(x => x !== k); k.classList.remove('izbrana'); return; }
+    izbrane.push(k); k.classList.add('izbrana');
+    if (izbrane.length === 3) preveri();
+  }
+
+  async function preveri() {
+    zaklenjeno = true;
+    const besede = izbrane.map(k => k.lastChild.textContent);
+    if (enakaDruzina(besede, cilj)) { await uspeh(); }
+    else {
+      napake++; $('napake').textContent = napake;
+      if (minuta) { igralni += KAZEN; kazen(); }
+      izbrane.forEach(k => { k.classList.remove('izbrana'); k.classList.add('narobe');
+        k.animate([{ transform: 'translateX(0)' }, { transform: 'translateX(-7px)' }, { transform: 'translateX(7px)' }, { transform: 'translateX(-4px)' }, { transform: 'translateX(0)' }], { duration: 340 }); });
+      await cakaj(420);
+      izbrane.forEach(k => k.classList.remove('narobe'));
+      izbrane = [];
+    }
+    zaklenjeno = false;
+  }
+
+  function kazen() {
+    const u = $('ura'), r = u.getBoundingClientRect(), m = document.createElement('div');
+    m.className = 'minus'; m.textContent = `−${KAZEN} s`;
+    m.style.left = (r.left + r.width / 2) + 'px'; m.style.top = (r.bottom + 4) + 'px';
+    document.body.appendChild(m);
+    m.animate([{ transform: 'translate(-50%,0)', opacity: 1 }, { transform: 'translate(-50%,18px)', opacity: 0 }], { duration: 800, easing: 'ease-out' }).finished.then(() => m.remove());
+  }
+
+  async function uspeh() {
+    pavza = true;
+    const ovoj = app.querySelector('.mreza-ovoj');
+    const o = ovoj.getBoundingClientRect();
+    const sx = o.left + o.width / 2, sy = o.top + o.height / 2;
+    const prave = izbrane, ostale = karte.filter(k => !prave.includes(k));
+    prave.forEach(k => { k.classList.remove('izbrana'); k.classList.add('prav'); });
+    govori(cilj.f);
+    if (!brezGibanja) {
+      await cakaj(minuta ? 120 : 220);
+      ostale.forEach((k, i) => { const r = k.getBoundingClientRect();
+        k.animate([{ transform: 'none', opacity: 1 },
+          { transform: `translate(${(sx - r.left - r.width / 2) * .6}px, ${(sy - r.top - r.height / 2) * .6}px) scale(0) rotate(${i % 2 ? 25 : -25}deg)`, opacity: 0 }],
+          { duration: 380, delay: i * 25, easing: 'cubic-bezier(.5,0,.75,0)', fill: 'forwards' }); });
+      await Promise.all(prave.map((k, i) => { const r = k.getBoundingClientRect();
+        return k.animate([{ transform: 'none' },
+          { transform: `translate(${sx - r.left - r.width / 2 + (i - 1) * 8}px, ${sy - r.top - r.height / 2 + (i - 1) * 6}px) scale(.9) rotate(${(i - 1) * 6}deg)` }],
+          { duration: 460, delay: 100 + i * 60, easing: 'cubic-bezier(.3,1.3,.5,1)', fill: 'forwards' }).finished; }));
+      prave.forEach(k => k.animate([{ opacity: 1 }, { opacity: 0 }], { duration: 150, fill: 'forwards' }));
+    }
+    const d = document.createElement('div');
+    d.className = 'druzina';
+    d.innerHTML = `<div class="oblike">${cilj.f[0]}<span>›</span>${cilj.f[1]}<span>›</span>${cilj.f[2]}</div>
+      <div class="pomen">${cilj.sl}</div>`;
+    ovoj.appendChild(d);
+    if (!brezGibanja) await d.animate([{ transform: 'translate(-50%,-50%) scale(.3)', opacity: 0 }, { transform: 'translate(-50%,-50%) scale(1.12)', opacity: 1, offset: .65 }, { transform: 'translate(-50%,-50%) scale(1)' }],
+      { duration: 380, easing: 'ease-out' }).finished;
+    await cakaj(minuta ? 550 : 950);
+    const z = $('zbirka').getBoundingClientRect(), dr = d.getBoundingClientRect();
+    if (!brezGibanja) await d.animate([{ transform: 'translate(-50%,-50%) scale(1)', opacity: 1 },
+      { transform: `translate(calc(-50% + ${z.left + z.width / 2 - dr.left - dr.width / 2}px), calc(-50% + ${z.top + z.height / 2 - dr.top - dr.height / 2}px)) scale(.12)`, opacity: .3 }],
+      { duration: 420, easing: 'cubic-bezier(.6,0,.4,1)', fill: 'forwards' }).finished;
+    d.remove();
+    ujeti++; najdene.push(cilj); $('ujeti').textContent = ujeti;
+    $('zbirka').classList.remove('bump'); void $('zbirka').offsetWidth; $('zbirka').classList.add('bump');
+    if (!minuta && ujeti === vrsta.length) { konecIgre = true; ustavi(); konec(zNamigom, minuta, igralni, napake, ujeti, najdene); return; }
+    narisi(true);
+    pavza = false; zadnji = performance.now();
+  }
+
+  document.onkeydown = e => { const n = +e.key; if (n >= 1 && n <= 9 && karte && karte[n - 1]) izberi(karte[n - 1]); };
+  narisi(true);
+}
+
+// ── Konec ──
+function konec(zNamigom, minuta, sekunde, napake, ujeti, najdene) {
+  let zvezde, glavno, rekordBesedilo = '';
+  const nacin = zNamigom ? 'namig' : 'brez';
+  if (minuta) {
+    zvezde = ujeti >= 12 ? 3 : ujeti >= 6 ? 2 : ujeti >= 1 ? 1 : 0;
+    const k = 'glagoli_minuta_' + nacin, prej = +localStorage.getItem(k) || 0;
+    if (ujeti > prej) { localStorage.setItem(k, ujeti); rekordBesedilo = prej ? `🎉 Nov rekord! Prej: ${prej}` : '🎉 Tvoj prvi rekord!'; }
+    else rekordBesedilo = `Tvoj rekord: ${prej} družin`;
+    glavno = `<div class="stevec">${ujeti}</div><p style="margin:0;font-weight:800">${ujeti === 1 ? 'družina' : ujeti === 2 ? 'družini' : ujeti <= 4 ? 'družine' : 'družin'} v 60 sekundah · ❌ ${napake}</p>`;
+  } else {
+    zvezde = napake === 0 && sekunde < 60 ? 3 : napake <= 2 && sekunde < 120 ? 2 : 1;
+    const k = 'glagoli_rekord_' + nacin, prej = +localStorage.getItem(k) || 0;
+    if ((!prej || sekunde < prej) && napake <= 2) { localStorage.setItem(k, sekunde.toFixed(1)); rekordBesedilo = '🎉 Nov rekord na tej napravi!'; }
+    else if (prej) rekordBesedilo = `Rekord: ${String(prej).replace('.', ',')} s`;
+    glavno = `<h1>Vseh 10 družin!</h1><p style="margin:0;font-weight:800">⏱ ${sekunde.toFixed(1).replace('.', ',')} s · ❌ ${napake}</p>`;
+  }
+  const seznam = [...new Set(najdene)];
+  app.innerHTML = `
+    <div class="plosca">
+      <div style="font-size:3rem">${minuta ? '⏱' : '🏆'}</div>
+      ${glavno}
+      <div class="zvezde">${'⭐'.repeat(zvezde)}${'☆'.repeat(3 - zvezde)}</div>
+      <p class="drobno" style="margin:0">${rekordBesedilo}${minuta ? ' · 3 zvezdice: 12 družin ali več' : ' · 3 zvezdice: brez napak in pod 60 s'}</p>
+      <div class="seznam">${seznam.map(g => `<div><b>${g.f.join(' › ')}</b><span class="tiho">${g.sl}</span></div>`).join('')}</div>
+      <button class="velik-gumb modri" id="znova">🔁 Še enkrat</button>
+      <button class="velik-gumb rumeni" id="domov">🏠 Začetek</button>
+    </div>`;
+  document.getElementById('znova').onclick = () => igra(zNamigom, minuta);
+  document.getElementById('domov').onclick = zacetek;
+}
+
+zacetek();
+</script>
+
+</body>
+</html>
