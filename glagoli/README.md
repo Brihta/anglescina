@@ -24,7 +24,7 @@ Pisanje sprejme druge pravilne oblike (burned, dreamed, learned, smelled, lighte
 velike črke, presledki in pika niso pomembni (`DRUGE`, `sprejemljive` v index.html).
 **Vaja dela mojstra!**: koliko družin izbranega sklopa najde v 1 minuti (ura med animacijo stoji, napaka −2 s), vedno s pomenom.
 **✍️ Napiši v 1 minuti** (tekmovanje): slovenska beseda → vse tri oblike, vseh 102 premešano; napačen odgovor pokaže pravo
-družino in igra gre takoj naprej. Polja ostanejo ista, fokus se premakne v oddaji (tipkovnica na telefonu ostane odprta).
+družino (brez glasu, Nino 7. 12. 2026) in igra gre takoj naprej; na koncu so vse napake (napisano, prečrtano, in prav). Polja ostanejo ista, fokus se premakne v oddaji (tipkovnica na telefonu ostane odprta).
 **🏆 Lestvica**: ta teden (od ponedeljka) in vseh časov, vsak učenec enkrat z najboljšim rezultatom, ime + razred.
 Vidi jo samo prijavljen učenec ali učitelj. Gost igra, a ne pride na lestvico.
 

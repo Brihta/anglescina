@@ -239,6 +239,11 @@ h2 { font-weight: 900; margin: 0; font-size: 1.35rem; }
 .zivali-vrsta { display: flex; justify-content: space-between; align-items: center; color: var(--muted); font-size: .88rem; font-weight: 700; }
 @media (max-width: 640px) { .gumb-racun .ime { display: none; } .gumb-racun { padding: 0 6px; } .znacka { padding: 0 10px; } .znamka span { display: none; } }
 body > main { padding-top: 14px; }
+.napake-seznam { text-align: left; margin: 6px auto 0; max-width: 400px; display: flex; flex-direction: column; gap: 6px; }
+.napaka-vrsta { background: #fff8f0; border: 1.5px solid #f5d77a; border-radius: 12px; padding: 6px 10px; font-size: .95rem; }
+.napaka-vrsta .tiho { font-size: .8rem; font-weight: 800; }
+.napaka-vrsta s { color: var(--bad); }
+.napaka-vrsta b { color: var(--good); font-weight: 900; }
 </style>
 </head>
 <body>
@@ -760,9 +765,9 @@ function tekmaPisi() {
       $('zbirka').classList.remove('bump'); void $('zbirka').offsetWidth; $('zbirka').classList.add('bump');
       odziv.innerHTML = `<div class="bravo">✓ ${g.f.join(' › ')}</div>`;
     } else {
-      napake++; $('napake').textContent = napake; napacni.push(g);
+      napake++; $('napake').textContent = napake; napacni.push({ g, vnos: vnosi.map(v => v.value.trim()) });
       odziv.innerHTML = `<div class="napacno">✗ ${g.sl}: <b>${g.f.join(' › ')}</b></div>`;
-      ang('narobe'); setTimeout(() => govori(g.f), 300);
+      ang('narobe');   // brez glasu: Emma bi govorila že med novim glagolom (Nino, 7. 12. 2026)
       tresi(form.querySelector('.okna'));
     }
     pokaziPop(odziv.firstChild);
@@ -777,7 +782,10 @@ function konecTekme(tocke, napake, napacni) {
   let rekord;
   if (tocke > prej) { localStorage.setItem(k, tocke); rekord = prej ? `🎉 Nov rekord! Prej: ${prej}` : '🎉 Tvoj prvi rekord!'; }
   else rekord = `Tvoj rekord: ${prej} ${glagolov(prej)}`;
-  const ponovi = [...new Set(napacni)];
+  // Vse napake na koncu: kaj je napisal (napačne oblike prečrtane) in kako je prav.
+  const ponovi = napacni.map(({ g, vnos }) => `<div class="napaka-vrsta"><span class="tiho">${g.sl}</span>
+    <div>${vnos.map((v, i) => pravilno(g, i, v) ? `<span>${esc(v)}</span>` : `<s>${esc(v) || '…'}</s>`).join(' › ')}</div>
+    <b>${g.f.join(' › ')}</b></div>`);
   app.innerHTML = `
     <div class="plosca">
       <div style="font-size:3rem">✍️</div>
@@ -785,8 +793,8 @@ function konecTekme(tocke, napake, napacni) {
       <p style="margin:0;font-weight:800">${glagolov(tocke)} v 1 minuti · ❌ ${napake}</p>
       <p class="drobno" style="margin:6px 0 0">${rekord}</p>
       <div id="mesto" class="mesto">${UCENEC ? '⏳ Shranjujem na lestvico …' : UCITELJ ? 'Kot učitelj nisi na lestvici.' : 'Na lestvico prideš, ko se <a href="../">prijaviš z Brihta računom</a>.'}</div>
-      ${ponovi.length ? `<p class="drobno" style="margin:12px 0 0;font-weight:800">Ponovi te glagole:</p>
-        <div class="seznam" style="margin-top:4px">${ponovi.map(g => `<div><b>${g.f.join(' › ')}</b><span class="tiho">${g.sl}</span></div>`).join('')}</div>` : ''}
+      ${ponovi.length ? `<p style="margin:14px 0 0;font-weight:900">Tvoje napake (${ponovi.length}):</p>
+        <div class="napake-seznam">${ponovi.join('')}</div>` : '<p class="drobno" style="margin:12px 0 0">Brez napak! 🎉</p>'}
       <button class="velik-gumb modri" id="znova">🔁 Še enkrat</button>
       ${UCENEC || UCITELJ ? '<button class="velik-gumb rumeni" id="lestvica">🏆 Lestvica</button>' : ''}
       <button class="velik-gumb rumeni" id="domov">🗺 Nazaj na sklop</button>
