@@ -161,7 +161,7 @@ function zacetek() {
       <div class="sklopi" role="group" aria-label="Sklop glagolov">${SKLOPI.map(k => `<button class="sklop${k.id === sklop().id ? ' izbran' : ''}" data-sklop="${k.id}">${k.ime}</button>`).join('')}</div>
       <label class="stikalo"><input type="checkbox" id="namig" ${namig ? 'checked' : ''}> Pokaži pomen (namig)</label>
       <button class="velik-gumb modri" data-minuta="1">⏱ Vaja dela mojstra!</button>
-      <button class="velik-gumb rumeni" data-minuta="0">🧩 Vadba: 10 družin, brez naglice</button>
+      <button class="velik-gumb rumeni" data-minuta="0">🧩 Vadba: 10 glagolov, brez naglice</button>
       <p class="drobno" id="rekordi"></p>
       <p class="drobno">102 nepravilna glagola · na računalniku lahko izbiraš tudi s tipkami 1 do 9</p>
     </div>`;
@@ -330,7 +330,7 @@ function konec(zNamigom, minuta, sekunde, napake, ujeti, najdene) {
     const k = 'glagoli_rekord_' + nacin + '_' + sklop().id, prej = +localStorage.getItem(k) || 0;
     if ((!prej || sekunde < prej) && napake <= 2) { localStorage.setItem(k, sekunde.toFixed(1)); rekordBesedilo = '🎉 Nov rekord na tej napravi!'; }
     else if (prej) rekordBesedilo = `Rekord: ${String(prej).replace('.', ',')} s`;
-    glavno = `<h1>Vseh ${ujeti} družin!</h1><p style="margin:0;font-weight:800">⏱ ${sekunde.toFixed(1).replace('.', ',')} s · ❌ ${napake}</p>`;
+    glavno = `<h1>Vseh ${ujeti} glagolov!</h1><p style="margin:0;font-weight:800">⏱ ${sekunde.toFixed(1).replace('.', ',')} s · ❌ ${napake}</p>`;
   }
   const seznam = [...new Set(najdene)];
   const imeSklopa = `<p class="drobno" style="margin:4px 0 0">Sklop: ${sklop().ime}</p>`;
