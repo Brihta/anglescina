@@ -3,17 +3,19 @@
 Pas »🧩 Nepravilni glagoli« na domači strani (ne v razredu, da igrajo tudi 5. in 6. razred).
 Naslov: brihta.github.io/anglescina/glagoli/ (`?vse` odklene vse stopnje, za učitelja).
 
-**Zemljevid:** 5 sklopov (po 20 glagolov po vrstnem redu šolskega plakata) × 4 stopnje, vsaka po 10 glagolov:
+**Pot (od 7. 12. 2026, ker je bil zemljevid vseh 5 sklopov predolg in nejasen):** zgoraj izbira 5 sklopov (po 20 glagolov
+po vrstnem redu plakata), pod njo samo izbrani sklop s 4 koraki po 10 glagolov (trenutni korak ima »▶ Igraj«), nato
+»Vaja dela mojstra!« za ta sklop in na koncu tekmovanje »Napiši v 1 minuti«. Sklop se odklene, ko ima prejšnji ⭐⭐ pri Mojstru
+(učitelj in `?vse` vidita vse). Ob odprtju je izbran sklop, kjer je otrok.
 1. 🧩 Najdi družino: na mreži 3 × 3 tri oblike med lažnimi (vrstni red ni pomemben).
 2. 🔢 Po vrsti: ista mreža, klik po vrsti infinitive › past simple › past participle.
 3. ✏️ Dopolni: ena oblika manjka (največkrat past ali participle), napiši jo.
 4. 🏆 Mojster: slovenska beseda → napiši vse tri oblike.
 
-Zvezdice: mreža 0 napak ⭐⭐⭐, do 2 ⭐⭐; pisanje do 1 ⭐⭐⭐, do 3 ⭐⭐. Stopnja se odklene pri ⭐⭐ v prejšnji,
-1. stopnja vsakega sklopa je odprta. Zgrešen glagol pri pisanju pride še enkrat na vrsto.
+Zvezdice: mreža 0 napak ⭐⭐⭐, do 2 ⭐⭐; pisanje do 1 ⭐⭐⭐, do 3 ⭐⭐. Korak se odklene pri ⭐⭐ v prejšnjem. Zgrešen glagol pri pisanju pride še enkrat na vrsto.
 Pisanje sprejme druge pravilne oblike (burned, dreamed, learned, smelled, lighted, mowed, gotten; pri be was ali were);
 velike črke, presledki in pika niso pomembni (`DRUGE`, `sprejemljive` v index.html).
-**Vaja dela mojstra!**: koliko družin v 1 minuti (ura med animacijo stoji, napaka −2 s), sklop izbere otrok, tudi »Vsi 102«.
+**Vaja dela mojstra!**: koliko družin izbranega sklopa najde v 1 minuti (ura med animacijo stoji, napaka −2 s), vedno s pomenom.
 **✍️ Napiši v 1 minuti** (tekmovanje): slovenska beseda → vse tri oblike, vseh 102 premešano; napačen odgovor pokaže pravo
 družino in igra gre takoj naprej. Polja ostanejo ista, fokus se premakne v oddaji (tipkovnica na telefonu ostane odprta).
 **🏆 Lestvica**: ta teden (od ponedeljka) in vseh časov, vsak učenec enkrat z najboljšim rezultatom, ime + razred.
