@@ -367,6 +367,23 @@ function sprejemljive(g, i) {
   if (g.f[0] === 'get' && i === 2) s.push('gotten');
   return s.map(norm);
 }
+// Presledek = naslednji kvadratek (učenci ne znajo uporabljati tabulatorke; Nino, 7. 12. 2026). V zadnjem kvadratku odda.
+// Izjema: oblika s presledkom pri TRENUTNEM glagolu (must › had to, be › was / were): tam presledek ostane,
+// dvojni presledek gre naprej. Dogodek »input« (ne »keydown«), ker tipkovnice na Androidu ne pošljejo tipke.
+function presledekNaprej(form, glagol) {
+  form.addEventListener('input', e => {
+    const p = e.target;
+    if (p.tagName !== 'INPUT' || p.readOnly || e.data !== ' ' || p.selectionStart !== p.value.length) return;
+    const osnova = p.value.slice(0, -1);
+    if (!osnova.trim()) { p.value = ''; return; }
+    const g = glagol(), cilj = g && g.f[+p.dataset.i];
+    // še ni do konca: »had« pri »had to«, »was /« pri »was / were« (pri »was« dvojni presledek gre naprej)
+    if (cilj && !osnova.endsWith(' ') && cilj.toLowerCase().startsWith(osnova.trim().toLowerCase().replace(/\s+/g, ' ') + ' ')) return;
+    p.value = osnova.trim();
+    const vsa = [...form.querySelectorAll('input:not([readonly])')], i = vsa.indexOf(p);
+    if (i < vsa.length - 1) vsa[i + 1].focus({ preventScroll: true }); else form.requestSubmit();
+  });
+}
 const pravilno = (g, i, vnos) => sprejemljive(g, i).includes(norm(vnos));
 
 // Mreža 3 × 3: prava družina (3) + 3 napačne oblike tega glagola + 3 oblike drugih glagolov.
@@ -625,6 +642,7 @@ function pisanje(o) {
   $('nazaj').onclick = () => { ustavi(); zacetek(); };
   const pike = [...app.querySelectorAll('.pike i')];
   const form = $('pis');
+  presledekNaprej(form, () => g);
 
   function narisi() {
     g = cakajo.shift();
@@ -706,6 +724,7 @@ function tekmaPisi() {
       <div class="odziv" id="odziv"></div>
     </form>`;
   const form = $('pis'), vnosi = [...form.querySelectorAll('input')], odziv = $('odziv');
+  presledekNaprej(form, () => g);
   const ustavi = () => clearInterval(ura);
   $('nazaj').onclick = () => { ustavi(); konecIgre = true; zacetek(); };
   const ura = setInterval(() => {

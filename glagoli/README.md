@@ -18,6 +18,8 @@ po vrstnem redu plakata), pod njo samo izbrani sklop s 4 koraki po 10 glagolov (
 4. 🏆 Mojster: slovenska beseda → napiši vse tri oblike.
 
 Zvezdice: mreža 0 napak ⭐⭐⭐, do 2 ⭐⭐; pisanje do 1 ⭐⭐⭐, do 3 ⭐⭐. Korak se odklene pri ⭐⭐ v prejšnjem. Zgrešen glagol pri pisanju pride še enkrat na vrsto.
+Pri pisanju presledek skoči v naslednji kvadratek, v zadnjem odda (`presledekNaprej`); pri must › had to in be › was / were
+presledek ostane, dokler oblika ni napisana do konca.
 Pisanje sprejme druge pravilne oblike (burned, dreamed, learned, smelled, lighted, mowed, gotten; pri be was ali were);
 velike črke, presledki in pika niso pomembni (`DRUGE`, `sprejemljive` v index.html).
 **Vaja dela mojstra!**: koliko družin izbranega sklopa najde v 1 minuti (ura med animacijo stoji, napaka −2 s), vedno s pomenom.
