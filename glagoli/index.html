@@ -191,6 +191,8 @@ h2 { font-weight: 900; margin: 0; font-size: 1.35rem; }
 .znamka { display: flex; align-items: center; gap: 10px; text-decoration: none; color: var(--ink); font-size: 1.1rem; font-weight: 800; margin-right: auto; }
 .znamka img { border-radius: 50%; box-shadow: 0 3px 10px rgba(0,0,0,.15); }
 .znamka b { color: var(--accent); font-weight: 900; }
+.znamka a { color: inherit; text-decoration: none; display: inline-flex; }
+.znamka a:hover { opacity: .8; }
 .glava-desno { display: flex; align-items: center; gap: 8px; }
 .znacka {
   display: inline-flex; align-items: center; gap: 5px; height: 38px; padding: 0 12px; border-radius: 999px;
@@ -248,10 +250,10 @@ body > main { padding-top: 14px; }
 </head>
 <body>
 <header class="glava">
-  <a class="znamka" href="../" aria-label="Brihta angleščina, domov">
-    <img src="../slike/brihta.png" alt="" width="40" height="40">
-    <span>Brihta <b>Angleščina</b></span>
-  </a>
+  <div class="znamka">
+      <a href="https://brihta.github.io/sola/" title="Nazaj na Brihto (Šola)" aria-label="Nazaj na Brihto (Šola)"><img src="../slike/brihta.png" alt="" width="40" height="40"></a>
+      <span><a href="https://brihta.github.io/sola/" title="Nazaj na Brihto (Šola)">Brihta</a> <a href="../" title="Angleščina, domov"><b>Angleščina</b></a></span>
+    </div>
   <div class="glava-desno">
     <span class="znacka" id="gNiz"></span>
     <a class="znacka" id="gTocke" href="../#/napredek"></a>
