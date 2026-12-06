@@ -69,6 +69,8 @@ function domov() {
     </section>
     ${ut ? `<a class="pasica pasica-ucitelj" href="#/ucitelj"><span>📊</span><div><b>Pregled razredov</b><small>Kako vadijo učenci in katere besede so težke</small></div><span class="puscica">➜</span></a>` : ''}
     <div id="dNapake"></div>
+    <a class="pasica pasica-glagoli" href="glagoli/"><span>🧩</span>
+      <div><b>Nepravilni glagoli</b><small>102 glagola, 5 sklopov, 4 stopnje · za vse razrede</small></div><span class="puscica">➜</span></a>
     <h2 class="podnaslov">Izberi razred</h2>
     <div class="enote">${podatki.skupine().map((g, i) => `
       <a class="enota" href="#/r/${encodeURIComponent(g.id)}" style="--barva:${BARVE_ENOT[i % BARVE_ENOT.length]}">

@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>Glagolska družina · Brihta Angleščina</title>
+<title>Nepravilni glagoli · Brihta Angleščina</title>
 <link rel="stylesheet" href="../pisave/nunito.css">
 <style>
 :root {
@@ -89,6 +89,55 @@ h1 { font-weight: 900; margin: 0; font-size: 1.6rem; }
 #ura.malo { color: var(--bad); border-color: var(--bad); }
 .minus { position: fixed; z-index: 20; color: var(--bad); font-weight: 900; pointer-events: none; }
 .stevec { font-size: 4.2rem; font-weight: 900; color: var(--accent-ink); line-height: 1; }
+h2 { font-weight: 900; margin: 0; font-size: 1.35rem; }
+.sredina { text-align: center; }
+
+/* Zemljevid: sklopi × stopnje */
+.glava-z { display: flex; gap: 12px; align-items: flex-start; margin: 4px 0 14px; }
+.glava-z .cip { text-decoration: none; color: inherit; background: var(--surface); border: 2px solid var(--line); border-radius: 99px; padding: 4px 12px; font-weight: 800; box-shadow: var(--shadow); }
+.glava-z p { margin: 4px 0 0; }
+.sklop-kartica { background: var(--surface); border: 2px solid var(--line); border-radius: 22px; padding: 12px; margin-bottom: 12px; box-shadow: var(--shadow); }
+.sk-glava { display: flex; gap: 8px; align-items: baseline; }
+.sk-glava b { font-size: 1.1rem; font-weight: 900; }
+.sk-zv { margin-left: auto; font-weight: 800; font-size: .9rem; color: var(--muted); }
+.sk-primer { font-size: .85rem; color: var(--muted); margin: 2px 0 10px; }
+.stopnje { display: grid; grid-template-columns: repeat(4, 1fr); gap: 8px; }
+.stopnja { border: 2px solid var(--line); background: #fffdf8; border-radius: 16px; padding: 8px 4px; display: flex; flex-direction: column; align-items: center; gap: 2px; transition: transform .15s, border-color .15s; }
+.stopnja:hover { transform: translateY(-2px); border-color: #c9d6f5; }
+.st-ikona { font-size: 1.6rem; line-height: 1.2; }
+.st-ime { font-size: .78rem; font-weight: 800; line-height: 1.1; text-align: center; }
+.st-zv { color: var(--sun); font-size: .95rem; letter-spacing: 1px; }
+.stopnja.resena { border-color: #f5d77a; background: #fff8e6; }
+.stopnja.zaklenjena { opacity: .55; background: #f6f3ee; }
+.stopnja.zaklenjena:hover { transform: none; border-color: var(--line); }
+
+/* Po vrsti: številka na izbrani kartici */
+.karta[data-red]::after { content: attr(data-red); position: absolute; top: -9px; right: -9px; width: 26px; height: 26px; border-radius: 50%;
+  background: var(--accent); color: #fff; font-size: .9rem; display: flex; align-items: center; justify-content: center; }
+.vrstni { display: flex; justify-content: center; gap: 6px; margin: -6px 0 12px; flex-wrap: wrap; font-size: .82rem; font-weight: 800; color: var(--muted); }
+.vrstni span { background: var(--surface); border: 2px solid var(--line); border-radius: 99px; padding: 2px 10px; }
+
+/* Pisanje: Dopolni in Mojster */
+.okna { display: grid; grid-template-columns: repeat(3, 1fr); gap: 8px; }
+.okno { background: var(--surface); border: 3px solid var(--line); border-radius: 18px; padding: 8px 6px 10px; display: flex; flex-direction: column;
+  align-items: center; gap: 4px; min-width: 0; box-shadow: var(--shadow); transition: border-color .2s, background .2s; }
+.okno small { font-size: .68rem; font-weight: 800; color: #a59d8c; text-transform: uppercase; letter-spacing: .03em; text-align: center; }
+.okno b { font-size: clamp(1.1rem, 5vw, 1.5rem); font-weight: 900; padding: 6px 0; overflow-wrap: anywhere; text-align: center; }
+.okno input { width: 100%; min-width: 0; border: 2px dashed #c9d6f5; background: #f5f8ff; border-radius: 12px; text-align: center; font: inherit;
+  font-weight: 900; font-size: clamp(1.05rem, 4.8vw, 1.4rem); padding: 6px 4px; outline: none; color: var(--ink); }
+.okno input:focus { border-style: solid; border-color: var(--accent); background: #fff; }
+.okno.prav { border-color: var(--good); background: var(--good-bg); }
+.okno.prav input { border: 2px solid var(--good); background: #fff; color: var(--good); }
+.okno.narobe { border-color: var(--bad); background: var(--bad-bg); }
+.okno.narobe input { border: 2px solid var(--bad); background: #fff; color: var(--bad); text-decoration: line-through; }
+.popravek { font-weight: 900; color: var(--good); font-size: 1.15rem; }
+.popravek:empty { display: none; }
+.odziv { text-align: center; margin-top: 12px; font-weight: 800; min-height: 1.6em; }
+.bravo { color: var(--good); font-size: 1.5rem; font-weight: 900; }
+.napacno { background: #fff4dc; border: 2px solid var(--sun); border-radius: 14px; padding: 8px 12px; }
+.sporocilo { position: fixed; left: 50%; bottom: 24px; transform: translateX(-50%); background: var(--ink); color: #fff; padding: 10px 18px;
+  border-radius: 14px; font-weight: 800; z-index: 30; box-shadow: var(--shadow); max-width: 90vw; text-align: center; }
+.odklep { background: #eaf1ff; border: 2px solid var(--accent); border-radius: 14px; padding: 8px 12px; font-weight: 900; color: var(--accent-ink); margin: 10px 0 0; }
 </style>
 </head>
 <body>
@@ -96,18 +145,51 @@ h1 { font-weight: 900; margin: 0; font-size: 1.6rem; }
 
 <script src="glagoli.js"></script>
 <script>
-// »Glagolska družina« (mehanika v slogu Kakoome). Podatki: glagoli.js (102 glagola s šolskega seznama).
-// Sklopi po 20 glagolov (po vrstnem redu plakata), da se otrok uči po koščkih; »Vsi« je za tekmovanje.
+// Nepravilni glagoli (samostojna enota Brihte angleščina, za vse razrede). Podatki: glagoli.js (102 glagola s šolskega seznama).
+// Zemljevid: 5 sklopov × 4 stopnje (Najdi družino, Po vrsti, Dopolni, Mojster). Stopnja se odklene pri ⭐⭐ v prejšnji;
+// 1. stopnja vsakega sklopa je odprta. Napredek: localStorage glagoli_napredek = { sklop: [z1, z2, z3, z4] }.
+// »Vaja dela mojstra!«: 60 s mreže (Kakooma), sklop izbere otrok (tudi »Vsi 102«). ?vse = vse stopnje odklenjene (za učitelja).
 const SKLOPI = [{ id: 'vsi', ime: 'Vsi 102', od: 0, do: 102 }, { id: '1', ime: '1–20', od: 0, do: 20 },
   { id: '2', ime: '21–40', od: 20, do: 40 }, { id: '3', ime: '41–60', od: 40, do: 60 },
   { id: '4', ime: '61–80', od: 60, do: 80 }, { id: '5', ime: '81–102', od: 80, do: 102 }];
-const sklop = () => SKLOPI.find(x => x.id === localStorage.getItem('glagoli_sklop')) || SKLOPI[0];
-const izbor = () => { const k = sklop(); return GLAGOLI.slice(k.od, k.do); };
+const ZEMLJEVID = SKLOPI.slice(1);
+const STOPNJE = [
+  { ikona: '🧩', ime: 'Najdi družino', opis: 'Na mreži poišči tri oblike istega glagola.' },
+  { ikona: '🔢', ime: 'Po vrsti', opis: 'Klikni tri oblike po vrsti: infinitive, past simple, past participle.' },
+  { ikona: '✏️', ime: 'Dopolni', opis: 'Napiši obliko, ki manjka.' },
+  { ikona: '🏆', ime: 'Mojster', opis: 'Iz slovenske besede napiši vse tri oblike.' }];
+const OZNAKE = ['infinitive', 'past simple', 'past participle'];
+const VSE = new URLSearchParams(location.search).has('vse');
+const glagoliSklopa = k => GLAGOLI.slice(k.od, k.do);
+const sklopMinute = () => SKLOPI.find(x => x.id === localStorage.getItem('glagoli_sklop')) || SKLOPI[0];
+
+const napredek = () => { try { return JSON.parse(localStorage.getItem('glagoli_napredek')) || {}; } catch (e) { return {}; } };
+const zvezdeNa = (k, s) => (napredek()[k.id] || [])[s] || 0;
+const odklenjena = (k, s) => VSE || s === 0 || zvezdeNa(k, s - 1) >= 2;
+function shraniZvezde(k, s, z) {
+  const n = napredek(), a = n[k.id] || [0, 0, 0, 0];
+  if (z <= (a[s] || 0)) return false;
+  a[s] = z; n[k.id] = a; localStorage.setItem('glagoli_napredek', JSON.stringify(n));
+  return true;
+}
 
 const app = document.getElementById('app');
+const $ = id => document.getElementById(id);
 const mesaj = a => { a = a.slice(); for (let i = a.length - 1; i > 0; i--) { const j = Math.random() * (i + 1) | 0; [a[i], a[j]] = [a[j], a[i]]; } return a; };
 const cakaj = ms => new Promise(r => setTimeout(r, ms));
 const brezGibanja = matchMedia('(prefers-reduced-motion: reduce)').matches;
+const tresi = el => el.animate([{ transform: 'translateX(0)' }, { transform: 'translateX(-7px)' }, { transform: 'translateX(7px)' }, { transform: 'translateX(-4px)' }, { transform: 'translateX(0)' }], { duration: 340 });
+const pokaziPop = el => { if (!brezGibanja) el.animate([{ transform: 'scale(.6)', opacity: 0 }, { transform: 'scale(1.1)', opacity: 1, offset: .65 }, { transform: 'scale(1)' }], { duration: 320, easing: 'ease-out' }); };
+function sporocilo(besedilo) {
+  document.querySelectorAll('.sporocilo').forEach(x => x.remove());
+  const m = document.createElement('div'); m.className = 'sporocilo'; m.textContent = besedilo;
+  document.body.appendChild(m);
+  m.animate([{ opacity: 0, transform: 'translate(-50%,12px)' }, { opacity: 1, transform: 'translate(-50%,0)' }], { duration: 200 });
+  setTimeout(() => m.animate([{ opacity: 1 }, { opacity: 0 }], { duration: 250 }).finished.then(() => m.remove()), 2000);
+}
+// 1 nepravilen glagol, 2 nepravilna glagola, 3 nepravilni glagoli, 5 nepravilnih glagolov
+const glagolov = n => { const m = n % 100; return m === 1 ? 'nepravilen glagol' : m === 2 ? 'nepravilna glagola' : m === 3 || m === 4 ? 'nepravilni glagoli' : 'nepravilnih glagolov'; };
+const sek = s => s.toFixed(1).replace('.', ',');
 
 // Izgovorjava: vnaprej posneti MP3 (glas Emma, Kokoro; ~/Documents/Brihta-glas/posnemi.py),
 // zato vsi otroci na vseh napravah slišijo isti glas. Datoteka zvok/<infinitiv>.mp3.
@@ -124,6 +206,18 @@ function govori(oblike) {
     a.play().catch(() => {});
   } catch (e) {}
 }
+
+// Pisanje: druge pravilne oblike (britanska in ameriška), velike črke, presledki in pika na koncu niso pomembni.
+const DRUGE = { burnt: ['burned'], dreamt: ['dreamed'], learnt: ['learned'], smelt: ['smelled'], lit: ['lighted'], mown: ['mowed'] };
+const norm = s => s.toLowerCase().replace(/[’`]/g, "'").replace(/\s*\/\s*/g, '/').replace(/\s+/g, ' ').trim().replace(/[.!]+$/, '').trim();
+function sprejemljive(g, i) {
+  const o = g.f[i];
+  if (o === 'was / were') return ['was', 'were', 'was/were', 'were/was', 'was or were', 'were or was'];
+  const s = [o, ...(DRUGE[o] || [])];
+  if (g.f[0] === 'get' && i === 2) s.push('gotten');
+  return s.map(norm);
+}
+const pravilno = (g, i, vnos) => sprejemljive(g, i).includes(norm(vnos));
 
 // Mreža 3 × 3: prava družina (3) + 3 napačne oblike tega glagola + 3 oblike drugih glagolov.
 // Preveri, da je na mreži samo ena prava trojka.
@@ -147,49 +241,72 @@ function steviloTrojk(karte) {
 }
 const enakaDruzina = (izbrane, cilj) => izbrane.slice().sort().join('|') === cilj.f.slice().sort().join('|');
 
-// ── Začetni zaslon ──
+// ── Zemljevid (začetni zaslon) ──
 function zacetek() {
+  document.onkeydown = null;
   const namig = localStorage.getItem('glagoli_namig') !== '0';
   app.innerHTML = `
-    <div class="plosca">
-      <div style="font-size:3rem">🧩</div>
-      <h1>Glagolska družina</h1>
-      <p class="tiho" style="margin:6px 0 0">Vsak nepravilni glagol ima tri oblike. Na mreži poišči
-        <b>tri kartice, ki so ena družina</b>, čim hitreje. Pazi na vsiljivce!</p>
-      <div class="primer"><div class="karta">buy</div><div class="karta">bought</div><div class="karta">bought</div></div>
-      <p class="drobno" style="margin:0">Ista oblika je lahko na dveh karticah. Vrstni red klikanja ni pomemben.</p>
-      <div class="sklopi" role="group" aria-label="Sklop glagolov">${SKLOPI.map(k => `<button class="sklop${k.id === sklop().id ? ' izbran' : ''}" data-sklop="${k.id}">${k.ime}</button>`).join('')}</div>
+    <div class="glava-z"><a class="cip" href="../" aria-label="Brihta angleščina">⬅</a>
+      <div><h1>🧩 Nepravilni glagoli</h1>
+      <p class="tiho">102 glagola v petih sklopih. Vsak sklop ima 4 stopnje. Naslednja stopnja se odklene, ko dobiš ⭐⭐.</p></div></div>
+    ${ZEMLJEVID.map((k, ki) => {
+      const vsota = [0, 1, 2, 3].reduce((a, s) => a + zvezdeNa(k, s), 0);
+      return `<section class="sklop-kartica">
+      <div class="sk-glava"><b>Sklop ${ki + 1}</b><span class="tiho">glagoli ${k.ime}</span><span class="sk-zv">⭐ ${vsota}/12</span></div>
+      <div class="sk-primer">${glagoliSklopa(k).slice(0, 6).map(g => g.f[0]).join(', ')} …</div>
+      <div class="stopnje">${STOPNJE.map((s, si) => { const z = zvezdeNa(k, si), odp = odklenjena(k, si);
+        return `<button class="stopnja${odp ? '' : ' zaklenjena'}${z ? ' resena' : ''}" data-k="${k.id}" data-s="${si}" title="${s.opis}">
+          <span class="st-ikona">${odp ? s.ikona : '🔒'}</span><span class="st-ime">${si + 1}. ${s.ime}</span>
+          <span class="st-zv">${'★'.repeat(z)}${'☆'.repeat(3 - z)}</span></button>`; }).join('')}</div>
+    </section>`; }).join('')}
+    <div class="plosca" style="margin-top:18px">
+      <div style="font-size:2.4rem">⏱</div>
+      <h2>Vaja dela mojstra!</h2>
+      <p class="tiho" style="margin:6px 0 0">Koliko družin najdeš v 1 minuti? Napaka vzame 2 sekundi.</p>
+      <div class="sklopi" role="group" aria-label="Sklop glagolov">${SKLOPI.map(k => `<button class="sklop${k.id === sklopMinute().id ? ' izbran' : ''}" data-sklop="${k.id}">${k.ime}</button>`).join('')}</div>
       <label class="stikalo"><input type="checkbox" id="namig" ${namig ? 'checked' : ''}> Pokaži pomen (namig)</label>
-      <button class="velik-gumb modri" data-minuta="1">⏱ Vaja dela mojstra!</button>
-      <button class="velik-gumb rumeni" data-minuta="0">🧩 Vadba: 10 glagolov, brez naglice</button>
+      <button class="velik-gumb modri" id="minuta">⏱ Vaja dela mojstra!</button>
       <p class="drobno" id="rekordi"></p>
-      <p class="drobno">102 nepravilna glagola · na računalniku lahko izbiraš tudi s tipkami 1 do 9</p>
-    </div>`;
-  const cb = document.getElementById('namig');
-  app.querySelectorAll('[data-sklop]').forEach(b => b.onclick = () => { localStorage.setItem('glagoli_sklop', b.dataset.sklop); zacetek(); });
-  const rek = () => { const r = +localStorage.getItem('glagoli_minuta_' + (cb.checked ? 'namig' : 'brez') + '_' + sklop().id) || 0;
-    document.getElementById('rekordi').textContent = r ? `🏅 Tvoj rekord (${sklop().ime}, ${cb.checked ? 'z namigom' : 'brez namiga'}): ${r} ${glagolov(r)} v 1 minuti` : ''; };
+    </div>
+    <p class="drobno sredina">Napredek je shranjen na tej napravi. Na računalniku lahko kartice izbiraš tudi s tipkami 1 do 9.</p>`;
+
+  app.querySelectorAll('.stopnja').forEach(b => b.onclick = () => {
+    const k = ZEMLJEVID.find(x => x.id === b.dataset.k), s = +b.dataset.s;
+    if (!odklenjena(k, s)) { tresi(b); sporocilo(`🔒 Najprej dobi ⭐⭐ na stopnji »${STOPNJE[s - 1].ime}«.`); return; }
+    zacniStopnjo(k, s);
+  });
+  const cb = $('namig');
+  const rek = () => { const k = sklopMinute(), r = +localStorage.getItem('glagoli_minuta_' + (cb.checked ? 'namig' : 'brez') + '_' + k.id) || 0;
+    $('rekordi').textContent = r ? `🏅 Tvoj rekord (${k.ime}, ${cb.checked ? 'z namigom' : 'brez namiga'}): ${r} ${glagolov(r)} v 1 minuti` : ''; };
+  app.querySelectorAll('[data-sklop]').forEach(b => b.onclick = () => {
+    localStorage.setItem('glagoli_sklop', b.dataset.sklop);
+    app.querySelectorAll('[data-sklop]').forEach(x => x.classList.toggle('izbran', x === b)); rek(); });
   cb.onchange = () => { localStorage.setItem('glagoli_namig', cb.checked ? '1' : '0'); rek(); };
   rek();
-  app.querySelectorAll('[data-minuta]').forEach(b => b.onclick = () => igra(cb.checked, b.dataset.minuta === '1'));
+  $('minuta').onclick = () => igra({ k: sklopMinute(), namig: cb.checked, minuta: true, poVrsti: false, stopnja: null });
 }
 
-// ── Igra ──
-// Vadba: 10 različnih družin, ura teče naprej. Izziv: 60 s, glagoli se ponavljajo v premešanem vrstnem redu.
-// Med animacijo uspeha ura stoji (šteje samo iskanje). Napaka v izzivu vzame 2 s.
+function zacniStopnjo(k, s) {
+  scrollTo(0, 0);
+  if (s < 2) igra({ k, namig: true, minuta: false, poVrsti: s === 1, stopnja: s });
+  else pisanje({ k, stopnja: s });
+}
+
+// ── Mreža: Najdi družino, Po vrsti in Vaja dela mojstra ──
+// Stopnja: 10 različnih družin, ura teče naprej. Minuta: 60 s, glagoli se ponavljajo v premešanem vrstnem redu.
+// Med animacijo uspeha ura stoji (šteje samo iskanje). Napaka v minuti vzame 2 s.
 const MINUTA = 60, KAZEN = 2;
-// 1 nepravilen glagol, 2 nepravilna glagola, 3 nepravilni glagoli, 5 nepravilnih glagolov
-const glagolov = n => { const m = n % 100; return m === 1 ? 'nepravilen glagol' : m === 2 ? 'nepravilna glagola' : m === 3 || m === 4 ? 'nepravilni glagoli' : 'nepravilnih glagolov'; };
-async function igra(zNamigom, minuta) {
+async function igra(o) {
+  const minuta = o.minuta;
   let napake = 0, ujeti = 0, zaklenjeno = false, izbrane = [], pavza = false, igralni = 0, zadnji = performance.now(), konecIgre = false;
   const najdene = [];
   let vreca = [];
+  const nabor = glagoliSklopa(o.k), vrsta = mesaj(nabor).slice(0, 10);
   const naslednji = prejsnji => {
     if (!minuta) return vrsta[ujeti];
     if (!vreca.length) { vreca = mesaj(nabor); if (vreca[0] === prejsnji) vreca.push(vreca.shift()); }
     return vreca.shift();
   };
-  const nabor = izbor(), vrsta = mesaj(nabor).slice(0, 10);
   nalozi(minuta ? nabor : vrsta);
 
   app.innerHTML = `
@@ -198,12 +315,12 @@ async function igra(zNamigom, minuta) {
       <span class="cip" id="ura">⏱ <span id="cas">${minuta ? MINUTA : '0,0'}</span> s</span>
       <span class="razmik"></span>
       <span class="cip">❌ <span id="napake">0</span></span>
-      <span class="cip" id="zbirka">🧩 <span id="ujeti">0</span>${minuta ? '' : '/' + vrsta.length}</span>
+      <span class="cip" id="zbirka">${minuta || !o.poVrsti ? '🧩' : '🔢'} <span id="ujeti">0</span>${minuta ? '' : '/' + vrsta.length}</span>
     </div>
     ${minuta ? '<div class="trak"><i id="trak"></i></div>' : `<div class="pike">${vrsta.map(() => '<i></i>').join('')}</div>`}
     <div class="namig" id="namig"></div>
+    ${o.poVrsti ? '<div class="vrstni"><span>1 infinitive</span><span>2 past simple</span><span>3 past participle</span></div>' : ''}
     <div class="mreza-ovoj"><div class="mreza" id="mreza"></div></div>`;
-  const $ = id => document.getElementById(id);
   const ustavi = () => { clearInterval(ura); document.onkeydown = null; };
   $('nazaj').onclick = () => { ustavi(); zacetek(); };
   const ura = setInterval(() => {
@@ -215,8 +332,8 @@ async function igra(zNamigom, minuta) {
       $('cas').textContent = Math.ceil(ostane);
       $('trak').style.width = (ostane / MINUTA * 100) + '%';
       $('ura').classList.toggle('malo', ostane <= 10);
-      if (ostane <= 0 && !pavza && !konecIgre) { konecIgre = true; ustavi(); konec(zNamigom, minuta, igralni, napake, ujeti, najdene); }
-    } else $('cas').textContent = igralni.toFixed(1).replace('.', ',');
+      if (ostane <= 0 && !pavza && !konecIgre) { konecIgre = true; ustavi(); konec(o, igralni, napake, ujeti, najdene); }
+    } else $('cas').textContent = sek(igralni);
   }, 100);
   const pike = [...app.querySelectorAll('.pike i')];
 
@@ -225,13 +342,13 @@ async function igra(zNamigom, minuta) {
     cilj = naslednji(cilj);
     pike.forEach((p, i) => p.className = i < ujeti ? 'ok' : i === ujeti ? 'zdaj' : '');
     const n = $('namig');
-    n.className = 'namig' + (zNamigom ? '' : ' brez');
-    n.innerHTML = zNamigom
-      ? `<span class="lupa">🔍</span><div><div class="n1">Poišči družino glagola</div><div class="n2">${cilj.sl}</div></div>`
+    n.className = 'namig' + (o.namig ? '' : ' brez');
+    n.innerHTML = o.namig
+      ? `<span class="lupa">${o.poVrsti ? '🔢' : '🔍'}</span><div><div class="n1">${o.poVrsti ? 'Klikni po vrsti družino glagola' : 'Poišči družino glagola'}</div><div class="n2">${cilj.sl}</div></div>`
       : `<span class="lupa">🔍</span><div><div class="n2">Poišči družino!</div></div>`;
     if (prihod && !brezGibanja) n.animate([{ transform: 'scale(.85)', opacity: .3 }, { transform: 'scale(1.06)', opacity: 1, offset: .6 }, { transform: 'scale(1)' }], { duration: 380, easing: 'ease-out' });
     const besede = sestaviMrezo(cilj);
-    $('mreza').innerHTML = besede.map((b, i) => `<button class="karta" data-i="${i}"><span class="st">${i + 1}</span>${b}</button>`).join('');
+    $('mreza').innerHTML = besede.map((b, i) => `<button class="karta" data-b="${b}"><span class="st">${i + 1}</span>${b}</button>`).join('');
     karte = [...$('mreza').children];
     karte.forEach(k => k.onclick = () => izberi(k));
     izbrane = [];
@@ -239,25 +356,27 @@ async function igra(zNamigom, minuta) {
       [{ transform: 'scale(0) rotate(-8deg)', opacity: 0 }, { transform: 'scale(1.08)', opacity: 1, offset: .7 }, { transform: 'scale(1)' }],
       { duration: 380, delay: i * 45, easing: 'ease-out', fill: 'backwards' }));
   }
+  const oznaciVrsto = () => { if (o.poVrsti) karte.forEach(k => { const i = izbrane.indexOf(k); if (i < 0) delete k.dataset.red; else k.dataset.red = i + 1; }); };
 
   function izberi(k) {
     if (zaklenjeno || konecIgre) return;
-    if (izbrane.includes(k)) { izbrane = izbrane.filter(x => x !== k); k.classList.remove('izbrana'); return; }
-    izbrane.push(k); k.classList.add('izbrana');
+    if (izbrane.includes(k)) { izbrane = izbrane.filter(x => x !== k); k.classList.remove('izbrana'); oznaciVrsto(); return; }
+    izbrane.push(k); k.classList.add('izbrana'); oznaciVrsto();
     if (izbrane.length === 3) preveri();
   }
 
   async function preveri() {
     zaklenjeno = true;
-    const besede = izbrane.map(k => k.lastChild.textContent);
-    if (enakaDruzina(besede, cilj)) { await uspeh(); }
+    const besede = izbrane.map(k => k.dataset.b);
+    const ok = o.poVrsti ? besede.every((b, i) => b === cilj.f[i]) : enakaDruzina(besede, cilj);
+    if (ok) { await uspeh(); }
     else {
       napake++; $('napake').textContent = napake;
+      if (o.poVrsti && enakaDruzina(besede, cilj)) sporocilo('Prava družina, a ne po vrsti! Najprej infinitive.');
       if (minuta) { igralni += KAZEN; kazen(); }
-      izbrane.forEach(k => { k.classList.remove('izbrana'); k.classList.add('narobe');
-        k.animate([{ transform: 'translateX(0)' }, { transform: 'translateX(-7px)' }, { transform: 'translateX(7px)' }, { transform: 'translateX(-4px)' }, { transform: 'translateX(0)' }], { duration: 340 }); });
+      izbrane.forEach(k => { k.classList.remove('izbrana'); k.classList.add('narobe'); tresi(k); });
       await cakaj(420);
-      izbrane.forEach(k => k.classList.remove('narobe'));
+      izbrane.forEach(k => { k.classList.remove('narobe'); delete k.dataset.red; });
       izbrane = [];
     }
     zaklenjeno = false;
@@ -274,10 +393,10 @@ async function igra(zNamigom, minuta) {
   async function uspeh() {
     pavza = true;
     const ovoj = app.querySelector('.mreza-ovoj');
-    const o = ovoj.getBoundingClientRect();
-    const sx = o.left + o.width / 2, sy = o.top + o.height / 2;
+    const r0 = ovoj.getBoundingClientRect();
+    const sx = r0.left + r0.width / 2, sy = r0.top + r0.height / 2;
     const prave = izbrane, ostale = karte.filter(k => !prave.includes(k));
-    prave.forEach(k => { k.classList.remove('izbrana'); k.classList.add('prav'); });
+    prave.forEach(k => { k.classList.remove('izbrana'); k.classList.add('prav'); delete k.dataset.red; });
     govori(cilj.f);
     if (!brezGibanja) {
       await cakaj(minuta ? 120 : 220);
@@ -306,7 +425,7 @@ async function igra(zNamigom, minuta) {
     d.remove();
     ujeti++; najdene.push(cilj); $('ujeti').textContent = ujeti;
     $('zbirka').classList.remove('bump'); void $('zbirka').offsetWidth; $('zbirka').classList.add('bump');
-    if (!minuta && ujeti === vrsta.length) { konecIgre = true; ustavi(); konec(zNamigom, minuta, igralni, napake, ujeti, najdene); return; }
+    if (!minuta && ujeti === vrsta.length) { konecIgre = true; ustavi(); konec(o, igralni, napake, ujeti, najdene); return; }
     narisi(true);
     pavza = false; zadnji = performance.now();
   }
@@ -315,37 +434,131 @@ async function igra(zNamigom, minuta) {
   narisi(true);
 }
 
+// ── Pisanje: Dopolni (ena oblika manjka) in Mojster (slovenska beseda → vse tri oblike) ──
+// 10 glagolov iz sklopa; zgrešen glagol pride še enkrat na vrsto na koncu. Krog je končan, ko je vseh 10 pravilnih.
+function pisanje(o) {
+  const mojster = o.stopnja === 3;
+  const vrsta = mesaj(glagoliSklopa(o.k)).slice(0, 10);
+  const cakajo = vrsta.slice(), najdene = [];
+  let resenih = 0, napake = 0, g, zaklenjeno = false, cakaNaprej = false;
+  const zacetekCasa = performance.now();
+  nalozi(vrsta);
+  app.innerHTML = `
+    <div class="vrh">
+      <button class="cip" id="nazaj" aria-label="Nazaj">⬅</button>
+      <span class="cip">⏱ <span id="cas">0,0</span> s</span>
+      <span class="razmik"></span>
+      <span class="cip">❌ <span id="napake">0</span></span>
+      <span class="cip" id="zbirka">${STOPNJE[o.stopnja].ikona} <span id="ujeti">0</span>/${vrsta.length}</span>
+    </div>
+    <div class="pike">${vrsta.map(() => '<i></i>').join('')}</div>
+    <div class="namig" id="namig"></div>
+    <form id="pis" autocomplete="off" novalidate></form>`;
+  const ura = setInterval(() => { $('cas').textContent = sek((performance.now() - zacetekCasa) / 1000); }, 100);
+  const ustavi = () => clearInterval(ura);
+  $('nazaj').onclick = () => { ustavi(); zacetek(); };
+  const pike = [...app.querySelectorAll('.pike i')];
+  const form = $('pis');
+
+  function narisi() {
+    g = cakajo.shift();
+    zaklenjeno = false; cakaNaprej = false;
+    pike.forEach((p, i) => p.className = i < resenih ? 'ok' : i === resenih ? 'zdaj' : '');
+    // Dopolni: najpogosteje manjka past simple ali past participle, včasih infinitive.
+    const manjka = mojster ? [0, 1, 2] : [[1, 2, 1, 2, 0][Math.random() * 5 | 0]];
+    const n = $('namig');
+    n.innerHTML = `<span class="lupa">${mojster ? '🏆' : '✏️'}</span><div><div class="n1">${mojster ? 'Napiši vse tri oblike glagola' : 'Napiši obliko, ki manjka'}</div><div class="n2">${g.sl}</div></div>`;
+    if (!brezGibanja) n.animate([{ transform: 'scale(.85)', opacity: .3 }, { transform: 'scale(1.06)', opacity: 1, offset: .6 }, { transform: 'scale(1)' }], { duration: 380, easing: 'ease-out' });
+    form.innerHTML = `
+      <div class="okna">${[0, 1, 2].map(i => manjka.includes(i)
+        ? `<label class="okno"><small>${OZNAKE[i]}</small><input data-i="${i}" type="text" autocomplete="off" autocapitalize="none" autocorrect="off" spellcheck="false" enterkeyhint="next" aria-label="${OZNAKE[i]}"><span class="popravek"></span></label>`
+        : `<div class="okno dano"><small>${OZNAKE[i]}</small><b>${g.f[i]}</b></div>`).join('')}</div>
+      <button class="velik-gumb modri" id="gumb" type="submit">Preveri ✓</button>
+      <div class="odziv" id="odziv"></div>`;
+    const prvi = form.querySelector('input');
+    prvi.focus({ preventScroll: true });
+  }
+
+  form.onsubmit = async e => {
+    e.preventDefault();
+    if (cakaNaprej) { narisi(); return; }
+    if (zaklenjeno) return;
+    const vnosi = [...form.querySelectorAll('input')];
+    const prazen = vnosi.find(v => !v.value.trim());
+    if (prazen) { prazen.focus(); if (vnosi.every(v => !v.value.trim())) tresi(prazen.parentElement); return; }
+    zaklenjeno = true;
+    let vse = true;
+    vnosi.forEach(v => {
+      const i = +v.dataset.i, ok = pravilno(g, i, v.value);
+      v.readOnly = true;
+      v.parentElement.classList.add(ok ? 'prav' : 'narobe');
+      if (!ok) { vse = false; v.parentElement.querySelector('.popravek').textContent = g.f[i]; tresi(v.parentElement); }
+    });
+    govori(g.f);
+    const odziv = $('odziv'), gumb = $('gumb');
+    if (vse) {
+      resenih++; najdene.push(g); $('ujeti').textContent = resenih;
+      $('zbirka').classList.remove('bump'); void $('zbirka').offsetWidth; $('zbirka').classList.add('bump');
+      gumb.disabled = true;
+      odziv.innerHTML = `<div class="bravo">✓ Odlično! ${g.f.join(' › ')}</div>`; pokaziPop(odziv.firstChild);
+      await cakaj(1300);
+      if (resenih === vrsta.length) { ustavi(); konec(o, (performance.now() - zacetekCasa) / 1000, napake, resenih, najdene); return; }
+      narisi();
+    } else {
+      napake++; $('napake').textContent = napake;
+      cakajo.push(g);   // ta glagol pride še enkrat na vrsto
+      odziv.innerHTML = `<div class="napacno">Pravilno je: <b>${g.f.join(' › ')}</b><br><span class="drobno">Ta glagol boš dobil še enkrat.</span></div>`;
+      gumb.textContent = 'Naprej ➜'; cakaNaprej = true;
+      gumb.focus({ preventScroll: true });
+    }
+  };
+  narisi();
+}
+
 // ── Konec ──
-function konec(zNamigom, minuta, sekunde, napake, ujeti, najdene) {
-  let zvezde, glavno, rekordBesedilo = '';
-  const nacin = zNamigom ? 'namig' : 'brez';
-  if (minuta) {
+function konec(o, sekunde, napake, ujeti, najdene) {
+  let zvezde, glavno, rekordBesedilo = '', gumbi;
+  const nacin = o.namig ? 'namig' : 'brez';
+  if (o.minuta) {
     zvezde = ujeti >= 12 ? 3 : ujeti >= 6 ? 2 : ujeti >= 1 ? 1 : 0;
-    const k = 'glagoli_minuta_' + nacin + '_' + sklop().id, prej = +localStorage.getItem(k) || 0;
+    const k = 'glagoli_minuta_' + nacin + '_' + o.k.id, prej = +localStorage.getItem(k) || 0;
     if (ujeti > prej) { localStorage.setItem(k, ujeti); rekordBesedilo = prej ? `🎉 Nov rekord! Prej: ${prej}` : '🎉 Tvoj prvi rekord!'; }
     else rekordBesedilo = `Tvoj rekord: ${prej} ${glagolov(prej)}`;
-    glavno = `<div class="stevec">${ujeti}</div><p style="margin:0;font-weight:800">${glagolov(ujeti)} v 1 minuti · ❌ ${napake}</p>`;
+    rekordBesedilo += ' · 3 zvezdice: 12 glagolov ali več';
+    glavno = `<div style="font-size:3rem">⏱</div><div class="stevec">${ujeti}</div><p style="margin:0;font-weight:800">${glagolov(ujeti)} v 1 minuti · ❌ ${napake}</p>
+      <p class="drobno" style="margin:4px 0 0">Sklop: ${o.k.ime}</p>`;
+    gumbi = `<button class="velik-gumb modri" id="znova">🔁 Še enkrat</button>`;
   } else {
-    zvezde = napake === 0 && sekunde < 60 ? 3 : napake <= 2 && sekunde < 120 ? 2 : 1;
-    const k = 'glagoli_rekord_' + nacin + '_' + sklop().id, prej = +localStorage.getItem(k) || 0;
-    if ((!prej || sekunde < prej) && napake <= 2) { localStorage.setItem(k, sekunde.toFixed(1)); rekordBesedilo = '🎉 Nov rekord na tej napravi!'; }
-    else if (prej) rekordBesedilo = `Rekord: ${String(prej).replace('.', ',')} s`;
-    glavno = `<h1>Vseh ${ujeti} glagolov!</h1><p style="margin:0;font-weight:800">⏱ ${sekunde.toFixed(1).replace('.', ',')} s · ❌ ${napake}</p>`;
+    const s = o.stopnja, st = STOPNJE[s];
+    // Mreža: brez napake 3, do 2 napaki 2. Pisanje: do 1 napake 3, do 3 napake 2.
+    zvezde = s < 2 ? (napake === 0 ? 3 : napake <= 2 ? 2 : 1) : (napake <= 1 ? 3 : napake <= 3 ? 2 : 1);
+    const prejOdklenjena = s < 3 && odklenjena(o.k, s + 1);
+    const prejZvezd = zvezdeNa(o.k, s), izboljsano = shraniZvezde(o.k, s, zvezde);
+    if (s < 3 && !prejOdklenjena && odklenjena(o.k, s + 1)) rekordBesedilo = `<div class="odklep">🔓 Odklenil si stopnjo ${s + 2}: ${STOPNJE[s + 1].ikona} ${STOPNJE[s + 1].ime}!</div>`;
+    else if (izboljsano && prejZvezd) rekordBesedilo = '<p class="drobno" style="margin:0">🎉 Več zvezdic kot prej!</p>';
+    else if (s === 3 && zvezde >= 2) rekordBesedilo = '<div class="odklep">🏆 Mojster tega sklopa!</div>';
+    else if (zvezde < 2 && s < 3) rekordBesedilo = `<p class="drobno" style="margin:0">Za naslednjo stopnjo potrebuješ ⭐⭐ (${s < 2 ? 'največ 2 napaki' : 'največ 3 napake'}).</p>`;
+    glavno = `<div style="font-size:3rem">${st.ikona}</div><h1>Vseh ${ujeti} glagolov!</h1>
+      <p style="margin:0;font-weight:800">⏱ ${sek(sekunde)} s · ❌ ${napake}</p>
+      <p class="drobno" style="margin:4px 0 0">Sklop ${ZEMLJEVID.indexOf(o.k) + 1} (${o.k.ime}) · ${s + 1}. stopnja: ${st.ime}</p>`;
+    const naprej = s < 3 && odklenjena(o.k, s + 1);
+    gumbi = (naprej ? `<button class="velik-gumb modri" id="naprej">➡ Naprej: ${STOPNJE[s + 1].ikona} ${STOPNJE[s + 1].ime}</button>` : '')
+      + `<button class="velik-gumb ${naprej ? 'rumeni' : 'modri'}" id="znova">🔁 Še enkrat</button>`;
   }
   const seznam = [...new Set(najdene)];
-  const imeSklopa = `<p class="drobno" style="margin:4px 0 0">Sklop: ${sklop().ime}</p>`;
   app.innerHTML = `
     <div class="plosca">
-      <div style="font-size:3rem">${minuta ? '⏱' : '🏆'}</div>
-      ${glavno}${imeSklopa}
+      ${glavno}
       <div class="zvezde">${'⭐'.repeat(zvezde)}${'☆'.repeat(3 - zvezde)}</div>
-      <p class="drobno" style="margin:0">${rekordBesedilo}${minuta ? ' · 3 zvezdice: 12 glagolov ali več' : ' · 3 zvezdice: brez napak in pod 60 s'}</p>
+      ${o.minuta ? `<p class="drobno" style="margin:0">${rekordBesedilo}</p>` : rekordBesedilo}
       <div class="seznam">${seznam.map(g => `<div><b>${g.f.join(' › ')}</b><span class="tiho">${g.sl}</span></div>`).join('')}</div>
-      <button class="velik-gumb modri" id="znova">🔁 Še enkrat</button>
-      <button class="velik-gumb rumeni" id="domov">🏠 Začetek</button>
+      ${gumbi}
+      <button class="velik-gumb rumeni" id="domov">🗺 Vsi sklopi</button>
     </div>`;
-  document.getElementById('znova').onclick = () => igra(zNamigom, minuta);
-  document.getElementById('domov').onclick = zacetek;
+  scrollTo(0, 0);
+  $('znova').onclick = () => o.minuta ? igra(o) : zacniStopnjo(o.k, o.stopnja);
+  $('naprej')?.addEventListener('click', () => zacniStopnjo(o.k, o.stopnja + 1));
+  $('domov').onclick = zacetek;
 }
 
 zacetek();

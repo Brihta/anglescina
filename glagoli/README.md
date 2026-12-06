@@ -1,9 +1,20 @@
-# Glagolska družina (nepravilni glagoli)
+# Nepravilni glagoli (samostojna enota, za vse razrede)
 
-Igra za 7. razred: na mreži 3 × 3 poišči tri oblike nepravilnega glagola med lažnimi oblikami.
-**Vaja dela mojstra** (koliko v 1 minuti; ura med animacijo stoji, napaka −2 s) in **Vadba** (10 glagolov).
-Sklopi po 20 glagolov po vrstnem redu šolskega plakata; rekordi so na napravi (localStorage), po sklopu in načinu.
-Naslov: brihta.github.io/anglescina/glagoli/ (s strani še ni povezave).
+Pas »🧩 Nepravilni glagoli« na domači strani (ne v razredu, da igrajo tudi 5. in 6. razred).
+Naslov: brihta.github.io/anglescina/glagoli/ (`?vse` odklene vse stopnje, za učitelja).
+
+**Zemljevid:** 5 sklopov (po 20 glagolov po vrstnem redu šolskega plakata) × 4 stopnje, vsaka po 10 glagolov:
+1. 🧩 Najdi družino: na mreži 3 × 3 tri oblike med lažnimi (vrstni red ni pomemben).
+2. 🔢 Po vrsti: ista mreža, klik po vrsti infinitive › past simple › past participle.
+3. ✏️ Dopolni: ena oblika manjka (največkrat past ali participle), napiši jo.
+4. 🏆 Mojster: slovenska beseda → napiši vse tri oblike.
+
+Zvezdice: mreža 0 napak ⭐⭐⭐, do 2 ⭐⭐; pisanje do 1 ⭐⭐⭐, do 3 ⭐⭐. Stopnja se odklene pri ⭐⭐ v prejšnji,
+1. stopnja vsakega sklopa je odprta. Zgrešen glagol pri pisanju pride še enkrat na vrsto.
+Pisanje sprejme druge pravilne oblike (burned, dreamed, learned, smelled, lighted, mowed, gotten; pri be was ali were);
+velike črke, presledki in pika niso pomembni (`DRUGE`, `sprejemljive` v index.html).
+**Vaja dela mojstra!**: koliko družin v 1 minuti (ura med animacijo stoji, napaka −2 s), sklop izbere otrok, tudi »Vsi 102«.
+Napredek in rekordi so zaenkrat samo na napravi (localStorage `glagoli_napredek`, `glagoli_minuta_<namig|brez>_<sklop>`).
 
 - `glagoli.js`: 102 glagola (oblike, pomen, 3 lažne oblike). Lažna oblika ne sme biti prava oblika nobenega glagola
   (tudi ne druga pravilna, npr. learned, burned, hanged, lied, felled, founded).
