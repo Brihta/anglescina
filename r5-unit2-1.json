@@ -1,0 +1,157 @@
+[
+  {
+    "question": "copati",
+    "answer": "slippers",
+    "type": "word"
+  },
+  {
+    "question": "volnena kapa",
+    "answer": "woollen hat",
+    "type": "phrase"
+  },
+  {
+    "question": "Danijeva srajca in kavbojke so na mizi.",
+    "answer": "Dani's shirt and jeans are on the table.",
+    "type": "sentence"
+  },
+  {
+    "question": "Njegov pulover leži pod mizo.",
+    "answer": "His jumper is lying under the table.",
+    "type": "sentence"
+  },
+  {
+    "question": "Njegove hlače visijo čez stol.",
+    "answer": "His trousers are hanging over the chair.",
+    "type": "sentence"
+  },
+  {
+    "question": "Njegova majica je na omari.",
+    "answer": "His T-shirt is on the wardrobe.",
+    "type": "sentence"
+  },
+  {
+    "question": "Njegovi škornji so na spodnji polici.",
+    "answer": "His boots are on the bottom shelf.",
+    "type": "sentence"
+  },
+  {
+    "question": "Njegove rokavice ležijo na tleh.",
+    "answer": "His gloves are lying on the floor.",
+    "type": "sentence"
+  },
+  {
+    "question": "Danijeve nogavice so na tleh.",
+    "answer": "Dani's socks are on the floor.",
+    "type": "sentence"
+  },
+  {
+    "question": "Tinina kapa, šal, plašč in obleka so na obešalniku.",
+    "answer": "Tina's hat, scarf, coat and dress are on the hanger.",
+    "type": "sentence"
+  },
+  {
+    "question": "Njena kapa s šiltom in ena rokavica sta na postelji.",
+    "answer": "Her cap and one mitten are on the bed.",
+    "type": "sentence"
+  },
+  {
+    "question": "Druga rokavica je na blazini.",
+    "answer": "The other mitten is on the pillow.",
+    "type": "sentence"
+  },
+  {
+    "question": "Majica je na zgornji polici.",
+    "answer": "The T-shirt is on the top shelf.",
+    "type": "sentence"
+  },
+  {
+    "question": "Plašč je na obešalniku.",
+    "answer": "The coat is on the hanger.",
+    "type": "sentence"
+  },
+  {
+    "question": "Šal je na zgornji polici.",
+    "answer": "The scarf is on the top shelf.",
+    "type": "sentence"
+  },
+  {
+    "question": "Kapa je v desnem predalu.",
+    "answer": "The cap is in the right drawer.",
+    "type": "sentence"
+  },
+  {
+    "question": "Kavbojke so na obešalniku.",
+    "answer": "The jeans are on the hanger.",
+    "type": "sentence"
+  },
+  {
+    "question": "Čevlji so na spodnji polici.",
+    "answer": "The shoes are on the bottom shelf.",
+    "type": "sentence"
+  },
+  {
+    "question": "Rokavice so v desnem predalu.",
+    "answer": "The gloves are in the right drawer.",
+    "type": "sentence"
+  },
+  {
+    "question": "Nogavice so v levem predalu.",
+    "answer": "The socks are in the left drawer.",
+    "type": "sentence"
+  },
+  {
+    "question": "Obuj Billyja: obleci mu majico in jo pobarvaj zeleno.",
+    "answer": "Dress Billy. Put on a T-shirt and colour it green.",
+    "type": "sentence"
+  },
+  {
+    "question": "Nato mu obleci kavbojke in jih pobarvaj modro.",
+    "answer": "Next put on jeans and colour them blue.",
+    "type": "sentence"
+  },
+  {
+    "question": "Nato mu obleci nogavice in jih pobarvaj rjavo.",
+    "answer": "Then put on socks and colour them brown.",
+    "type": "sentence"
+  },
+  {
+    "question": "Nato mu obuj čevlje in jih pobarvaj črno.",
+    "answer": "After that put on shoes and colour them black.",
+    "type": "sentence"
+  },
+  {
+    "question": "Na koncu mu daj kapo in jo pobarvaj rdeče.",
+    "answer": "Finally put on a cap and colour it red.",
+    "type": "sentence"
+  },
+  {
+    "question": "Koliko stane ta klobuk?",
+    "answer": "How much is this hat?",
+    "type": "sentence"
+  },
+  {
+    "question": "Stane 15 evrov.",
+    "answer": "It's €15 (fifteen).",
+    "type": "sentence"
+  },
+  {
+    "question": "Koliko stane ta bluza?",
+    "answer": "How much is this blouse?",
+    "type": "sentence"
+  },
+  {
+    "question": "Stane 35 evrov.",
+    "answer": "It's €35 (thirty-five).",
+    "type": "sentence"
+  },
+  {
+    "question": "Koliko stanejo te srajce?",
+    "answer": "How much are these shirts?",
+    "type": "sentence"
+  },
+  {
+    "question": "Stanejo 38 evrov.",
+    "answer": "They're €38 (thirty-eight).",
+    "type": "sentence"
+  }
+]

@@ -1,0 +1,157 @@
+[
+  {
+    "question": "To so Joejeva usta.",
+    "answer": "This is Joe's mouth.",
+    "type": "sentence"
+  },
+  {
+    "question": "To je Joejevo oko.",
+    "answer": "This is Joe's eye.",
+    "type": "sentence"
+  },
+  {
+    "question": "To je Joejevo uho.",
+    "answer": "This is Joe's ear.",
+    "type": "sentence"
+  },
+  {
+    "question": "To so Joejevi lasje.",
+    "answer": "This is Joe's hair.",
+    "type": "sentence"
+  },
+  {
+    "question": "Vesela je, ko dobi darilo.",
+    "answer": "She’s happy when she gets a present.",
+    "type": "sentence"
+  },
+  {
+    "question": "Žalostna je, ko se ne more igrati.",
+    "answer": "She’s sad when she can’t play with her friends.",
+    "type": "sentence"
+  },
+  {
+    "question": "Resna je, ko dela domačo nalogo.",
+    "answer": "She’s serious when she does her homework.",
+    "type": "sentence"
+  },
+  {
+    "question": "Ponosna je, ko dobi dobro oceno.",
+    "answer": "She’s proud when she gets a good mark.",
+    "type": "sentence"
+  },
+  {
+    "question": "Jezna je, ko se prijatelji norčujejo.",
+    "answer": "She’s angry when friends play tricks on her.",
+    "type": "sentence"
+  },
+  {
+    "question": "Prestrašena je, ko vidi kačo.",
+    "answer": "She’s scared when she sees a snake.",
+    "type": "sentence"
+  },
+  {
+    "question": "Ko sem žalosten, jokam.",
+    "answer": "When I’m sad, I cry.",
+    "type": "sentence"
+  },
+  {
+    "question": "Ko sem radoveden, sprašujem.",
+    "answer": "When I’m curious, I ask.",
+    "type": "sentence"
+  },
+  {
+    "question": "Ko mi je dolgčas, spim.",
+    "answer": "When I’m bored, I sleep.",
+    "type": "sentence"
+  },
+  {
+    "question": "Ko sem vesel, se smejim.",
+    "answer": "When I’m happy, I smile.",
+    "type": "sentence"
+  },
+  {
+    "question": "Ko sem sramežljiv, se skrijem.",
+    "answer": "When I’m shy, I hide.",
+    "type": "sentence"
+  },
+  {
+    "question": "Ko sem prestrašen, kričim.",
+    "answer": "When I’m scared, I scream.",
+    "type": "sentence"
+  },
+  {
+    "question": "Ko sem ljubeč, poljubim.",
+    "answer": "When I’m loving, I kiss.",
+    "type": "sentence"
+  },
+  {
+    "question": "Ko sem zmeden, skomignem.",
+    "answer": "When I’m puzzled, I shrug.",
+    "type": "sentence"
+  },
+  {
+    "question": "Kaj lahko tvoje oči delajo?",
+    "answer": "They can see.",
+    "type": "sentence"
+  },
+  {
+    "question": "Kaj lahko tvoji zobje delajo?",
+    "answer": "They can chew.",
+    "type": "sentence"
+  },
+  {
+    "question": "Kaj lahko tvoja ušesa delajo?",
+    "answer": "They can hear.",
+    "type": "sentence"
+  },
+  {
+    "question": "Kaj lahko tvoje roke delajo?",
+    "answer": "They can hug.",
+    "type": "sentence"
+  },
+  {
+    "question": "Kaj lahko tvoji prsti delajo?",
+    "answer": "They can touch.",
+    "type": "sentence"
+  },
+  {
+    "question": "Kaj lahko tvoj hrbet dela?",
+    "answer": "It can bend.",
+    "type": "sentence"
+  },
+  {
+    "question": "Kaj lahko tvoje noge delajo?",
+    "answer": "They can run.",
+    "type": "sentence"
+  },
+  {
+    "question": "Kaj lahko tvoja usta delajo?",
+    "answer": "It can kiss.",
+    "type": "sentence"
+  },
+  {
+    "question": "Kaj lahko tvoj nos dela?",
+    "answer": "It can smell.",
+    "type": "sentence"
+  },
+  {
+    "question": "Kaj lahko tvoje roke naredijo?",
+    "answer": "They can clap.",
+    "type": "sentence"
+  },
+  {
+    "question": "Kaj lahko tvoja glava naredi?",
+    "answer": "It can nod.",
+    "type": "sentence"
+  },
+  {
+    "question": "Ali lahko igraš košarko z eno roko?",
+    "answer": "Can you play basketball with one hand?",
+    "type": "sentence"
+  },
+  {
+    "question": "Ali lahko daš noge za vrat?",
+    "answer": "Can you put your legs behind your neck?",
+    "type": "sentence"
+  }
+]

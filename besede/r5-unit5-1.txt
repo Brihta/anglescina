@@ -1,0 +1,38 @@
+# Brihta-ANG: Unit 5: Mesto in poklici (1/4) (r5)
+# Prej v skupini »Unit 1 do 5« (unit5.txt), 7. 12. 2026 prestavljeno v 5. razred. Besede, ki so že v drugih temah 5. razreda, niso podvojene.
+Naslov: Unit 5: Mesto in poklici (1/4)
+Emoji: 🏙️
+Skupina: r5
+Vrstni red: 2988
+
+To ask = Vprašati
+To borrow = Izposoditi
+To check = Preveriti
+To choose = Izbrati
+To feed = Hraniti
+To help = Pomagati
+To learn = Učiti se
+To plant = Zasaditi
+To repair = Popraviti
+To see = Videti
+To sell = Prodati
+To send = Poslati
+To sleep = Spati
+To teach = Učiti
+To work = Delati
+Between = Med
+Under = Pod
+Behind = Zadaj
+Thank you = Hvala
+Map = Zemljevid
+Death = Smrt
+Office assistant = Pisarniški pomočnik
+To cut hair = Striči lase
+To drive a car = Voziti avto
+To type letters = Tipkati pisma
+To take care of animals = Skrbeti za živali
+To take things = Vzeti stvari
+To clean classrooms = Čistiti učilnice
+To clean the cages = Čistiti kletke
+To check teeth = Pregledovati zobe
+To cook food = Kuhati hrano

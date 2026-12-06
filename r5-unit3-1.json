@@ -1,0 +1,167 @@
+[
+  {
+    "question": "Mladiček / Psiček",
+    "answer": "Puppy",
+    "type": "word"
+  },
+  {
+    "question": "Morski prašiček",
+    "answer": "Guinea pig",
+    "type": "phrase"
+  },
+  {
+    "question": "Mungos",
+    "answer": "Mongoose",
+    "type": "word"
+  },
+  {
+    "question": "Pes",
+    "answer": "Dog",
+    "type": "word"
+  },
+  {
+    "question": "Osel",
+    "answer": "Donkey",
+    "type": "word"
+  },
+  {
+    "question": "Veverica",
+    "answer": "Squirrel",
+    "type": "word"
+  },
+  {
+    "question": "Lama",
+    "answer": "Llama",
+    "type": "word"
+  },
+  {
+    "question": "Pajek",
+    "answer": "Spider",
+    "type": "word"
+  },
+  {
+    "question": "Labod",
+    "answer": "Swan",
+    "type": "word"
+  },
+  {
+    "question": "Streha",
+    "answer": "Roof",
+    "type": "word"
+  },
+  {
+    "question": "Travnik",
+    "answer": "Meadow",
+    "type": "word"
+  },
+  {
+    "question": "Hlev",
+    "answer": "Stable",
+    "type": "word"
+  },
+  {
+    "question": "Blato",
+    "answer": "Mud",
+    "type": "word"
+  },
+  {
+    "question": "Ribnik",
+    "answer": "Pond",
+    "type": "word"
+  },
+  {
+    "question": "Škrge",
+    "answer": "Gills",
+    "type": "word"
+  },
+  {
+    "question": "Luske",
+    "answer": "Scales",
+    "type": "word"
+  },
+  {
+    "question": "Dolgočasen",
+    "answer": "Boring",
+    "type": "word"
+  },
+  {
+    "question": "Dajati volno",
+    "answer": "To give wool",
+    "type": "phrase"
+  },
+  {
+    "question": "Dajati mleko",
+    "answer": "To give milk",
+    "type": "phrase"
+  },
+  {
+    "question": "Čuvati hišo",
+    "answer": "To guard the house",
+    "type": "phrase"
+  },
+  {
+    "question": "Delati nam družbo",
+    "answer": "To keep company",
+    "type": "phrase"
+  },
+  {
+    "question": "Dajati jajca",
+    "answer": "To give eggs",
+    "type": "phrase"
+  },
+  {
+    "question": "Dajati meso",
+    "answer": "To give meat",
+    "type": "phrase"
+  },
+  {
+    "question": "Plezati na drevesa",
+    "answer": "To climb trees",
+    "type": "phrase"
+  },
+  {
+    "question": "Hitro teči",
+    "answer": "To run fast",
+    "type": "phrase"
+  },
+  {
+    "question": "Kopati luknje",
+    "answer": "To dig holes",
+    "type": "phrase"
+  },
+  {
+    "question": "Zbirati oreščke",
+    "answer": "To collect nuts",
+    "type": "phrase"
+  },
+  {
+    "question": "Spati stoje",
+    "answer": "To sleep on their feet",
+    "type": "sentence"
+  },
+  {
+    "question": "Ravnati z živalmi s spoštovanjem",
+    "answer": "To treat animals with respect",
+    "type": "sentence"
+  },
+  {
+    "question": "Konj je velik, hiter, visok in močan.",
+    "answer": "A horse is big, fast, tall and strong.",
+    "type": "sentence"
+  },
+  {
+    "question": "Krokodil je velik, divji, močan in nevaren.",
+    "answer": "A crocodile is big, wild, strong and dangerous.",
+    "type": "sentence"
+  },
+  {
+    "question": "Mačka je tiha, prijazna in lena.",
+    "answer": "A cat is quiet, friendly and lazy.",
+    "type": "sentence"
+  },
+  {
+    "question": "Zajec je majhen, šibek, hiter, tih, sramežljiv in prijazen.",
+    "answer": "A rabbit is small, weak, fast, quiet, shy and friendly.",
+    "type": "sentence"
+  }
+]

@@ -1,0 +1,167 @@
+[
+  {
+    "question": "Plavati",
+    "answer": "To swim",
+    "type": "phrase"
+  },
+  {
+    "question": "Vzeti",
+    "answer": "To take",
+    "type": "phrase"
+  },
+  {
+    "question": "Ravnati z",
+    "answer": "To treat",
+    "type": "phrase"
+  },
+  {
+    "question": "What does a mouse eat?",
+    "answer": "It eats cheese.",
+    "type": "sentence"
+  },
+  {
+    "question": "Where can I see a camel?",
+    "answer": "In a zoo.",
+    "type": "sentence"
+  },
+  {
+    "question": "What is a lion like?",
+    "answer": "It's big and dangerous.",
+    "type": "sentence"
+  },
+  {
+    "question": "Can a monkey climb trees?",
+    "answer": "Yes, of course. It can climb trees very well.",
+    "type": "sentence"
+  },
+  {
+    "question": "How can you take care of your cat?",
+    "answer": "I feed it and I clean its litterbox.",
+    "type": "sentence"
+  },
+  {
+    "question": "Has a hippo got a trunk?",
+    "answer": "No, it hasn't. An elephant has got one.",
+    "type": "sentence"
+  },
+  {
+    "question": "Can I feed the tiger?",
+    "answer": "No, you can't. It's too dangerous.",
+    "type": "sentence"
+  },
+  {
+    "question": "What can a whale do?",
+    "answer": "It can swim.",
+    "type": "sentence"
+  },
+  {
+    "question": "Can you help me, please?",
+    "answer": "Yes, of course. What's the matter?",
+    "type": "sentence"
+  },
+  {
+    "question": "Hoditi",
+    "answer": "To walk",
+    "type": "phrase"
+  },
+  {
+    "question": "Zbirati hrano",
+    "answer": "To collect food",
+    "type": "phrase"
+  },
+  {
+    "question": "Peti",
+    "answer": "To sing",
+    "type": "phrase"
+  },
+  {
+    "question": "Prestrašen",
+    "answer": "Afraid",
+    "type": "word"
+  },
+  {
+    "question": "Topel",
+    "answer": "Warm",
+    "type": "word"
+  },
+  {
+    "question": "Akvarij",
+    "answer": "Aquarium",
+    "type": "word"
+  },
+  {
+    "question": "Orel",
+    "answer": "Eagle",
+    "type": "word"
+  },
+  {
+    "question": "Morska zvezda",
+    "answer": "Starfish",
+    "type": "word"
+  },
+  {
+    "question": "Lemur",
+    "answer": "Lemur",
+    "type": "word"
+  },
+  {
+    "question": "Opičje roke in prsti",
+    "answer": "Monkey's hands and fingers",
+    "type": "phrase"
+  },
+  {
+    "question": "Zebrine črne in bele proge",
+    "answer": "Zebra's black and white stripes",
+    "type": "sentence"
+  },
+  {
+    "question": "Kamelja grba",
+    "answer": "Camel's hump",
+    "type": "phrase"
+  },
+  {
+    "question": "Ušesa povodnega konja",
+    "answer": "Hippo's ears",
+    "type": "phrase"
+  },
+  {
+    "question": "Pingvinove plavalne kožice na nogah",
+    "answer": "Penguin's webbed feet",
+    "type": "phrase"
+  },
+  {
+    "question": "Pandin črno-beli obraz",
+    "answer": "Panda's black and white face",
+    "type": "sentence"
+  },
+  {
+    "question": "Nojev kljun",
+    "answer": "Ostrich's beak",
+    "type": "phrase"
+  },
+  {
+    "question": "Levja griva",
+    "answer": "Lion's mane",
+    "type": "phrase"
+  },
+  {
+    "question": "Tigrovo krzno",
+    "answer": "Tiger's fur",
+    "type": "phrase"
+  },
+  {
+    "question": "Žirafja kopita",
+    "answer": "Giraffe's hoofs",
+    "type": "phrase"
+  },
+  {
+    "question": "Medvedje tace",
+    "answer": "Bear's paws",
+    "type": "phrase"
+  },
+  {
+    "question": "Kengurujev rep",
+    "answer": "Kangaroo's tail",
+    "type": "phrase"
+  }
+]

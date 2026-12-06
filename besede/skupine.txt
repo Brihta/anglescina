@@ -1,6 +1,5 @@
 # Skupine na domači strani (v tem vrstnem redu): id = ime = emoji
 # Nabor pove skupino z glavo »Skupina: <id>«. Nabor brez glave gre v »enote«.
-enote = Unit 1 do 5 = 📘
 r13 = 1. do 3. razred = 🐣
 r4 = 4. razred = 🦊
 r5 = 5. razred = 🦉

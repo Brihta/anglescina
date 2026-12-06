@@ -45,8 +45,9 @@ Besede so v mapi `besede/`, en nabor = ena datoteka `.txt`. JSON datotek ne urej
 ker jih zgradi skripta.
 
 ```
-Naslov: Unit 6
+Naslov: Unit 6: Zima
 Emoji: ⛄
+Skupina: r5
 
 snowman = snežak
 sledge = sani
@@ -60,12 +61,14 @@ It is snowing. = Sneži.
   Pri črkovanju šteje vsaka oblika (`Mouse / Mice`), oklepaj je neobvezen (`cut (hair)`),
   `To jump` sprejme tudi `jump`.
 - Enake slovenske besede z različnim pomenom loči v oklepaju: `wing = krilo (ptičje)`.
-- Nov nabor: nova datoteka, npr. `besede/unit6.txt` (ime z malimi črkami, brez presledkov).
-  Na domači strani se pojavi sam in gre v »Vse enote«. Neobvezne glave: `Emoji:` (sličica na
+- Nov nabor: nova datoteka, npr. `besede/r5-unit6.txt` (ime z malimi črkami, brez presledkov).
+  V razredu se pojavi sam in gre v »Vse besede« razreda. Neobvezne glave: `Emoji:` (sličica na
   ploščici), `Vrstni red: 0` (prej), `Vse enote: ne`.
 - Vsak nabor spada v skupino (razred) z glavo `Skupina: r5`. Skupine so v `besede/skupine.txt`
-  (`id = ime = emoji`, v vrstnem redu na domači strani). Brez glave gre nabor v `enote` (Unit 1 do 5).
+  (`id = ime = emoji`, v vrstnem redu na domači strani). Glava je obvezna: skupine »Unit 1 do 5«
+  ni več (7. 12. 2026 so njene besede prestavljene v 5. razred, `r5-unit1-*` do `r5-unit5-*`, brez podvojenih).
   Napačni odgovori v kvizu so iz istega razreda; »Vse besede« združi vse teme razreda.
+- Na domači strani je pod »Izberi vajo« za razredi še kartica 🧩 Nepravilni glagoli (`glagoli/`, glej `glagoli/README.md`).
 - Razredi 1. do 9. (datoteke `r13-*`, `r4-*`, `r5-*`, `r6-*`, `r79-*`, `fraze-*`) so iz seznamov kolega
   G. Š. (december 2026), razvrščeni po temah; velike teme so razdeljene na dele do 40 besed.
 - Besede, zveze in povedi aplikacija loči sama (pika, klicaj ali vprašaj na koncu pomeni poved).

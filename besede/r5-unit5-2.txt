@@ -1,0 +1,38 @@
+# Brihta-ANG: Unit 5: Mesto in poklici (2/4) (r5)
+# Prej v skupini »Unit 1 do 5« (unit5.txt), 7. 12. 2026 prestavljeno v 5. razred. Besede, ki so že v drugih temah 5. razreda, niso podvojene.
+Naslov: Unit 5: Mesto in poklici (2/4)
+Emoji: 🏙️
+Skupina: r5
+Vrstni red: 2989
+
+To help people = Pomagati ljudem
+To teach children = Učiti otroke
+To repair things = Popravljati stvari
+To sell things = Prodajati stvari
+To order food = Naročati hrano
+To rescue animals = Reševati živali
+In the town = V mestu
+In the village = Na vasi
+In the north = Na severu
+In the south = Na jugu
+In the east = Na vzhodu
+In the west = Na zahodu
+In the south of Slovenia = Na jugu Slovenije
+There are museums in the town. = V mestu so muzeji.
+There aren't any museums in the village. = Na vasi ni muzejev.
+There's a hospital in the town. = V mestu je bolnišnica.
+There isn't any hospital in the village. = Na vasi ni bolnišnice.
+There's a swimming pool in the town. = V mestu je bazen.
+There isn't a swimming pool in the village. = Na vasi ni bazena.
+There's a library in the town. = V mestu je knjižnica.
+There isn't a library in the village. = Na vasi ni knjižnice.
+There's a park in the town. = V mestu je park.
+There isn't a park in the village. = Na vasi ni parka.
+There's a river in the town. = V mestu je reka.
+There isn't a river in the village. = Na vasi ni reke.
+There's a baker in the village. = Na vasi je pek.
+There isn't a baker in the town. = V mestu ni peka.
+There's a veterinarian in the village. = Na vasi je veterinar.
+There isn't a veterinarian in the town. = V mestu ni veterinarja.
+There's a supermarket in the village. = Na vasi je supermarket.
+There isn't a supermarket in the town. = V mestu ni supermarketa.

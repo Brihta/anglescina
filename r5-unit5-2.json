@@ -1,0 +1,157 @@
+[
+  {
+    "question": "Pomagati ljudem",
+    "answer": "To help people",
+    "type": "phrase"
+  },
+  {
+    "question": "Učiti otroke",
+    "answer": "To teach children",
+    "type": "phrase"
+  },
+  {
+    "question": "Popravljati stvari",
+    "answer": "To repair things",
+    "type": "phrase"
+  },
+  {
+    "question": "Prodajati stvari",
+    "answer": "To sell things",
+    "type": "phrase"
+  },
+  {
+    "question": "Naročati hrano",
+    "answer": "To order food",
+    "type": "phrase"
+  },
+  {
+    "question": "Reševati živali",
+    "answer": "To rescue animals",
+    "type": "phrase"
+  },
+  {
+    "question": "V mestu",
+    "answer": "In the town",
+    "type": "phrase"
+  },
+  {
+    "question": "Na vasi",
+    "answer": "In the village",
+    "type": "phrase"
+  },
+  {
+    "question": "Na severu",
+    "answer": "In the north",
+    "type": "phrase"
+  },
+  {
+    "question": "Na jugu",
+    "answer": "In the south",
+    "type": "phrase"
+  },
+  {
+    "question": "Na vzhodu",
+    "answer": "In the east",
+    "type": "phrase"
+  },
+  {
+    "question": "Na zahodu",
+    "answer": "In the west",
+    "type": "phrase"
+  },
+  {
+    "question": "Na jugu Slovenije",
+    "answer": "In the south of Slovenia",
+    "type": "sentence"
+  },
+  {
+    "question": "V mestu so muzeji.",
+    "answer": "There are museums in the town.",
+    "type": "sentence"
+  },
+  {
+    "question": "Na vasi ni muzejev.",
+    "answer": "There aren't any museums in the village.",
+    "type": "sentence"
+  },
+  {
+    "question": "V mestu je bolnišnica.",
+    "answer": "There's a hospital in the town.",
+    "type": "sentence"
+  },
+  {
+    "question": "Na vasi ni bolnišnice.",
+    "answer": "There isn't any hospital in the village.",
+    "type": "sentence"
+  },
+  {
+    "question": "V mestu je bazen.",
+    "answer": "There's a swimming pool in the town.",
+    "type": "sentence"
+  },
+  {
+    "question": "Na vasi ni bazena.",
+    "answer": "There isn't a swimming pool in the village.",
+    "type": "sentence"
+  },
+  {
+    "question": "V mestu je knjižnica.",
+    "answer": "There's a library in the town.",
+    "type": "sentence"
+  },
+  {
+    "question": "Na vasi ni knjižnice.",
+    "answer": "There isn't a library in the village.",
+    "type": "sentence"
+  },
+  {
+    "question": "V mestu je park.",
+    "answer": "There's a park in the town.",
+    "type": "sentence"
+  },
+  {
+    "question": "Na vasi ni parka.",
+    "answer": "There isn't a park in the village.",
+    "type": "sentence"
+  },
+  {
+    "question": "V mestu je reka.",
+    "answer": "There's a river in the town.",
+    "type": "sentence"
+  },
+  {
+    "question": "Na vasi ni reke.",
+    "answer": "There isn't a river in the village.",
+    "type": "sentence"
+  },
+  {
+    "question": "Na vasi je pek.",
+    "answer": "There's a baker in the village.",
+    "type": "sentence"
+  },
+  {
+    "question": "V mestu ni peka.",
+    "answer": "There isn't a baker in the town.",
+    "type": "sentence"
+  },
+  {
+    "question": "Na vasi je veterinar.",
+    "answer": "There's a veterinarian in the village.",
+    "type": "sentence"
+  },
+  {
+    "question": "V mestu ni veterinarja.",
+    "answer": "There isn't a veterinarian in the town.",
+    "type": "sentence"
+  },
+  {
+    "question": "Na vasi je supermarket.",
+    "answer": "There's a supermarket in the village.",
+    "type": "sentence"
+  },
+  {
+    "question": "V mestu ni supermarketa.",
+    "answer": "There isn't a supermarket in the town.",
+    "type": "sentence"
+  }
+]

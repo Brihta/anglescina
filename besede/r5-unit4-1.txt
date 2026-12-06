@@ -1,0 +1,43 @@
+# Brihta-ANG: Unit 4: Hrana in kuhanje (1/5) (r5)
+# Prej v skupini »Unit 1 do 5« (unit4.txt), 7. 12. 2026 prestavljeno v 5. razred. Besede, ki so že v drugih temah 5. razreda, niso podvojene.
+Naslov: Unit 4: Hrana in kuhanje (1/5)
+Emoji: 🍳
+Skupina: r5
+Vrstni red: 2983
+
+Home = Dom
+Kitchen = Kuhinja
+Cooking = Kuhanje
+Dishes = Jedi / Posoda
+Plate = Krožnik
+Pleasures = Užitki
+Treasures = Zakladi
+Cocoa = Kakav
+Strawberries = Jagode
+Raspberries = Maline
+Blueberries = Borovnice
+Tangerines = Mandarine
+Mayonnaise = Majoneza
+Cookies = Piškoti
+Fruits = Sadje
+Vegetables = Zelenjava
+Desserts = Sladice
+Glass = Kozarec
+Spoon = Žlica
+Fork = Vilica
+Bowl = Skleda
+Teaspoon = Čajna žlička
+Knife = Nož
+Pot = Lonec
+Creamed = Kremast
+Barbecued = Pečen na žaru
+To add = Dodati
+To buy = Kupiti
+To cook = Kuhati
+To cut = Narezati
+To do = Delati
+To hate = Sovražiti
+To like = Imeti rad
+To love = Ljubiti / Imeti zelo rad
+To make = Narediti
+To need = Potrebovati

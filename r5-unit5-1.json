@@ -1,0 +1,157 @@
+[
+  {
+    "question": "Vprašati",
+    "answer": "To ask",
+    "type": "phrase"
+  },
+  {
+    "question": "Izposoditi",
+    "answer": "To borrow",
+    "type": "phrase"
+  },
+  {
+    "question": "Preveriti",
+    "answer": "To check",
+    "type": "phrase"
+  },
+  {
+    "question": "Izbrati",
+    "answer": "To choose",
+    "type": "phrase"
+  },
+  {
+    "question": "Hraniti",
+    "answer": "To feed",
+    "type": "phrase"
+  },
+  {
+    "question": "Pomagati",
+    "answer": "To help",
+    "type": "phrase"
+  },
+  {
+    "question": "Učiti se",
+    "answer": "To learn",
+    "type": "phrase"
+  },
+  {
+    "question": "Zasaditi",
+    "answer": "To plant",
+    "type": "phrase"
+  },
+  {
+    "question": "Popraviti",
+    "answer": "To repair",
+    "type": "phrase"
+  },
+  {
+    "question": "Videti",
+    "answer": "To see",
+    "type": "phrase"
+  },
+  {
+    "question": "Prodati",
+    "answer": "To sell",
+    "type": "phrase"
+  },
+  {
+    "question": "Poslati",
+    "answer": "To send",
+    "type": "phrase"
+  },
+  {
+    "question": "Spati",
+    "answer": "To sleep",
+    "type": "phrase"
+  },
+  {
+    "question": "Učiti",
+    "answer": "To teach",
+    "type": "phrase"
+  },
+  {
+    "question": "Delati",
+    "answer": "To work",
+    "type": "phrase"
+  },
+  {
+    "question": "Med",
+    "answer": "Between",
+    "type": "word"
+  },
+  {
+    "question": "Pod",
+    "answer": "Under",
+    "type": "word"
+  },
+  {
+    "question": "Zadaj",
+    "answer": "Behind",
+    "type": "word"
+  },
+  {
+    "question": "Hvala",
+    "answer": "Thank you",
+    "type": "phrase"
+  },
+  {
+    "question": "Zemljevid",
+    "answer": "Map",
+    "type": "word"
+  },
+  {
+    "question": "Smrt",
+    "answer": "Death",
+    "type": "word"
+  },
+  {
+    "question": "Pisarniški pomočnik",
+    "answer": "Office assistant",
+    "type": "phrase"
+  },
+  {
+    "question": "Striči lase",
+    "answer": "To cut hair",
+    "type": "phrase"
+  },
+  {
+    "question": "Voziti avto",
+    "answer": "To drive a car",
+    "type": "phrase"
+  },
+  {
+    "question": "Tipkati pisma",
+    "answer": "To type letters",
+    "type": "phrase"
+  },
+  {
+    "question": "Skrbeti za živali",
+    "answer": "To take care of animals",
+    "type": "sentence"
+  },
+  {
+    "question": "Vzeti stvari",
+    "answer": "To take things",
+    "type": "phrase"
+  },
+  {
+    "question": "Čistiti učilnice",
+    "answer": "To clean classrooms",
+    "type": "phrase"
+  },
+  {
+    "question": "Čistiti kletke",
+    "answer": "To clean the cages",
+    "type": "phrase"
+  },
+  {
+    "question": "Pregledovati zobe",
+    "answer": "To check teeth",
+    "type": "phrase"
+  },
+  {
+    "question": "Kuhati hrano",
+    "answer": "To cook food",
+    "type": "phrase"
+  }
+]

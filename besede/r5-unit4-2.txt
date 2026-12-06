@@ -1,0 +1,43 @@
+# Brihta-ANG: Unit 4: Hrana in kuhanje (2/5) (r5)
+# Prej v skupini »Unit 1 do 5« (unit4.txt), 7. 12. 2026 prestavljeno v 5. razred. Besede, ki so že v drugih temah 5. razreda, niso podvojene.
+Naslov: Unit 4: Hrana in kuhanje (2/5)
+Emoji: 🍳
+Skupina: r5
+Vrstni red: 2984
+
+To peel = Olupiti
+To pour = Naliti
+To put = Postaviti / Dati
+To serve = Postreči
+To spread = Namazati
+To sprinkle = Posuti
+To wash = Oprati
+To smell = Dišati / Vohati
+To create = Ustvariti
+To taste = Okusiti
+Breakfast is the first meal of the day. = Zajtrk je prvi obrok dneva.
+We have breakfast in the morning. = Zajtrk jemo zjutraj.
+Lunch is the meal that we eat in the middle of the day or early in the afternoon. = Kosilo je obrok, ki ga jemo sredi dneva ali zgodaj popoldne.
+Dinner is usually the last meal of the day. = Večerja je običajno zadnji obrok dneva.
+We have dinner in the evening. = Večerjo jemo zvečer.
+Tina likes pizza and ice cream. = Tina ima rada pico in sladoled.
+Mum likes hot dogs and lettuce. = Mama ima rada hrenovki v štručki in zeleno solato.
+Dad likes chicken and fish. = Oče ima rad piščanca in ribo.
+Tina's brother likes meat and pineapples. = Tinin brat ima rad meso in ananase.
+Granny likes soup and cake. = Babica ima rada juho in torto.
+The dog likes everything. = Pes ima rad vse.
+On Tuesday we have fish and chips, tomatoes and juice. = V torek imamo ribo in pomfri, paradižnike in sok.
+On Wednesday we have soup and pancakes. = V sredo imamo juho in palačinke.
+On Thursday we have chicken, cucumbers, potato and cake. = V četrtek imamo piščanca, kumare, krompir in torto.
+On Friday we have pizza and strawberries. = V petek imamo pico in jagode.
+On Saturday we have bread, fried eggs, cheese, salami and lettuce. = V soboto imamo kruh, ocvrti jajci, sir, salamo in zeleno solato.
+On Sunday we have meat, carrots, broccoli, beans, potatoes and strudel. = V nedeljo imamo meso, korenje, brokoli, fižol, krompir in zavitek.
+Denis likes juice, but he doesn't like cocoa. = Denis ima rad sok, ne mara pa kakava.
+Denis likes lettuce, but he doesn't like pizza. = Denis ima rad zeleno solato, ne mara pa pice.
+Denis likes milk, but he doesn't like coffee. = Denis ima rad mleko, ne mara pa kave.
+Denis likes pineapple, but he doesn't like chips. = Denis ima rad ananas, ne mara pa pomfrija.
+Denis likes ice cream, but he doesn't like cakes. = Denis ima rad sladoled, ne mara pa tort.
+Do you like cheese? = Ali imaš rad sir?
+Do you like pears? = Ali imaš rad hruške?
+Do you like soup? = Ali imaš rad juho?
+Do you like chicken? = Ali imaš rad piščanca?

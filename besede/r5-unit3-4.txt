@@ -1,0 +1,38 @@
+# Brihta-ANG: Unit 3: Živali (4/4) (r5)
+# Prej v skupini »Unit 1 do 5« (unit3.txt), 7. 12. 2026 prestavljeno v 5. razred. Besede, ki so že v drugih temah 5. razreda, niso podvojene.
+Naslov: Unit 3: Živali (4/4)
+Emoji: 🐹
+Skupina: r5
+Vrstni red: 2982
+
+Turtle's shell = Želvin oklep
+Dolphin's fin = Delfinova plavut
+Tarantula's legs = Tarantuline noge
+A cow gives milk. = Krava daje mleko.
+A mouse eats cheese. = Miš je sir.
+A dog guards the house. = Pes čuva hišo.
+A cat keeps people company. = Mačka ljudem dela družbo.
+A turkey eats worms. = Puran je črve.
+A cow eats hay. = Krava je seno.
+Take them for a walk. = Pelji jih na sprehod.
+Keep them company. = Delaj jim družbo.
+Give them food and fresh water. = Daj jim hrano in svežo vodo.
+Feed them regularly. = Hrani jih redno.
+Treat them nicely. = Lepo ravnaj z njimi.
+A cat is clean, but a pig is dirty. = Mačka je čista, prašič pa je umazan.
+A lion is strong, but a chick is weak. = Lev je močan, piščanček pa je šibek.
+A monkey is funny, but a rat is boring. = Opica je smešna, podgana pa je dolgočasna.
+An ant is small and hardworking. = Mravlja je majhna in delavna.
+A sheep is shy and friendly. = Ovca je sramožljiva in prijazna.
+A monkey is funny and loud. = Opica je smešna in glasna.
+A bear is white and big. = Medved je bel in velik.
+What does a mouse eat? It eats cheese. = Kaj je miš? Je sir.
+Where can I see a camel? In a zoo. = Kje lahko vidim kamelo? V živalskem vrtu.
+What is a lion like? It's big and dangerous. = Kakšen je lev? Velik in nevaren je.
+Can a monkey climb trees? Yes, of course. It can climb trees very well. = Ali lahko opica pleza po drevesih? Da, seveda. Zelo dobro zna plezati po drevesih.
+How can you take care of your cat? I feed it and I clean its litterbox. = Kako lahko poskrbiš za svojo mačko? Nahranim jo in ji očistim stranišče.
+Has a hippo got a trunk? No, it hasn't. An elephant has got one. = Ali ima povodni konj trobec? Ne, nima ga. Slon ga ima.
+Can I feed the tiger? No, you can't. It's too dangerous. = Ali lahko nahranim tigra? Ne, ne smeš. Preveč je nevarno.
+What can a whale do? It can swim. = Kaj zna kit? Zna plavati.
+Can you help me, please? Yes, of course. What's the matter? = Mi lahko pomagaš, prosim? Da, seveda. Kaj je narobe?
+imaginary creature = domišljijsko bitje

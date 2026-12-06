@@ -1,0 +1,38 @@
+# Brihta-ANG: Unit 1: Telo in videz (3/4) (r5)
+# Prej v skupini »Unit 1 do 5« (unit1.txt), 7. 12. 2026 prestavljeno v 5. razred. Besede, ki so že v drugih temah 5. razreda, niso podvojene.
+Naslov: Unit 1: Telo in videz (3/4)
+Emoji: 🙂
+Skupina: r5
+Vrstni red: 2973
+
+Can you whistle with your fingers? = Ali lahko žvižgaš s prsti?
+Can you wiggle your ears? = Ali lahko migljaš z ušesi?
+Can you touch your knees with your nose? = Ali se lahko dotakneš kolen z nosom?
+Can you walk on your hands? = Ali lahko hodiš po rokah?
+Can you stand on your head? = Ali lahko stojiš na glavi?
+I can see three heads. = Vidim tri glave.
+I can see four arms. = Vidim štiri roke.
+I can see seven eyes. = Vidim sedem oči.
+I can see four hands. = Vidim štiri dlani.
+I can see three mouths. = Vidim tri usta.
+I can see twelve fingers. = Vidim dvanajst prstov.
+I can see six ears. = Vidim šest ušes.
+I can see three legs. = Vidim tri noge.
+I can see seven teeth. = Vidim sedem zob.
+I can see three feet. = Vidim tri stopala.
+I can see three noses. = Vidim tri nosove.
+I can see nine toes. = Vidim devet prstov na nogi.
+Two little eyes to look around. = Dve majhni očki, da gledata okrog.
+Two little ears to hear each sound. = Dve majhni ušesi, da slišita vsak zvok.
+One little nose to smell what's sweet. = En majhen nos, da voha, kar je sladko.
+One little mouth that likes to eat. = Ena majhna usta, ki rada jedo.
+Her eyes can wink. = Njene oči lahko mežikajo.
+Her feet can run. = Njena stopala lahko tečejo.
+Her hand can wave. = Njena roka lahko maha.
+Her ears can wiggle. = Njena ušesa lahko migajo.
+Her mouth can say hello. = Njena usta lahko rečejo živjo.
+Her fingers can point. = Njeni prsti lahko pokažejo.
+Her head can nod. = Njena glava lahko kima.
+It has a mouth but cannot talk. = Ima usta, a ne more govoriti.
+It has four legs but cannot walk. = Ima štiri noge, a ne more hoditi.
+It has strong feet but cannot run. = Ima močna stopala, a ne more teči.

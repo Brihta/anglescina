@@ -1,0 +1,40 @@
+# Brihta-ANG: Unit 3: Živali (3/4) (r5)
+# Prej v skupini »Unit 1 do 5« (unit3.txt), 7. 12. 2026 prestavljeno v 5. razred. Besede, ki so že v drugih temah 5. razreda, niso podvojene.
+Naslov: Unit 3: Živali (3/4)
+Emoji: 🐹
+Skupina: r5
+Vrstni red: 2981
+
+To swim = Plavati
+To take = Vzeti
+To treat = Ravnati z
+It eats cheese. = What does a mouse eat?
+In a zoo. = Where can I see a camel?
+It's big and dangerous. = What is a lion like?
+Yes, of course. It can climb trees very well. = Can a monkey climb trees?
+I feed it and I clean its litterbox. = How can you take care of your cat?
+No, it hasn't. An elephant has got one. = Has a hippo got a trunk?
+No, you can't. It's too dangerous. = Can I feed the tiger?
+It can swim. = What can a whale do?
+Yes, of course. What's the matter? = Can you help me, please?
+To walk = Hoditi
+To collect food = Zbirati hrano
+To sing = Peti
+Afraid = Prestrašen
+Warm = Topel
+Aquarium = Akvarij
+Eagle = Orel
+Starfish = Morska zvezda
+Lemur = Lemur
+Monkey's hands and fingers = Opičje roke in prsti
+Zebra's black and white stripes = Zebrine črne in bele proge
+Camel's hump = Kamelja grba
+Hippo's ears = Ušesa povodnega konja
+Penguin's webbed feet = Pingvinove plavalne kožice na nogah
+Panda's black and white face = Pandin črno-beli obraz
+Ostrich's beak = Nojev kljun
+Lion's mane = Levja griva
+Tiger's fur = Tigrovo krzno
+Giraffe's hoofs = Žirafja kopita
+Bear's paws = Medvedje tace
+Kangaroo's tail = Kengurujev rep

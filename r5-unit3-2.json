@@ -1,0 +1,167 @@
+[
+  {
+    "question": "Žirafa je zelo zanimiva žival.",
+    "answer": "The giraffe is a very interesting animal.",
+    "type": "sentence"
+  },
+  {
+    "question": "Ima dolg vrat, dolge noge in lise po telesu.",
+    "answer": "It has a long neck, long legs and spots over its body.",
+    "type": "sentence"
+  },
+  {
+    "question": "Ima dva rogova na vrhu glave in dolg kosmat jezik.",
+    "answer": "It has two horns on the top of its head and a long hairy tongue.",
+    "type": "sentence"
+  },
+  {
+    "question": "Pingvin ne more leteti, ampak lahko plava.",
+    "answer": "A penguin can't fly but it can swim.",
+    "type": "sentence"
+  },
+  {
+    "question": "Veverica ne more govoriti, ampak lahko zbira oreščke.",
+    "answer": "A squirrel can't speak but it can collect nuts.",
+    "type": "sentence"
+  },
+  {
+    "question": "Gos ne more skakati, ampak lahko leti.",
+    "answer": "A goose can't jump but it can fly.",
+    "type": "sentence"
+  },
+  {
+    "question": "Kenguru ne more plavati, ampak lahko skače.",
+    "answer": "A kangaroo can't swim but it can jump.",
+    "type": "sentence"
+  },
+  {
+    "question": "Zebra ne more skakati z drevesa na drevo, ampak lahko hitro teče.",
+    "answer": "A zebra can't jump from tree to tree but it can run fast.",
+    "type": "sentence"
+  },
+  {
+    "question": "Nekega dne najde kost.",
+    "answer": "One day he finds a bone.",
+    "type": "sentence"
+  },
+  {
+    "question": "Vzame jo v usta in jo želi odnesti domov.",
+    "answer": "He puts it in his mouth and wants to take it home.",
+    "type": "sentence"
+  },
+  {
+    "question": "Na poti domov prečka most.",
+    "answer": "On the way home he crosses a bridge.",
+    "type": "sentence"
+  },
+  {
+    "question": "Pogleda dol v vodo.",
+    "answer": "He looks down into the water.",
+    "type": "sentence"
+  },
+  {
+    "question": "Vidi psa z veliko kostjo.",
+    "answer": "He sees a dog with a big bone.",
+    "type": "sentence"
+  },
+  {
+    "question": "Prime po podobi v vodi.",
+    "answer": "He snaps at the picture in the water.",
+    "type": "sentence"
+  },
+  {
+    "question": "Ko odpre usta, izgubi svojo kost.",
+    "answer": "When he opens his mouth, he loses his bone.",
+    "type": "sentence"
+  },
+  {
+    "question": "Revni Snuffy ne ve, da vidi samega sebe v vodi.",
+    "answer": "Poor Snuffy doesn't know he sees himself in the water.",
+    "type": "sentence"
+  },
+  {
+    "question": "Kadar mačke ni doma, miši plešejo.",
+    "answer": "When the cat's away the mice will play.",
+    "type": "sentence"
+  },
+  {
+    "question": "Kokoši dajejo ljudem jajca in meso.",
+    "answer": "Hens give eggs and meat to people.",
+    "type": "sentence"
+  },
+  {
+    "question": "Pes čuva hišo in nam dela družbo.",
+    "answer": "A dog guards the house and keeps us company.",
+    "type": "sentence"
+  },
+  {
+    "question": "Krava daje ljudem mleko in meso.",
+    "answer": "A cow gives milk and meat to people.",
+    "type": "sentence"
+  },
+  {
+    "question": "Žirafe spijo stoje.",
+    "answer": "Giraffes sleep on their feet.",
+    "type": "sentence"
+  },
+  {
+    "question": "Loviti",
+    "answer": "To catch",
+    "type": "phrase"
+  },
+  {
+    "question": "Čistiti",
+    "answer": "To clean",
+    "type": "phrase"
+  },
+  {
+    "question": "Plezati",
+    "answer": "To climb",
+    "type": "phrase"
+  },
+  {
+    "question": "Zbirati",
+    "answer": "To collect",
+    "type": "phrase"
+  },
+  {
+    "question": "Kopati",
+    "answer": "To dig",
+    "type": "phrase"
+  },
+  {
+    "question": "Leteti",
+    "answer": "To fly",
+    "type": "phrase"
+  },
+  {
+    "question": "Dati",
+    "answer": "To give",
+    "type": "phrase"
+  },
+  {
+    "question": "Skakati / Skočiti",
+    "answer": "To jump",
+    "type": "phrase"
+  },
+  {
+    "question": "Skrbeti za",
+    "answer": "To keep",
+    "type": "phrase"
+  },
+  {
+    "question": "Znesati",
+    "answer": "To lay",
+    "type": "phrase"
+  },
+  {
+    "question": "Teči",
+    "answer": "To run",
+    "type": "phrase"
+  },
+  {
+    "question": "Govoriti",
+    "answer": "To speak",
+    "type": "phrase"
+  }
+]

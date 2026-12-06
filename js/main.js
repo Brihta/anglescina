@@ -65,19 +65,22 @@ function domov() {
     <section class="pozdrav">
       <img src="slike/brihta.png" alt="" class="pozdrav-sova" width="96" height="96">
       <div><h1>${ime ? `Živjo, ${esc(ime)}! 👋` : 'Živjo! 👋'}</h1>
-      <p>Izberi razred, nato temo, in začni vaditi angleščino.</p></div>
+      <p>Izberi razred ali igro in začni vaditi angleščino.</p></div>
     </section>
     ${ut ? `<a class="pasica pasica-ucitelj" href="#/ucitelj"><span>📊</span><div><b>Pregled razredov</b><small>Kako vadijo učenci in katere besede so težke</small></div><span class="puscica">➜</span></a>` : ''}
     <div id="dNapake"></div>
-    <a class="pasica pasica-glagoli" href="glagoli/"><span>🧩</span>
-      <div><b>Nepravilni glagoli</b><small>102 glagola, 5 sklopov, 4 stopnje · za vse razrede</small></div><span class="puscica">➜</span></a>
-    <h2 class="podnaslov">Izberi razred</h2>
+    <h2 class="podnaslov">Izberi vajo</h2>
     <div class="enote">${podatki.skupine().map((g, i) => `
       <a class="enota" href="#/r/${encodeURIComponent(g.id)}" style="--barva:${BARVE_ENOT[i % BARVE_ENOT.length]}">
         <span class="enota-emoji">${esc(g.emoji)}</span>
         <span class="enota-ime">${esc(g.ime)}</span>
         <span class="enota-st">${g.tem} ${g.tem === 1 ? 'tema' : g.tem === 2 ? 'temi' : g.tem < 5 ? 'teme' : 'tem'} · ${g.stevilo} besed</span>
       </a>`).join('')}
+      <a class="enota" href="glagoli/" style="--barva:#0d9488">
+        <span class="enota-emoji">🧩</span>
+        <span class="enota-ime">Nepravilni glagoli</span>
+        <span class="enota-st">102 glagola · igra za vse razrede</span>
+      </a>
     </div>
     <div class="domov-spodaj">
       <a class="gumb gumb-svetel" href="#/napredek">📊 Moj napredek</a>

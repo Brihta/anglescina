@@ -1,0 +1,157 @@
+[
+  {
+    "question": "Dani potrebuje nove superge za nogomet.",
+    "answer": "Dani needs new trainers for football.",
+    "type": "sentence"
+  },
+  {
+    "question": "Koliko stanejo te rokavice?",
+    "answer": "How much are these mittens?",
+    "type": "sentence"
+  },
+  {
+    "question": "gumijasti škornji",
+    "answer": "wellingtons / rubber boots",
+    "type": "word"
+  },
+  {
+    "question": "Max želi kupiti novo majico.",
+    "answer": "Max wants to buy a new T-shirt.",
+    "type": "sentence"
+  },
+  {
+    "question": "Vstopi v trgovino in poišče majice.",
+    "answer": "He walks into the store and looks for T-shirts.",
+    "type": "sentence"
+  },
+  {
+    "question": "Hoče črno majico, zato jo išče.",
+    "answer": "He wants a black T-shirt so he looks for it.",
+    "type": "sentence"
+  },
+  {
+    "question": "Ko jo najde, gre v kabino.",
+    "answer": "When he finds it he takes it to the dressing room.",
+    "type": "sentence"
+  },
+  {
+    "question": "Pomeri majico. Prav mu je in zelo mu je všeč.",
+    "answer": "He tries the black T-shirt on. It fits him and he likes it very much.",
+    "type": "sentence"
+  },
+  {
+    "question": "Sleče jo in gre do blagajne.",
+    "answer": "He takes it off and he goes with it to the cashier.",
+    "type": "sentence"
+  },
+  {
+    "question": "Kupi jo in jo odnese domov.",
+    "answer": "He buys it and takes it home.",
+    "type": "sentence"
+  },
+  {
+    "question": "Zelo je vesel nove majice.",
+    "answer": "He is very happy with his new T-shirt.",
+    "type": "sentence"
+  },
+  {
+    "question": "čista in popravljena oblačila",
+    "answer": "clean and mended clothes",
+    "type": "phrase"
+  },
+  {
+    "question": "nova oblačila",
+    "answer": "new clothes",
+    "type": "phrase"
+  },
+  {
+    "question": "Moja najljubša oblačila so trenirka, majica in superge.",
+    "answer": "My favourite clothes are a tracksuit, a T-shirt and trainers.",
+    "type": "sentence"
+  },
+  {
+    "question": "Poleti nosim kratke hlače in majico.",
+    "answer": "In summer I wear shorts and a T-shirt.",
+    "type": "sentence"
+  },
+  {
+    "question": "Pozimi nosim hlače, pulover in plašč.",
+    "answer": "But in winter I wear trousers, a jumper and a coat.",
+    "type": "sentence"
+  },
+  {
+    "question": "Ko dežuje, oblečem dežni plašč.",
+    "answer": "When it’s rainy I put on a raincoat.",
+    "type": "sentence"
+  },
+  {
+    "question": "V šoli ne nosim uniforme.",
+    "answer": "At school I don’t wear a school uniform.",
+    "type": "sentence"
+  },
+  {
+    "question": "Ko grem spat, oblečem pižamo.",
+    "answer": "When I go to bed I put on my pyjamas.",
+    "type": "sentence"
+  },
+  {
+    "question": "Doma včasih pospravim sobo.",
+    "answer": "At home I sometimes tidy my room.",
+    "type": "sentence"
+  },
+  {
+    "question": "Vedno pospravim oblačila v omaro.",
+    "answer": "I always put my clothes in the wardrobe.",
+    "type": "sentence"
+  },
+  {
+    "question": "Vedno kupim oblačila, ki so mi všeč.",
+    "answer": "I always buy clothes that I like.",
+    "type": "sentence"
+  },
+  {
+    "question": "najprej",
+    "answer": "first",
+    "type": "word"
+  },
+  {
+    "question": "nato / potem",
+    "answer": "then / next",
+    "type": "word"
+  },
+  {
+    "question": "po tem / zatem",
+    "answer": "after that",
+    "type": "phrase"
+  },
+  {
+    "question": "na koncu",
+    "answer": "finally / in the end",
+    "type": "word"
+  },
+  {
+    "question": "prej / pred",
+    "answer": "before",
+    "type": "word"
+  },
+  {
+    "question": "To je moja bluza.",
+    "answer": "This is my blouse.",
+    "type": "sentence"
+  },
+  {
+    "question": "To je moj rdeči pulover.",
+    "answer": "This is my red jumper.",
+    "type": "sentence"
+  },
+  {
+    "question": "To so moje modre kavbojke.",
+    "answer": "These are my blue jeans.",
+    "type": "sentence"
+  },
+  {
+    "question": "Rokavice so na spodnji polici.",
+    "answer": "The gloves are on the bottom shelf.",
+    "type": "sentence"
+  }
+]

@@ -1,0 +1,157 @@
+[
+  {
+    "question": "Ima štiri noge in glavo. Kaj je to?",
+    "answer": "It has four feet and a head. What is it?",
+    "type": "sentence"
+  },
+  {
+    "question": "Je to postelja?",
+    "answer": "Is it a bed?",
+    "type": "sentence"
+  },
+  {
+    "question": "Deček vsak dan kolesari.",
+    "answer": "The boy cycles every day.",
+    "type": "sentence"
+  },
+  {
+    "question": "Njegov najljubši šport je kolesarjenje.",
+    "answer": "His favourite sport is cycling.",
+    "type": "sentence"
+  },
+  {
+    "question": "Fantje vsak dan tečejo.",
+    "answer": "The boys run every day.",
+    "type": "sentence"
+  },
+  {
+    "question": "Njihov najljubši šport je tek.",
+    "answer": "Their favourite sport is running.",
+    "type": "sentence"
+  },
+  {
+    "question": "Deklica pleza ob sobotah.",
+    "answer": "The girl climbs on Saturdays.",
+    "type": "sentence"
+  },
+  {
+    "question": "Njen najljubši šport je plezanje.",
+    "answer": "Her favourite sport is climbing.",
+    "type": "sentence"
+  },
+  {
+    "question": "Deklice igrajo odbojko vsak vikend.",
+    "answer": "The girls play volleyball every weekend.",
+    "type": "sentence"
+  },
+  {
+    "question": "Njihov najljubši šport je odbojka.",
+    "answer": "Their favourite sport is volleyball.",
+    "type": "sentence"
+  },
+  {
+    "question": "Fantje trenirajo karate ob sobotah.",
+    "answer": "The boys do karate on Saturdays.",
+    "type": "sentence"
+  },
+  {
+    "question": "Njihov najljubši šport je karate.",
+    "answer": "Their favourite sport is karate.",
+    "type": "sentence"
+  },
+  {
+    "question": "Deklice rolajo poleti.",
+    "answer": "The girls roller-skate in summer.",
+    "type": "sentence"
+  },
+  {
+    "question": "Njihov najljubši šport je rolanje.",
+    "answer": "Their favourite sport is roller-skating.",
+    "type": "sentence"
+  },
+  {
+    "question": "Star mož čuti, da se mu bliža smrt.",
+    "answer": "An old man feels the death is close.",
+    "type": "sentence"
+  },
+  {
+    "question": "Hoče dati sinovom pomemben nasvet.",
+    "answer": "He wants to give his sons some important advice.",
+    "type": "sentence"
+  },
+  {
+    "question": "Pokliče sinove k postelji.",
+    "answer": "He calls his sons to his bed.",
+    "type": "sentence"
+  },
+  {
+    "question": "Ukaže naj prinesejo šop palic.",
+    "answer": "He orders his servants to bring in a bundle of sticks.",
+    "type": "sentence"
+  },
+  {
+    "question": "Reče najstarejšemu sinu naj zlomi.",
+    "answer": "He says to his eldest son: 'Break it.'",
+    "type": "sentence"
+  },
+  {
+    "question": "Sin ne more zlomiti šopa.",
+    "answer": "The son tries and tries but can't break the bundle.",
+    "type": "sentence"
+  },
+  {
+    "question": "Drugi sinovi tudi ne uspejo.",
+    "answer": "The other sons also try but none of them is successful.",
+    "type": "sentence"
+  },
+  {
+    "question": "Oče reče naj razvežejo šop.",
+    "answer": "'Untie the bundle,' says the father.",
+    "type": "sentence"
+  },
+  {
+    "question": "Vsak naj vzame palico.",
+    "answer": "'And each of you take a stick.'",
+    "type": "sentence"
+  },
+  {
+    "question": "Vsaka palica se zlahka zlomi.",
+    "answer": "Then each stick is easily broken.",
+    "type": "sentence"
+  },
+  {
+    "question": "Zdaj razumete moj nasvet.",
+    "answer": "'You understand my advice now,' said their father.",
+    "type": "sentence"
+  },
+  {
+    "question": "V slogi je moč.",
+    "answer": "There is strength in unity.",
+    "type": "sentence"
+  },
+  {
+    "question": "babica",
+    "answer": "grandma",
+    "type": "word"
+  },
+  {
+    "question": "mama",
+    "answer": "mother",
+    "type": "word"
+  },
+  {
+    "question": "hiša",
+    "answer": "house",
+    "type": "word"
+  },
+  {
+    "question": "ščetkaj zobe",
+    "answer": "brush my teeth",
+    "type": "phrase"
+  },
+  {
+    "question": "šolska uniforma",
+    "answer": "school uniform",
+    "type": "phrase"
+  }
+]

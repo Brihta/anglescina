@@ -1,11 +1,6 @@
 {
   "groups": [
     {
-      "id": "enote",
-      "name": "Unit 1 do 5",
-      "emoji": "📘"
-    },
-    {
       "id": "r13",
       "name": "1. do 3. razred",
       "emoji": "🐣"
@@ -37,60 +32,6 @@
     }
   ],
   "sets": [
-    {
-      "id": "english_words",
-      "name": "Vse besede",
-      "url": "english_words.json?v=c8cac3de",
-      "count": 201,
-      "inAll": false,
-      "emoji": "📚",
-      "group": "enote"
-    },
-    {
-      "id": "unit1",
-      "name": "Unit 1",
-      "url": "unit1.json?v=60109183",
-      "count": 153,
-      "inAll": true,
-      "emoji": "🙂",
-      "group": "enote"
-    },
-    {
-      "id": "unit2",
-      "name": "Unit 2",
-      "url": "unit2.json?v=ada33032",
-      "count": 169,
-      "inAll": true,
-      "emoji": "👕",
-      "group": "enote"
-    },
-    {
-      "id": "unit3",
-      "name": "Unit 3",
-      "url": "unit3.json?v=d2e1d02d",
-      "count": 245,
-      "inAll": true,
-      "emoji": "🐹",
-      "group": "enote"
-    },
-    {
-      "id": "unit4",
-      "name": "Unit 4",
-      "url": "unit4.json?v=1fb4543e",
-      "count": 259,
-      "inAll": true,
-      "emoji": "🍳",
-      "group": "enote"
-    },
-    {
-      "id": "unit5",
-      "name": "Unit 5",
-      "url": "unit5.json?v=84fd1b83",
-      "count": 202,
-      "inAll": true,
-      "emoji": "🏙️",
-      "group": "enote"
-    },
     {
       "id": "r13-sola",
       "name": "Šola",
@@ -522,6 +463,195 @@
       "inAll": true,
       "emoji": "💬",
       "group": "r4"
+    },
+    {
+      "id": "r5-unit1-1",
+      "name": "Unit 1: Telo in videz (1/4)",
+      "url": "r5-unit1-1.json?v=1165b2ed",
+      "count": 31,
+      "inAll": true,
+      "emoji": "🙂",
+      "group": "r5"
+    },
+    {
+      "id": "r5-unit1-2",
+      "name": "Unit 1: Telo in videz (2/4)",
+      "url": "r5-unit1-2.json?v=755afa9f",
+      "count": 31,
+      "inAll": true,
+      "emoji": "🙂",
+      "group": "r5"
+    },
+    {
+      "id": "r5-unit1-3",
+      "name": "Unit 1: Telo in videz (3/4)",
+      "url": "r5-unit1-3.json?v=de781d9f",
+      "count": 31,
+      "inAll": true,
+      "emoji": "🙂",
+      "group": "r5"
+    },
+    {
+      "id": "r5-unit1-4",
+      "name": "Unit 1: Telo in videz (4/4)",
+      "url": "r5-unit1-4.json?v=a7865fc2",
+      "count": 31,
+      "inAll": true,
+      "emoji": "🙂",
+      "group": "r5"
+    },
+    {
+      "id": "r5-unit2-1",
+      "name": "Unit 2: Oblačila (1/4)",
+      "url": "r5-unit2-1.json?v=973cd39d",
+      "count": 31,
+      "inAll": true,
+      "emoji": "👕",
+      "group": "r5"
+    },
+    {
+      "id": "r5-unit2-2",
+      "name": "Unit 2: Oblačila (2/4)",
+      "url": "r5-unit2-2.json?v=7199e16d",
+      "count": 31,
+      "inAll": true,
+      "emoji": "👕",
+      "group": "r5"
+    },
+    {
+      "id": "r5-unit2-3",
+      "name": "Unit 2: Oblačila (3/4)",
+      "url": "r5-unit2-3.json?v=5f10cb58",
+      "count": 31,
+      "inAll": true,
+      "emoji": "👕",
+      "group": "r5"
+    },
+    {
+      "id": "r5-unit2-4",
+      "name": "Unit 2: Oblačila (4/4)",
+      "url": "r5-unit2-4.json?v=d3014b3d",
+      "count": 29,
+      "inAll": true,
+      "emoji": "👕",
+      "group": "r5"
+    },
+    {
+      "id": "r5-unit3-1",
+      "name": "Unit 3: Živali (1/4)",
+      "url": "r5-unit3-1.json?v=a1e110c5",
+      "count": 33,
+      "inAll": true,
+      "emoji": "🐹",
+      "group": "r5"
+    },
+    {
+      "id": "r5-unit3-2",
+      "name": "Unit 3: Živali (2/4)",
+      "url": "r5-unit3-2.json?v=9673ea53",
+      "count": 33,
+      "inAll": true,
+      "emoji": "🐹",
+      "group": "r5"
+    },
+    {
+      "id": "r5-unit3-3",
+      "name": "Unit 3: Živali (3/4)",
+      "url": "r5-unit3-3.json?v=81b5d574",
+      "count": 33,
+      "inAll": true,
+      "emoji": "🐹",
+      "group": "r5"
+    },
+    {
+      "id": "r5-unit3-4",
+      "name": "Unit 3: Živali (4/4)",
+      "url": "r5-unit3-4.json?v=0ed5d3d8",
+      "count": 31,
+      "inAll": true,
+      "emoji": "🐹",
+      "group": "r5"
+    },
+    {
+      "id": "r5-unit4-1",
+      "name": "Unit 4: Hrana in kuhanje (1/5)",
+      "url": "r5-unit4-1.json?v=738bef0a",
+      "count": 36,
+      "inAll": true,
+      "emoji": "🍳",
+      "group": "r5"
+    },
+    {
+      "id": "r5-unit4-2",
+      "name": "Unit 4: Hrana in kuhanje (2/5)",
+      "url": "r5-unit4-2.json?v=76d26ed9",
+      "count": 36,
+      "inAll": true,
+      "emoji": "🍳",
+      "group": "r5"
+    },
+    {
+      "id": "r5-unit4-3",
+      "name": "Unit 4: Hrana in kuhanje (3/5)",
+      "url": "r5-unit4-3.json?v=ee456fd8",
+      "count": 36,
+      "inAll": true,
+      "emoji": "🍳",
+      "group": "r5"
+    },
+    {
+      "id": "r5-unit4-4",
+      "name": "Unit 4: Hrana in kuhanje (4/5)",
+      "url": "r5-unit4-4.json?v=172a7ddb",
+      "count": 36,
+      "inAll": true,
+      "emoji": "🍳",
+      "group": "r5"
+    },
+    {
+      "id": "r5-unit4-5",
+      "name": "Unit 4: Hrana in kuhanje (5/5)",
+      "url": "r5-unit4-5.json?v=817c12b1",
+      "count": 36,
+      "inAll": true,
+      "emoji": "🍳",
+      "group": "r5"
+    },
+    {
+      "id": "r5-unit5-1",
+      "name": "Unit 5: Mesto in poklici (1/4)",
+      "url": "r5-unit5-1.json?v=7d90b801",
+      "count": 31,
+      "inAll": true,
+      "emoji": "🏙️",
+      "group": "r5"
+    },
+    {
+      "id": "r5-unit5-2",
+      "name": "Unit 5: Mesto in poklici (2/4)",
+      "url": "r5-unit5-2.json?v=d45e87cc",
+      "count": 31,
+      "inAll": true,
+      "emoji": "🏙️",
+      "group": "r5"
+    },
+    {
+      "id": "r5-unit5-3",
+      "name": "Unit 5: Mesto in poklici (3/4)",
+      "url": "r5-unit5-3.json?v=68be1f90",
+      "count": 31,
+      "inAll": true,
+      "emoji": "🏙️",
+      "group": "r5"
+    },
+    {
+      "id": "r5-unit5-4",
+      "name": "Unit 5: Mesto in poklici (4/4)",
+      "url": "r5-unit5-4.json?v=0863001b",
+      "count": 28,
+      "inAll": true,
+      "emoji": "🏙️",
+      "group": "r5"
     },
     {
       "id": "r5-sola",

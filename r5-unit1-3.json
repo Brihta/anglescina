@@ -1,0 +1,157 @@
+[
+  {
+    "question": "Ali lahko žvižgaš s prsti?",
+    "answer": "Can you whistle with your fingers?",
+    "type": "sentence"
+  },
+  {
+    "question": "Ali lahko migljaš z ušesi?",
+    "answer": "Can you wiggle your ears?",
+    "type": "sentence"
+  },
+  {
+    "question": "Ali se lahko dotakneš kolen z nosom?",
+    "answer": "Can you touch your knees with your nose?",
+    "type": "sentence"
+  },
+  {
+    "question": "Ali lahko hodiš po rokah?",
+    "answer": "Can you walk on your hands?",
+    "type": "sentence"
+  },
+  {
+    "question": "Ali lahko stojiš na glavi?",
+    "answer": "Can you stand on your head?",
+    "type": "sentence"
+  },
+  {
+    "question": "Vidim tri glave.",
+    "answer": "I can see three heads.",
+    "type": "sentence"
+  },
+  {
+    "question": "Vidim štiri roke.",
+    "answer": "I can see four arms.",
+    "type": "sentence"
+  },
+  {
+    "question": "Vidim sedem oči.",
+    "answer": "I can see seven eyes.",
+    "type": "sentence"
+  },
+  {
+    "question": "Vidim štiri dlani.",
+    "answer": "I can see four hands.",
+    "type": "sentence"
+  },
+  {
+    "question": "Vidim tri usta.",
+    "answer": "I can see three mouths.",
+    "type": "sentence"
+  },
+  {
+    "question": "Vidim dvanajst prstov.",
+    "answer": "I can see twelve fingers.",
+    "type": "sentence"
+  },
+  {
+    "question": "Vidim šest ušes.",
+    "answer": "I can see six ears.",
+    "type": "sentence"
+  },
+  {
+    "question": "Vidim tri noge.",
+    "answer": "I can see three legs.",
+    "type": "sentence"
+  },
+  {
+    "question": "Vidim sedem zob.",
+    "answer": "I can see seven teeth.",
+    "type": "sentence"
+  },
+  {
+    "question": "Vidim tri stopala.",
+    "answer": "I can see three feet.",
+    "type": "sentence"
+  },
+  {
+    "question": "Vidim tri nosove.",
+    "answer": "I can see three noses.",
+    "type": "sentence"
+  },
+  {
+    "question": "Vidim devet prstov na nogi.",
+    "answer": "I can see nine toes.",
+    "type": "sentence"
+  },
+  {
+    "question": "Dve majhni očki, da gledata okrog.",
+    "answer": "Two little eyes to look around.",
+    "type": "sentence"
+  },
+  {
+    "question": "Dve majhni ušesi, da slišita vsak zvok.",
+    "answer": "Two little ears to hear each sound.",
+    "type": "sentence"
+  },
+  {
+    "question": "En majhen nos, da voha, kar je sladko.",
+    "answer": "One little nose to smell what's sweet.",
+    "type": "sentence"
+  },
+  {
+    "question": "Ena majhna usta, ki rada jedo.",
+    "answer": "One little mouth that likes to eat.",
+    "type": "sentence"
+  },
+  {
+    "question": "Njene oči lahko mežikajo.",
+    "answer": "Her eyes can wink.",
+    "type": "sentence"
+  },
+  {
+    "question": "Njena stopala lahko tečejo.",
+    "answer": "Her feet can run.",
+    "type": "sentence"
+  },
+  {
+    "question": "Njena roka lahko maha.",
+    "answer": "Her hand can wave.",
+    "type": "sentence"
+  },
+  {
+    "question": "Njena ušesa lahko migajo.",
+    "answer": "Her ears can wiggle.",
+    "type": "sentence"
+  },
+  {
+    "question": "Njena usta lahko rečejo živjo.",
+    "answer": "Her mouth can say hello.",
+    "type": "sentence"
+  },
+  {
+    "question": "Njeni prsti lahko pokažejo.",
+    "answer": "Her fingers can point.",
+    "type": "sentence"
+  },
+  {
+    "question": "Njena glava lahko kima.",
+    "answer": "Her head can nod.",
+    "type": "sentence"
+  },
+  {
+    "question": "Ima usta, a ne more govoriti.",
+    "answer": "It has a mouth but cannot talk.",
+    "type": "sentence"
+  },
+  {
+    "question": "Ima štiri noge, a ne more hoditi.",
+    "answer": "It has four legs but cannot walk.",
+    "type": "sentence"
+  },
+  {
+    "question": "Ima močna stopala, a ne more teči.",
+    "answer": "It has strong feet but cannot run.",
+    "type": "sentence"
+  }
+]

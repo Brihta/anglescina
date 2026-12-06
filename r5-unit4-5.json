@@ -1,0 +1,182 @@
+[
+  {
+    "question": "Kuhar je majhen in debel.",
+    "answer": "The cook is short and fat.",
+    "type": "sentence"
+  },
+  {
+    "question": "Ali imaš rad pico za zajtrk?",
+    "answer": "Do you like pizza for breakfast?",
+    "type": "sentence"
+  },
+  {
+    "question": "Kaj daš v svojo najljubšo palačinko?",
+    "answer": "What do you put in your favourite pancake?",
+    "type": "sentence"
+  },
+  {
+    "question": "Po zabavi je ostalo le še eno mleko.",
+    "answer": "There's only one milk left after the party.",
+    "type": "sentence"
+  },
+  {
+    "question": "Za moje kosilo in mojo večerjo je zelenjavni zrezek vedno zmagovalec.",
+    "answer": "For my lunch and for my dinner, a veggie steak is always winner.",
+    "type": "sentence"
+  },
+  {
+    "question": "Paradižnik, zelena solata, bučna pita so dobri za želodec in moje oči.",
+    "answer": "Tomato, lettuce, pumpkin pie, are good for stomach and my eye.",
+    "type": "sentence"
+  },
+  {
+    "question": "Za zajtrk jem kruh, maslo in marmelado.",
+    "answer": "I eat bread, butter and jam for breakfast.",
+    "type": "sentence"
+  },
+  {
+    "question": "Za zajtrk pijemo mleko ali kakav.",
+    "answer": "We drink milk or cocoa for breakfast.",
+    "type": "sentence"
+  },
+  {
+    "question": "Za kosilo jem juho, piščanca, krompir in solato.",
+    "answer": "I eat soup, chicken, potatoes and salad for lunch.",
+    "type": "sentence"
+  },
+  {
+    "question": "Za večerjo jemo palačinke ali pa sendviče in pijemo čaj.",
+    "answer": "We eat pancakes or sandwiches and drink tea for dinner.",
+    "type": "sentence"
+  },
+  {
+    "question": "Moj najljubši poobedek je čokoladna torta ali jabolčna pita.",
+    "answer": "My favorite dessert is chocolate cake or apple pie.",
+    "type": "sentence"
+  },
+  {
+    "question": "Ljubim muffine in palačinke z malinovo marmelado.",
+    "answer": "I love muffins and pancakes with raspberry jam.",
+    "type": "sentence"
+  },
+  {
+    "question": "Ne maram pomfrita in graha.",
+    "answer": "I don't like chips and peas.",
+    "type": "sentence"
+  },
+  {
+    "question": "Jaz dodam čokolado na palačinke.",
+    "answer": "I add chocolate to my pancakes.",
+    "type": "sentence"
+  },
+  {
+    "question": "Ti olupiš jabolko.",
+    "answer": "You peel an apple.",
+    "type": "sentence"
+  },
+  {
+    "question": "Mi poskusimo juho.",
+    "answer": "We taste soup.",
+    "type": "sentence"
+  },
+  {
+    "question": "Ona pomije skodelice.",
+    "answer": "She washes cups.",
+    "type": "sentence"
+  },
+  {
+    "question": "Jaz namažem maslo na kruh.",
+    "answer": "I spread butter on bread.",
+    "type": "sentence"
+  },
+  {
+    "question": "Oni nalijejo sok v kozarec.",
+    "answer": "They pour juice in a glass.",
+    "type": "sentence"
+  },
+  {
+    "question": "Ti serviraš kosilo.",
+    "answer": "You serve lunch.",
+    "type": "sentence"
+  },
+  {
+    "question": "Midva nareževa kumaro.",
+    "answer": "We cut cucumber.",
+    "type": "sentence"
+  },
+  {
+    "question": "Ti kuhaš kosilo.",
+    "answer": "You cook lunch.",
+    "type": "sentence"
+  },
+  {
+    "question": "To je moja žlica.",
+    "answer": "This is my spoon.",
+    "type": "sentence"
+  },
+  {
+    "question": "To je moja skledica.",
+    "answer": "This is my bowl.",
+    "type": "sentence"
+  },
+  {
+    "question": "Moj kozarec je velik.",
+    "answer": "My glass is big.",
+    "type": "sentence"
+  },
+  {
+    "question": "Krožnik je bel.",
+    "answer": "The plate is white.",
+    "type": "sentence"
+  },
+  {
+    "question": "Ponev je vroča.",
+    "answer": "The pan is hot.",
+    "type": "sentence"
+  },
+  {
+    "question": "Posoda je majhna.",
+    "answer": "The dish is small.",
+    "type": "sentence"
+  },
+  {
+    "question": "Ne maram jajc, imam pa rad torte.",
+    "answer": "I don't like eggs but like cakes.",
+    "type": "sentence"
+  },
+  {
+    "question": "Ne maram rib, imam pa rada ananas.",
+    "answer": "I don't like fish but I like pineapple.",
+    "type": "sentence"
+  },
+  {
+    "question": "Hamburger ni dober zame.",
+    "answer": "Hamburger is not good for me.",
+    "type": "sentence"
+  },
+  {
+    "question": "Solata je dobra za moje telo.",
+    "answer": "Salad is good for my body.",
+    "type": "sentence"
+  },
+  {
+    "question": "Korenje je dobro za moje zobe.",
+    "answer": "Carrot is good for my teeth.",
+    "type": "sentence"
+  },
+  {
+    "question": "Jabolka so dobra za moje srce.",
+    "answer": "Apples are good for my heart.",
+    "type": "sentence"
+  },
+  {
+    "question": "Ponedeljek je moj najljubši dan.",
+    "answer": "Monday is my favorite day.",
+    "type": "sentence"
+  },
+  {
+    "question": "Petek je zelo kratek.",
+    "answer": "Friday is very short.",
+    "type": "sentence"
+  }
+]

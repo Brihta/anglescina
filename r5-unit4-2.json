@@ -1,0 +1,182 @@
+[
+  {
+    "question": "Olupiti",
+    "answer": "To peel",
+    "type": "phrase"
+  },
+  {
+    "question": "Naliti",
+    "answer": "To pour",
+    "type": "phrase"
+  },
+  {
+    "question": "Postaviti / Dati",
+    "answer": "To put",
+    "type": "phrase"
+  },
+  {
+    "question": "Postreči",
+    "answer": "To serve",
+    "type": "phrase"
+  },
+  {
+    "question": "Namazati",
+    "answer": "To spread",
+    "type": "phrase"
+  },
+  {
+    "question": "Posuti",
+    "answer": "To sprinkle",
+    "type": "phrase"
+  },
+  {
+    "question": "Oprati",
+    "answer": "To wash",
+    "type": "phrase"
+  },
+  {
+    "question": "Dišati / Vohati",
+    "answer": "To smell",
+    "type": "phrase"
+  },
+  {
+    "question": "Ustvariti",
+    "answer": "To create",
+    "type": "phrase"
+  },
+  {
+    "question": "Okusiti",
+    "answer": "To taste",
+    "type": "phrase"
+  },
+  {
+    "question": "Zajtrk je prvi obrok dneva.",
+    "answer": "Breakfast is the first meal of the day.",
+    "type": "sentence"
+  },
+  {
+    "question": "Zajtrk jemo zjutraj.",
+    "answer": "We have breakfast in the morning.",
+    "type": "sentence"
+  },
+  {
+    "question": "Kosilo je obrok, ki ga jemo sredi dneva ali zgodaj popoldne.",
+    "answer": "Lunch is the meal that we eat in the middle of the day or early in the afternoon.",
+    "type": "sentence"
+  },
+  {
+    "question": "Večerja je običajno zadnji obrok dneva.",
+    "answer": "Dinner is usually the last meal of the day.",
+    "type": "sentence"
+  },
+  {
+    "question": "Večerjo jemo zvečer.",
+    "answer": "We have dinner in the evening.",
+    "type": "sentence"
+  },
+  {
+    "question": "Tina ima rada pico in sladoled.",
+    "answer": "Tina likes pizza and ice cream.",
+    "type": "sentence"
+  },
+  {
+    "question": "Mama ima rada hrenovki v štručki in zeleno solato.",
+    "answer": "Mum likes hot dogs and lettuce.",
+    "type": "sentence"
+  },
+  {
+    "question": "Oče ima rad piščanca in ribo.",
+    "answer": "Dad likes chicken and fish.",
+    "type": "sentence"
+  },
+  {
+    "question": "Tinin brat ima rad meso in ananase.",
+    "answer": "Tina's brother likes meat and pineapples.",
+    "type": "sentence"
+  },
+  {
+    "question": "Babica ima rada juho in torto.",
+    "answer": "Granny likes soup and cake.",
+    "type": "sentence"
+  },
+  {
+    "question": "Pes ima rad vse.",
+    "answer": "The dog likes everything.",
+    "type": "sentence"
+  },
+  {
+    "question": "V torek imamo ribo in pomfri, paradižnike in sok.",
+    "answer": "On Tuesday we have fish and chips, tomatoes and juice.",
+    "type": "sentence"
+  },
+  {
+    "question": "V sredo imamo juho in palačinke.",
+    "answer": "On Wednesday we have soup and pancakes.",
+    "type": "sentence"
+  },
+  {
+    "question": "V četrtek imamo piščanca, kumare, krompir in torto.",
+    "answer": "On Thursday we have chicken, cucumbers, potato and cake.",
+    "type": "sentence"
+  },
+  {
+    "question": "V petek imamo pico in jagode.",
+    "answer": "On Friday we have pizza and strawberries.",
+    "type": "sentence"
+  },
+  {
+    "question": "V soboto imamo kruh, ocvrti jajci, sir, salamo in zeleno solato.",
+    "answer": "On Saturday we have bread, fried eggs, cheese, salami and lettuce.",
+    "type": "sentence"
+  },
+  {
+    "question": "V nedeljo imamo meso, korenje, brokoli, fižol, krompir in zavitek.",
+    "answer": "On Sunday we have meat, carrots, broccoli, beans, potatoes and strudel.",
+    "type": "sentence"
+  },
+  {
+    "question": "Denis ima rad sok, ne mara pa kakava.",
+    "answer": "Denis likes juice, but he doesn't like cocoa.",
+    "type": "sentence"
+  },
+  {
+    "question": "Denis ima rad zeleno solato, ne mara pa pice.",
+    "answer": "Denis likes lettuce, but he doesn't like pizza.",
+    "type": "sentence"
+  },
+  {
+    "question": "Denis ima rad mleko, ne mara pa kave.",
+    "answer": "Denis likes milk, but he doesn't like coffee.",
+    "type": "sentence"
+  },
+  {
+    "question": "Denis ima rad ananas, ne mara pa pomfrija.",
+    "answer": "Denis likes pineapple, but he doesn't like chips.",
+    "type": "sentence"
+  },
+  {
+    "question": "Denis ima rad sladoled, ne mara pa tort.",
+    "answer": "Denis likes ice cream, but he doesn't like cakes.",
+    "type": "sentence"
+  },
+  {
+    "question": "Ali imaš rad sir?",
+    "answer": "Do you like cheese?",
+    "type": "sentence"
+  },
+  {
+    "question": "Ali imaš rad hruške?",
+    "answer": "Do you like pears?",
+    "type": "sentence"
+  },
+  {
+    "question": "Ali imaš rad juho?",
+    "answer": "Do you like soup?",
+    "type": "sentence"
+  },
+  {
+    "question": "Ali imaš rad piščanca?",
+    "answer": "Do you like chicken?",
+    "type": "sentence"
+  }
+]

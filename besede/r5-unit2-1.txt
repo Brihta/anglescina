@@ -1,0 +1,38 @@
+# Brihta-ANG: Unit 2: Oblačila (1/4) (r5)
+# Prej v skupini »Unit 1 do 5« (unit2.txt), 7. 12. 2026 prestavljeno v 5. razred. Besede, ki so že v drugih temah 5. razreda, niso podvojene.
+Naslov: Unit 2: Oblačila (1/4)
+Emoji: 👕
+Skupina: r5
+Vrstni red: 2975
+
+slippers = copati
+woollen hat = volnena kapa
+Dani's shirt and jeans are on the table. = Danijeva srajca in kavbojke so na mizi.
+His jumper is lying under the table. = Njegov pulover leži pod mizo.
+His trousers are hanging over the chair. = Njegove hlače visijo čez stol.
+His T-shirt is on the wardrobe. = Njegova majica je na omari.
+His boots are on the bottom shelf. = Njegovi škornji so na spodnji polici.
+His gloves are lying on the floor. = Njegove rokavice ležijo na tleh.
+Dani's socks are on the floor. = Danijeve nogavice so na tleh.
+Tina's hat, scarf, coat and dress are on the hanger. = Tinina kapa, šal, plašč in obleka so na obešalniku.
+Her cap and one mitten are on the bed. = Njena kapa s šiltom in ena rokavica sta na postelji.
+The other mitten is on the pillow. = Druga rokavica je na blazini.
+The T-shirt is on the top shelf. = Majica je na zgornji polici.
+The coat is on the hanger. = Plašč je na obešalniku.
+The scarf is on the top shelf. = Šal je na zgornji polici.
+The cap is in the right drawer. = Kapa je v desnem predalu.
+The jeans are on the hanger. = Kavbojke so na obešalniku.
+The shoes are on the bottom shelf. = Čevlji so na spodnji polici.
+The gloves are in the right drawer. = Rokavice so v desnem predalu.
+The socks are in the left drawer. = Nogavice so v levem predalu.
+Dress Billy. Put on a T-shirt and colour it green. = Obuj Billyja: obleci mu majico in jo pobarvaj zeleno.
+Next put on jeans and colour them blue. = Nato mu obleci kavbojke in jih pobarvaj modro.
+Then put on socks and colour them brown. = Nato mu obleci nogavice in jih pobarvaj rjavo.
+After that put on shoes and colour them black. = Nato mu obuj čevlje in jih pobarvaj črno.
+Finally put on a cap and colour it red. = Na koncu mu daj kapo in jo pobarvaj rdeče.
+How much is this hat? = Koliko stane ta klobuk?
+It's €15 (fifteen). = Stane 15 evrov.
+How much is this blouse? = Koliko stane ta bluza?
+It's €35 (thirty-five). = Stane 35 evrov.
+How much are these shirts? = Koliko stanejo te srajce?
+They're €38 (thirty-eight). = Stanejo 38 evrov.

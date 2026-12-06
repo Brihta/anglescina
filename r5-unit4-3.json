@@ -1,0 +1,182 @@
+[
+  {
+    "question": "Ali imaš rad jajca?",
+    "answer": "Do you like eggs?",
+    "type": "sentence"
+  },
+  {
+    "question": "Kaj je danes za večerjo? Imeli bomo juho, piščanca, pomfri in paradižnike.",
+    "answer": "What's for dinner today? We're having soup, chicken, chips and tomatoes.",
+    "type": "sentence"
+  },
+  {
+    "question": "Lahko dobim malo pomfrija, prosim? Ja, srček. Izvoli.",
+    "answer": "Can I have some chips, please? Yes, sweetie. Here you are.",
+    "type": "sentence"
+  },
+  {
+    "question": "Ali imaš rad sladoled? Ja, imam. Obožujem ga.",
+    "answer": "Do you like ice cream? Yes, I do. I love it.",
+    "type": "sentence"
+  },
+  {
+    "question": "Ali ima tvoj pes tudi rad sladoled? Ne, nima. Je samo meso.",
+    "answer": "Does your dog like ice cream, too? No, he doesn't. He only eats meat.",
+    "type": "sentence"
+  },
+  {
+    "question": "Kaj izdeluješ? Ne povem ti. To je presenečenje.",
+    "answer": "What are you making? I'm not telling you. It's a surprise.",
+    "type": "sentence"
+  },
+  {
+    "question": "Rad imam pomfri. Kaj imaš rad ti? Rad imam pico.",
+    "answer": "I like chips. What do you like? I like pizza.",
+    "type": "sentence"
+  },
+  {
+    "question": "Kaj starši pogosto rečejo? Pojej svoj zajtrk.",
+    "answer": "What do parents often say? Eat your breakfast.",
+    "type": "sentence"
+  },
+  {
+    "question": "Kdaj delaš domačo nalogo? Ko pridem domov iz šole.",
+    "answer": "When do you do your homework? When I come home from school.",
+    "type": "sentence"
+  },
+  {
+    "question": "Kdaj je tvoja rojstnodnevna zabava? V petek.",
+    "answer": "When's your birthday party? On Friday.",
+    "type": "sentence"
+  },
+  {
+    "question": "Ob kateri uri greš v šolo? Ob sedmih zjutraj.",
+    "answer": "What time do you go to school? At 7 o'clock in the morning.",
+    "type": "sentence"
+  },
+  {
+    "question": "Lahko dobim malo sladoleda, prosim?",
+    "answer": "Can I have some ice cream, please?",
+    "type": "sentence"
+  },
+  {
+    "question": "Lačna lisica hodi skozi gozd. Nenadoma zagleda vrano.",
+    "answer": "A hungry fox is walking through the woods. Suddenly she sees a crow.",
+    "type": "sentence"
+  },
+  {
+    "question": "Vrana sedi na drevesu. V kljunu ima velik kos sira.",
+    "answer": "The crow is sitting in a tree. It has a very big piece of cheese in its beak.",
+    "type": "sentence"
+  },
+  {
+    "question": "Ne zaupaj lepim besedam.",
+    "answer": "Do not trust nice words.",
+    "type": "sentence"
+  },
+  {
+    "question": "V štedilniku gori ogenj.",
+    "answer": "There is fire in the stove.",
+    "type": "sentence"
+  },
+  {
+    "question": "Gostje prihajajo na večerjo.",
+    "answer": "There are guests coming to dinner.",
+    "type": "sentence"
+  },
+  {
+    "question": "Štorklje letijo po zraku.",
+    "answer": "There are storks flying in the air.",
+    "type": "sentence"
+  },
+  {
+    "question": "Po zabavi ni ostalo nič torte.",
+    "answer": "There is no cake left after the party.",
+    "type": "sentence"
+  },
+  {
+    "question": "Po zabavi ni ostalo nič sira.",
+    "answer": "There is no cheese left after the party.",
+    "type": "sentence"
+  },
+  {
+    "question": "Po zabavi ni ostalo nič soka.",
+    "answer": "There is no juice left after the party.",
+    "type": "sentence"
+  },
+  {
+    "question": "Po zabavi ni ostalo nič pomfrija.",
+    "answer": "There is no chips left after the party.",
+    "type": "sentence"
+  },
+  {
+    "question": "Po zabavi ni ostalo nič coca-cole.",
+    "answer": "There is no coca cola left after the party.",
+    "type": "sentence"
+  },
+  {
+    "question": "V dnevni sobi.",
+    "answer": "In the living room.",
+    "type": "sentence"
+  },
+  {
+    "question": "V kuhinji.",
+    "answer": "In the kitchen.",
+    "type": "sentence"
+  },
+  {
+    "question": "Zelenjava je dobra zame.",
+    "answer": "Vegetables are good for me.",
+    "type": "sentence"
+  },
+  {
+    "question": "Juho jemo z žlico.",
+    "answer": "We eat soup with a spoon.",
+    "type": "sentence"
+  },
+  {
+    "question": "Star sem deset let.",
+    "answer": "I am ten years old.",
+    "type": "sentence"
+  },
+  {
+    "question": "Zabava se začne ob šestih.",
+    "answer": "The party starts at six o'clock.",
+    "type": "sentence"
+  },
+  {
+    "question": "Mama nima rada banan v svojem sendviču.",
+    "answer": "Mum doesn't like bananas in her sandwich.",
+    "type": "sentence"
+  },
+  {
+    "question": "Da mu naredi sendvič.",
+    "answer": "To make him a sandwich.",
+    "type": "sentence"
+  },
+  {
+    "question": "Ja, ona ima.",
+    "answer": "Yes, she does.",
+    "type": "sentence"
+  },
+  {
+    "question": "Ne, ni.",
+    "answer": "No, it isn't.",
+    "type": "sentence"
+  },
+  {
+    "question": "Ja, je.",
+    "answer": "Yes, it is.",
+    "type": "sentence"
+  },
+  {
+    "question": "Vse najboljše za rojstni dan, Twig. — Hvala, Hookie.",
+    "answer": "Happy birthday, Twig. — Thank you, Hookie.",
+    "type": "sentence"
+  },
+  {
+    "question": "Fant želi kokakolo, nekaj pomfrija, banano … in njegova mama postane jezena.",
+    "answer": "The boy wants a coke, some chips, a banana… and his mum gets angry.",
+    "type": "sentence"
+  }
+]

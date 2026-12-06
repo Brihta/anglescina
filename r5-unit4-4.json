@@ -1,0 +1,182 @@
+[
+  {
+    "question": "Za zajtrk Katie je kruh, maslo in marmelado.",
+    "answer": "For breakfast, Katie eats bread, butter and jam.",
+    "type": "sentence"
+  },
+  {
+    "question": "Nejc za zajtrk je sendvič.",
+    "answer": "Nejc eats a sandwich for breakfast.",
+    "type": "sentence"
+  },
+  {
+    "question": "Za kosilo ima Katie sendvič.",
+    "answer": "For lunch, Katie has a sandwich.",
+    "type": "sentence"
+  },
+  {
+    "question": "Nejc za kosilo je juho, meso, pomfri in zeleno solato.",
+    "answer": "Nejc eats soup, meat, chips and lettuce for lunch.",
+    "type": "sentence"
+  },
+  {
+    "question": "Za večerjo Katie je piščanca, paradižnike, pomfri in torto.",
+    "answer": "For dinner, Katie eats chicken, tomatoes, chips and cake.",
+    "type": "sentence"
+  },
+  {
+    "question": "Nejc ima za večerjo kruh in ocvrta jajca.",
+    "answer": "Nejc has bread and fried eggs for dinner.",
+    "type": "sentence"
+  },
+  {
+    "question": "Lucy obožuje palačinke.",
+    "answer": "Lucy loves pancakes.",
+    "type": "sentence"
+  },
+  {
+    "question": "Rada ima sok, za špagete pa ji je vseeno.",
+    "answer": "She likes juice, but she doesn't mind about spaghetti.",
+    "type": "sentence"
+  },
+  {
+    "question": "Mike in Mel sovražita juho.",
+    "answer": "Mike and Mel hate soup.",
+    "type": "sentence"
+  },
+  {
+    "question": "Cindy obožuje jagode, za piščanca pa ji je vseeno.",
+    "answer": "Cindy loves strawberries and she doesn't mind about chicken.",
+    "type": "sentence"
+  },
+  {
+    "question": "Billy obožuje pomfri.",
+    "answer": "Billy loves chips.",
+    "type": "sentence"
+  },
+  {
+    "question": "Ne mara mleka in sovraži zeleno solato.",
+    "answer": "He doesn't like milk and he hates lettuce.",
+    "type": "sentence"
+  },
+  {
+    "question": "Johnny ima kosilo ob osmih.",
+    "answer": "Johnny has lunch at eight.",
+    "type": "sentence"
+  },
+  {
+    "question": "Johnny pride v šolo ob 10. uri.",
+    "answer": "Johnny comes to school at 10 o'clock.",
+    "type": "sentence"
+  },
+  {
+    "question": "Johnny gre domov ob štirih.",
+    "answer": "Johnny goes home at four o'clock.",
+    "type": "sentence"
+  },
+  {
+    "question": "Johnny ima večerjo ob petih.",
+    "answer": "Johnny has dinner at five o'clock.",
+    "type": "sentence"
+  },
+  {
+    "question": "Johnny dela svojo domačo nalogo ob osmih.",
+    "answer": "Johnny does his homework at eight o'clock.",
+    "type": "sentence"
+  },
+  {
+    "question": "Kdaj imamo zelenjavno juho in palačinke?",
+    "answer": "When do we have vegetable soup and pancakes?",
+    "type": "sentence"
+  },
+  {
+    "question": "Kdaj imamo bučno juho in sadno pito?",
+    "answer": "When do we have pumpkin soup and fruit pie?",
+    "type": "sentence"
+  },
+  {
+    "question": "Kdaj jemo grahovo juho, purana, riž in zeleno solato?",
+    "answer": "When do we eat pea soup, turkey, rice and lettuce?",
+    "type": "sentence"
+  },
+  {
+    "question": "Kdaj jemo mesne kroglice v paradižnikovi omaki in pire krompir?",
+    "answer": "When do we eat meatballs in tomato sauce and mashed potatoes?",
+    "type": "sentence"
+  },
+  {
+    "question": "Kaj morske pošasti jedo za kosilo?",
+    "answer": "What do sea monsters eat for lunch?",
+    "type": "sentence"
+  },
+  {
+    "question": "Kaj je oranžno in zveni kot papiga?",
+    "answer": "What's orange and sounds like a parrot?",
+    "type": "sentence"
+  },
+  {
+    "question": "Kateri dan krompirji najbolj sovražijo?",
+    "answer": "What day do potatoes hate the most?",
+    "type": "sentence"
+  },
+  {
+    "question": "Kaj je najbolje dati v pito? Svoje zobe!",
+    "answer": "What's the best thing to put into a pie? Your teeth!",
+    "type": "sentence"
+  },
+  {
+    "question": "Če bi imel v eni roki 5 pomaranč in v drugi 5 hrušk, kaj bi imel? Ogromne roke.",
+    "answer": "If you had 5 oranges in one hand and 5 pears in the other hand, what would you have? Enormous hands.",
+    "type": "sentence"
+  },
+  {
+    "question": "Kaj je jabolko reklo hrošču? Nehaj me gnjaviti!",
+    "answer": "What did the apple say to the bug? Stop bugging me!",
+    "type": "sentence"
+  },
+  {
+    "question": "Kaj je banana rekla opici? Nič. Banane ne znajo govoriti.",
+    "answer": "What did the banana say to the monkey? Nothing. Bananas can't talk.",
+    "type": "sentence"
+  },
+  {
+    "question": "Zakaj banane niso nikoli osamljene? Ker se družijo v grozdih.",
+    "answer": "Why are bananas never lonely? Because they hang around in bunches.",
+    "type": "sentence"
+  },
+  {
+    "question": "Kaj je rdeče in se premika gor in dol? Paradižnik v dvigalu.",
+    "answer": "What is red and goes up and down? A tomato in elevator.",
+    "type": "sentence"
+  },
+  {
+    "question": "\"Dobro jutro, gospodična vrana,\" reče lisica.",
+    "answer": "Good morning, Miss Crow, says the fox.",
+    "type": "sentence"
+  },
+  {
+    "question": "\"Kako dobro izgledaš danes, kako lepa so tvoja peresa, kako lepe so tvoje oči!\"",
+    "answer": "How good you look today, how beautiful your feathers are, how nice your eyes are!",
+    "type": "sentence"
+  },
+  {
+    "question": "\"Gotovo imaš čudovit glas – mi lahko zapješ pesem?\"",
+    "answer": "You must have a beautiful voice – can you sing me a song?",
+    "type": "sentence"
+  },
+  {
+    "question": "Vrana je zelo vesela takšnih lepih besed, zato odpre kljun.",
+    "answer": "The crow is very happy to hear such nice words so she opens her mouth.",
+    "type": "sentence"
+  },
+  {
+    "question": "Velik kos sira pade naravnost v lisičja usta.",
+    "answer": "The big piece of cheese falls right into the fox's mouth.",
+    "type": "sentence"
+  },
+  {
+    "question": "Kralj je suh in visok.",
+    "answer": "The king is thin and tall.",
+    "type": "sentence"
+  }
+]

@@ -1,0 +1,182 @@
+[
+  {
+    "question": "Dom",
+    "answer": "Home",
+    "type": "word"
+  },
+  {
+    "question": "Kuhinja",
+    "answer": "Kitchen",
+    "type": "word"
+  },
+  {
+    "question": "Kuhanje",
+    "answer": "Cooking",
+    "type": "word"
+  },
+  {
+    "question": "Jedi / Posoda",
+    "answer": "Dishes",
+    "type": "word"
+  },
+  {
+    "question": "Krožnik",
+    "answer": "Plate",
+    "type": "word"
+  },
+  {
+    "question": "Užitki",
+    "answer": "Pleasures",
+    "type": "word"
+  },
+  {
+    "question": "Zakladi",
+    "answer": "Treasures",
+    "type": "word"
+  },
+  {
+    "question": "Kakav",
+    "answer": "Cocoa",
+    "type": "word"
+  },
+  {
+    "question": "Jagode",
+    "answer": "Strawberries",
+    "type": "word"
+  },
+  {
+    "question": "Maline",
+    "answer": "Raspberries",
+    "type": "word"
+  },
+  {
+    "question": "Borovnice",
+    "answer": "Blueberries",
+    "type": "word"
+  },
+  {
+    "question": "Mandarine",
+    "answer": "Tangerines",
+    "type": "word"
+  },
+  {
+    "question": "Majoneza",
+    "answer": "Mayonnaise",
+    "type": "word"
+  },
+  {
+    "question": "Piškoti",
+    "answer": "Cookies",
+    "type": "word"
+  },
+  {
+    "question": "Sadje",
+    "answer": "Fruits",
+    "type": "word"
+  },
+  {
+    "question": "Zelenjava",
+    "answer": "Vegetables",
+    "type": "word"
+  },
+  {
+    "question": "Sladice",
+    "answer": "Desserts",
+    "type": "word"
+  },
+  {
+    "question": "Kozarec",
+    "answer": "Glass",
+    "type": "word"
+  },
+  {
+    "question": "Žlica",
+    "answer": "Spoon",
+    "type": "word"
+  },
+  {
+    "question": "Vilica",
+    "answer": "Fork",
+    "type": "word"
+  },
+  {
+    "question": "Skleda",
+    "answer": "Bowl",
+    "type": "word"
+  },
+  {
+    "question": "Čajna žlička",
+    "answer": "Teaspoon",
+    "type": "word"
+  },
+  {
+    "question": "Nož",
+    "answer": "Knife",
+    "type": "word"
+  },
+  {
+    "question": "Lonec",
+    "answer": "Pot",
+    "type": "word"
+  },
+  {
+    "question": "Kremast",
+    "answer": "Creamed",
+    "type": "word"
+  },
+  {
+    "question": "Pečen na žaru",
+    "answer": "Barbecued",
+    "type": "word"
+  },
+  {
+    "question": "Dodati",
+    "answer": "To add",
+    "type": "phrase"
+  },
+  {
+    "question": "Kupiti",
+    "answer": "To buy",
+    "type": "phrase"
+  },
+  {
+    "question": "Kuhati",
+    "answer": "To cook",
+    "type": "phrase"
+  },
+  {
+    "question": "Narezati",
+    "answer": "To cut",
+    "type": "phrase"
+  },
+  {
+    "question": "Delati",
+    "answer": "To do",
+    "type": "phrase"
+  },
+  {
+    "question": "Sovražiti",
+    "answer": "To hate",
+    "type": "phrase"
+  },
+  {
+    "question": "Imeti rad",
+    "answer": "To like",
+    "type": "phrase"
+  },
+  {
+    "question": "Ljubiti / Imeti zelo rad",
+    "answer": "To love",
+    "type": "phrase"
+  },
+  {
+    "question": "Narediti",
+    "answer": "To make",
+    "type": "phrase"
+  },
+  {
+    "question": "Potrebovati",
+    "answer": "To need",
+    "type": "phrase"
+  }
+]

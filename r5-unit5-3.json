@@ -1,0 +1,157 @@
+[
+  {
+    "question": "Frizer striže lase. Frizerji strižejo lase.",
+    "answer": "A hairdresser trims hair. Hairdressers trim hair.",
+    "type": "sentence"
+  },
+  {
+    "question": "Čistilec čisti učilnice. Čistilci čistijo učilnice.",
+    "answer": "A cleaner cleans classrooms. Cleaners clean classrooms.",
+    "type": "sentence"
+  },
+  {
+    "question": "Oskrbnik živalskega vrta čisti kletke. Oskrbniki čistijo kletke.",
+    "answer": "A zookeeper cleans the cages. Zookeepers clean the cages.",
+    "type": "sentence"
+  },
+  {
+    "question": "Zobozdravnik pregleduje zobe. Zobozdravniki pregledujejo zobe.",
+    "answer": "A dentist checks the teeth. Dentists check the teeth.",
+    "type": "sentence"
+  },
+  {
+    "question": "Usedem se na klop.",
+    "answer": "I can sit on a bench.",
+    "type": "sentence"
+  },
+  {
+    "question": "Ne morem plezati po drevesih.",
+    "answer": "I can't climb the trees.",
+    "type": "sentence"
+  },
+  {
+    "question": "Lahko imam piknik.",
+    "answer": "I can have a picnic.",
+    "type": "sentence"
+  },
+  {
+    "question": "Ne morem gledati televizije.",
+    "answer": "I can't watch TV.",
+    "type": "sentence"
+  },
+  {
+    "question": "Lahko peljem psa na sprehod.",
+    "answer": "I can take a dog for a walk.",
+    "type": "sentence"
+  },
+  {
+    "question": "Ne morem klepetati na internetu.",
+    "answer": "I can't chat on the Internet.",
+    "type": "sentence"
+  },
+  {
+    "question": "Lahko igram igre z žogo.",
+    "answer": "I can play ball games.",
+    "type": "sentence"
+  },
+  {
+    "question": "Ne morem iti na ribolov.",
+    "answer": "I can't go fishing.",
+    "type": "sentence"
+  },
+  {
+    "question": "Ali je v tvojem mestu kakšen kino?",
+    "answer": "Are there any cinemas in your town?",
+    "type": "sentence"
+  },
+  {
+    "question": "Ja, sta dva.",
+    "answer": "Yes, there are two.",
+    "type": "sentence"
+  },
+  {
+    "question": "Kaj delaš?",
+    "answer": "What do you do?",
+    "type": "sentence"
+  },
+  {
+    "question": "Sem frizerka. Strižem lase.",
+    "answer": "I'm a hairdresser. I cut hair.",
+    "type": "sentence"
+  },
+  {
+    "question": "Prosim, rada bi malo sladoleda.",
+    "answer": "I'd like some ice cream, please.",
+    "type": "sentence"
+  },
+  {
+    "question": "Katerega okusa?",
+    "answer": "What flavour?",
+    "type": "sentence"
+  },
+  {
+    "question": "Izvoli.",
+    "answer": "Here you are.",
+    "type": "sentence"
+  },
+  {
+    "question": "Koliko si star/stara?",
+    "answer": "How old are you?",
+    "type": "sentence"
+  },
+  {
+    "question": "Star/stara sem deset let.",
+    "answer": "I'm ten.",
+    "type": "sentence"
+  },
+  {
+    "question": "Kje je Koper?",
+    "answer": "Where's Koper?",
+    "type": "sentence"
+  },
+  {
+    "question": "Ali je v tvojem mestu gasilska postaja?",
+    "answer": "Is there a fire station in your town?",
+    "type": "sentence"
+  },
+  {
+    "question": "Ne, ni je.",
+    "answer": "No, there isn't.",
+    "type": "sentence"
+  },
+  {
+    "question": "Kam bi šel/šla?",
+    "answer": "Where would you like to go?",
+    "type": "sentence"
+  },
+  {
+    "question": "V London, seveda.",
+    "answer": "To London, of course.",
+    "type": "sentence"
+  },
+  {
+    "question": "Vau! Kaj je ta lepa zgradba?",
+    "answer": "Wow! What's this beautiful building?",
+    "type": "sentence"
+  },
+  {
+    "question": "To je mestni muzej.",
+    "answer": "It's the city museum.",
+    "type": "sentence"
+  },
+  {
+    "question": "Kje delaš?",
+    "answer": "Where do you work?",
+    "type": "sentence"
+  },
+  {
+    "question": "V trgovini. V trgovini z oblačili.",
+    "answer": "In a shop. A clothes shop.",
+    "type": "sentence"
+  },
+  {
+    "question": "Ali si vedno zamudnik v šoli?",
+    "answer": "Are you always late for school?",
+    "type": "sentence"
+  }
+]

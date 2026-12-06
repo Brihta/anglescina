@@ -1,0 +1,38 @@
+# Brihta-ANG: Unit 1: Telo in videz (1/4) (r5)
+# Prej v skupini »Unit 1 do 5« (unit1.txt), 7. 12. 2026 prestavljeno v 5. razred. Besede, ki so že v drugih temah 5. razreda, niso podvojene.
+Naslov: Unit 1: Telo in videz (1/4)
+Emoji: 🙂
+Skupina: r5
+Vrstni red: 2971
+
+fingers = prsti na roki
+eyebrows = obrvi
+blue eyes = modre oči
+small nose = majhen nos
+round mouth = okrogla usta
+pretty face = lep obraz
+blond hair = svetli lasje
+long neck = dolg vrat
+white teeth = beli zobje
+thin eyebrows = tanke obrvi
+short curly fair hair = kratki kodrasti svetli lasje
+long straight hair = dolgi ravni lasje
+short curly black hair = kratki kodrasti črni lasje
+long straight medium hair = dolgi ravni srednje dolgi lasje
+short wavy blond hair = kratki valoviti blond lasje
+long straight blonde hair = dolgi ravni blond lasje
+short brown hair = kratki rjavi lasje
+long wavy brown hair = dolgi valoviti rjavi lasje
+he has a crew cut = ima frizuro na ježka
+she has pigtails = ima kitke
+he is bald = je plešast
+she has a plait = ima kito
+she has a ponytail = ima čop
+she has a fringe = ima frufru
+Up and down. = Gor in dol.
+Right and left. = Desno in levo.
+Close your eyes. = Zapri oči.
+Nod your head. = Pokimaj z glavo.
+Wiggle your ears. = Migaj z ušesi.
+Sit on your bed. = Sedi na posteljo.
+This is Joe's nose. = To je Joejev nos.

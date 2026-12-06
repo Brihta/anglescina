@@ -1,0 +1,157 @@
+[
+  {
+    "question": "Želvin oklep",
+    "answer": "Turtle's shell",
+    "type": "phrase"
+  },
+  {
+    "question": "Delfinova plavut",
+    "answer": "Dolphin's fin",
+    "type": "phrase"
+  },
+  {
+    "question": "Tarantuline noge",
+    "answer": "Tarantula's legs",
+    "type": "phrase"
+  },
+  {
+    "question": "Krava daje mleko.",
+    "answer": "A cow gives milk.",
+    "type": "sentence"
+  },
+  {
+    "question": "Miš je sir.",
+    "answer": "A mouse eats cheese.",
+    "type": "sentence"
+  },
+  {
+    "question": "Pes čuva hišo.",
+    "answer": "A dog guards the house.",
+    "type": "sentence"
+  },
+  {
+    "question": "Mačka ljudem dela družbo.",
+    "answer": "A cat keeps people company.",
+    "type": "sentence"
+  },
+  {
+    "question": "Puran je črve.",
+    "answer": "A turkey eats worms.",
+    "type": "sentence"
+  },
+  {
+    "question": "Krava je seno.",
+    "answer": "A cow eats hay.",
+    "type": "sentence"
+  },
+  {
+    "question": "Pelji jih na sprehod.",
+    "answer": "Take them for a walk.",
+    "type": "sentence"
+  },
+  {
+    "question": "Delaj jim družbo.",
+    "answer": "Keep them company.",
+    "type": "sentence"
+  },
+  {
+    "question": "Daj jim hrano in svežo vodo.",
+    "answer": "Give them food and fresh water.",
+    "type": "sentence"
+  },
+  {
+    "question": "Hrani jih redno.",
+    "answer": "Feed them regularly.",
+    "type": "sentence"
+  },
+  {
+    "question": "Lepo ravnaj z njimi.",
+    "answer": "Treat them nicely.",
+    "type": "sentence"
+  },
+  {
+    "question": "Mačka je čista, prašič pa je umazan.",
+    "answer": "A cat is clean, but a pig is dirty.",
+    "type": "sentence"
+  },
+  {
+    "question": "Lev je močan, piščanček pa je šibek.",
+    "answer": "A lion is strong, but a chick is weak.",
+    "type": "sentence"
+  },
+  {
+    "question": "Opica je smešna, podgana pa je dolgočasna.",
+    "answer": "A monkey is funny, but a rat is boring.",
+    "type": "sentence"
+  },
+  {
+    "question": "Mravlja je majhna in delavna.",
+    "answer": "An ant is small and hardworking.",
+    "type": "sentence"
+  },
+  {
+    "question": "Ovca je sramožljiva in prijazna.",
+    "answer": "A sheep is shy and friendly.",
+    "type": "sentence"
+  },
+  {
+    "question": "Opica je smešna in glasna.",
+    "answer": "A monkey is funny and loud.",
+    "type": "sentence"
+  },
+  {
+    "question": "Medved je bel in velik.",
+    "answer": "A bear is white and big.",
+    "type": "sentence"
+  },
+  {
+    "question": "Kaj je miš? Je sir.",
+    "answer": "What does a mouse eat? It eats cheese.",
+    "type": "sentence"
+  },
+  {
+    "question": "Kje lahko vidim kamelo? V živalskem vrtu.",
+    "answer": "Where can I see a camel? In a zoo.",
+    "type": "sentence"
+  },
+  {
+    "question": "Kakšen je lev? Velik in nevaren je.",
+    "answer": "What is a lion like? It's big and dangerous.",
+    "type": "sentence"
+  },
+  {
+    "question": "Ali lahko opica pleza po drevesih? Da, seveda. Zelo dobro zna plezati po drevesih.",
+    "answer": "Can a monkey climb trees? Yes, of course. It can climb trees very well.",
+    "type": "sentence"
+  },
+  {
+    "question": "Kako lahko poskrbiš za svojo mačko? Nahranim jo in ji očistim stranišče.",
+    "answer": "How can you take care of your cat? I feed it and I clean its litterbox.",
+    "type": "sentence"
+  },
+  {
+    "question": "Ali ima povodni konj trobec? Ne, nima ga. Slon ga ima.",
+    "answer": "Has a hippo got a trunk? No, it hasn't. An elephant has got one.",
+    "type": "sentence"
+  },
+  {
+    "question": "Ali lahko nahranim tigra? Ne, ne smeš. Preveč je nevarno.",
+    "answer": "Can I feed the tiger? No, you can't. It's too dangerous.",
+    "type": "sentence"
+  },
+  {
+    "question": "Kaj zna kit? Zna plavati.",
+    "answer": "What can a whale do? It can swim.",
+    "type": "sentence"
+  },
+  {
+    "question": "Mi lahko pomagaš, prosim? Da, seveda. Kaj je narobe?",
+    "answer": "Can you help me, please? Yes, of course. What's the matter?",
+    "type": "sentence"
+  },
+  {
+    "question": "domišljijsko bitje",
+    "answer": "imaginary creature",
+    "type": "phrase"
+  }
+]

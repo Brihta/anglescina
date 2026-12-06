@@ -1,0 +1,40 @@
+# Brihta-ANG: Unit 3: Živali (1/4) (r5)
+# Prej v skupini »Unit 1 do 5« (unit3.txt), 7. 12. 2026 prestavljeno v 5. razred. Besede, ki so že v drugih temah 5. razreda, niso podvojene.
+Naslov: Unit 3: Živali (1/4)
+Emoji: 🐹
+Skupina: r5
+Vrstni red: 2979
+
+Puppy = Mladiček / Psiček
+Guinea pig = Morski prašiček
+Mongoose = Mungos
+Dog = Pes
+Donkey = Osel
+Squirrel = Veverica
+Llama = Lama
+Spider = Pajek
+Swan = Labod
+Roof = Streha
+Meadow = Travnik
+Stable = Hlev
+Mud = Blato
+Pond = Ribnik
+Gills = Škrge
+Scales = Luske
+Boring = Dolgočasen
+To give wool = Dajati volno
+To give milk = Dajati mleko
+To guard the house = Čuvati hišo
+To keep company = Delati nam družbo
+To give eggs = Dajati jajca
+To give meat = Dajati meso
+To climb trees = Plezati na drevesa
+To run fast = Hitro teči
+To dig holes = Kopati luknje
+To collect nuts = Zbirati oreščke
+To sleep on their feet = Spati stoje
+To treat animals with respect = Ravnati z živalmi s spoštovanjem
+A horse is big, fast, tall and strong. = Konj je velik, hiter, visok in močan.
+A crocodile is big, wild, strong and dangerous. = Krokodil je velik, divji, močan in nevaren.
+A cat is quiet, friendly and lazy. = Mačka je tiha, prijazna in lena.
+A rabbit is small, weak, fast, quiet, shy and friendly. = Zajec je majhen, šibek, hiter, tih, sramežljiv in prijazen.

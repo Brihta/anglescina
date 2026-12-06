@@ -1,0 +1,38 @@
+# Brihta-ANG: Unit 2: Oblačila (2/4) (r5)
+# Prej v skupini »Unit 1 do 5« (unit2.txt), 7. 12. 2026 prestavljeno v 5. razred. Besede, ki so že v drugih temah 5. razreda, niso podvojene.
+Naslov: Unit 2: Oblačila (2/4)
+Emoji: 👕
+Skupina: r5
+Vrstni red: 2976
+
+How much is this dress? = Koliko stane ta obleka?
+It's €88 (eighty-eight). = Stane 88 evrov.
+How much are these shoes? = Koliko stanejo ti čevlji?
+They're €75 (seventy-five). = Stanejo 75 evrov.
+How much is this jumper? = Koliko stane ta pulover?
+It's €89 (eighty-nine). = Stane 89 evrov.
+How much are these jeans? = Koliko stanejo te kavbojke?
+They're €100 (a hundred). = Stanejo 100 evrov.
+Clothes don't make the man. = Obleka ne naredi človeka.
+yellow shoes = rumeni čevlji
+blue cap = modra kapa
+red T-shirt = rdeča majica
+black trousers = črne hlače
+green dress = zelena obleka
+brown socks = rjave nogavice
+pink skirt = roza krilo
+orange jumper = oranžen pulover
+a hundred = sto
+She's wearing a pullover, trousers and mittens. = Ona nosi pulover, hlače in rokavičke.
+She's wearing a pullover, trousers, boots, a scarf and a cap. = Ona nosi pulover, hlače, škornje, šal in kapo.
+He's wearing a pullover, trousers and trainers. = On nosi pulover, hlače in superge.
+She's wearing a jumper, a skirt, boots and a scarf. = Ona nosi pulover, krilo škornje in šal.
+He's wearing a T-shirt, shorts and slippers. = On nosi kratko majico, kratke hlače in copate.
+We wash them. = Operemo jih.
+First we put the clothes in warm water and add some detergent. = Najprej damo oblačila v toplo vodo in dodamo detergent.
+Next we rub them with our hands to get them clean. = Nato jih podrgnemo, da se očistijo.
+After that we hang them on the washing line. = Potem jih obesimo na vrv.
+Then we iron them. = Nato jih zlikamo.
+Finally we wear them when we go out. = Na koncu jih nosimo, ko gremo ven.
+We take an umbrella on rainy days. = Na deževen dan vzamemo dežnik.
+English students wear school uniforms. = Angleški učenci nosijo šolske uniforme.

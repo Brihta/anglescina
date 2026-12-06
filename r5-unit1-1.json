@@ -1,0 +1,157 @@
+[
+  {
+    "question": "prsti na roki",
+    "answer": "fingers",
+    "type": "word"
+  },
+  {
+    "question": "obrvi",
+    "answer": "eyebrows",
+    "type": "word"
+  },
+  {
+    "question": "modre oči",
+    "answer": "blue eyes",
+    "type": "phrase"
+  },
+  {
+    "question": "majhen nos",
+    "answer": "small nose",
+    "type": "phrase"
+  },
+  {
+    "question": "okrogla usta",
+    "answer": "round mouth",
+    "type": "phrase"
+  },
+  {
+    "question": "lep obraz",
+    "answer": "pretty face",
+    "type": "phrase"
+  },
+  {
+    "question": "svetli lasje",
+    "answer": "blond hair",
+    "type": "phrase"
+  },
+  {
+    "question": "dolg vrat",
+    "answer": "long neck",
+    "type": "phrase"
+  },
+  {
+    "question": "beli zobje",
+    "answer": "white teeth",
+    "type": "phrase"
+  },
+  {
+    "question": "tanke obrvi",
+    "answer": "thin eyebrows",
+    "type": "phrase"
+  },
+  {
+    "question": "kratki kodrasti svetli lasje",
+    "answer": "short curly fair hair",
+    "type": "phrase"
+  },
+  {
+    "question": "dolgi ravni lasje",
+    "answer": "long straight hair",
+    "type": "phrase"
+  },
+  {
+    "question": "kratki kodrasti črni lasje",
+    "answer": "short curly black hair",
+    "type": "phrase"
+  },
+  {
+    "question": "dolgi ravni srednje dolgi lasje",
+    "answer": "long straight medium hair",
+    "type": "phrase"
+  },
+  {
+    "question": "kratki valoviti blond lasje",
+    "answer": "short wavy blond hair",
+    "type": "phrase"
+  },
+  {
+    "question": "dolgi ravni blond lasje",
+    "answer": "long straight blonde hair",
+    "type": "phrase"
+  },
+  {
+    "question": "kratki rjavi lasje",
+    "answer": "short brown hair",
+    "type": "phrase"
+  },
+  {
+    "question": "dolgi valoviti rjavi lasje",
+    "answer": "long wavy brown hair",
+    "type": "phrase"
+  },
+  {
+    "question": "ima frizuro na ježka",
+    "answer": "he has a crew cut",
+    "type": "sentence"
+  },
+  {
+    "question": "ima kitke",
+    "answer": "she has pigtails",
+    "type": "phrase"
+  },
+  {
+    "question": "je plešast",
+    "answer": "he is bald",
+    "type": "phrase"
+  },
+  {
+    "question": "ima kito",
+    "answer": "she has a plait",
+    "type": "phrase"
+  },
+  {
+    "question": "ima čop",
+    "answer": "she has a ponytail",
+    "type": "phrase"
+  },
+  {
+    "question": "ima frufru",
+    "answer": "she has a fringe",
+    "type": "phrase"
+  },
+  {
+    "question": "Gor in dol.",
+    "answer": "Up and down.",
+    "type": "sentence"
+  },
+  {
+    "question": "Desno in levo.",
+    "answer": "Right and left.",
+    "type": "sentence"
+  },
+  {
+    "question": "Zapri oči.",
+    "answer": "Close your eyes.",
+    "type": "sentence"
+  },
+  {
+    "question": "Pokimaj z glavo.",
+    "answer": "Nod your head.",
+    "type": "sentence"
+  },
+  {
+    "question": "Migaj z ušesi.",
+    "answer": "Wiggle your ears.",
+    "type": "sentence"
+  },
+  {
+    "question": "Sedi na posteljo.",
+    "answer": "Sit on your bed.",
+    "type": "sentence"
+  },
+  {
+    "question": "To je Joejev nos.",
+    "answer": "This is Joe's nose.",
+    "type": "sentence"
+  }
+]

@@ -1,0 +1,142 @@
+[
+  {
+    "question": "Ne, nisem. Vedno sem točen/točna.",
+    "answer": "No, I'm not. I'm always on time.",
+    "type": "sentence"
+  },
+  {
+    "question": "V knjigarni.",
+    "answer": "In a bookshop.",
+    "type": "sentence"
+  },
+  {
+    "question": "Moj oče.",
+    "answer": "My dad does.",
+    "type": "sentence"
+  },
+  {
+    "question": "V park.",
+    "answer": "To the park.",
+    "type": "sentence"
+  },
+  {
+    "question": "Knjigo in prigrizek.",
+    "answer": "A book and a snack.",
+    "type": "sentence"
+  },
+  {
+    "question": "Dolgo spati.",
+    "answer": "Sleep long.",
+    "type": "sentence"
+  },
+  {
+    "question": "Jaz.",
+    "answer": "I do.",
+    "type": "sentence"
+  },
+  {
+    "question": "Sir in salama.",
+    "answer": "Cheese and salami.",
+    "type": "sentence"
+  },
+  {
+    "question": "Na morje.",
+    "answer": "To the seaside.",
+    "type": "sentence"
+  },
+  {
+    "question": "V zahodni Sloveniji.",
+    "answer": "In the west of Slovenia.",
+    "type": "sentence"
+  },
+  {
+    "question": "Mel ima rada plavanje. Gre na morje.",
+    "answer": "Mel loves swimming. She is going to the seaside.",
+    "type": "sentence"
+  },
+  {
+    "question": "S seboj vzame kopalke, kratke hlače, majico, klobuk in sončna očala.",
+    "answer": "She takes a swimsuit, shorts, a T-shirt, a hat and sunglasses with her.",
+    "type": "sentence"
+  },
+  {
+    "question": "Cindy ima rada kampiranje. Gre v taborišče blizu gozda.",
+    "answer": "Cindy loves camping. She is going to a camp near the woods.",
+    "type": "sentence"
+  },
+  {
+    "question": "S seboj vzame hlače, pulover, nogavice, superge in majico.",
+    "answer": "She takes trousers, a pullover, socks, trainers and a T-shirt with her.",
+    "type": "sentence"
+  },
+  {
+    "question": "Luke ima rad obiskovanje velikih mest. Gre obiskat eno.",
+    "answer": "Luke loves going to big cities. He is going to visit one.",
+    "type": "sentence"
+  },
+  {
+    "question": "S seboj vzame par jeans hlač, kratke hlače, nogavice, čevlje, klobuk in dežnik.",
+    "answer": "He takes a pair of jeans, shorts, socks, shoes, a hat and an umbrella with him.",
+    "type": "sentence"
+  },
+  {
+    "question": "Ljubo doma, kdor ga ima.",
+    "answer": "There's no place like home.",
+    "type": "sentence"
+  },
+  {
+    "question": "Mali prijatelji so veliki prijatelji.",
+    "answer": "Little friends are great friends.",
+    "type": "sentence"
+  },
+  {
+    "question": "Učitelj: Zakaj si zamudil? Ramu: Zaradi znaka. Učitelj: Kakšnega znaka? Ramu: Tistega, ki piše: 'Šola naprej, vozi počasi.'",
+    "answer": "Teacher: Why are you late? Ramu: Because of the sign. Teacher: What sign? Ramu: The one that says, 'School Ahead, Go Slow.'",
+    "type": "sentence"
+  },
+  {
+    "question": "Učitelj: Kdor odgovori na moje naslednje vprašanje, gre domov. En deček vrže torbo skozi okno. Učitelj: Kdo je to vrgel?! Deček: Jaz! Grem domov.",
+    "answer": "Teacher: Whoever answers my next question can go home. One boy throws his bag out of the window. Teacher: Who just threw that?! Boy: Me! I'm going home now.",
+    "type": "sentence"
+  },
+  {
+    "question": "Učitelj: Fred, zgodba, ki si jo oddal z naslovom 'Naš pes', je točno taka kot tvoja bratova. Fred: Seveda. To je isti pes.",
+    "answer": "Teacher: Fred, the story you handed in called 'Our dog' is exactly like your brother's. Fred: Of course. It's the same dog.",
+    "type": "sentence"
+  },
+  {
+    "question": "Draga babica, sem v New Yorku. Vse je tu super in toliko je zanimivih krajev in zgradb.",
+    "answer": "Dear grandma, I'm in New York. Everything is so cool here and there are so many interesting places and buildings.",
+    "type": "sentence"
+  },
+  {
+    "question": "Načrtujem obiskati muzeje in iti na koncert. Vreme je lepo in uživam v vsakem trenutku v New Yorku.",
+    "answer": "I plan to visit some museums and go to a concert. The weather is fine and I enjoy every moment in New York.",
+    "type": "sentence"
+  },
+  {
+    "question": "Rada bi, da bi bila tu z mano.",
+    "answer": "Wish you were here with me.",
+    "type": "sentence"
+  },
+  {
+    "question": "išči školjke",
+    "answer": "look for seashells",
+    "type": "phrase"
+  },
+  {
+    "question": "peci kostanj",
+    "answer": "bake chestnuts",
+    "type": "phrase"
+  },
+  {
+    "question": "indijanski šotor tipi",
+    "answer": "teepee",
+    "type": "word"
+  },
+  {
+    "question": "hiša na drevesu",
+    "answer": "treehouse",
+    "type": "word"
+  }
+]

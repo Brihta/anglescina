@@ -1,0 +1,157 @@
+[
+  {
+    "question": "Koliko stane ta obleka?",
+    "answer": "How much is this dress?",
+    "type": "sentence"
+  },
+  {
+    "question": "Stane 88 evrov.",
+    "answer": "It's €88 (eighty-eight).",
+    "type": "sentence"
+  },
+  {
+    "question": "Koliko stanejo ti čevlji?",
+    "answer": "How much are these shoes?",
+    "type": "sentence"
+  },
+  {
+    "question": "Stanejo 75 evrov.",
+    "answer": "They're €75 (seventy-five).",
+    "type": "sentence"
+  },
+  {
+    "question": "Koliko stane ta pulover?",
+    "answer": "How much is this jumper?",
+    "type": "sentence"
+  },
+  {
+    "question": "Stane 89 evrov.",
+    "answer": "It's €89 (eighty-nine).",
+    "type": "sentence"
+  },
+  {
+    "question": "Koliko stanejo te kavbojke?",
+    "answer": "How much are these jeans?",
+    "type": "sentence"
+  },
+  {
+    "question": "Stanejo 100 evrov.",
+    "answer": "They're €100 (a hundred).",
+    "type": "sentence"
+  },
+  {
+    "question": "Obleka ne naredi človeka.",
+    "answer": "Clothes don't make the man.",
+    "type": "sentence"
+  },
+  {
+    "question": "rumeni čevlji",
+    "answer": "yellow shoes",
+    "type": "phrase"
+  },
+  {
+    "question": "modra kapa",
+    "answer": "blue cap",
+    "type": "phrase"
+  },
+  {
+    "question": "rdeča majica",
+    "answer": "red T-shirt",
+    "type": "phrase"
+  },
+  {
+    "question": "črne hlače",
+    "answer": "black trousers",
+    "type": "phrase"
+  },
+  {
+    "question": "zelena obleka",
+    "answer": "green dress",
+    "type": "phrase"
+  },
+  {
+    "question": "rjave nogavice",
+    "answer": "brown socks",
+    "type": "phrase"
+  },
+  {
+    "question": "roza krilo",
+    "answer": "pink skirt",
+    "type": "phrase"
+  },
+  {
+    "question": "oranžen pulover",
+    "answer": "orange jumper",
+    "type": "phrase"
+  },
+  {
+    "question": "sto",
+    "answer": "a hundred",
+    "type": "phrase"
+  },
+  {
+    "question": "Ona nosi pulover, hlače in rokavičke.",
+    "answer": "She's wearing a pullover, trousers and mittens.",
+    "type": "sentence"
+  },
+  {
+    "question": "Ona nosi pulover, hlače, škornje, šal in kapo.",
+    "answer": "She's wearing a pullover, trousers, boots, a scarf and a cap.",
+    "type": "sentence"
+  },
+  {
+    "question": "On nosi pulover, hlače in superge.",
+    "answer": "He's wearing a pullover, trousers and trainers.",
+    "type": "sentence"
+  },
+  {
+    "question": "Ona nosi pulover, krilo škornje in šal.",
+    "answer": "She's wearing a jumper, a skirt, boots and a scarf.",
+    "type": "sentence"
+  },
+  {
+    "question": "On nosi kratko majico, kratke hlače in copate.",
+    "answer": "He's wearing a T-shirt, shorts and slippers.",
+    "type": "sentence"
+  },
+  {
+    "question": "Operemo jih.",
+    "answer": "We wash them.",
+    "type": "sentence"
+  },
+  {
+    "question": "Najprej damo oblačila v toplo vodo in dodamo detergent.",
+    "answer": "First we put the clothes in warm water and add some detergent.",
+    "type": "sentence"
+  },
+  {
+    "question": "Nato jih podrgnemo, da se očistijo.",
+    "answer": "Next we rub them with our hands to get them clean.",
+    "type": "sentence"
+  },
+  {
+    "question": "Potem jih obesimo na vrv.",
+    "answer": "After that we hang them on the washing line.",
+    "type": "sentence"
+  },
+  {
+    "question": "Nato jih zlikamo.",
+    "answer": "Then we iron them.",
+    "type": "sentence"
+  },
+  {
+    "question": "Na koncu jih nosimo, ko gremo ven.",
+    "answer": "Finally we wear them when we go out.",
+    "type": "sentence"
+  },
+  {
+    "question": "Na deževen dan vzamemo dežnik.",
+    "answer": "We take an umbrella on rainy days.",
+    "type": "sentence"
+  },
+  {
+    "question": "Angleški učenci nosijo šolske uniforme.",
+    "answer": "English students wear school uniforms.",
+    "type": "sentence"
+  }
+]
