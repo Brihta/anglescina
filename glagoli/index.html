@@ -26,6 +26,13 @@ h1 { font-weight: 900; margin: 0; font-size: 1.6rem; }
 
 /* Zgornja vrstica */
 .vrh { display: flex; align-items: center; gap: 10px; margin-bottom: 10px; }
+.zv-cip .zv-pr b { color: var(--sun); letter-spacing: 1px; }
+.zv-cip .zv-pr i { font-style: normal; color: #c9c2b3; letter-spacing: 1px; }
+.zv-cip.izguba { animation: izguba .7s; }
+@keyframes izguba { 0%, 100% { transform: none; } 20% { transform: scale(1.25); background: var(--bad-bg); border-color: var(--bad); } 40% { transform: translateX(-5px); } 60% { transform: translateX(5px); } }
+.zv-stanje { text-align: center; font-size: .85rem; font-weight: 800; color: var(--muted); margin: -2px 0 8px; min-height: 1.2em; }
+.zv-stanje.pazi { color: #b7791f; }
+.zv-stanje.slabo { color: var(--bad); }
 .vrh .cip { background: var(--surface); border: 2px solid var(--line); border-radius: 99px; padding: 4px 12px; font-weight: 800; font-size: .95rem; box-shadow: var(--shadow); }
 .vrh .razmik { flex: 1; }
 #zbirka { position: relative; }
@@ -398,6 +405,24 @@ function presledekNaprej(form, glagol) {
     if (i < vsa.length - 1) vsa[i + 1].focus({ preventScroll: true }); else form.requestSubmit();
   });
 }
+// Zvezdice po napakah (mreža: 0 → ⭐⭐⭐, do 2 → ⭐⭐; pisanje: do 1 → ⭐⭐⭐, do 3 → ⭐⭐) in merilo med igro,
+// da otrok ves čas vidi, ali je še na poti do ⭐⭐ (Nino, 6. 12. 2026).
+const MEJE = s => s < 2 ? [0, 2] : [1, 3];
+const zvezdeZa = (s, n) => { const [m3, m2] = MEJE(s); return n <= m3 ? 3 : n <= m2 ? 2 : 1; };
+const meriloHtml = () => `<span class="cip zv-cip" id="zvCip"><span class="zv-pr" id="zvPr"></span> ❌ <span id="napake">0</span></span>`;
+function merilo(s, n) {
+  const z = zvezdeZa(s, n), prej = n > 0 ? zvezdeZa(s, n - 1) : 3, [m3, m2] = MEJE(s);
+  $('zvPr').innerHTML = `<b>${'★'.repeat(z)}</b><i>${'☆'.repeat(3 - z)}</i>`;
+  $('napake').textContent = n;
+  const ostane = (z === 3 ? m3 : m2) - n, napak = r => r === 1 ? 'napako' : r === 2 ? 'napaki' : 'napake';
+  const el = $('zvStanje');
+  el.className = 'zv-stanje' + (z === 1 ? ' slabo' : ostane === 0 ? ' pazi' : '');
+  el.textContent = n === 0 ? `${m3 ? `Do ${m3} napake` : 'Brez napake'} = ⭐⭐⭐ · do ${m2} napak = ⭐⭐`
+    : z === 1 ? '⭐⭐ v tem krogu ni več mogoče. Dokončaj in poskusi znova!'
+    : ostane === 0 ? `Pazi! Naslednja napaka vzame zvezdico. Zdaj imaš ${'⭐'.repeat(z)}.`
+    : `Smeš še ${ostane} ${napak(ostane)} in obdržiš ${'⭐'.repeat(z)}.`;
+  if (z < prej) { $('zvCip').classList.remove('izguba'); void $('zvCip').offsetWidth; $('zvCip').classList.add('izguba'); }
+}
 const pravilno = (g, i, vnos) => sprejemljive(g, i).includes(norm(vnos));
 
 // Mreža 3 × 3: prava družina (3) + 3 napačne oblike tega glagola + 3 oblike drugih glagolov.
@@ -521,15 +546,16 @@ async function igra(o) {
       <button class="cip" id="nazaj" aria-label="Nazaj">⬅</button>
       <span class="cip" id="ura">⏱ <span id="cas">${minuta ? MINUTA : '0,0'}</span> s</span>
       <span class="razmik"></span>
-      <span class="cip">❌ <span id="napake">0</span></span>
+      ${minuta ? '<span class="cip">❌ <span id="napake">0</span></span>' : meriloHtml()}
       <span class="cip" id="zbirka">${minuta || !o.poVrsti ? '🧩' : '🔢'} <span id="ujeti">0</span>${minuta ? '' : '/' + vrsta.length}</span>
     </div>
-    ${minuta ? '<div class="trak"><i id="trak"></i></div>' : `<div class="pike">${vrsta.map(() => '<i></i>').join('')}</div>`}
+    ${minuta ? '<div class="trak"><i id="trak"></i></div>' : `<div class="pike">${vrsta.map(() => '<i></i>').join('')}</div><div class="zv-stanje" id="zvStanje"></div>`}
     <div class="namig" id="namig"></div>
     ${o.poVrsti ? '<div class="vrstni"><span>1 infinitive</span><span>2 past simple</span><span>3 past participle</span></div>' : ''}
     <div class="mreza-ovoj"><div class="mreza" id="mreza"></div></div>`;
   const ustavi = () => { clearInterval(ura); document.onkeydown = null; };
   $('nazaj').onclick = () => { ustavi(); zacetek(); };
+  if (!minuta) merilo(o.stopnja, 0);
   const ura = setInterval(() => {
     const zdaj = performance.now();
     if (!pavza) igralni += (zdaj - zadnji) / 1000;
@@ -578,7 +604,7 @@ async function igra(o) {
     const ok = o.poVrsti ? besede.every((b, i) => b === cilj.f[i]) : enakaDruzina(besede, cilj);
     if (ok) { await uspeh(); }
     else {
-      napake++; $('napake').textContent = napake; ang('narobe');
+      napake++; if (minuta) $('napake').textContent = napake; else merilo(o.stopnja, napake); ang('narobe');
       if (o.poVrsti && enakaDruzina(besede, cilj)) sporocilo('Prava družina, a ne po vrsti! Najprej infinitive.');
       if (minuta) { igralni += KAZEN; kazen(); }
       izbrane.forEach(k => { k.classList.remove('izbrana'); k.classList.add('narobe'); tresi(k); });
@@ -656,16 +682,17 @@ function pisanje(o) {
       <button class="cip" id="nazaj" aria-label="Nazaj">⬅</button>
       <span class="cip">⏱ <span id="cas">0,0</span> s</span>
       <span class="razmik"></span>
-      <span class="cip">❌ <span id="napake">0</span></span>
+      ${meriloHtml()}
       <span class="cip" id="zbirka">${STOPNJE[o.stopnja].ikona} <span id="ujeti">0</span>/${vrsta.length}</span>
     </div>
-    <div class="pike">${vrsta.map(() => '<i></i>').join('')}</div>
+    <div class="pike">${vrsta.map(() => '<i></i>').join('')}</div><div class="zv-stanje" id="zvStanje"></div>
     <div class="namig" id="namig"></div>
     <form id="pis" autocomplete="off" novalidate></form>`;
   const ura = setInterval(() => { $('cas').textContent = sek((performance.now() - zacetekCasa) / 1000); }, 100);
   const ustavi = () => clearInterval(ura);
   $('nazaj').onclick = () => { ustavi(); zacetek(); };
   const pike = [...app.querySelectorAll('.pike i')];
+  merilo(o.stopnja, 0);
   const form = $('pis');
   presledekNaprej(form, () => g);
 
@@ -715,7 +742,7 @@ function pisanje(o) {
       if (resenih === vrsta.length) { ustavi(); konec(o, (performance.now() - zacetekCasa) / 1000, napake, resenih, najdene); return; }
       narisi();
     } else {
-      napake++; $('napake').textContent = napake;
+      napake++; merilo(o.stopnja, napake);
       cakajo.push(g);   // ta glagol pride še enkrat na vrsto
       odziv.innerHTML = `<div class="napacno">Pravilno je: <b>${g.f.join(' › ')}</b><br><span class="drobno">Ta glagol boš dobil še enkrat.</span></div>`;
       gumb.textContent = 'Naprej ➜'; cakaNaprej = true;
@@ -882,7 +909,7 @@ function konec(o, sekunde, napake, ujeti, najdene) {
   } else {
     const s = o.stopnja, st = STOPNJE[s];
     // Mreža: brez napake 3, do 2 napaki 2. Pisanje: do 1 napake 3, do 3 napake 2.
-    zvezde = s < 2 ? (napake === 0 ? 3 : napake <= 2 ? 2 : 1) : (napake <= 1 ? 3 : napake <= 3 ? 2 : 1);
+    zvezde = zvezdeZa(s, napake);
     const prejOdklenjena = s < 3 && odklenjena(o.k, s + 1);
     const ki = ZEMLJEVID.indexOf(o.k), prejSklop = sklopOdklenjen(ki + 1);
     const prejZvezd = zvezdeNa(o.k, s), izboljsano = shraniZvezde(o.k, s, zvezde);

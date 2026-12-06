@@ -15,6 +15,8 @@ po vrstnem redu plakata), pod njo samo izbrani sklop s 4 koraki po 10 glagolov (
 Tekmovanje »Napiši v 2 minutah« je šesta ključavnica (⭐ Tekma) in NAGRADA (Nino, 6. 12. 2026): odklene se, ko so obvladani
 vsi sklopi (⭐⭐ pri Mojstru v sklopu 5). Zaklenjen zavihek pokaže, kateri sklopi še manjkajo. Ko je vse obvladano, se stran
 odpre na tekmi.
+Med stopnjo je v zgornji vrstici merilo zvezdic (★★☆ ❌ n), pod piko pa vrstica, koliko napak še sme, da obdrži ⭐⭐
+(Nino, 6. 12. 2026). Ob izgubi zvezdice merilo poskoči. Pravila so v `MEJE` in `zvezdeZa` (isto za merilo in konec).
 1. 🧩 Najdi družino: na mreži 3 × 3 tri oblike med lažnimi (vrstni red ni pomemben).
 2. 🔢 Po vrsti: ista mreža, klik po vrsti infinitive › past simple › past participle.
 3. ✏️ Dopolni: ena oblika manjka (največkrat past ali participle), napiši jo.
