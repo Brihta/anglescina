@@ -23,7 +23,8 @@ presledek ostane, dokler oblika ni napisana do konca.
 Pisanje sprejme druge pravilne oblike (burned, dreamed, learned, smelled, lighted, mowed, gotten; pri be was ali were);
 velike črke, presledki in pika niso pomembni (`DRUGE`, `sprejemljive` v index.html).
 **Vaja dela mojstra!**: koliko družin izbranega sklopa najde v 1 minuti (ura med animacijo stoji, napaka −2 s), vedno s pomenom.
-**✍️ Napiši v 1 minuti** (tekmovanje): slovenska beseda → vse tri oblike, vseh 102 premešano; napačen odgovor pokaže pravo
+**✍️ Napiši v 2 minutah** (tekmovanje, od 7. 12. 2026; prej 1 minuta in cel glagol): slovenska beseda → vse tri oblike,
+vseh 102 premešano, točka za vsako pravilno obliko (rekord `glagoli_pisi2`; SQL `supabase_glagoli_2min.sql`); napačen odgovor pokaže pravo
 družino (brez glasu, Nino 7. 12. 2026) in igra gre takoj naprej; na koncu so vse napake (napisano, prečrtano, in prav). Polja ostanejo ista, fokus se premakne v oddaji (tipkovnica na telefonu ostane odprta).
 **🏆 Lestvica**: ta teden (od ponedeljka) in vseh časov, vsak učenec enkrat z najboljšim rezultatom, ime + razred.
 Vidi jo samo prijavljen učenec ali učitelj. Gost igra, a ne pride na lestvico.

@@ -301,7 +301,7 @@ const esc = s => String(s ?? '').replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': 
 function lokalniRekordi() {
   const o = {};
   for (const n of ['namig', 'brez']) for (const k of SKLOPI) { const ime = `glagoli_minuta_${n}_${k.id}`, v = +localStorage.getItem(K(ime)) || 0; if (v) o[ime] = v; }
-  const p = +localStorage.getItem(K('glagoli_pisi')) || 0; if (p) o.glagoli_pisi = p;
+  const p = +localStorage.getItem(K('glagoli_pisi2')) || 0; if (p) o.glagoli_pisi2 = p;
   return o;
 }
 // Pošlje napredek in rekorde, dobi združene (večja vrednost zmaga) in jih shrani na napravo.
@@ -339,6 +339,8 @@ function sporocilo(besedilo) {
   setTimeout(() => m.animate([{ opacity: 1 }, { opacity: 0 }], { duration: 250 }).finished.then(() => m.remove()), 2000);
 }
 // 1 nepravilen glagol, 2 nepravilna glagola, 3 nepravilni glagoli, 5 nepravilnih glagolov
+// 1 točka, 2 točki, 3 točke, 5 točk
+const tock = n => { const m = n % 100; return m === 1 ? 'točka' : m === 2 ? 'točki' : m === 3 || m === 4 ? 'točke' : 'točk'; };
 const glagolov = n => { const m = n % 100; return m === 1 ? 'nepravilen glagol' : m === 2 ? 'nepravilna glagola' : m === 3 || m === 4 ? 'nepravilni glagoli' : 'nepravilnih glagolov'; };
 const sek = s => s.toFixed(1).replace('.', ',');
 
@@ -429,7 +431,7 @@ function zacetek() {
   // naslednji korak: prva odklenjena stopnja brez ⭐⭐
   const naslednja = [0, 1, 2, 3].find(s => odklenjena(k, s) && zvezdeNa(k, s) < 2);
   const rekMin = +localStorage.getItem(K('glagoli_minuta_namig_' + k.id)) || 0;
-  const rekPisi = +localStorage.getItem(K('glagoli_pisi')) || 0;
+  const rekPisi = +localStorage.getItem(K('glagoli_pisi2')) || 0;
   app.innerHTML = `
     <div class="glava-z"><a class="cip" href="../" aria-label="Brihta angleščina">⬅</a>
       <div><h1>🧩 Nepravilni glagoli</h1>
@@ -449,11 +451,11 @@ function zacetek() {
       <button class="hitra" id="minuta"><span>⏱</span><span><b>Vaja dela mojstra!</b><small>Koliko družin tega sklopa najdeš v 1 minuti?${rekMin ? ` Rekord: ${rekMin}` : ''}</small></span></button>
     </section>
     <section class="plosca tekma">
-      <div class="tekma-vrh"><span style="font-size:2.2rem">✍️</span><div><h2>Napiši v 1 minuti</h2>
-        <p class="tiho" style="margin:2px 0 0">Tekmovanje za vse: slovenska beseda → vse tri oblike, iz vseh 102 glagolov.</p></div></div>
+      <div class="tekma-vrh"><span style="font-size:2.2rem">✍️</span><div><h2>Napiši v 2 minutah</h2>
+        <p class="tiho" style="margin:2px 0 0">Tekmovanje za vse: slovenska beseda → vse tri oblike, iz vseh 102 glagolov. Točka za vsako pravilno obliko.</p></div></div>
       <div class="tekma-gumbi"><button class="velik-gumb modri" id="pisi">✍️ Tekmuj</button>
       ${UCENEC || UCITELJ ? '<button class="velik-gumb rumeni" id="lestvica">🏆 Lestvica</button>' : ''}</div>
-      <p class="drobno" style="margin:8px 0 0">${rekPisi ? `🏅 Tvoj rekord: ${rekPisi} ${glagolov(rekPisi)}. ` : ''}${UCENEC || UCITELJ ? '' : 'Na lestvico prideš, ko se <a href="../">prijaviš z Brihta računom</a>.'}</p>
+      <p class="drobno" style="margin:8px 0 0">${rekPisi ? `🏅 Tvoj rekord: ${rekPisi} ${tock(rekPisi)}. ` : ''}${UCENEC || UCITELJ ? '' : 'Na lestvico prideš, ko se <a href="../">prijaviš z Brihta računom</a>.'}</p>
     </section>
     <p class="drobno sredina">${UCENEC ? `${esc(UCENEC.emoji || '🦉')} ${esc(UCENEC.display_name || UCENEC.username)}: napredek se shrani v tvoj Brihta račun.`
       : 'Vadiš kot gost: napredek ostane na tej napravi. <a href="../">Prijava</a>'}</p>`;
@@ -705,10 +707,11 @@ function pisanje(o) {
   narisi();
 }
 
-// ── Tekmovanje: Napiši v 1 minuti (slovenska beseda → vse tri oblike, vseh 102 glagolov) ──
+// ── Tekmovanje: Napiši v 2 minutah (slovenska beseda → vse tri oblike, vseh 102 glagolov) ──
+// Od 7. 12. 2026: 2 minuti in točka za vsako pravilno obliko (prej 1 minuta in cel glagol; Nino: premalo, otroci 1 do 2).
 // Polja ostanejo ista in fokus se premakne že v oddaji (dotik ali Enter), da tipkovnica na telefonu ostane odprta.
 // Napačen odgovor: pod poljem se pokaže prava družina, igra gre takoj naprej (ura teče).
-const TEKMA = 60;
+const TEKMA = 120;
 function tekmaPisi() {
   let bag = [], g = null, tocke = 0, napake = 0, igralni = 0, zadnji = performance.now(), konecIgre = false;
   const napacni = [];
@@ -759,14 +762,16 @@ function tekmaPisi() {
     if (konecIgre) return;
     const prazen = vnosi.find(v => !v.value.trim());
     if (prazen) { prazen.focus({ preventScroll: true }); if (vnosi.every(v => !v.value.trim())) tresi(prazen.parentElement); return; }
-    const ok = vnosi.every(v => pravilno(g, +v.dataset.i, v.value));
+    const prav = vnosi.filter(v => pravilno(g, +v.dataset.i, v.value)).length, ok = prav === 3;
+    tocke += prav; $('ujeti').textContent = tocke;
+    if (prav) ang('tocka', prav);
     if (ok) {
-      tocke++; $('ujeti').textContent = tocke; ang('prav'); ang('tocka', 2);
+      ang('prav');
       $('zbirka').classList.remove('bump'); void $('zbirka').offsetWidth; $('zbirka').classList.add('bump');
       odziv.innerHTML = `<div class="bravo">✓ ${g.f.join(' › ')}</div>`;
     } else {
       napake++; $('napake').textContent = napake; napacni.push({ g, vnos: vnosi.map(v => v.value.trim()) });
-      odziv.innerHTML = `<div class="napacno">✗ ${g.sl}: <b>${g.f.join(' › ')}</b></div>`;
+      odziv.innerHTML = `<div class="napacno">${prav ? `+${prav} · ` : ''}✗ ${g.sl}: <b>${g.f.join(' › ')}</b></div>`;
       ang('narobe');   // brez glasu: Emma bi govorila že med novim glagolom (Nino, 7. 12. 2026)
       tresi(form.querySelector('.okna'));
     }
@@ -778,10 +783,10 @@ function tekmaPisi() {
 
 function konecTekme(tocke, napake, napacni) {
   if (tocke) ang('zmaga');
-  const k = K('glagoli_pisi'), prej = +localStorage.getItem(k) || 0;
+  const k = K('glagoli_pisi2'), prej = +localStorage.getItem(k) || 0;
   let rekord;
   if (tocke > prej) { localStorage.setItem(k, tocke); rekord = prej ? `🎉 Nov rekord! Prej: ${prej}` : '🎉 Tvoj prvi rekord!'; }
-  else rekord = `Tvoj rekord: ${prej} ${glagolov(prej)}`;
+  else rekord = prej ? `Tvoj rekord: ${prej} ${tock(prej)}` : '';
   // Vse napake na koncu: kaj je napisal (napačne oblike prečrtane) in kako je prav.
   const ponovi = napacni.map(({ g, vnos }) => `<div class="napaka-vrsta"><span class="tiho">${g.sl}</span>
     <div>${vnos.map((v, i) => pravilno(g, i, v) ? `<span>${esc(v)}</span>` : `<s>${esc(v) || '…'}</s>`).join(' › ')}</div>
@@ -790,7 +795,7 @@ function konecTekme(tocke, napake, napacni) {
     <div class="plosca">
       <div style="font-size:3rem">✍️</div>
       <div class="stevec">${tocke}</div>
-      <p style="margin:0;font-weight:800">${glagolov(tocke)} v 1 minuti · ❌ ${napake}</p>
+      <p style="margin:0;font-weight:800">${tock(tocke)} v 2 minutah · ❌ ${napake}</p>
       <p class="drobno" style="margin:6px 0 0">${rekord}</p>
       <div id="mesto" class="mesto">${UCENEC ? '⏳ Shranjujem na lestvico …' : UCITELJ ? 'Kot učitelj nisi na lestvici.' : 'Na lestvico prideš, ko se <a href="../">prijaviš z Brihta računom</a>.'}</div>
       ${ponovi.length ? `<p style="margin:14px 0 0;font-weight:900">Tvoje napake (${ponovi.length}):</p>
@@ -808,15 +813,15 @@ function konecTekme(tocke, napake, napacni) {
   rpc('ang_glagoli_tekma', { p_student: UCENEC.id, p_tocke: tocke, p_napak: napake }).then(r => {
     const m = $('mesto'); if (!m) return;
     const t = r && r.teden && r.teden.jaz;
-    m.innerHTML = t ? `🏆 Ta teden si na <b>${t.mesto}. mestu</b> (tvoj najboljši: ${t.tocke})`
-      : r ? (tocke ? '✓ Shranjeno.' : 'Na lestvico prideš z vsaj enim glagolom.') : 'Lestvica trenutno ni dosegljiva.';
+    m.innerHTML = t ? `🏆 Ta teden si na <b>${t.mesto}. mestu</b> (tvoj najboljši: ${t.tocke} ${tock(t.tocke)})`
+      : r ? (tocke ? '✓ Shranjeno.' : 'Na lestvico prideš z vsaj eno točko.') : 'Lestvica trenutno ni dosegljiva.';
   });
 }
 
 // ── Lestvica: ta teden (od ponedeljka) in vseh časov; vsak učenec enkrat, z najboljšim rezultatom ──
 async function lestvica(zavihek = 'teden') {
   app.innerHTML = `
-    <div class="vrh"><button class="cip" id="nazaj" aria-label="Nazaj">⬅</button><h1 style="font-size:1.3rem">🏆 Lestvica: Napiši v 1 minuti</h1></div>
+    <div class="vrh"><button class="cip" id="nazaj" aria-label="Nazaj">⬅</button><h1 style="font-size:1.3rem">🏆 Lestvica: Napiši v 2 minutah</h1></div>
     <div class="plosca"><p class="tiho">⏳ Nalagam …</p></div>`;
   $('nazaj').onclick = zacetek;
   const r = await rpc('ang_glagoli_lestvica', { p_student: UCENEC ? UCENEC.id : null, p_seja: UCITELJ ? UCITELJ.seja : null });
@@ -832,7 +837,7 @@ async function lestvica(zavihek = 'teden') {
           <span class="l-mesto">${kolajna(x.mesto)}</span><span class="l-emoji">${esc(x.emoji || '🦉')}</span>
           <span class="l-ime">${esc(x.ime)}${x.razred ? ` <small>${esc(x.razred)}</small>` : ''}</span><b class="l-tocke">${x.tocke}</b></li>`).join('')}</ol>`
         : `<p class="tiho">${z === 'teden' ? 'Ta teden še nihče ni tekmoval. Bodi prvi!' : 'Še nihče ni tekmoval.'}</p>`}
-      ${d.jaz && !d.top.some(x => x.jaz) ? `<p class="mesto">Ti: <b>${d.jaz.mesto}. mesto</b> · ${d.jaz.tocke} ${glagolov(d.jaz.tocke)}</p>` : ''}
+      ${d.jaz && !d.top.some(x => x.jaz) ? `<p class="mesto">Ti: <b>${d.jaz.mesto}. mesto</b> · ${d.jaz.tocke} ${tock(d.jaz.tocke)}</p>` : ''}
       <p class="drobno">${d.igralcev || 0} ${(n => n % 100 === 1 ? 'tekmovalec' : n % 100 === 2 ? 'tekmovalca' : n % 100 === 3 || n % 100 === 4 ? 'tekmovalci' : 'tekmovalcev')(d.igralcev || 0)} · šteje najboljši rezultat vsakega</p>
       <button class="velik-gumb modri" id="pisi">✍️ Tekmuj</button>`;
     app.querySelectorAll('[data-z]').forEach(b => b.onclick = () => izris(b.dataset.z));

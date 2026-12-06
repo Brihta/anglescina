@@ -3,7 +3,7 @@
 -- Računi so isti kot na Šoli in v Brihta-MAT (tabela students). Gost igra brez računa: vse ostane na napravi,
 -- na lestvico ne pride.
 --   ang_glagoli        zvezdice na zemljevidu (5 sklopov × 4 stopnje) in rekordi »Vaja dela mojstra!«
---   ang_glagoli_tekme  vsak krog tekmovanja (slovenska beseda → tri oblike, 60 s)
+--   ang_glagoli_tekme  vsak krog tekmovanja (slovenska beseda → tri oblike, 2 minuti, točka za vsako pravilno obliko)
 -- Lestvica: vsak učenec samo enkrat (njegov najboljši rezultat), »ta teden« (od ponedeljka) in »vseh časov«.
 -- Ime je display_name (ime, pri enakih še začetnica priimka), zraven razred. Lestvico vidi samo prijavljen
 -- učenec ali učitelj (veljavna seja Šole), ne vsak z interneta.
@@ -21,7 +21,7 @@ create table if not exists public.ang_glagoli (
 create table if not exists public.ang_glagoli_tekme (
   id         bigserial primary key,
   student_id uuid not null references public.students(id) on delete cascade,
-  tocke      int not null check (tocke between 0 and 60),
+  tocke      int not null check (tocke between 0 and 300),
   napak      int not null default 0 check (napak between 0 and 500),
   ustvarjeno timestamptz not null default now()
 );
@@ -118,13 +118,13 @@ begin
                             'vse',   public._ang_glagoli_top(p_student, '-infinity'::timestamptz));
 end; $$;
 
--- Shrani krog tekmovanja in vrne lestvico. Krog traja 60 s, zato največ en vpis na 50 s.
+-- Shrani krog tekmovanja in vrne lestvico. Krog traja 2 minuti, zato največ en vpis na 110 s.
 create or replace function public.ang_glagoli_tekma(p_student uuid, p_tocke int, p_napak int)
 returns jsonb language plpgsql security definer set search_path = public as $$
 begin
   if p_student is null or not exists (select 1 from students where id = p_student) then return null; end if;
-  if p_tocke is null or p_tocke < 0 or p_tocke > 60 then return null; end if;
-  if not exists (select 1 from ang_glagoli_tekme where student_id = p_student and ustvarjeno > now() - interval '50 seconds') then
+  if p_tocke is null or p_tocke < 0 or p_tocke > 300 then return null; end if;
+  if not exists (select 1 from ang_glagoli_tekme where student_id = p_student and ustvarjeno > now() - interval '110 seconds') then
     insert into ang_glagoli_tekme (student_id, tocke, napak)
     values (p_student, p_tocke, least(greatest(coalesce(p_napak, 0), 0), 500));
   end if;
