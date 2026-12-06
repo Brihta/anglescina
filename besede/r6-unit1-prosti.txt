@@ -1,0 +1,36 @@
+# Brihta-ANG: Unit 1: Zdravje in prosti čas (r6)
+# Vir: učbenik Unit 1 (Linda's calculator, Messy boy), pisno 10. 12. 2026. Besede, ki so že v drugih temah 6. razreda, niso podvojene.
+Naslov: Unit 1: Zdravje in prosti čas
+Emoji: 🏊
+Skupina: r6
+Vrstni red: 3993
+
+# Zdravo življenje
+healthy = zdrav
+go to bed early = iti zgodaj spat
+stay up late = dolgo bedeti / ostati pokonci pozno
+take exercise = gibati se / telovaditi
+stay at home = ostati doma
+stay in the shade = ostati v senci
+play outside = igrati se zunaj
+all day = ves dan
+every day = vsak dan
+
+# Prosti čas
+hang out with friends = družiti se s prijatelji
+sing karaoke = peti karaoke
+take a dog for a walk = peljati psa na sprehod
+read magazines = brati revije
+write a diary = pisati dnevnik
+have sleepovers = prespati pri prijateljih
+play ice hockey = igrati hokej
+play football = igrati nogomet
+play videogames = igrati videoigre
+ride a bike = voziti kolo
+ride a horse = jahati konja
+surf the Net = brskati po spletu
+watch TV = gledati televizijo
+do nothing = ne delati ničesar
+sporty = športen
+crowds = gneča
+I like = rad imam / všeč mi je

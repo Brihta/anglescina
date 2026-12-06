@@ -1,0 +1,52 @@
+# Brihta-ANG: Unit 1: Kaj zbiraš? (r6)
+# Vir: učbenik Unit 1 (Linda's calculator, Messy boy), pisno 10. 12. 2026. Besede, ki so že v drugih temah 6. razreda, niso podvojene.
+Naslov: Unit 1: Kaj zbiraš?
+Emoji: 🐚
+Skupina: r6
+Vrstni red: 3994
+
+# Zbiranje
+collection = zbirka
+matchboxes = škatlice vžigalic
+autographs = avtogrami
+posters = plakati
+model aeroplanes = modeli letal
+model cars = modeli avtomobilov
+marbles = frnikole
+shells = školjke
+postcards = razglednice
+stickers = nalepke
+coins = kovanci
+paper napkins = papirnati prtički
+key rings = obeski za ključe
+buttons = gumbi
+figures = figurice
+album = album
+What do you collect? = Kaj zbiraš?
+I don't collect anything. = Ničesar ne zbiram.
+How many have you got? = Koliko jih imaš?
+Oh, that's a lot! = O, to je pa veliko!
+
+# Present simple
+often = pogosto
+on Sundays = ob nedeljah
+in winter = pozimi
+after school = po pouku
+do homework = delati domačo nalogo
+tease = zafrkavati / dražiti
+He doesn't play. = On se ne igra.
+Do you collect anything? = Ali kaj zbiraš?
+Yes, she does. = Ja (ona).
+No, I don't. = Ne (jaz).
+
+# Have in have got
+have got = imeti (nekaj svojega)
+has got = ima (on, ona)
+haven't got = nimam / nimamo
+have breakfast = zajtrkovati
+have lunch = kositi
+have a shower = tuširati se
+
+# Druge besede iz testa
+bike = kolo
+car = avto

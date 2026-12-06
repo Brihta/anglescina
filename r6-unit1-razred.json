@@ -1,0 +1,107 @@
+[
+  {
+    "question": "učilnica",
+    "answer": "classroom",
+    "type": "word"
+  },
+  {
+    "question": "tabla",
+    "answer": "board",
+    "type": "word"
+  },
+  {
+    "question": "kreda",
+    "answer": "chalk",
+    "type": "word"
+  },
+  {
+    "question": "zvezek",
+    "answer": "notebook",
+    "type": "word"
+  },
+  {
+    "question": "papir",
+    "answer": "paper",
+    "type": "word"
+  },
+  {
+    "question": "odpreti / odpri",
+    "answer": "open",
+    "type": "word"
+  },
+  {
+    "question": "zapreti / zapri",
+    "answer": "close",
+    "type": "word"
+  },
+  {
+    "question": "pogledati / poglej",
+    "answer": "look at",
+    "type": "phrase"
+  },
+  {
+    "question": "pobrati / poberi",
+    "answer": "pick up",
+    "type": "phrase"
+  },
+  {
+    "question": "položiti / daj",
+    "answer": "put",
+    "type": "word"
+  },
+  {
+    "question": "ponoviti / ponovi",
+    "answer": "repeat",
+    "type": "word"
+  },
+  {
+    "question": "vzeti ven / vzemi ven",
+    "answer": "take out",
+    "type": "phrase"
+  },
+  {
+    "question": "sesti / sedi",
+    "answer": "sit down",
+    "type": "phrase"
+  },
+  {
+    "question": "dvigni roko",
+    "answer": "raise your hand / put up your hand",
+    "type": "phrase"
+  },
+  {
+    "question": "delajte v parih",
+    "answer": "work in pairs",
+    "type": "phrase"
+  },
+  {
+    "question": "Ponovi za mano.",
+    "answer": "Repeat after me.",
+    "type": "sentence"
+  },
+  {
+    "question": "Pojdi na svoje mesto.",
+    "answer": "Go to your place.",
+    "type": "sentence"
+  },
+  {
+    "question": "Pospravi knjigo.",
+    "answer": "Put your book away.",
+    "type": "sentence"
+  },
+  {
+    "question": "Ne teci!",
+    "answer": "Don't run!",
+    "type": "sentence"
+  },
+  {
+    "question": "Ne govori!",
+    "answer": "Don't talk!",
+    "type": "sentence"
+  },
+  {
+    "question": "Je jasno?",
+    "answer": "Is that clear?",
+    "type": "sentence"
+  }
+]

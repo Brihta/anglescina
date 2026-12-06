@@ -857,6 +857,42 @@
       "group": "r5"
     },
     {
+      "id": "r6-unit1-soba",
+      "name": "Unit 1: Moja soba",
+      "url": "r6-unit1-soba.json?v=50868230",
+      "count": 23,
+      "inAll": true,
+      "emoji": "🛏️",
+      "group": "r6"
+    },
+    {
+      "id": "r6-unit1-razred",
+      "name": "Unit 1: Ukazi v razredu",
+      "url": "r6-unit1-razred.json?v=07e63e2a",
+      "count": 21,
+      "inAll": true,
+      "emoji": "🧑‍🏫",
+      "group": "r6"
+    },
+    {
+      "id": "r6-unit1-prosti",
+      "name": "Unit 1: Zdravje in prosti čas",
+      "url": "r6-unit1-prosti.json?v=545fe2cb",
+      "count": 26,
+      "inAll": true,
+      "emoji": "🏊",
+      "group": "r6"
+    },
+    {
+      "id": "r6-unit1-zbiram",
+      "name": "Unit 1: Kaj zbiraš?",
+      "url": "r6-unit1-zbiram.json?v=f4f410f1",
+      "count": 38,
+      "inAll": true,
+      "emoji": "🐚",
+      "group": "r6"
+    },
+    {
       "id": "r6-sola-1",
       "name": "Šola 1",
       "url": "r6-sola-1.json?v=614b6abc",

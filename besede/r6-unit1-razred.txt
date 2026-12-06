@@ -1,0 +1,29 @@
+# Brihta-ANG: Unit 1: Ukazi v razredu (r6)
+# Vir: učbenik Unit 1 (Linda's calculator, Messy boy), pisno 10. 12. 2026. Besede, ki so že v drugih temah 6. razreda, niso podvojene.
+Naslov: Unit 1: Ukazi v razredu
+Emoji: 🧑‍🏫
+Skupina: r6
+Vrstni red: 3992
+
+# Ukazi v razredu
+classroom = učilnica
+board = tabla
+chalk = kreda
+notebook = zvezek
+paper = papir
+open = odpreti / odpri
+close = zapreti / zapri
+look at = pogledati / poglej
+pick up = pobrati / poberi
+put = položiti / daj
+repeat = ponoviti / ponovi
+take out = vzeti ven / vzemi ven
+sit down = sesti / sedi
+raise your hand / put up your hand = dvigni roko
+work in pairs = delajte v parih
+Repeat after me. = Ponovi za mano.
+Go to your place. = Pojdi na svoje mesto.
+Put your book away. = Pospravi knjigo.
+Don't run! = Ne teci!
+Don't talk! = Ne govori!
+Is that clear? = Je jasno?

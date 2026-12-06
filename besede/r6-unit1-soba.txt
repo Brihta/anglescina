@@ -1,0 +1,39 @@
+# Brihta-ANG: Unit 1: Moja soba (r6)
+# Vir: učbenik Unit 1 (Linda's calculator, Messy boy), pisno 10. 12. 2026. Besede, ki so že v drugih temah 6. razreda, niso podvojene.
+Naslov: Unit 1: Moja soba
+Emoji: 🛏️
+Skupina: r6
+Vrstni red: 3991
+
+# This, that, these, those
+here = tukaj
+there = tam
+
+# Predlogi kraja
+in the corner = v kotu
+
+# V sobi
+chair = stol
+armchair = fotelj
+windowsill = okenska polica
+door = vrata
+floor = tla
+radiator = radiator
+hair-drier = sušilec za lase
+suitcase = kovček
+birdcage = ptičja kletka
+cups = skodelice
+My room's a mess. = Moja soba je razmetana.
+Make your bed. = Pospravi svojo posteljo.
+
+# Družina
+family = družina
+parents = starši
+grandmother / grandma = babica
+grandfather / grandpa = dedek
+
+# Svojina
+toys = igrače
+Whose bag is this? = Čigava je ta torba?
+Whose shoes are these? = Čigavi so ti čevlji?
+It's Tom's. = Tomova je.

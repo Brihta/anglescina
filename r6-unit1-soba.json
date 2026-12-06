@@ -1,0 +1,117 @@
+[
+  {
+    "question": "tukaj",
+    "answer": "here",
+    "type": "word"
+  },
+  {
+    "question": "tam",
+    "answer": "there",
+    "type": "word"
+  },
+  {
+    "question": "v kotu",
+    "answer": "in the corner",
+    "type": "phrase"
+  },
+  {
+    "question": "stol",
+    "answer": "chair",
+    "type": "word"
+  },
+  {
+    "question": "fotelj",
+    "answer": "armchair",
+    "type": "word"
+  },
+  {
+    "question": "okenska polica",
+    "answer": "windowsill",
+    "type": "word"
+  },
+  {
+    "question": "vrata",
+    "answer": "door",
+    "type": "word"
+  },
+  {
+    "question": "tla",
+    "answer": "floor",
+    "type": "word"
+  },
+  {
+    "question": "radiator",
+    "answer": "radiator",
+    "type": "word"
+  },
+  {
+    "question": "sušilec za lase",
+    "answer": "hair-drier",
+    "type": "word"
+  },
+  {
+    "question": "kovček",
+    "answer": "suitcase",
+    "type": "word"
+  },
+  {
+    "question": "ptičja kletka",
+    "answer": "birdcage",
+    "type": "word"
+  },
+  {
+    "question": "skodelice",
+    "answer": "cups",
+    "type": "word"
+  },
+  {
+    "question": "Moja soba je razmetana.",
+    "answer": "My room's a mess.",
+    "type": "sentence"
+  },
+  {
+    "question": "Pospravi svojo posteljo.",
+    "answer": "Make your bed.",
+    "type": "sentence"
+  },
+  {
+    "question": "družina",
+    "answer": "family",
+    "type": "word"
+  },
+  {
+    "question": "starši",
+    "answer": "parents",
+    "type": "word"
+  },
+  {
+    "question": "babica",
+    "answer": "grandmother / grandma",
+    "type": "word"
+  },
+  {
+    "question": "dedek",
+    "answer": "grandfather / grandpa",
+    "type": "word"
+  },
+  {
+    "question": "igrače",
+    "answer": "toys",
+    "type": "word"
+  },
+  {
+    "question": "Čigava je ta torba?",
+    "answer": "Whose bag is this?",
+    "type": "sentence"
+  },
+  {
+    "question": "Čigavi so ti čevlji?",
+    "answer": "Whose shoes are these?",
+    "type": "sentence"
+  },
+  {
+    "question": "Tomova je.",
+    "answer": "It's Tom's.",
+    "type": "sentence"
+  }
+]

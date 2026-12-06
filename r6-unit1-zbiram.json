@@ -1,0 +1,192 @@
+[
+  {
+    "question": "zbirka",
+    "answer": "collection",
+    "type": "word"
+  },
+  {
+    "question": "škatlice vžigalic",
+    "answer": "matchboxes",
+    "type": "word"
+  },
+  {
+    "question": "avtogrami",
+    "answer": "autographs",
+    "type": "word"
+  },
+  {
+    "question": "plakati",
+    "answer": "posters",
+    "type": "word"
+  },
+  {
+    "question": "modeli letal",
+    "answer": "model aeroplanes",
+    "type": "phrase"
+  },
+  {
+    "question": "modeli avtomobilov",
+    "answer": "model cars",
+    "type": "phrase"
+  },
+  {
+    "question": "frnikole",
+    "answer": "marbles",
+    "type": "word"
+  },
+  {
+    "question": "školjke",
+    "answer": "shells",
+    "type": "word"
+  },
+  {
+    "question": "razglednice",
+    "answer": "postcards",
+    "type": "word"
+  },
+  {
+    "question": "nalepke",
+    "answer": "stickers",
+    "type": "word"
+  },
+  {
+    "question": "kovanci",
+    "answer": "coins",
+    "type": "word"
+  },
+  {
+    "question": "papirnati prtički",
+    "answer": "paper napkins",
+    "type": "phrase"
+  },
+  {
+    "question": "obeski za ključe",
+    "answer": "key rings",
+    "type": "phrase"
+  },
+  {
+    "question": "gumbi",
+    "answer": "buttons",
+    "type": "word"
+  },
+  {
+    "question": "figurice",
+    "answer": "figures",
+    "type": "word"
+  },
+  {
+    "question": "album",
+    "answer": "album",
+    "type": "word"
+  },
+  {
+    "question": "Kaj zbiraš?",
+    "answer": "What do you collect?",
+    "type": "sentence"
+  },
+  {
+    "question": "Ničesar ne zbiram.",
+    "answer": "I don't collect anything.",
+    "type": "sentence"
+  },
+  {
+    "question": "Koliko jih imaš?",
+    "answer": "How many have you got?",
+    "type": "sentence"
+  },
+  {
+    "question": "O, to je pa veliko!",
+    "answer": "Oh, that's a lot!",
+    "type": "sentence"
+  },
+  {
+    "question": "pogosto",
+    "answer": "often",
+    "type": "word"
+  },
+  {
+    "question": "ob nedeljah",
+    "answer": "on Sundays",
+    "type": "phrase"
+  },
+  {
+    "question": "pozimi",
+    "answer": "in winter",
+    "type": "phrase"
+  },
+  {
+    "question": "po pouku",
+    "answer": "after school",
+    "type": "phrase"
+  },
+  {
+    "question": "delati domačo nalogo",
+    "answer": "do homework",
+    "type": "phrase"
+  },
+  {
+    "question": "zafrkavati / dražiti",
+    "answer": "tease",
+    "type": "word"
+  },
+  {
+    "question": "On se ne igra.",
+    "answer": "He doesn't play.",
+    "type": "sentence"
+  },
+  {
+    "question": "Ali kaj zbiraš?",
+    "answer": "Do you collect anything?",
+    "type": "sentence"
+  },
+  {
+    "question": "Ja (ona).",
+    "answer": "Yes, she does.",
+    "type": "sentence"
+  },
+  {
+    "question": "Ne (jaz).",
+    "answer": "No, I don't.",
+    "type": "sentence"
+  },
+  {
+    "question": "imeti (nekaj svojega)",
+    "answer": "have got",
+    "type": "phrase"
+  },
+  {
+    "question": "ima (on, ona)",
+    "answer": "has got",
+    "type": "phrase"
+  },
+  {
+    "question": "nimam / nimamo",
+    "answer": "haven't got",
+    "type": "phrase"
+  },
+  {
+    "question": "zajtrkovati",
+    "answer": "have breakfast",
+    "type": "phrase"
+  },
+  {
+    "question": "kositi",
+    "answer": "have lunch",
+    "type": "phrase"
+  },
+  {
+    "question": "tuširati se",
+    "answer": "have a shower",
+    "type": "phrase"
+  },
+  {
+    "question": "kolo",
+    "answer": "bike",
+    "type": "word"
+  },
+  {
+    "question": "avto",
+    "answer": "car",
+    "type": "word"
+  }
+]

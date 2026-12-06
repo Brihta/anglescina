@@ -1,0 +1,132 @@
+[
+  {
+    "question": "zdrav",
+    "answer": "healthy",
+    "type": "word"
+  },
+  {
+    "question": "iti zgodaj spat",
+    "answer": "go to bed early",
+    "type": "phrase"
+  },
+  {
+    "question": "dolgo bedeti / ostati pokonci pozno",
+    "answer": "stay up late",
+    "type": "phrase"
+  },
+  {
+    "question": "gibati se / telovaditi",
+    "answer": "take exercise",
+    "type": "phrase"
+  },
+  {
+    "question": "ostati doma",
+    "answer": "stay at home",
+    "type": "phrase"
+  },
+  {
+    "question": "ostati v senci",
+    "answer": "stay in the shade",
+    "type": "phrase"
+  },
+  {
+    "question": "igrati se zunaj",
+    "answer": "play outside",
+    "type": "phrase"
+  },
+  {
+    "question": "ves dan",
+    "answer": "all day",
+    "type": "phrase"
+  },
+  {
+    "question": "vsak dan",
+    "answer": "every day",
+    "type": "phrase"
+  },
+  {
+    "question": "družiti se s prijatelji",
+    "answer": "hang out with friends",
+    "type": "phrase"
+  },
+  {
+    "question": "peti karaoke",
+    "answer": "sing karaoke",
+    "type": "phrase"
+  },
+  {
+    "question": "peljati psa na sprehod",
+    "answer": "take a dog for a walk",
+    "type": "sentence"
+  },
+  {
+    "question": "brati revije",
+    "answer": "read magazines",
+    "type": "phrase"
+  },
+  {
+    "question": "pisati dnevnik",
+    "answer": "write a diary",
+    "type": "phrase"
+  },
+  {
+    "question": "prespati pri prijateljih",
+    "answer": "have sleepovers",
+    "type": "phrase"
+  },
+  {
+    "question": "igrati hokej",
+    "answer": "play ice hockey",
+    "type": "phrase"
+  },
+  {
+    "question": "igrati nogomet",
+    "answer": "play football",
+    "type": "phrase"
+  },
+  {
+    "question": "igrati videoigre",
+    "answer": "play videogames",
+    "type": "phrase"
+  },
+  {
+    "question": "voziti kolo",
+    "answer": "ride a bike",
+    "type": "phrase"
+  },
+  {
+    "question": "jahati konja",
+    "answer": "ride a horse",
+    "type": "phrase"
+  },
+  {
+    "question": "brskati po spletu",
+    "answer": "surf the Net",
+    "type": "phrase"
+  },
+  {
+    "question": "gledati televizijo",
+    "answer": "watch TV",
+    "type": "phrase"
+  },
+  {
+    "question": "ne delati ničesar",
+    "answer": "do nothing",
+    "type": "phrase"
+  },
+  {
+    "question": "športen",
+    "answer": "sporty",
+    "type": "word"
+  },
+  {
+    "question": "gneča",
+    "answer": "crowds",
+    "type": "word"
+  },
+  {
+    "question": "rad imam / všeč mi je",
+    "answer": "I like",
+    "type": "phrase"
+  }
+]
