@@ -132,11 +132,13 @@
   {
     "question": "indijanski šotor tipi",
     "answer": "teepee",
-    "type": "word"
+    "type": "word",
+    "pic": "⛺"
   },
   {
     "question": "hiša na drevesu",
     "answer": "treehouse",
-    "type": "word"
+    "type": "word",
+    "pic": "🌳"
   }
 ]

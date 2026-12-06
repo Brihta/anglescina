@@ -2,7 +2,8 @@
   {
     "question": "noč",
     "answer": "night",
-    "type": "word"
+    "type": "word",
+    "pic": "🌙"
   },
   {
     "question": "november",
@@ -57,7 +58,8 @@
   {
     "question": "pomlad",
     "answer": "spring",
-    "type": "word"
+    "type": "word",
+    "pic": "🌷"
   },
   {
     "question": "pomlad / spomladanski čas",
@@ -67,7 +69,8 @@
   {
     "question": "poletje",
     "answer": "summer",
-    "type": "word"
+    "type": "word",
+    "pic": "☀️"
   },
   {
     "question": "nedelja",
@@ -122,7 +125,8 @@
   {
     "question": "zima",
     "answer": "winter",
-    "type": "word"
+    "type": "word",
+    "pic": "❄️"
   },
   {
     "question": "leto",

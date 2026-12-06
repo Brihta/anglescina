@@ -22,7 +22,8 @@
   {
     "question": "vrtnica",
     "answer": "rose",
-    "type": "word"
+    "type": "word",
+    "pic": "🌹"
   },
   {
     "question": "drgnjenje",
@@ -47,7 +48,8 @@
   {
     "question": "kača",
     "answer": "snake",
-    "type": "word"
+    "type": "word",
+    "pic": "🐍"
   },
   {
     "question": "prodano",
@@ -102,12 +104,14 @@
   {
     "question": "vlak / trenirati",
     "answer": "train",
-    "type": "word"
+    "type": "word",
+    "pic": "🚆"
   },
   {
     "question": "dežnik",
     "answer": "umbrella",
-    "type": "word"
+    "type": "word",
+    "pic": "☂️"
   },
   {
     "question": "pod",
@@ -127,7 +131,8 @@
   {
     "question": "voda",
     "answer": "water",
-    "type": "word"
+    "type": "word",
+    "pic": "💧"
   },
   {
     "question": "pot",
@@ -142,12 +147,14 @@
   {
     "question": "zaklad",
     "answer": "treasure",
-    "type": "word"
+    "type": "word",
+    "pic": "💰"
   },
   {
     "question": "čarovnica",
     "answer": "witch",
-    "type": "word"
+    "type": "word",
+    "pic": "🧙"
   },
   {
     "question": "čarovnik",

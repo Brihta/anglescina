@@ -12,7 +12,8 @@
   {
     "question": "kralj",
     "answer": "king",
-    "type": "word"
+    "type": "word",
+    "pic": "🤴"
   },
   {
     "question": "delati glasen hrup",
@@ -112,7 +113,8 @@
   {
     "question": "dežnik",
     "answer": "umbrella",
-    "type": "word"
+    "type": "word",
+    "pic": "☂️"
   },
   {
     "question": "pod",

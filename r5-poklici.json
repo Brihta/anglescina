@@ -2,7 +2,8 @@
   {
     "question": "umetnik / umetnica",
     "answer": "artist",
-    "type": "word"
+    "type": "word",
+    "pic": "🎨"
   },
   {
     "question": "prodajalka / prodajalec",
@@ -12,7 +13,8 @@
   {
     "question": "pek",
     "answer": "baker",
-    "type": "word"
+    "type": "word",
+    "pic": "🥖"
   },
   {
     "question": "oskrbnik",
@@ -32,32 +34,38 @@
   {
     "question": "klovn / klovnesa",
     "answer": "clown",
-    "type": "word"
+    "type": "word",
+    "pic": "🤡"
   },
   {
     "question": "kuhar / kuharica / kuhati",
     "answer": "cook",
-    "type": "word"
+    "type": "word",
+    "pic": "🍳"
   },
   {
     "question": "zobozdravnik / zobozdravnica",
     "answer": "dentist",
-    "type": "word"
+    "type": "word",
+    "pic": "🦷"
   },
   {
     "question": "zdravnik / zdravnica",
     "answer": "doctor",
-    "type": "word"
+    "type": "word",
+    "pic": "🩺"
   },
   {
     "question": "gasilec",
     "answer": "firefighter",
-    "type": "word"
+    "type": "word",
+    "pic": "🚒"
   },
   {
     "question": "vrtnar",
     "answer": "gardener",
-    "type": "word"
+    "type": "word",
+    "pic": "🌻"
   },
   {
     "question": "frizer / frizerka",
@@ -92,12 +100,14 @@
   {
     "question": "medicinska sestra",
     "answer": "nurse",
-    "type": "word"
+    "type": "word",
+    "pic": "🩺"
   },
   {
     "question": "policist / policistka",
     "answer": "police officer",
-    "type": "phrase"
+    "type": "phrase",
+    "pic": "👮"
   },
   {
     "question": "tajnica / tajnik",
@@ -112,7 +122,8 @@
   {
     "question": "natakar",
     "answer": "server / waiter",
-    "type": "word"
+    "type": "word",
+    "pic": "🍽️"
   },
   {
     "question": "učitelj / učiteljica",
@@ -122,7 +133,8 @@
   {
     "question": "veterinar / živinozdravnik",
     "answer": "vet / veterinarian",
-    "type": "word"
+    "type": "word",
+    "pic": "🩺"
   },
   {
     "question": "delo / delati",

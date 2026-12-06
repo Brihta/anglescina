@@ -7,7 +7,8 @@
   {
     "question": "žalosten / otožen",
     "answer": "sad",
-    "type": "word"
+    "type": "word",
+    "pic": "😢"
   },
   {
     "question": "varen",
@@ -17,7 +18,8 @@
   {
     "question": "prestrašen / preplašen",
     "answer": "scared",
-    "type": "word"
+    "type": "word",
+    "pic": "😨"
   },
   {
     "question": "resen / resnoben / premišljen",
@@ -37,12 +39,14 @@
   {
     "question": "plah / boječ",
     "answer": "shy",
-    "type": "word"
+    "type": "word",
+    "pic": "😳"
   },
   {
     "question": "prismojen / neumen",
     "answer": "silly",
-    "type": "word"
+    "type": "word",
+    "pic": "🤪"
   },
   {
     "question": "suh / ozek",
@@ -62,7 +66,8 @@
   {
     "question": "pameten / bister",
     "answer": "smart",
-    "type": "word"
+    "type": "word",
+    "pic": "🤓"
   },
   {
     "question": "mehek",
@@ -122,7 +127,8 @@
   {
     "question": "presenečen",
     "answer": "surprised",
-    "type": "word"
+    "type": "word",
+    "pic": "😮"
   },
   {
     "question": "visok / visoke postave",

@@ -1,5 +1,5 @@
 // Nabori besed: nabori.json (zgradi orodja/besede.py iz besede/*.txt).
-// Beseda: { key, sl, en, type, unit }. key = slovenska beseda (tako je shranjena statistika).
+// Beseda: { key, sl, en, type, unit, slika }. slika = emoji iz besede/slike.txt (ali prazno). key = slovenska beseda (tako je shranjena statistika).
 
 let NABORI = null, SKUPINE = null;
 const datoteke = new Map();   // url → Promise<array>
@@ -87,7 +87,7 @@ export async function besede(id) {
   const items = await datoteka(n.url);
   return items.map(x => ({
     key: x.question, sl: x.question, en: x.answer,
-    type: x.type || vrsta(x.answer), unit: n.id,
+    type: x.type || vrsta(x.answer), unit: n.id, slika: x.pic || '',
   }));
 }
 

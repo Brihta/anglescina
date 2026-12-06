@@ -27,7 +27,8 @@
   {
     "question": "ura",
     "answer": "clock",
-    "type": "word"
+    "type": "word",
+    "pic": "🕒"
   },
   {
     "question": "dan",
@@ -112,7 +113,8 @@
   {
     "question": "jutro",
     "answer": "morning",
-    "type": "word"
+    "type": "word",
+    "pic": "🌅"
   },
   {
     "question": "nikoli",

@@ -12,7 +12,8 @@
   {
     "question": "vrt",
     "answer": "garden",
-    "type": "word"
+    "type": "word",
+    "pic": "🏡"
   },
   {
     "question": "poleg / zraven",
@@ -22,7 +23,8 @@
   {
     "question": "dežnik",
     "answer": "umbrella",
-    "type": "word"
+    "type": "word",
+    "pic": "☂️"
   },
   {
     "question": "skupaj",
@@ -47,7 +49,8 @@
   {
     "question": "kralj",
     "answer": "king",
-    "type": "word"
+    "type": "word",
+    "pic": "🤴"
   },
   {
     "question": "lisa / madež",
@@ -57,7 +60,8 @@
   {
     "question": "kraljica",
     "answer": "queen",
-    "type": "word"
+    "type": "word",
+    "pic": "👸"
   },
   {
     "question": "razbojnik / ropar / tat",
@@ -112,7 +116,8 @@
   {
     "question": "krog / obroč",
     "answer": "ring",
-    "type": "word"
+    "type": "word",
+    "pic": "⭕"
   },
   {
     "question": "vrsta",
@@ -127,7 +132,8 @@
   {
     "question": "zvezda",
     "answer": "star",
-    "type": "word"
+    "type": "word",
+    "pic": "⭐"
   },
   {
     "question": "seveda",
@@ -172,7 +178,8 @@
   {
     "question": "košara",
     "answer": "basket",
-    "type": "word"
+    "type": "word",
+    "pic": "🧺"
   },
   {
     "question": "močno / na vso moč",
@@ -182,6 +189,7 @@
   {
     "question": "vroče",
     "answer": "hot",
-    "type": "word"
+    "type": "word",
+    "pic": "🥵"
   }
 ]

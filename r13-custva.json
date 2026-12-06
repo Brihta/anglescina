@@ -7,32 +7,38 @@
   {
     "question": "vesel",
     "answer": "happy",
-    "type": "word"
+    "type": "word",
+    "pic": "😀"
   },
   {
     "question": "žalosten",
     "answer": "sad",
-    "type": "word"
+    "type": "word",
+    "pic": "😢"
   },
   {
     "question": "jezen",
     "answer": "angry",
-    "type": "word"
+    "type": "word",
+    "pic": "😠"
   },
   {
     "question": "prestrašen",
     "answer": "scared",
-    "type": "word"
+    "type": "word",
+    "pic": "😨"
   },
   {
     "question": "zaspan",
     "answer": "sleepy",
-    "type": "word"
+    "type": "word",
+    "pic": "😴"
   },
   {
     "question": "lačen",
     "answer": "hungry",
-    "type": "word"
+    "type": "word",
+    "pic": "😋"
   },
   {
     "question": "strašen",
@@ -42,7 +48,8 @@
   {
     "question": "smešen",
     "answer": "funny",
-    "type": "word"
+    "type": "word",
+    "pic": "😂"
   },
   {
     "question": "lep",

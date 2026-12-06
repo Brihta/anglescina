@@ -2,37 +2,44 @@
   {
     "question": "kosilo",
     "answer": "lunch",
-    "type": "word"
+    "type": "word",
+    "pic": "🍱"
   },
   {
     "question": "škatla za malico",
     "answer": "lunchbox",
-    "type": "word"
+    "type": "word",
+    "pic": "🍱"
   },
   {
     "question": "pripraviti palačinke",
     "answer": "make pancakes",
-    "type": "phrase"
+    "type": "phrase",
+    "pic": "🥞"
   },
   {
     "question": "mango",
     "answer": "mango",
-    "type": "word"
+    "type": "word",
+    "pic": "🥭"
   },
   {
     "question": "pire krompir",
     "answer": "mashed potatoes",
-    "type": "phrase"
+    "type": "phrase",
+    "pic": "🥔"
   },
   {
     "question": "obrok",
     "answer": "meal",
-    "type": "word"
+    "type": "word",
+    "pic": "🍽️"
   },
   {
     "question": "meso",
     "answer": "meat",
-    "type": "word"
+    "type": "word",
+    "pic": "🥩"
   },
   {
     "question": "mesna štruca",
@@ -42,52 +49,62 @@
   {
     "question": "mesne kroglice",
     "answer": "meatballs",
-    "type": "word"
+    "type": "word",
+    "pic": "🧆"
   },
   {
     "question": "mleko",
     "answer": "milk",
-    "type": "word"
+    "type": "word",
+    "pic": "🥛"
   },
   {
     "question": "mlečni napitek",
     "answer": "milkshake",
-    "type": "word"
+    "type": "word",
+    "pic": "🥤"
   },
   {
     "question": "mafin",
     "answer": "muffin",
-    "type": "word"
+    "type": "word",
+    "pic": "🧁"
   },
   {
     "question": "lonček / skodelica",
     "answer": "mug",
-    "type": "word"
+    "type": "word",
+    "pic": "☕"
   },
   {
     "question": "goba",
     "answer": "mushroom",
-    "type": "word"
+    "type": "word",
+    "pic": "🍄"
   },
   {
     "question": "oreh",
     "answer": "nut",
-    "type": "word"
+    "type": "word",
+    "pic": "🥜"
   },
   {
     "question": "ponev",
     "answer": "pan",
-    "type": "word"
+    "type": "word",
+    "pic": "🍳"
   },
   {
     "question": "palačinka",
     "answer": "pancake",
-    "type": "word"
+    "type": "word",
+    "pic": "🥞"
   },
   {
     "question": "testenine",
     "answer": "pasta",
-    "type": "word"
+    "type": "word",
+    "pic": "🍝"
   },
   {
     "question": "pecivo",
@@ -97,32 +114,38 @@
   {
     "question": "grahova juha",
     "answer": "pea soup",
-    "type": "phrase"
+    "type": "phrase",
+    "pic": "🍲"
   },
   {
     "question": "breskev",
     "answer": "peach",
-    "type": "word"
+    "type": "word",
+    "pic": "🍑"
   },
   {
     "question": "breskve",
     "answer": "peaches",
-    "type": "word"
+    "type": "word",
+    "pic": "🍑"
   },
   {
     "question": "hruška",
     "answer": "pear",
-    "type": "word"
+    "type": "word",
+    "pic": "🍐"
   },
   {
     "question": "hruške",
     "answer": "pears",
-    "type": "word"
+    "type": "word",
+    "pic": "🍐"
   },
   {
     "question": "grah",
     "answer": "peas",
-    "type": "word"
+    "type": "word",
+    "pic": "🫛"
   },
   {
     "question": "olupiti",
@@ -132,22 +155,26 @@
   {
     "question": "pita",
     "answer": "pie",
-    "type": "word"
+    "type": "word",
+    "pic": "🥧"
   },
   {
     "question": "ananas",
     "answer": "pineapple",
-    "type": "word"
+    "type": "word",
+    "pic": "🍍"
   },
   {
     "question": "pica",
     "answer": "pizza",
-    "type": "word"
+    "type": "word",
+    "pic": "🍕"
   },
   {
     "question": "krožnik",
     "answer": "plate",
-    "type": "word"
+    "type": "word",
+    "pic": "🍽️"
   },
   {
     "question": "sliva",
@@ -157,12 +184,14 @@
   {
     "question": "lonec",
     "answer": "pot",
-    "type": "word"
+    "type": "word",
+    "pic": "🍲"
   },
   {
     "question": "krompir",
     "answer": "potato / potatoes",
-    "type": "word"
+    "type": "word",
+    "pic": "🥔"
   },
   {
     "question": "naliti",
@@ -172,11 +201,13 @@
   {
     "question": "bučna juha",
     "answer": "pumpkin soup",
-    "type": "phrase"
+    "type": "phrase",
+    "pic": "🍲"
   },
   {
     "question": "malina",
     "answer": "raspberry",
-    "type": "word"
+    "type": "word",
+    "pic": "🍓"
   }
 ]

@@ -7,7 +7,8 @@
   {
     "question": "jezen",
     "answer": "angry",
-    "type": "word"
+    "type": "word",
+    "pic": "😠"
   },
   {
     "question": "lep",
@@ -27,12 +28,14 @@
   {
     "question": "zdolgočasen",
     "answer": "bored",
-    "type": "word"
+    "type": "word",
+    "pic": "🥱"
   },
   {
     "question": "dolgočasen",
     "answer": "boring",
-    "type": "word"
+    "type": "word",
+    "pic": "🥱"
   },
   {
     "question": "ukazovalen",

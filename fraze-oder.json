@@ -42,7 +42,8 @@
   {
     "question": "pisarna",
     "answer": "office",
-    "type": "word"
+    "type": "word",
+    "pic": "🏢"
   },
   {
     "question": "tovarna",

@@ -2,7 +2,8 @@
   {
     "question": "raniti / boleti / rana",
     "answer": "hurt",
-    "type": "word"
+    "type": "word",
+    "pic": "🤕"
   },
   {
     "question": "poškodovati",
@@ -32,22 +33,26 @@
   {
     "question": "pljuča",
     "answer": "lungs",
-    "type": "word"
+    "type": "word",
+    "pic": "🫁"
   },
   {
     "question": "brki",
     "answer": "moustache",
-    "type": "word"
+    "type": "word",
+    "pic": "🥸"
   },
   {
     "question": "usta",
     "answer": "mouth",
-    "type": "word"
+    "type": "word",
+    "pic": "👄"
   },
   {
     "question": "mišica",
     "answer": "muscle",
-    "type": "word"
+    "type": "word",
+    "pic": "💪"
   },
   {
     "question": "vrat",
@@ -57,7 +62,8 @@
   {
     "question": "nos",
     "answer": "nose",
-    "type": "word"
+    "type": "word",
+    "pic": "👃"
   },
   {
     "question": "recept (zdravniški)",
@@ -107,7 +113,8 @@
   {
     "question": "kihati",
     "answer": "sneeze",
-    "type": "word"
+    "type": "word",
+    "pic": "🤧"
   },
   {
     "question": "vneto grlo",
@@ -122,7 +129,8 @@
   {
     "question": "zobje",
     "answer": "teeth",
-    "type": "word"
+    "type": "word",
+    "pic": "🦷"
   },
   {
     "question": "grlo",
@@ -137,12 +145,14 @@
   {
     "question": "jezik",
     "answer": "tongue",
-    "type": "word"
+    "type": "word",
+    "pic": "👅"
   },
   {
     "question": "zob",
     "answer": "tooth",
-    "type": "word"
+    "type": "word",
+    "pic": "🦷"
   },
   {
     "question": "lasulja",

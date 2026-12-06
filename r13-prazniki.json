@@ -12,51 +12,61 @@
   {
     "question": "sladkarije / bonboni",
     "answer": "candy",
-    "type": "word"
+    "type": "word",
+    "pic": "🍬"
   },
   {
     "question": "buča",
     "answer": "pumpkin",
-    "type": "word"
+    "type": "word",
+    "pic": "🎃"
   },
   {
     "question": "duh",
     "answer": "ghost",
-    "type": "word"
+    "type": "word",
+    "pic": "👻"
   },
   {
     "question": "čarovnica",
     "answer": "witch",
-    "type": "word"
+    "type": "word",
+    "pic": "🧙"
   },
   {
     "question": "metla",
     "answer": "broom",
-    "type": "word"
+    "type": "word",
+    "pic": "🧹"
   },
   {
     "question": "okostnjak",
     "answer": "skeleton",
-    "type": "word"
+    "type": "word",
+    "pic": "💀"
   },
   {
     "question": "hiša strahov",
     "answer": "haunted house",
-    "type": "phrase"
+    "type": "phrase",
+    "pic": "🏚️"
   },
   {
     "question": "črna mačka",
     "answer": "black cat",
-    "type": "phrase"
+    "type": "phrase",
+    "pic": "🐈‍⬛"
   },
   {
     "question": "pošast",
     "answer": "monster",
-    "type": "word"
+    "type": "word",
+    "pic": "👾"
   },
   {
     "question": "zmaj",
     "answer": "dragon",
-    "type": "word"
+    "type": "word",
+    "pic": "🐉"
   }
 ]

@@ -12,7 +12,8 @@
   {
     "question": "žalosten",
     "answer": "sad",
-    "type": "word"
+    "type": "word",
+    "pic": "😢"
   },
   {
     "question": "varen",
@@ -32,12 +33,14 @@
   {
     "question": "sramežljiv",
     "answer": "shy",
-    "type": "word"
+    "type": "word",
+    "pic": "😳"
   },
   {
     "question": "neumen",
     "answer": "silly / stupid",
-    "type": "word"
+    "type": "word",
+    "pic": "🤪"
   },
   {
     "question": "podoben",
@@ -57,7 +60,8 @@
   {
     "question": "pameten",
     "answer": "smart",
-    "type": "word"
+    "type": "word",
+    "pic": "🤓"
   },
   {
     "question": "smrdljiv",
@@ -107,7 +111,8 @@
   {
     "question": "prestrašen",
     "answer": "terrified",
-    "type": "word"
+    "type": "word",
+    "pic": "😱"
   },
   {
     "question": "tesen",
@@ -122,7 +127,8 @@
   {
     "question": "utrujen",
     "answer": "tired",
-    "type": "word"
+    "type": "word",
+    "pic": "😴"
   },
   {
     "question": "utrujeno",
@@ -147,7 +153,8 @@
   {
     "question": "razburjen",
     "answer": "upset",
-    "type": "word"
+    "type": "word",
+    "pic": "😟"
   },
   {
     "question": "običajen",

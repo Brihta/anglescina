@@ -27,7 +27,8 @@
   {
     "question": "plezanje",
     "answer": "rock-climbing",
-    "type": "word"
+    "type": "word",
+    "pic": "🧗"
   },
   {
     "question": "rolanje",
@@ -37,17 +38,20 @@
   {
     "question": "peti",
     "answer": "sing",
-    "type": "word"
+    "type": "word",
+    "pic": "🎤"
   },
   {
     "question": "smučati",
     "answer": "ski",
-    "type": "word"
+    "type": "word",
+    "pic": "⛷️"
   },
   {
     "question": "smučanje",
     "answer": "skiing",
-    "type": "word"
+    "type": "word",
+    "pic": "⛷️"
   },
   {
     "question": "preskakovati (vrv) / preskočiti / izpustiti",
@@ -57,12 +61,14 @@
   {
     "question": "smuči",
     "answer": "skis",
-    "type": "word"
+    "type": "word",
+    "pic": "🎿"
   },
   {
     "question": "pesem",
     "answer": "song",
-    "type": "word"
+    "type": "word",
+    "pic": "🎶"
   },
   {
     "question": "šport",
@@ -77,32 +83,38 @@
   {
     "question": "plavati / plavanje",
     "answer": "swim",
-    "type": "word"
+    "type": "word",
+    "pic": "🏊"
   },
   {
     "question": "plavanje",
     "answer": "swimming",
-    "type": "word"
+    "type": "word",
+    "pic": "🏊"
   },
   {
     "question": "moštvo / ekipa",
     "answer": "team",
-    "type": "word"
+    "type": "word",
+    "pic": "👥"
   },
   {
     "question": "tenis",
     "answer": "tennis",
-    "type": "word"
+    "type": "word",
+    "pic": "🎾"
   },
   {
     "question": "žepna svetilka / baterija",
     "answer": "torch",
-    "type": "word"
+    "type": "word",
+    "pic": "🔦"
   },
   {
     "question": "odbojka",
     "answer": "volleyball",
-    "type": "word"
+    "type": "word",
+    "pic": "🏐"
   },
   {
     "question": "zmagati",

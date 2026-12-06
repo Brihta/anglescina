@@ -2,12 +2,14 @@
   {
     "question": "aligator",
     "answer": "alligator",
-    "type": "word"
+    "type": "word",
+    "pic": "🐊"
   },
   {
     "question": "mravlja",
     "answer": "ant",
-    "type": "word"
+    "type": "word",
+    "pic": "🐜"
   },
   {
     "question": "lajanje",
@@ -17,7 +19,8 @@
   {
     "question": "netopir",
     "answer": "bat",
-    "type": "word"
+    "type": "word",
+    "pic": "🦇"
   },
   {
     "question": "kljun",
@@ -27,37 +30,44 @@
   {
     "question": "medved",
     "answer": "bear",
-    "type": "word"
+    "type": "word",
+    "pic": "🐻"
   },
   {
     "question": "čebela",
     "answer": "bee",
-    "type": "word"
+    "type": "word",
+    "pic": "🐝"
   },
   {
     "question": "ptica",
     "answer": "bird",
-    "type": "word"
+    "type": "word",
+    "pic": "🐦"
   },
   {
     "question": "metulj",
     "answer": "butterfly",
-    "type": "word"
+    "type": "word",
+    "pic": "🦋"
   },
   {
     "question": "mačka",
     "answer": "cat",
-    "type": "word"
+    "type": "word",
+    "pic": "🐈"
   },
   {
     "question": "gepard",
     "answer": "cheetah",
-    "type": "word"
+    "type": "word",
+    "pic": "🐆"
   },
   {
     "question": "krava",
     "answer": "cow",
-    "type": "word"
+    "type": "word",
+    "pic": "🐄"
   },
   {
     "question": "bitja",
@@ -67,37 +77,44 @@
   {
     "question": "krokodil",
     "answer": "crocodile",
-    "type": "word"
+    "type": "word",
+    "pic": "🐊"
   },
   {
     "question": "jelen",
     "answer": "deer",
-    "type": "word"
+    "type": "word",
+    "pic": "🦌"
   },
   {
     "question": "pes",
     "answer": "dog",
-    "type": "word"
+    "type": "word",
+    "pic": "🐕"
   },
   {
     "question": "delfin",
     "answer": "dolphin",
-    "type": "word"
+    "type": "word",
+    "pic": "🐬"
   },
   {
     "question": "osel",
     "answer": "donkey",
-    "type": "word"
+    "type": "word",
+    "pic": "🫏"
   },
   {
     "question": "raca",
     "answer": "duck",
-    "type": "word"
+    "type": "word",
+    "pic": "🦆"
   },
   {
     "question": "slon",
     "answer": "elephant",
-    "type": "word"
+    "type": "word",
+    "pic": "🐘"
   },
   {
     "question": "domača žival",
@@ -107,7 +124,8 @@
   {
     "question": "riba",
     "answer": "fish",
-    "type": "word"
+    "type": "word",
+    "pic": "🐟"
   },
   {
     "question": "muha / leteti",
@@ -117,51 +135,61 @@
   {
     "question": "žaba",
     "answer": "frog",
-    "type": "word"
+    "type": "word",
+    "pic": "🐸"
   },
   {
     "question": "žirafa",
     "answer": "giraffe",
-    "type": "word"
+    "type": "word",
+    "pic": "🦒"
   },
   {
     "question": "zlata ribica",
     "answer": "goldfish",
-    "type": "word"
+    "type": "word",
+    "pic": "🐠"
   },
   {
     "question": "gos",
     "answer": "goose",
-    "type": "word"
+    "type": "word",
+    "pic": "🪿"
   },
   {
     "question": "kobilica",
     "answer": "grasshopper",
-    "type": "word"
+    "type": "word",
+    "pic": "🦗"
   },
   {
     "question": "povodni konj",
     "answer": "hippo",
-    "type": "word"
+    "type": "word",
+    "pic": "🦛"
   },
   {
     "question": "konj",
     "answer": "horse",
-    "type": "word"
+    "type": "word",
+    "pic": "🐎"
   },
   {
     "question": "žuželka",
     "answer": "insect",
-    "type": "word"
+    "type": "word",
+    "pic": "🐞"
   },
   {
     "question": "meduza",
     "answer": "jellyfish",
-    "type": "word"
+    "type": "word",
+    "pic": "🪼"
   },
   {
     "question": "kenguru",
     "answer": "kangaroo",
-    "type": "word"
+    "type": "word",
+    "pic": "🦘"
   }
 ]

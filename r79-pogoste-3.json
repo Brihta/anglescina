@@ -57,7 +57,8 @@
   {
     "question": "noga",
     "answer": "leg",
-    "type": "word"
+    "type": "word",
+    "pic": "🦵"
   },
   {
     "question": "manj",
@@ -142,7 +143,8 @@
   {
     "question": "slika",
     "answer": "picture",
-    "type": "word"
+    "type": "word",
+    "pic": "🖼️"
   },
   {
     "question": "žepni nož",

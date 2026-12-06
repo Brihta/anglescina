@@ -2,7 +2,8 @@
   {
     "question": "jesen",
     "answer": "autumn",
-    "type": "word"
+    "type": "word",
+    "pic": "🍂"
   },
   {
     "question": "veliki hribi",
@@ -27,17 +28,20 @@
   {
     "question": "oblak",
     "answer": "cloud",
-    "type": "word"
+    "type": "word",
+    "pic": "☁️"
   },
   {
     "question": "oblačen",
     "answer": "cloudy",
-    "type": "word"
+    "type": "word",
+    "pic": "☁️"
   },
   {
     "question": "mrzel / hladen",
     "answer": "cold",
-    "type": "word"
+    "type": "word",
+    "pic": "🥶"
   },
   {
     "question": "globok / globoko",
@@ -52,7 +56,8 @@
   {
     "question": "puščava",
     "answer": "desert",
-    "type": "word"
+    "type": "word",
+    "pic": "🏜️"
   },
   {
     "question": "sivo / pusto (vreme)",
@@ -72,32 +77,38 @@
   {
     "question": "roža / cvetlica",
     "answer": "flower",
-    "type": "word"
+    "type": "word",
+    "pic": "🌸"
   },
   {
     "question": "rože",
     "answer": "flowers",
-    "type": "word"
+    "type": "word",
+    "pic": "💐"
   },
   {
     "question": "megla",
     "answer": "fog",
-    "type": "word"
+    "type": "word",
+    "pic": "🌫️"
   },
   {
     "question": "meglen",
     "answer": "foggy",
-    "type": "word"
+    "type": "word",
+    "pic": "🌫️"
   },
   {
     "question": "ledeno mrzel / ledeno mrzlo",
     "answer": "freezing",
-    "type": "word"
+    "type": "word",
+    "pic": "🥶"
   },
   {
     "question": "trava",
     "answer": "grass",
-    "type": "word"
+    "type": "word",
+    "pic": "🌱"
   },
   {
     "question": "seno",
@@ -107,12 +118,14 @@
   {
     "question": "vroč",
     "answer": "hot",
-    "type": "word"
+    "type": "word",
+    "pic": "🥵"
   },
   {
     "question": "led",
     "answer": "ice",
-    "type": "word"
+    "type": "word",
+    "pic": "🧊"
   },
   {
     "question": "leden",

@@ -2,12 +2,14 @@
   {
     "question": "zdravnik",
     "answer": "doctor",
-    "type": "word"
+    "type": "word",
+    "pic": "🩺"
   },
   {
     "question": "rešilec",
     "answer": "ambulance",
-    "type": "word"
+    "type": "word",
+    "pic": "🚑"
   },
   {
     "question": "Slabo se počutim.",
@@ -57,7 +59,8 @@
   {
     "question": "telefon",
     "answer": "telephone",
-    "type": "word"
+    "type": "word",
+    "pic": "☎️"
   },
   {
     "question": "motor (avtomobila)",
@@ -72,7 +75,8 @@
   {
     "question": "plavanje",
     "answer": "swimming",
-    "type": "word"
+    "type": "word",
+    "pic": "🏊"
   },
   {
     "question": "s plavanjem",
@@ -82,7 +86,8 @@
   {
     "question": "tek (rekreativni)",
     "answer": "jogging",
-    "type": "word"
+    "type": "word",
+    "pic": "🏃"
   },
   {
     "question": "gibanje",
@@ -102,7 +107,8 @@
   {
     "question": "vitamini",
     "answer": "vitamins",
-    "type": "word"
+    "type": "word",
+    "pic": "💊"
   },
   {
     "question": "Čestitam!",

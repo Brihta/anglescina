@@ -57,8 +57,15 @@ def emoji_v_besedilu(besedilo: str) -> set[int]:
     return najdeni
 
 
+# Slik pri besedah (besede/slike.txt, ~370 emojijev) NE damo v pisavo: z njimi bi bila pisava 2 MB namesto
+# ~270 KB (zastave potegnejo vse kombinacije črk, ljudje vse barve kože, živali so podrobne). Na karticah
+# jih nariše sistemska pisava naprave (na Windows Segoe UI Emoji, zastave tam kot »SI«).
+SLIKE = KOREN / "besede" / "slike.txt"
+
+
 def pobrani_znaki() -> set[int]:
-    viri = [KOREN / "index.html", *sorted((KOREN / "js").rglob("*.js")), *sorted((KOREN / "besede").glob("*.txt"))]
+    viri = [KOREN / "index.html", *sorted((KOREN / "js").rglob("*.js")),
+            *sorted(p for p in (KOREN / "besede").glob("*.txt") if p != SLIKE)]
     znaki: set[int] = set()
     for p in viri:
         znaki |= emoji_v_besedilu(p.read_text(encoding="utf-8", errors="ignore"))

@@ -142,21 +142,25 @@
   {
     "question": "pomlad",
     "answer": "spring",
-    "type": "word"
+    "type": "word",
+    "pic": "🌷"
   },
   {
     "question": "poletje",
     "answer": "summer",
-    "type": "word"
+    "type": "word",
+    "pic": "☀️"
   },
   {
     "question": "jesen",
     "answer": "autumn",
-    "type": "word"
+    "type": "word",
+    "pic": "🍂"
   },
   {
     "question": "zima",
     "answer": "winter",
-    "type": "word"
+    "type": "word",
+    "pic": "❄️"
   }
 ]

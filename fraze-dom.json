@@ -12,7 +12,8 @@
   {
     "question": "hiša",
     "answer": "house",
-    "type": "word"
+    "type": "word",
+    "pic": "🏠"
   },
   {
     "question": "stanovanje",
@@ -27,7 +28,8 @@
   {
     "question": "vhodna vrata",
     "answer": "front door",
-    "type": "phrase"
+    "type": "phrase",
+    "pic": "🚪"
   },
   {
     "question": "hodnik",
@@ -57,7 +59,8 @@
   {
     "question": "stranišče",
     "answer": "toilet",
-    "type": "word"
+    "type": "word",
+    "pic": "🚽"
   },
   {
     "question": "podstrešje",
@@ -72,7 +75,8 @@
   {
     "question": "kavč",
     "answer": "sofa",
-    "type": "word"
+    "type": "word",
+    "pic": "🛋️"
   },
   {
     "question": "klubska mizica",

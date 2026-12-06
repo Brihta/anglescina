@@ -2,12 +2,14 @@
   {
     "question": "moka",
     "answer": "flour",
-    "type": "word"
+    "type": "word",
+    "pic": "🌾"
   },
   {
     "question": "hrana",
     "answer": "food",
-    "type": "word"
+    "type": "word",
+    "pic": "🍽️"
   },
   {
     "question": "ocvrte školjke",
@@ -17,27 +19,32 @@
   {
     "question": "sadje",
     "answer": "fruit",
-    "type": "word"
+    "type": "word",
+    "pic": "🍎"
   },
   {
     "question": "česen",
     "answer": "garlic",
-    "type": "word"
+    "type": "word",
+    "pic": "🧄"
   },
   {
     "question": "grozdje",
     "answer": "grape / grapes",
-    "type": "word"
+    "type": "word",
+    "pic": "🍇"
   },
   {
     "question": "grenivka",
     "answer": "grapefruit",
-    "type": "word"
+    "type": "word",
+    "pic": "🍊"
   },
   {
     "question": "šunka",
     "answer": "ham",
-    "type": "word"
+    "type": "word",
+    "pic": "🍖"
   },
   {
     "question": "zajtrkovati",
@@ -47,12 +54,14 @@
   {
     "question": "med",
     "answer": "honey",
-    "type": "word"
+    "type": "word",
+    "pic": "🍯"
   },
   {
     "question": "sladoled",
     "answer": "ice cream",
-    "type": "phrase"
+    "type": "phrase",
+    "pic": "🍦"
   },
   {
     "question": "sestavine",
@@ -67,52 +76,62 @@
   {
     "question": "marmelada",
     "answer": "jam",
-    "type": "word"
+    "type": "word",
+    "pic": "🍓"
   },
   {
     "question": "sok",
     "answer": "juice",
-    "type": "word"
+    "type": "word",
+    "pic": "🧃"
   },
   {
     "question": "limona",
     "answer": "lemon",
-    "type": "word"
+    "type": "word",
+    "pic": "🍋"
   },
   {
     "question": "zelena solata",
     "answer": "lettuce",
-    "type": "word"
+    "type": "word",
+    "pic": "🥬"
   },
   {
     "question": "kosilo",
     "answer": "lunch",
-    "type": "word"
+    "type": "word",
+    "pic": "🍱"
   },
   {
     "question": "mango",
     "answer": "mango",
-    "type": "word"
+    "type": "word",
+    "pic": "🥭"
   },
   {
     "question": "meso",
     "answer": "meat",
-    "type": "word"
+    "type": "word",
+    "pic": "🥩"
   },
   {
     "question": "mleko",
     "answer": "milk",
-    "type": "word"
+    "type": "word",
+    "pic": "🥛"
   },
   {
     "question": "mineralna voda",
     "answer": "mineral water",
-    "type": "phrase"
+    "type": "phrase",
+    "pic": "💧"
   },
   {
     "question": "goba",
     "answer": "mushroom",
-    "type": "word"
+    "type": "word",
+    "pic": "🍄"
   },
   {
     "question": "gorčica",
@@ -127,22 +146,26 @@
   {
     "question": "rezanci",
     "answer": "noodles",
-    "type": "word"
+    "type": "word",
+    "pic": "🍜"
   },
   {
     "question": "čebula",
     "answer": "onion",
-    "type": "word"
+    "type": "word",
+    "pic": "🧅"
   },
   {
     "question": "pečica",
     "answer": "oven",
-    "type": "word"
+    "type": "word",
+    "pic": "🔥"
   },
   {
     "question": "ponev",
     "answer": "pan",
-    "type": "word"
+    "type": "word",
+    "pic": "🍳"
   },
   {
     "question": "peteršilj",
@@ -152,22 +175,26 @@
   {
     "question": "testenine",
     "answer": "pasta",
-    "type": "word"
+    "type": "word",
+    "pic": "🍝"
   },
   {
     "question": "breskev",
     "answer": "peach",
-    "type": "word"
+    "type": "word",
+    "pic": "🍑"
   },
   {
     "question": "hruška",
     "answer": "pear",
-    "type": "word"
+    "type": "word",
+    "pic": "🍐"
   },
   {
     "question": "grah",
     "answer": "peas",
-    "type": "word"
+    "type": "word",
+    "pic": "🫛"
   },
   {
     "question": "olupiti / lupina",
@@ -177,6 +204,7 @@
   {
     "question": "poper / paprika",
     "answer": "pepper",
-    "type": "word"
+    "type": "word",
+    "pic": "🫑"
   }
 ]

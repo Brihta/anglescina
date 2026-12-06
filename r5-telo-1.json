@@ -7,7 +7,8 @@
   {
     "question": "roka",
     "answer": "arm / hand",
-    "type": "word"
+    "type": "word",
+    "pic": "💪"
   },
   {
     "question": "hrbet / zadaj",
@@ -22,7 +23,8 @@
   {
     "question": "brada",
     "answer": "beard / chin",
-    "type": "word"
+    "type": "word",
+    "pic": "🧔"
   },
   {
     "question": "trebuh",
@@ -42,17 +44,20 @@
   {
     "question": "telo",
     "answer": "body",
-    "type": "word"
+    "type": "word",
+    "pic": "🧍"
   },
   {
     "question": "kost",
     "answer": "bone",
-    "type": "word"
+    "type": "word",
+    "pic": "🦴"
   },
   {
     "question": "kosti",
     "answer": "bones",
-    "type": "word"
+    "type": "word",
+    "pic": "🦴"
   },
   {
     "question": "lice",
@@ -77,12 +82,14 @@
   {
     "question": "uho",
     "answer": "ear",
-    "type": "word"
+    "type": "word",
+    "pic": "👂"
   },
   {
     "question": "ušesa",
     "answer": "ears",
-    "type": "word"
+    "type": "word",
+    "pic": "👂"
   },
   {
     "question": "komolec",
@@ -92,17 +99,20 @@
   {
     "question": "oko",
     "answer": "eye",
-    "type": "word"
+    "type": "word",
+    "pic": "👁️"
   },
   {
     "question": "oči",
     "answer": "eyes",
-    "type": "word"
+    "type": "word",
+    "pic": "👀"
   },
   {
     "question": "obraz / videz",
     "answer": "face",
-    "type": "word"
+    "type": "word",
+    "pic": "😀"
   },
   {
     "question": "svetlolas",
@@ -112,17 +122,20 @@
   {
     "question": "stopala / noge",
     "answer": "feet",
-    "type": "word"
+    "type": "word",
+    "pic": "🦶"
   },
   {
     "question": "prst na roki",
     "answer": "finger",
-    "type": "word"
+    "type": "word",
+    "pic": "☝️"
   },
   {
     "question": "stopalo / noga",
     "answer": "foot",
-    "type": "word"
+    "type": "word",
+    "pic": "🦶"
   },
   {
     "question": "frufru (frizura)",
@@ -132,12 +145,14 @@
   {
     "question": "očala",
     "answer": "glasses",
-    "type": "word"
+    "type": "word",
+    "pic": "👓"
   },
   {
     "question": "lasje",
     "answer": "hair",
-    "type": "word"
+    "type": "word",
+    "pic": "💇"
   },
   {
     "question": "kosmat / poraščen / dlakav",
@@ -147,6 +162,7 @@
   {
     "question": "glava",
     "answer": "head",
-    "type": "word"
+    "type": "word",
+    "pic": "🙂"
   }
 ]

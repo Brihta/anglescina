@@ -2,7 +2,8 @@
   {
     "question": "smešen / zabaven",
     "answer": "funny",
-    "type": "word"
+    "type": "word",
+    "pic": "😂"
   },
   {
     "question": "radodaren",
@@ -17,7 +18,8 @@
   {
     "question": "srečen / vesel",
     "answer": "happy",
-    "type": "word"
+    "type": "word",
+    "pic": "😀"
   },
   {
     "question": "trd",
@@ -47,7 +49,8 @@
   {
     "question": "lačen",
     "answer": "hungry",
-    "type": "word"
+    "type": "word",
+    "pic": "😋"
   },
   {
     "question": "nepotrpežljiv",

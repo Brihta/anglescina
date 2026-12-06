@@ -2,7 +2,8 @@
   {
     "question": "nahrbtnik",
     "answer": "backpack",
-    "type": "word"
+    "type": "word",
+    "pic": "🎒"
   },
   {
     "question": "značka / broška",
@@ -17,7 +18,8 @@
   {
     "question": "torba / vrečka",
     "answer": "bag",
-    "type": "word"
+    "type": "word",
+    "pic": "👜"
   },
   {
     "question": "pas",
@@ -32,7 +34,8 @@
   {
     "question": "škornji",
     "answer": "boots",
-    "type": "word"
+    "type": "word",
+    "pic": "👢"
   },
   {
     "question": "modrček",
@@ -42,12 +45,14 @@
   {
     "question": "plašč",
     "answer": "coat",
-    "type": "word"
+    "type": "word",
+    "pic": "🧥"
   },
   {
     "question": "obleka",
     "answer": "dress / suit",
-    "type": "word"
+    "type": "word",
+    "pic": "👗"
   },
   {
     "question": "japonke",
@@ -62,27 +67,32 @@
   {
     "question": "očala",
     "answer": "glasses",
-    "type": "word"
+    "type": "word",
+    "pic": "👓"
   },
   {
     "question": "klobuk",
     "answer": "hat",
-    "type": "word"
+    "type": "word",
+    "pic": "👒"
   },
   {
     "question": "jakna",
     "answer": "jacket",
-    "type": "word"
+    "type": "word",
+    "pic": "🧥"
   },
   {
     "question": "kavbojke",
     "answer": "jeans",
-    "type": "word"
+    "type": "word",
+    "pic": "👖"
   },
   {
     "question": "pulover",
     "answer": "jumper",
-    "type": "word"
+    "type": "word",
+    "pic": "🧥"
   },
   {
     "question": "spodnje hlače",
@@ -97,7 +107,8 @@
   {
     "question": "hlače",
     "answer": "pants / trousers",
-    "type": "word"
+    "type": "word",
+    "pic": "👖"
   },
   {
     "question": "žep",
@@ -107,6 +118,7 @@
   {
     "question": "torbica",
     "answer": "purse",
-    "type": "word"
+    "type": "word",
+    "pic": "👛"
   }
 ]

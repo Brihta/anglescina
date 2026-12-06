@@ -12,7 +12,8 @@
   {
     "question": "lopar",
     "answer": "racket",
-    "type": "word"
+    "type": "word",
+    "pic": "🎾"
   },
   {
     "question": "brati note",
@@ -27,7 +28,8 @@
   {
     "question": "jahanje",
     "answer": "riding",
-    "type": "word"
+    "type": "word",
+    "pic": "🏇"
   },
   {
     "question": "rolerji",
@@ -37,7 +39,8 @@
   {
     "question": "tek",
     "answer": "running",
-    "type": "word"
+    "type": "word",
+    "pic": "🏃"
   },
   {
     "question": "zapeti angleško pesem",
@@ -47,12 +50,14 @@
   {
     "question": "smučati",
     "answer": "ski",
-    "type": "word"
+    "type": "word",
+    "pic": "⛷️"
   },
   {
     "question": "smučanje",
     "answer": "skiing",
-    "type": "word"
+    "type": "word",
+    "pic": "⛷️"
   },
   {
     "question": "metati žabice",
@@ -62,7 +67,8 @@
   {
     "question": "smuči",
     "answer": "skis",
-    "type": "word"
+    "type": "word",
+    "pic": "🎿"
   },
   {
     "question": "snežna krogla",
@@ -72,7 +78,8 @@
   {
     "question": "pesem",
     "answer": "song",
-    "type": "word"
+    "type": "word",
+    "pic": "🎶"
   },
   {
     "question": "stati na glavi",
@@ -102,7 +109,8 @@
   {
     "question": "plavanje",
     "answer": "swimming",
-    "type": "word"
+    "type": "word",
+    "pic": "🏊"
   },
   {
     "question": "plavutke za plavanje",
@@ -117,17 +125,20 @@
   {
     "question": "fotografirati",
     "answer": "take photos",
-    "type": "phrase"
+    "type": "phrase",
+    "pic": "📸"
   },
   {
     "question": "teniške žogice",
     "answer": "tennis balls",
-    "type": "phrase"
+    "type": "phrase",
+    "pic": "🎾"
   },
   {
     "question": "tenis lopar / teniški lopar",
     "answer": "tennis racket",
-    "type": "phrase"
+    "type": "phrase",
+    "pic": "🎾"
   },
   {
     "question": "gledališki krožek",
@@ -137,22 +148,26 @@
   {
     "question": "igrača",
     "answer": "toy",
-    "type": "word"
+    "type": "word",
+    "pic": "🧸"
   },
   {
     "question": "trobenta",
     "answer": "trumpet",
-    "type": "word"
+    "type": "word",
+    "pic": "🎺"
   },
   {
     "question": "violina",
     "answer": "violin",
-    "type": "word"
+    "type": "word",
+    "pic": "🎻"
   },
   {
     "question": "žvižgati",
     "answer": "whistle",
-    "type": "word"
+    "type": "word",
+    "pic": "📣"
   },
   {
     "question": "migati",
@@ -167,6 +182,7 @@
   {
     "question": "ksilofon",
     "answer": "xylophone",
-    "type": "word"
+    "type": "word",
+    "pic": "🎶"
   }
 ]

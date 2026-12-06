@@ -2,7 +2,8 @@
   {
     "question": "visoke pete",
     "answer": "high heels",
-    "type": "phrase"
+    "type": "phrase",
+    "pic": "👠"
   },
   {
     "question": "kapuca",
@@ -17,12 +18,14 @@
   {
     "question": "jakna / jopič",
     "answer": "jacket",
-    "type": "word"
+    "type": "word",
+    "pic": "🧥"
   },
   {
     "question": "kavbojke",
     "answer": "jeans",
-    "type": "word"
+    "type": "word",
+    "pic": "👖"
   },
   {
     "question": "nakit",
@@ -37,17 +40,20 @@
   {
     "question": "šminka",
     "answer": "lipstick",
-    "type": "word"
+    "type": "word",
+    "pic": "💄"
   },
   {
     "question": "palčniki",
     "answer": "mittens",
-    "type": "word"
+    "type": "word",
+    "pic": "🧤"
   },
   {
     "question": "ogrlica",
     "answer": "necklace",
-    "type": "word"
+    "type": "word",
+    "pic": "📿"
   },
   {
     "question": "spalna srajca",
@@ -82,57 +88,68 @@
   {
     "question": "pulover",
     "answer": "pullover / sweater",
-    "type": "word"
+    "type": "word",
+    "pic": "🧥"
   },
   {
     "question": "pižama",
     "answer": "pyjamas",
-    "type": "word"
+    "type": "word",
+    "pic": "🩱"
   },
   {
     "question": "dežni plašč",
     "answer": "raincoat",
-    "type": "word"
+    "type": "word",
+    "pic": "🧥"
   },
   {
     "question": "prstan",
     "answer": "ring",
-    "type": "word"
+    "type": "word",
+    "pic": "💍"
   },
   {
     "question": "sandali",
     "answer": "sandals",
-    "type": "word"
+    "type": "word",
+    "pic": "👡"
   },
   {
     "question": "šal",
     "answer": "scarf",
-    "type": "word"
+    "type": "word",
+    "pic": "🧣"
   },
   {
     "question": "srajca",
     "answer": "shirt",
-    "type": "word"
+    "type": "word",
+    "pic": "👔"
   },
   {
     "question": "čevelj",
     "answer": "shoe",
-    "type": "word"
+    "type": "word",
+    "pic": "👞"
   },
   {
     "question": "čevlji",
     "answer": "shoes",
-    "type": "word"
+    "type": "word",
+    "pic": "👞"
   },
   {
     "question": "kratke hlače",
     "answer": "shorts",
-    "type": "word"
+    "type": "word",
+    "pic": "🩳"
   },
   {
     "question": "krilo",
     "answer": "skirt",
-    "type": "word"
+    "type": "word",
+    "pic": "👗"
   },
   {
     "question": "oblačila za spanje",

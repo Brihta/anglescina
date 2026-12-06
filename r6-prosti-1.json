@@ -2,7 +2,8 @@
   {
     "question": "harmonika",
     "answer": "accordion",
-    "type": "word"
+    "type": "word",
+    "pic": "🪗"
   },
   {
     "question": "aerobika",
@@ -27,17 +28,20 @@
   {
     "question": "žoga",
     "answer": "ball",
-    "type": "word"
+    "type": "word",
+    "pic": "⚽"
   },
   {
     "question": "balet",
     "answer": "ballet",
-    "type": "word"
+    "type": "word",
+    "pic": "🩰"
   },
   {
     "question": "košarka / košarkarska žoga",
     "answer": "basketball",
-    "type": "word"
+    "type": "word",
+    "pic": "🏀"
   },
   {
     "question": "zgoščenke",
@@ -77,7 +81,8 @@
   {
     "question": "plesati",
     "answer": "dance",
-    "type": "word"
+    "type": "word",
+    "pic": "💃"
   },
   {
     "question": "plesni tečaj",
@@ -122,7 +127,8 @@
   {
     "question": "film",
     "answer": "film",
-    "type": "word"
+    "type": "word",
+    "pic": "🎬"
   },
   {
     "question": "spuščati zmaja",
@@ -147,12 +153,14 @@
   {
     "question": "igra",
     "answer": "game",
-    "type": "word"
+    "type": "word",
+    "pic": "🎮"
   },
   {
     "question": "igralna konzola",
     "answer": "games console",
-    "type": "phrase"
+    "type": "phrase",
+    "pic": "🎮"
   },
   {
     "question": "iti kolesarit",

@@ -2,7 +2,8 @@
   {
     "question": "ladja",
     "answer": "boat",
-    "type": "word"
+    "type": "word",
+    "pic": "🚤"
   },
   {
     "question": "motorni čoln",
@@ -22,12 +23,14 @@
   {
     "question": "kolo",
     "answer": "bicycle",
-    "type": "word"
+    "type": "word",
+    "pic": "🚲"
   },
   {
     "question": "smuči",
     "answer": "skis",
-    "type": "word"
+    "type": "word",
+    "pic": "🎿"
   },
   {
     "question": "Kje lahko igramo tenis?",
@@ -37,12 +40,14 @@
   {
     "question": "kino",
     "answer": "cinema",
-    "type": "word"
+    "type": "word",
+    "pic": "🎦"
   },
   {
     "question": "gledališče",
     "answer": "theatre",
-    "type": "word"
+    "type": "word",
+    "pic": "🎭"
   },
   {
     "question": "predstava",

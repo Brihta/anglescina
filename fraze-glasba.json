@@ -2,7 +2,8 @@
   {
     "question": "glasba",
     "answer": "music",
-    "type": "word"
+    "type": "word",
+    "pic": "🎵"
   },
   {
     "question": "Kakšna glasba ti je všeč?",
@@ -22,22 +23,26 @@
   {
     "question": "violina",
     "answer": "violin",
-    "type": "word"
+    "type": "word",
+    "pic": "🎻"
   },
   {
     "question": "električna kitara",
     "answer": "electric guitar",
-    "type": "phrase"
+    "type": "phrase",
+    "pic": "🎸"
   },
   {
     "question": "klavir",
     "answer": "piano",
-    "type": "word"
+    "type": "word",
+    "pic": "🎹"
   },
   {
     "question": "klaviatura",
     "answer": "keyboard",
-    "type": "word"
+    "type": "word",
+    "pic": "🎹"
   },
   {
     "question": "klarinet",
@@ -47,12 +52,14 @@
   {
     "question": "trobenta",
     "answer": "trumpet",
-    "type": "word"
+    "type": "word",
+    "pic": "🎺"
   },
   {
     "question": "saksofon",
     "answer": "saxophone",
-    "type": "word"
+    "type": "word",
+    "pic": "🎷"
   },
   {
     "question": "tolkala",

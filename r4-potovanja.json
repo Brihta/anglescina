@@ -2,17 +2,20 @@
   {
     "question": "sidro",
     "answer": "anchor",
-    "type": "word"
+    "type": "word",
+    "pic": "⚓"
   },
   {
     "question": "čoln / ladja",
     "answer": "boat",
-    "type": "word"
+    "type": "word",
+    "pic": "🚤"
   },
   {
     "question": "(Velika) Britanija",
     "answer": "Britain",
-    "type": "word"
+    "type": "word",
+    "pic": "🇬🇧"
   },
   {
     "question": "kapitan",
@@ -22,7 +25,8 @@
   {
     "question": "zemljevid",
     "answer": "map",
-    "type": "word"
+    "type": "word",
+    "pic": "🗺️"
   },
   {
     "question": "jadra",
@@ -32,12 +36,14 @@
   {
     "question": "Slovenija",
     "answer": "Slovenia",
-    "type": "word"
+    "type": "word",
+    "pic": "🇸🇮"
   },
   {
     "question": "zaklad / dragocena najdba",
     "answer": "treasure",
-    "type": "word"
+    "type": "word",
+    "pic": "💰"
   },
   {
     "question": "na krovu",
@@ -72,7 +78,8 @@
   {
     "question": "zastava",
     "answer": "flag",
-    "type": "word"
+    "type": "word",
+    "pic": "🚩"
   },
   {
     "question": "Dobrodošli na krovu!",
@@ -112,7 +119,8 @@
   {
     "question": "raketa",
     "answer": "rocket",
-    "type": "word"
+    "type": "word",
+    "pic": "🚀"
   },
   {
     "question": "jadrati",
@@ -127,12 +135,14 @@
   {
     "question": "morje",
     "answer": "sea",
-    "type": "word"
+    "type": "word",
+    "pic": "🌊"
   },
   {
     "question": "ladja",
     "answer": "ship",
-    "type": "word"
+    "type": "word",
+    "pic": "🚢"
   },
   {
     "question": "piratska / gusarska ladja",
@@ -142,22 +152,26 @@
   {
     "question": "letalo",
     "answer": "aeroplane / plane / an aeroplane",
-    "type": "word"
+    "type": "word",
+    "pic": "✈️"
   },
   {
     "question": "kolo",
     "answer": "bike",
-    "type": "word"
+    "type": "word",
+    "pic": "🚲"
   },
   {
     "question": "avto / avtomobil",
     "answer": "car",
-    "type": "word"
+    "type": "word",
+    "pic": "🚗"
   },
   {
     "question": "vlak",
     "answer": "train",
-    "type": "word"
+    "type": "word",
+    "pic": "🚆"
   },
   {
     "question": "jambor",
@@ -177,7 +191,8 @@
   {
     "question": "sani",
     "answer": "sleigh",
-    "type": "word"
+    "type": "word",
+    "pic": "🛷"
   },
   {
     "question": "enovprežne odprte sani",

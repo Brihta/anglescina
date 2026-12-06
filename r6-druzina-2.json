@@ -2,7 +2,8 @@
   {
     "question": "moški",
     "answer": "man",
-    "type": "word"
+    "type": "word",
+    "pic": "👨"
   },
   {
     "question": "moški (množina)",
@@ -37,7 +38,8 @@
   {
     "question": "kraljica",
     "answer": "queen",
-    "type": "word"
+    "type": "word",
+    "pic": "👸"
   },
   {
     "question": "gospod",
@@ -107,7 +109,8 @@
   {
     "question": "ženska",
     "answer": "woman",
-    "type": "word"
+    "type": "word",
+    "pic": "👩"
   },
   {
     "question": "ženske",

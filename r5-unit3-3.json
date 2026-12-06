@@ -2,7 +2,8 @@
   {
     "question": "Plavati",
     "answer": "To swim",
-    "type": "phrase"
+    "type": "phrase",
+    "pic": "🏊"
   },
   {
     "question": "Vzeti",
@@ -72,12 +73,14 @@
   {
     "question": "Peti",
     "answer": "To sing",
-    "type": "phrase"
+    "type": "phrase",
+    "pic": "🎤"
   },
   {
     "question": "Prestrašen",
     "answer": "Afraid",
-    "type": "word"
+    "type": "word",
+    "pic": "😨"
   },
   {
     "question": "Topel",
@@ -92,12 +95,14 @@
   {
     "question": "Orel",
     "answer": "Eagle",
-    "type": "word"
+    "type": "word",
+    "pic": "🦅"
   },
   {
     "question": "Morska zvezda",
     "answer": "Starfish",
-    "type": "word"
+    "type": "word",
+    "pic": "⭐"
   },
   {
     "question": "Lemur",

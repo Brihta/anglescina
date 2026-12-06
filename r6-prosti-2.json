@@ -47,12 +47,14 @@
   {
     "question": "kitara",
     "answer": "guitar",
-    "type": "word"
+    "type": "word",
+    "pic": "🎸"
   },
   {
     "question": "gimnastika",
     "answer": "gymnastics",
-    "type": "word"
+    "type": "word",
+    "pic": "🤸"
   },
   {
     "question": "imeti ure karateja",
@@ -62,7 +64,8 @@
   {
     "question": "konjiček / hobi",
     "answer": "hobby",
-    "type": "word"
+    "type": "word",
+    "pic": "🎨"
   },
   {
     "question": "ne znam peti / znam pa igrati klavir",
@@ -72,17 +75,20 @@
   {
     "question": "drsati",
     "answer": "ice skate / skate",
-    "type": "phrase"
+    "type": "phrase",
+    "pic": "⛸️"
   },
   {
     "question": "sestavljanka",
     "answer": "jigsaw",
-    "type": "word"
+    "type": "word",
+    "pic": "🧩"
   },
   {
     "question": "judo",
     "answer": "judo",
-    "type": "word"
+    "type": "word",
+    "pic": "🥋"
   },
   {
     "question": "žonglirati",
@@ -97,12 +103,14 @@
   {
     "question": "karate",
     "answer": "karate",
-    "type": "word"
+    "type": "word",
+    "pic": "🥋"
   },
   {
     "question": "papirnati zmaj",
     "answer": "kite",
-    "type": "word"
+    "type": "word",
+    "pic": "🪁"
   },
   {
     "question": "glasbena skrinjica",
@@ -112,7 +120,8 @@
   {
     "question": "narodna lutka",
     "answer": "national doll",
-    "type": "phrase"
+    "type": "phrase",
+    "pic": "🪆"
   },
   {
     "question": "komplet kart",
@@ -127,7 +136,8 @@
   {
     "question": "zabava",
     "answer": "party",
-    "type": "word"
+    "type": "word",
+    "pic": "🎉"
   },
   {
     "question": "fotografski krožek",
@@ -137,7 +147,8 @@
   {
     "question": "klavir",
     "answer": "piano",
-    "type": "word"
+    "type": "word",
+    "pic": "🎹"
   },
   {
     "question": "ure klavirja",
@@ -162,6 +173,7 @@
   {
     "question": "igrati šah",
     "answer": "play chess",
-    "type": "phrase"
+    "type": "phrase",
+    "pic": "♟️"
   }
 ]

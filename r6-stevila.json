@@ -2,7 +2,8 @@
   {
     "question": "sto",
     "answer": "a hundred / one hundred",
-    "type": "phrase"
+    "type": "phrase",
+    "pic": "💯"
   },
   {
     "question": "par",
@@ -12,7 +13,8 @@
   {
     "question": "osem",
     "answer": "eight",
-    "type": "word"
+    "type": "word",
+    "pic": "8️⃣"
   },
   {
     "question": "osemnajst",
@@ -42,7 +44,8 @@
   {
     "question": "pet",
     "answer": "five",
-    "type": "word"
+    "type": "word",
+    "pic": "5️⃣"
   },
   {
     "question": "štirideset",
@@ -52,7 +55,8 @@
   {
     "question": "štiri",
     "answer": "four",
-    "type": "word"
+    "type": "word",
+    "pic": "4️⃣"
   },
   {
     "question": "štirinajst",
@@ -77,7 +81,8 @@
   {
     "question": "devet",
     "answer": "nine",
-    "type": "word"
+    "type": "word",
+    "pic": "9️⃣"
   },
   {
     "question": "devetnajst",
@@ -92,12 +97,14 @@
   {
     "question": "ena",
     "answer": "one",
-    "type": "word"
+    "type": "word",
+    "pic": "1️⃣"
   },
   {
     "question": "sedem",
     "answer": "seven",
-    "type": "word"
+    "type": "word",
+    "pic": "7️⃣"
   },
   {
     "question": "sedemnajst",
@@ -112,7 +119,8 @@
   {
     "question": "šest",
     "answer": "six",
-    "type": "word"
+    "type": "word",
+    "pic": "6️⃣"
   },
   {
     "question": "šestnajst",
@@ -127,7 +135,8 @@
   {
     "question": "deset",
     "answer": "ten",
-    "type": "word"
+    "type": "word",
+    "pic": "🔟"
   },
   {
     "question": "trinajst",
@@ -147,7 +156,8 @@
   {
     "question": "tri",
     "answer": "three",
-    "type": "word"
+    "type": "word",
+    "pic": "3️⃣"
   },
   {
     "question": "dvanajst",
@@ -167,6 +177,7 @@
   {
     "question": "dva",
     "answer": "two",
-    "type": "word"
+    "type": "word",
+    "pic": "2️⃣"
   }
 ]

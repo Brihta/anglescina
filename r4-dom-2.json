@@ -2,7 +2,8 @@
   {
     "question": "štedilnik",
     "answer": "cooker",
-    "type": "word"
+    "type": "word",
+    "pic": "🍳"
   },
   {
     "question": "omara / omarica / kredenca",
@@ -22,17 +23,20 @@
   {
     "question": "hladilnik",
     "answer": "fridge",
-    "type": "word"
+    "type": "word",
+    "pic": "🧊"
   },
   {
     "question": "svetilka / luč",
     "answer": "lamp",
-    "type": "word"
+    "type": "word",
+    "pic": "💡"
   },
   {
     "question": "rastlina / cvetlični lonček",
     "answer": "plant",
-    "type": "word"
+    "type": "word",
+    "pic": "🪴"
   },
   {
     "question": "polica",
@@ -42,7 +46,8 @@
   {
     "question": "kavč / zofa",
     "answer": "sofa",
-    "type": "word"
+    "type": "word",
+    "pic": "🛋️"
   },
   {
     "question": "miza",
@@ -67,17 +72,20 @@
   {
     "question": "pralni stroj",
     "answer": "washing machine",
-    "type": "phrase"
+    "type": "phrase",
+    "pic": "🧺"
   },
   {
     "question": "skedenj / hlev",
     "answer": "barn",
-    "type": "word"
+    "type": "word",
+    "pic": "🛖"
   },
   {
     "question": "koča / hišica / podeželska hiša",
     "answer": "cottage",
-    "type": "word"
+    "type": "word",
+    "pic": "🏡"
   },
   {
     "question": "kmečka hiša / kmetija",
@@ -87,12 +95,14 @@
   {
     "question": "iglu",
     "answer": "igloo",
-    "type": "word"
+    "type": "word",
+    "pic": "🛖"
   },
   {
     "question": "šotor",
     "answer": "tent",
-    "type": "word"
+    "type": "word",
+    "pic": "⛺"
   },
   {
     "question": "za",
@@ -167,11 +177,13 @@
   {
     "question": "ogledalo / zrcalo",
     "answer": "mirror",
-    "type": "word"
+    "type": "word",
+    "pic": "🪞"
   },
   {
     "question": "slika",
     "answer": "picture",
-    "type": "word"
+    "type": "word",
+    "pic": "🖼️"
   }
 ]

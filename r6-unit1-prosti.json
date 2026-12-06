@@ -2,7 +2,8 @@
   {
     "question": "zdrav",
     "answer": "healthy",
-    "type": "word"
+    "type": "word",
+    "pic": "🍏"
   },
   {
     "question": "iti zgodaj spat",
@@ -107,7 +108,8 @@
   {
     "question": "gledati televizijo",
     "answer": "watch TV",
-    "type": "phrase"
+    "type": "phrase",
+    "pic": "📺"
   },
   {
     "question": "ne delati ničesar",

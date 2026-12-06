@@ -7,7 +7,8 @@
   {
     "question": "pek",
     "answer": "baker",
-    "type": "word"
+    "type": "word",
+    "pic": "🥖"
   },
   {
     "question": "hišnik / oskrbnik",
@@ -22,7 +23,8 @@
   {
     "question": "kuhar / kuhati",
     "answer": "cook",
-    "type": "word"
+    "type": "word",
+    "pic": "🍳"
   },
   {
     "question": "kriminalec",
@@ -32,17 +34,20 @@
   {
     "question": "zdravnik",
     "answer": "doctor",
-    "type": "word"
+    "type": "word",
+    "pic": "🩺"
   },
   {
     "question": "gasilec",
     "answer": "firefighter",
-    "type": "word"
+    "type": "word",
+    "pic": "🚒"
   },
   {
     "question": "vrtnar",
     "answer": "gardener",
-    "type": "word"
+    "type": "word",
+    "pic": "🌻"
   },
   {
     "question": "frizer",
@@ -57,7 +62,8 @@
   {
     "question": "policist",
     "answer": "police officer",
-    "type": "phrase"
+    "type": "phrase",
+    "pic": "👮"
   },
   {
     "question": "tajnica",
@@ -77,7 +83,8 @@
   {
     "question": "tat",
     "answer": "thief",
-    "type": "word"
+    "type": "word",
+    "pic": "🦹"
   },
   {
     "question": "tatovi",
@@ -92,12 +99,14 @@
   {
     "question": "veterinar",
     "answer": "veterinarian",
-    "type": "word"
+    "type": "word",
+    "pic": "🩺"
   },
   {
     "question": "natakar",
     "answer": "waiter",
-    "type": "word"
+    "type": "word",
+    "pic": "🍽️"
   },
   {
     "question": "Kaj si po poklicu?",

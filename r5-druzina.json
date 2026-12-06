@@ -32,17 +32,20 @@
   {
     "question": "dekle / deklica",
     "answer": "girl",
-    "type": "word"
+    "type": "word",
+    "pic": "👧"
   },
   {
     "question": "dedek / ded",
     "answer": "granddad",
-    "type": "word"
+    "type": "word",
+    "pic": "👴"
   },
   {
     "question": "babica / stara mama",
     "answer": "granny",
-    "type": "word"
+    "type": "word",
+    "pic": "👵"
   },
   {
     "question": "gost / gostja / povabljenec",
@@ -97,7 +100,8 @@
   {
     "question": "človek / mož / moški",
     "answer": "man",
-    "type": "word"
+    "type": "word",
+    "pic": "👨"
   },
   {
     "question": "poročen",

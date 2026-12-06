@@ -2,12 +2,14 @@
   {
     "question": "pižama",
     "answer": "pyjamas",
-    "type": "word"
+    "type": "word",
+    "pic": "🩱"
   },
   {
     "question": "sandali",
     "answer": "sandals",
-    "type": "word"
+    "type": "word",
+    "pic": "👡"
   },
   {
     "question": "oblekla se je",
@@ -17,52 +19,62 @@
   {
     "question": "srajca",
     "answer": "shirt",
-    "type": "word"
+    "type": "word",
+    "pic": "👔"
   },
   {
     "question": "čevlji",
     "answer": "shoes",
-    "type": "word"
+    "type": "word",
+    "pic": "👞"
   },
   {
     "question": "kratke hlače",
     "answer": "shorts",
-    "type": "word"
+    "type": "word",
+    "pic": "🩳"
   },
   {
     "question": "krilo",
     "answer": "skirt",
-    "type": "word"
+    "type": "word",
+    "pic": "👗"
   },
   {
     "question": "copati",
     "answer": "slippers",
-    "type": "word"
+    "type": "word",
+    "pic": "🥿"
   },
   {
     "question": "nogavice",
     "answer": "socks",
-    "type": "word"
+    "type": "word",
+    "pic": "🧦"
   },
   {
     "question": "sončna očala",
     "answer": "sunglasses",
-    "type": "word"
+    "type": "word",
+    "pic": "🕶️"
   },
   {
     "question": "kopalke",
     "answer": "swimming costume / swimsuit",
-    "type": "phrase"
+    "type": "phrase",
+    "pic": "🩱"
   },
   {
     "question": "majica s kratkimi rokavi",
     "answer": "T-shirt",
-    "type": "word"
+    "type": "word",
+    "pic": "👕"
   },
   {
     "question": "kravata",
     "answer": "tie",
-    "type": "word"
+    "type": "word",
+    "pic": "👔"
   },
   {
     "question": "hlačne nogavice",
@@ -72,7 +84,8 @@
   {
     "question": "superge",
     "answer": "trainers",
-    "type": "word"
+    "type": "word",
+    "pic": "👟"
   },
   {
     "question": "kopalne hlačke",
@@ -92,7 +105,8 @@
   {
     "question": "denarnica",
     "answer": "wallet",
-    "type": "word"
+    "type": "word",
+    "pic": "👛"
   },
   {
     "question": "ročna ura",

@@ -2,32 +2,38 @@
   {
     "question": "rdeča",
     "answer": "red",
-    "type": "word"
+    "type": "word",
+    "pic": "🔴"
   },
   {
     "question": "oranžna",
     "answer": "orange",
-    "type": "word"
+    "type": "word",
+    "pic": "🟠"
   },
   {
     "question": "rumena",
     "answer": "yellow",
-    "type": "word"
+    "type": "word",
+    "pic": "🟡"
   },
   {
     "question": "zelena",
     "answer": "green",
-    "type": "word"
+    "type": "word",
+    "pic": "🟢"
   },
   {
     "question": "modra",
     "answer": "blue",
-    "type": "word"
+    "type": "word",
+    "pic": "🔵"
   },
   {
     "question": "vijolična",
     "answer": "purple",
-    "type": "word"
+    "type": "word",
+    "pic": "🟣"
   },
   {
     "question": "roza",
@@ -37,7 +43,8 @@
   {
     "question": "rjava",
     "answer": "brown",
-    "type": "word"
+    "type": "word",
+    "pic": "🟤"
   },
   {
     "question": "siva",
@@ -47,17 +54,20 @@
   {
     "question": "bela",
     "answer": "white",
-    "type": "word"
+    "type": "word",
+    "pic": "⚪"
   },
   {
     "question": "črna",
     "answer": "black",
-    "type": "word"
+    "type": "word",
+    "pic": "⚫"
   },
   {
     "question": "barva",
     "answer": "colour",
-    "type": "word"
+    "type": "word",
+    "pic": "🎨"
   },
   {
     "question": "najljubša barva",
@@ -67,7 +77,8 @@
   {
     "question": "kvadrat",
     "answer": "square",
-    "type": "word"
+    "type": "word",
+    "pic": "🟥"
   },
   {
     "question": "pravokotnik",
@@ -77,12 +88,14 @@
   {
     "question": "trikotnik",
     "answer": "triangle",
-    "type": "word"
+    "type": "word",
+    "pic": "🔺"
   },
   {
     "question": "krog",
     "answer": "circle",
-    "type": "word"
+    "type": "word",
+    "pic": "⭕"
   },
   {
     "question": "oval / elipsa",
@@ -92,16 +105,19 @@
   {
     "question": "srce",
     "answer": "heart",
-    "type": "word"
+    "type": "word",
+    "pic": "❤️"
   },
   {
     "question": "zvezda",
     "answer": "star",
-    "type": "word"
+    "type": "word",
+    "pic": "⭐"
   },
   {
     "question": "romb",
     "answer": "diamond",
-    "type": "word"
+    "type": "word",
+    "pic": "🔷"
   }
 ]

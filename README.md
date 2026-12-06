@@ -4,7 +4,7 @@ Vadnica angleških besed za učence od 1. do 9. razreda. Domov → razred → te
 
 | Način | Kaj dela |
 |---|---|
-| 🃏 Kartice | obrni, poslušaj, »Znam« / »Še vadim« |
+| 🃏 Kartice | runde po 10 kartic, obrni, poslušaj, »Znam« / »Še vadim«; na koncu »Še 10« ali »Preveri v kvizu« |
 | 🎯 Kviz | izberi pravi prevod (SLO → EN ali EN → SLO) |
 | 👂 Poslušaj | sliši angleško besedo (britanski glas) in izbere zapis |
 | ✍️ Črkuj | napiše angleško besedo; namig doda naslednjo črko |
@@ -77,6 +77,13 @@ It is snowing. = Sneži.
 - Razredi 1. do 9. (datoteke `r13-*`, `r4-*`, `r5-*`, `r6-*`, `r79-*`, `fraze-*`) so iz seznamov kolega
   G. Š. (december 2026), razvrščeni po temah; velike teme so razdeljene na dele do 40 besed.
 - Besede, zveze in povedi aplikacija loči sama (pika, klicaj ali vprašaj na koncu pomeni poved).
+
+**Slike pri besedah (od 6. 12. 2026, Nino: za mlajše, ki še slabo berejo):** `besede/slike.txt` je en slovar
+`angleško = emoji` za vse nabore (~600 besed, ~2000 kartic ima sliko). Ujema se cela beseda (velike črke, `a/an/the/to`
+in oblike `a / b` niso pomembne; povedi nimajo slike). Besede z več pomeni dobijo izjemo
+`angleško = začetek slovenskega = emoji` (prazno = brez slike, npr. `square = trg =`). Samo besede, ki jih slika
+nedvoumno pokaže; ljudi in poklicev ne rišemo z osebami (🩺 za zdravnika). Slika je na obeh straneh kartice in
+na koncu runde. Teh emojijev NI v pisavi `brihta-emoji.woff2` (bila bi 2 MB): nariše jih sistemska pisava.
 
 Nato:
 

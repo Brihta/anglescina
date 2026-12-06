@@ -32,12 +32,14 @@
   {
     "question": "ogledalo",
     "answer": "mirror",
-    "type": "word"
+    "type": "word",
+    "pic": "🪞"
   },
   {
     "question": "blazina",
     "answer": "pillow",
-    "type": "word"
+    "type": "word",
+    "pic": "🛌"
   },
   {
     "question": "klešče",
@@ -52,7 +54,8 @@
   {
     "question": "streha",
     "answer": "roof",
-    "type": "word"
+    "type": "word",
+    "pic": "🏠"
   },
   {
     "question": "sostanovalec",
@@ -72,22 +75,26 @@
   {
     "question": "prha",
     "answer": "shower",
-    "type": "word"
+    "type": "word",
+    "pic": "🚿"
   },
   {
     "question": "umivalnik / korito",
     "answer": "sink",
-    "type": "word"
+    "type": "word",
+    "pic": "🚰"
   },
   {
     "question": "kavč",
     "answer": "sofa",
-    "type": "word"
+    "type": "word",
+    "pic": "🛋️"
   },
   {
     "question": "stopnice",
     "answer": "stairs",
-    "type": "word"
+    "type": "word",
+    "pic": "🪜"
   },
   {
     "question": "miza",
@@ -97,17 +104,20 @@
   {
     "question": "stranišče",
     "answer": "toilet",
-    "type": "word"
+    "type": "word",
+    "pic": "🚽"
   },
   {
     "question": "brisača",
     "answer": "towel",
-    "type": "word"
+    "type": "word",
+    "pic": "🧻"
   },
   {
     "question": "hiška na drevesu",
     "answer": "tree house",
-    "type": "phrase"
+    "type": "phrase",
+    "pic": "🌳"
   },
   {
     "question": "zgoraj",
@@ -132,7 +142,8 @@
   {
     "question": "okno",
     "answer": "window",
-    "type": "word"
+    "type": "word",
+    "pic": "🪟"
   },
   {
     "question": "okenska polica",
@@ -142,7 +153,8 @@
   {
     "question": "les",
     "answer": "wood",
-    "type": "word"
+    "type": "word",
+    "pic": "🪵"
   },
   {
     "question": "lesen",

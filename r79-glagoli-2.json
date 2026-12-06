@@ -37,7 +37,8 @@
   {
     "question": "ljubiti / imeti rad",
     "answer": "love",
-    "type": "word"
+    "type": "word",
+    "pic": "❤️"
   },
   {
     "question": "srečati",
@@ -87,7 +88,8 @@
   {
     "question": "zvoniti / prstan",
     "answer": "ring",
-    "type": "word"
+    "type": "word",
+    "pic": "🔔"
   },
   {
     "question": "rjoveti",
@@ -137,7 +139,8 @@
   {
     "question": "plavati",
     "answer": "swim",
-    "type": "word"
+    "type": "word",
+    "pic": "🏊"
   },
   {
     "question": "zdraviti / poslastica",

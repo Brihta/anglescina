@@ -2,7 +2,8 @@
   {
     "question": "knjiga",
     "answer": "book",
-    "type": "word"
+    "type": "word",
+    "pic": "📕"
   },
   {
     "question": "Kakšne knjige rad bereš?",
@@ -37,7 +38,8 @@
   {
     "question": "smešen",
     "answer": "funny",
-    "type": "word"
+    "type": "word",
+    "pic": "😂"
   },
   {
     "question": "res dolgočasen",
@@ -72,7 +74,8 @@
   {
     "question": "film",
     "answer": "film",
-    "type": "word"
+    "type": "word",
+    "pic": "🎬"
   },
   {
     "question": "Si že videl novi film?",

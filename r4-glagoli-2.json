@@ -62,7 +62,8 @@
   {
     "question": "mahati / pomahati",
     "answer": "wave",
-    "type": "word"
+    "type": "word",
+    "pic": "👋"
   },
   {
     "question": "spraševati se / premišljevati / razmišljati",
@@ -112,7 +113,8 @@
   {
     "question": "plavati",
     "answer": "swim",
-    "type": "word"
+    "type": "word",
+    "pic": "🏊"
   },
   {
     "question": "hoditi / iti peš / sprehajati se",

@@ -2,7 +2,8 @@
   {
     "question": "trg / tržnica",
     "answer": "market",
-    "type": "word"
+    "type": "word",
+    "pic": "🛒"
   },
   {
     "question": "Grem / Odhajam na tržnico.",
@@ -22,12 +23,14 @@
   {
     "question": "policija",
     "answer": "police",
-    "type": "word"
+    "type": "word",
+    "pic": "👮"
   },
   {
     "question": "grad",
     "answer": "castle",
-    "type": "word"
+    "type": "word",
+    "pic": "🏰"
   },
   {
     "question": "kraj / mesto",
@@ -52,6 +55,7 @@
   {
     "question": "mesto",
     "answer": "town",
-    "type": "word"
+    "type": "word",
+    "pic": "🏘️"
   }
 ]

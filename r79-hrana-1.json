@@ -2,17 +2,20 @@
   {
     "question": "jabolko",
     "answer": "apple",
-    "type": "word"
+    "type": "word",
+    "pic": "🍎"
   },
   {
     "question": "jablana",
     "answer": "apple tree",
-    "type": "phrase"
+    "type": "phrase",
+    "pic": "🌳"
   },
   {
     "question": "slanina",
     "answer": "bacon",
-    "type": "word"
+    "type": "word",
+    "pic": "🥓"
   },
   {
     "question": "peči",
@@ -22,17 +25,20 @@
   {
     "question": "banana",
     "answer": "banana",
-    "type": "word"
+    "type": "word",
+    "pic": "🍌"
   },
   {
     "question": "fižol",
     "answer": "beans",
-    "type": "word"
+    "type": "word",
+    "pic": "🫘"
   },
   {
     "question": "pivo",
     "answer": "beer",
-    "type": "word"
+    "type": "word",
+    "pic": "🍺"
   },
   {
     "question": "jagodičevje",
@@ -42,87 +48,104 @@
   {
     "question": "piškoti",
     "answer": "biscuits / cookies",
-    "type": "word"
+    "type": "word",
+    "pic": "🍪"
   },
   {
     "question": "borovnica",
     "answer": "blueberry",
-    "type": "word"
+    "type": "word",
+    "pic": "🫐"
   },
   {
     "question": "kruh",
     "answer": "bread",
-    "type": "word"
+    "type": "word",
+    "pic": "🍞"
   },
   {
     "question": "zajtrk",
     "answer": "breakfast",
-    "type": "word"
+    "type": "word",
+    "pic": "🍳"
   },
   {
     "question": "maslo",
     "answer": "butter",
-    "type": "word"
+    "type": "word",
+    "pic": "🧈"
   },
   {
     "question": "zelje",
     "answer": "cabbage",
-    "type": "word"
+    "type": "word",
+    "pic": "🥬"
   },
   {
     "question": "torta",
     "answer": "cake",
-    "type": "word"
+    "type": "word",
+    "pic": "🎂"
   },
   {
     "question": "korenček",
     "answer": "carrot",
-    "type": "word"
+    "type": "word",
+    "pic": "🥕"
   },
   {
     "question": "kosmiči",
     "answer": "cereal",
-    "type": "word"
+    "type": "word",
+    "pic": "🥣"
   },
   {
     "question": "sir",
     "answer": "cheese",
-    "type": "word"
+    "type": "word",
+    "pic": "🧀"
   },
   {
     "question": "češnja",
     "answer": "cherry",
-    "type": "word"
+    "type": "word",
+    "pic": "🍒"
   },
   {
     "question": "piščanec",
     "answer": "chicken",
-    "type": "word"
+    "type": "word",
+    "pic": "🐔"
   },
   {
     "question": "čips / žetoni",
     "answer": "chips",
-    "type": "word"
+    "type": "word",
+    "pic": "🍟"
   },
   {
     "question": "čokolada",
     "answer": "chocolate",
-    "type": "word"
+    "type": "word",
+    "pic": "🍫"
   },
   {
     "question": "kakav",
     "answer": "cocoa",
-    "type": "word"
+    "type": "word",
+    "pic": "☕"
   },
   {
     "question": "kava",
     "answer": "coffee",
-    "type": "word"
+    "type": "word",
+    "pic": "☕"
   },
   {
     "question": "kokakola",
     "answer": "coke",
-    "type": "word"
+    "type": "word",
+    "pic": "🥤"
   },
   {
     "question": "smetana",
@@ -132,7 +155,8 @@
   {
     "question": "kumara",
     "answer": "cucumber",
-    "type": "word"
+    "type": "word",
+    "pic": "🥒"
   },
   {
     "question": "kuhinje",
@@ -142,7 +166,8 @@
   {
     "question": "skodelica",
     "answer": "cup",
-    "type": "word"
+    "type": "word",
+    "pic": "☕"
   },
   {
     "question": "mlečni izdelki",
@@ -152,12 +177,14 @@
   {
     "question": "sladica",
     "answer": "dessert",
-    "type": "word"
+    "type": "word",
+    "pic": "🍨"
   },
   {
     "question": "večerja",
     "answer": "dinner / supper",
-    "type": "word"
+    "type": "word",
+    "pic": "🍽️"
   },
   {
     "question": "jedi / posoda",
@@ -172,7 +199,8 @@
   {
     "question": "jajce",
     "answer": "egg",
-    "type": "word"
+    "type": "word",
+    "pic": "🥚"
   },
   {
     "question": "okus",

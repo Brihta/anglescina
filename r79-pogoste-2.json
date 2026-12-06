@@ -117,7 +117,8 @@
   {
     "question": "zastava",
     "answer": "flag",
-    "type": "word"
+    "type": "word",
+    "pic": "🚩"
   },
   {
     "question": "zaradi mene",
@@ -132,7 +133,8 @@
   {
     "question": "darilo",
     "answer": "gift",
-    "type": "word"
+    "type": "word",
+    "pic": "🎁"
   },
   {
     "question": "daj mi kovanec",

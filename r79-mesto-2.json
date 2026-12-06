@@ -7,7 +7,8 @@
   {
     "question": "muzej",
     "answer": "museum",
-    "type": "word"
+    "type": "word",
+    "pic": "🏛️"
   },
   {
     "question": "operna hiša",
@@ -32,17 +33,20 @@
   {
     "question": "policijski avto",
     "answer": "police car",
-    "type": "phrase"
+    "type": "phrase",
+    "pic": "🚓"
   },
   {
     "question": "pošta",
     "answer": "post office",
-    "type": "phrase"
+    "type": "phrase",
+    "pic": "🏤"
   },
   {
     "question": "razglednica",
     "answer": "postcard",
-    "type": "word"
+    "type": "word",
+    "pic": "💌"
   },
   {
     "question": "recepcija",
@@ -52,17 +56,20 @@
   {
     "question": "cesta",
     "answer": "road",
-    "type": "word"
+    "type": "word",
+    "pic": "🛣️"
   },
   {
     "question": "trgovina",
     "answer": "shop",
-    "type": "word"
+    "type": "word",
+    "pic": "🏪"
   },
   {
     "question": "nebotičnik",
     "answer": "skyscraper",
-    "type": "word"
+    "type": "word",
+    "pic": "🏙️"
   },
   {
     "question": "trg / kvadrat",
@@ -77,7 +84,8 @@
   {
     "question": "supermarket",
     "answer": "supermarket",
-    "type": "word"
+    "type": "word",
+    "pic": "🛒"
   },
   {
     "question": "tempelj",
@@ -87,7 +95,8 @@
   {
     "question": "stolp",
     "answer": "tower",
-    "type": "word"
+    "type": "word",
+    "pic": "🗼"
   },
   {
     "question": "ura na stolpu",
@@ -102,16 +111,19 @@
   {
     "question": "semafor",
     "answer": "traffic lights",
-    "type": "phrase"
+    "type": "phrase",
+    "pic": "🚦"
   },
   {
     "question": "predor",
     "answer": "tunnel",
-    "type": "word"
+    "type": "word",
+    "pic": "🚇"
   },
   {
     "question": "vas",
     "answer": "village",
-    "type": "word"
+    "type": "word",
+    "pic": "🏘️"
   }
 ]

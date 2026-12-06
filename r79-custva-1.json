@@ -2,7 +2,8 @@
   {
     "question": "prestrašen / boječ",
     "answer": "afraid",
-    "type": "word"
+    "type": "word",
+    "pic": "😨"
   },
   {
     "question": "živ / pri življenju",
@@ -17,7 +18,8 @@
   {
     "question": "jezen",
     "answer": "angry",
-    "type": "word"
+    "type": "word",
+    "pic": "😠"
   },
   {
     "question": "grozen",
@@ -37,12 +39,14 @@
   {
     "question": "zdolgočasen",
     "answer": "bored",
-    "type": "word"
+    "type": "word",
+    "pic": "🥱"
   },
   {
     "question": "dolgočasen",
     "answer": "boring",
-    "type": "word"
+    "type": "word",
+    "pic": "🥱"
   },
   {
     "question": "pogumen",
@@ -67,7 +71,8 @@
   {
     "question": "mrzel",
     "answer": "cold",
-    "type": "word"
+    "type": "word",
+    "pic": "🥶"
   },
   {
     "question": "ogromen / orjaški",
@@ -82,7 +87,8 @@
   {
     "question": "nor",
     "answer": "crazy",
-    "type": "word"
+    "type": "word",
+    "pic": "🤪"
   },
   {
     "question": "krut",
@@ -117,7 +123,8 @@
   {
     "question": "okusen",
     "answer": "delicious",
-    "type": "word"
+    "type": "word",
+    "pic": "😋"
   },
   {
     "question": "obupan",

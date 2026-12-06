@@ -2,126 +2,151 @@
   {
     "question": "hrana",
     "answer": "food",
-    "type": "word"
+    "type": "word",
+    "pic": "🍽️"
   },
   {
     "question": "banana",
     "answer": "banana",
-    "type": "word"
+    "type": "word",
+    "pic": "🍌"
   },
   {
     "question": "jabolko",
     "answer": "apple",
-    "type": "word"
+    "type": "word",
+    "pic": "🍎"
   },
   {
     "question": "pomaranča",
     "answer": "orange (fruit)",
-    "type": "phrase"
+    "type": "phrase",
+    "pic": "🍊"
   },
   {
     "question": "hruška",
     "answer": "pear",
-    "type": "word"
+    "type": "word",
+    "pic": "🍐"
   },
   {
     "question": "paradižnik",
     "answer": "tomato",
-    "type": "word"
+    "type": "word",
+    "pic": "🍅"
   },
   {
     "question": "krompir",
     "answer": "potato",
-    "type": "word"
+    "type": "word",
+    "pic": "🥔"
   },
   {
     "question": "čebula",
     "answer": "onion",
-    "type": "word"
+    "type": "word",
+    "pic": "🧅"
   },
   {
     "question": "korenje",
     "answer": "carrot",
-    "type": "word"
+    "type": "word",
+    "pic": "🥕"
   },
   {
     "question": "riž",
     "answer": "rice",
-    "type": "word"
+    "type": "word",
+    "pic": "🍚"
   },
   {
     "question": "testenine",
     "answer": "pasta",
-    "type": "word"
+    "type": "word",
+    "pic": "🍝"
   },
   {
     "question": "kruh",
     "answer": "bread",
-    "type": "word"
+    "type": "word",
+    "pic": "🍞"
   },
   {
     "question": "maslo",
     "answer": "butter",
-    "type": "word"
+    "type": "word",
+    "pic": "🧈"
   },
   {
     "question": "med",
     "answer": "honey",
-    "type": "word"
+    "type": "word",
+    "pic": "🍯"
   },
   {
     "question": "marmelada",
     "answer": "jam",
-    "type": "word"
+    "type": "word",
+    "pic": "🍓"
   },
   {
     "question": "juha",
     "answer": "soup",
-    "type": "word"
+    "type": "word",
+    "pic": "🍲"
   },
   {
     "question": "solata",
     "answer": "salad",
-    "type": "word"
+    "type": "word",
+    "pic": "🥗"
   },
   {
     "question": "sendvič",
     "answer": "sandwich",
-    "type": "word"
+    "type": "word",
+    "pic": "🥪"
   },
   {
     "question": "palačinke",
     "answer": "pancakes",
-    "type": "word"
+    "type": "word",
+    "pic": "🥞"
   },
   {
     "question": "koruzni kosmiči",
     "answer": "corn flakes",
-    "type": "phrase"
+    "type": "phrase",
+    "pic": "🥣"
   },
   {
     "question": "piščanec",
     "answer": "chicken (food)",
-    "type": "phrase"
+    "type": "phrase",
+    "pic": "🍗"
   },
   {
     "question": "mleko",
     "answer": "milk",
-    "type": "word"
+    "type": "word",
+    "pic": "🥛"
   },
   {
     "question": "sok",
     "answer": "juice",
-    "type": "word"
+    "type": "word",
+    "pic": "🧃"
   },
   {
     "question": "čaj",
     "answer": "tea",
-    "type": "word"
+    "type": "word",
+    "pic": "🍵"
   },
   {
     "question": "voda",
     "answer": "water",
-    "type": "word"
+    "type": "word",
+    "pic": "💧"
   }
 ]

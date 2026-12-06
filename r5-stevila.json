@@ -27,7 +27,8 @@
   {
     "question": "pet",
     "answer": "five",
-    "type": "word"
+    "type": "word",
+    "pic": "5️⃣"
   },
   {
     "question": "štirideset",
@@ -47,7 +48,8 @@
   {
     "question": "sto",
     "answer": "hundred",
-    "type": "word"
+    "type": "word",
+    "pic": "💯"
   },
   {
     "question": "milijon",
@@ -67,12 +69,14 @@
   {
     "question": "število / številka",
     "answer": "number",
-    "type": "word"
+    "type": "word",
+    "pic": "🔢"
   },
   {
     "question": "eden",
     "answer": "one",
-    "type": "word"
+    "type": "word",
+    "pic": "1️⃣"
   },
   {
     "question": "par",
@@ -92,7 +96,8 @@
   {
     "question": "šest",
     "answer": "six",
-    "type": "word"
+    "type": "word",
+    "pic": "6️⃣"
   },
   {
     "question": "šestnajst",
@@ -107,7 +112,8 @@
   {
     "question": "deset",
     "answer": "ten",
-    "type": "word"
+    "type": "word",
+    "pic": "🔟"
   },
   {
     "question": "trinajst",
@@ -122,7 +128,8 @@
   {
     "question": "tri",
     "answer": "three",
-    "type": "word"
+    "type": "word",
+    "pic": "3️⃣"
   },
   {
     "question": "dvanajst",

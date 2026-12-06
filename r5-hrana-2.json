@@ -7,27 +7,32 @@
   {
     "question": "slasten",
     "answer": "delicious",
-    "type": "word"
+    "type": "word",
+    "pic": "😋"
   },
   {
     "question": "sladica / posladek",
     "answer": "dessert",
-    "type": "word"
+    "type": "word",
+    "pic": "🍨"
   },
   {
     "question": "kosilo / večerja (glavni obrok dneva)",
     "answer": "dinner",
-    "type": "word"
+    "type": "word",
+    "pic": "🍽️"
   },
   {
     "question": "krof",
     "answer": "doughnut",
-    "type": "word"
+    "type": "word",
+    "pic": "🍩"
   },
   {
     "question": "pijača",
     "answer": "drink",
-    "type": "word"
+    "type": "word",
+    "pic": "🥤"
   },
   {
     "question": "jesti",
@@ -37,12 +42,14 @@
   {
     "question": "jajce",
     "answer": "egg",
-    "type": "word"
+    "type": "word",
+    "pic": "🥚"
   },
   {
     "question": "jajca",
     "answer": "eggs",
-    "type": "word"
+    "type": "word",
+    "pic": "🥚"
   },
   {
     "question": "ocvrta riba in krompirček",
@@ -52,12 +59,14 @@
   {
     "question": "gazirana pijača",
     "answer": "fizzy drink",
-    "type": "phrase"
+    "type": "phrase",
+    "pic": "🥤"
   },
   {
     "question": "gazirane pijače",
     "answer": "fizzy drinks",
-    "type": "phrase"
+    "type": "phrase",
+    "pic": "🥤"
   },
   {
     "question": "okus",
@@ -67,7 +76,8 @@
   {
     "question": "hrana",
     "answer": "food",
-    "type": "word"
+    "type": "word",
+    "pic": "🍽️"
   },
   {
     "question": "svež",
@@ -82,7 +92,8 @@
   {
     "question": "sadje",
     "answer": "fruit",
-    "type": "word"
+    "type": "word",
+    "pic": "🍎"
   },
   {
     "question": "glaziran",
@@ -92,12 +103,14 @@
   {
     "question": "pšenica / zrnje / žito",
     "answer": "grain",
-    "type": "word"
+    "type": "word",
+    "pic": "🌾"
   },
   {
     "question": "grozdje",
     "answer": "grapes",
-    "type": "word"
+    "type": "word",
+    "pic": "🍇"
   },
   {
     "question": "požirek",
@@ -107,12 +120,14 @@
   {
     "question": "gnjat / šunka",
     "answer": "ham",
-    "type": "word"
+    "type": "word",
+    "pic": "🍖"
   },
   {
     "question": "hamburger",
     "answer": "hamburger",
-    "type": "word"
+    "type": "word",
+    "pic": "🍔"
   },
   {
     "question": "segreti",
@@ -127,12 +142,14 @@
   {
     "question": "vroča hrenovka v štručki",
     "answer": "hot dog",
-    "type": "phrase"
+    "type": "phrase",
+    "pic": "🌭"
   },
   {
     "question": "sladoled",
     "answer": "ice cream",
-    "type": "phrase"
+    "type": "phrase",
+    "pic": "🍦"
   },
   {
     "question": "oblit s sladkorjem",
@@ -142,11 +159,13 @@
   {
     "question": "marmelada / džem",
     "answer": "jam",
-    "type": "word"
+    "type": "word",
+    "pic": "🍓"
   },
   {
     "question": "steklena posoda / kozarec",
     "answer": "jar",
-    "type": "word"
+    "type": "word",
+    "pic": "🫙"
   }
 ]

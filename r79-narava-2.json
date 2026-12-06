@@ -2,7 +2,8 @@
   {
     "question": "skala / kamnina",
     "answer": "rock",
-    "type": "word"
+    "type": "word",
+    "pic": "🪨"
   },
   {
     "question": "korenina",
@@ -32,12 +33,14 @@
   {
     "question": "morje",
     "answer": "sea",
-    "type": "word"
+    "type": "word",
+    "pic": "🌊"
   },
   {
     "question": "seme",
     "answer": "seed",
-    "type": "word"
+    "type": "word",
+    "pic": "🌱"
   },
   {
     "question": "zavetje",
@@ -52,7 +55,8 @@
   {
     "question": "sneg",
     "answer": "snow",
-    "type": "word"
+    "type": "word",
+    "pic": "❄️"
   },
   {
     "question": "zemlja / prst",
@@ -67,7 +71,8 @@
   {
     "question": "pomlad",
     "answer": "spring",
-    "type": "word"
+    "type": "word",
+    "pic": "🌷"
   },
   {
     "question": "para",
@@ -77,32 +82,38 @@
   {
     "question": "kamen",
     "answer": "stone",
-    "type": "word"
+    "type": "word",
+    "pic": "🪨"
   },
   {
     "question": "nevihta",
     "answer": "storm",
-    "type": "word"
+    "type": "word",
+    "pic": "⛈️"
   },
   {
     "question": "poletje",
     "answer": "summer",
-    "type": "word"
+    "type": "word",
+    "pic": "☀️"
   },
   {
     "question": "sonce",
     "answer": "sun",
-    "type": "word"
+    "type": "word",
+    "pic": "☀️"
   },
   {
     "question": "sončnica",
     "answer": "sunflower",
-    "type": "word"
+    "type": "word",
+    "pic": "🌻"
   },
   {
     "question": "sonce / sončno vreme",
     "answer": "sunshine",
-    "type": "word"
+    "type": "word",
+    "pic": "☀️"
   },
   {
     "question": "trnje",
@@ -112,7 +123,8 @@
   {
     "question": "grom",
     "answer": "thunder",
-    "type": "word"
+    "type": "word",
+    "pic": "⚡"
   },
   {
     "question": "pot / steza",
@@ -122,12 +134,14 @@
   {
     "question": "drevo",
     "answer": "tree",
-    "type": "word"
+    "type": "word",
+    "pic": "🌳"
   },
   {
     "question": "tulipan",
     "answer": "tulip",
-    "type": "word"
+    "type": "word",
+    "pic": "🌷"
   },
   {
     "question": "topel",
@@ -137,12 +151,14 @@
   {
     "question": "val",
     "answer": "wave",
-    "type": "word"
+    "type": "word",
+    "pic": "🌊"
   },
   {
     "question": "vreme",
     "answer": "weather",
-    "type": "word"
+    "type": "word",
+    "pic": "🌦️"
   },
   {
     "question": "zahod",
@@ -157,11 +173,13 @@
   {
     "question": "vetrovno",
     "answer": "windy",
-    "type": "word"
+    "type": "word",
+    "pic": "💨"
   },
   {
     "question": "zima",
     "answer": "winter",
-    "type": "word"
+    "type": "word",
+    "pic": "❄️"
   }
 ]

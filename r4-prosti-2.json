@@ -2,12 +2,14 @@
   {
     "question": "plesanje / ples",
     "answer": "dancing",
-    "type": "word"
+    "type": "word",
+    "pic": "💃"
   },
   {
     "question": "flavta",
     "answer": "flute",
-    "type": "word"
+    "type": "word",
+    "pic": "🪈"
   },
   {
     "question": "Rad/a bi medvedka.",
@@ -32,7 +34,8 @@
   {
     "question": "igrača",
     "answer": "toy",
-    "type": "word"
+    "type": "word",
+    "pic": "🧸"
   },
   {
     "question": "trgovina z igračami",
@@ -52,7 +55,8 @@
   {
     "question": "nogomet / nogometna žoga",
     "answer": "football",
-    "type": "word"
+    "type": "word",
+    "pic": "⚽"
   },
   {
     "question": "Igra nogomet.",
@@ -67,7 +71,8 @@
   {
     "question": "igralna kocka",
     "answer": "dice",
-    "type": "word"
+    "type": "word",
+    "pic": "🎲"
   },
   {
     "question": "shraniti",
@@ -82,22 +87,26 @@
   {
     "question": "gledati televizijo",
     "answer": "watch TV",
-    "type": "phrase"
+    "type": "phrase",
+    "pic": "📺"
   },
   {
     "question": "igrišče",
     "answer": "playground",
-    "type": "word"
+    "type": "word",
+    "pic": "🛝"
   },
   {
     "question": "tobogan",
     "answer": "slide",
-    "type": "word"
+    "type": "word",
+    "pic": "🛝"
   },
   {
     "question": "gugalnica / gugati se",
     "answer": "swing",
-    "type": "word"
+    "type": "word",
+    "pic": "🛝"
   },
   {
     "question": "plezalni drog / plezalo",
@@ -127,7 +136,8 @@
   {
     "question": "boben",
     "answer": "drum",
-    "type": "word"
+    "type": "word",
+    "pic": "🥁"
   },
   {
     "question": "igralna konzola",
@@ -142,7 +152,8 @@
   {
     "question": "frnikole",
     "answer": "marbles",
-    "type": "word"
+    "type": "word",
+    "pic": "🔮"
   },
   {
     "question": "poganjati",

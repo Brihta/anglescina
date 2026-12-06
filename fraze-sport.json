@@ -12,37 +12,44 @@
   {
     "question": "smučanje",
     "answer": "skiing",
-    "type": "word"
+    "type": "word",
+    "pic": "⛷️"
   },
   {
     "question": "umetnostno drsanje",
     "answer": "figure skating",
-    "type": "phrase"
+    "type": "phrase",
+    "pic": "⛸️"
   },
   {
     "question": "kolesarjenje",
     "answer": "cycling",
-    "type": "word"
+    "type": "word",
+    "pic": "🚴"
   },
   {
     "question": "jahanje",
     "answer": "riding",
-    "type": "word"
+    "type": "word",
+    "pic": "🏇"
   },
   {
     "question": "jadranje",
     "answer": "sailing",
-    "type": "word"
+    "type": "word",
+    "pic": "⛵"
   },
   {
     "question": "veslanje",
     "answer": "rowing",
-    "type": "word"
+    "type": "word",
+    "pic": "🚣"
   },
   {
     "question": "gimnastika",
     "answer": "gymnastics",
-    "type": "word"
+    "type": "word",
+    "pic": "🤸"
   },
   {
     "question": "atletika",
@@ -52,7 +59,8 @@
   {
     "question": "tek",
     "answer": "running",
-    "type": "word"
+    "type": "word",
+    "pic": "🏃"
   },
   {
     "question": "skoki",
@@ -67,7 +75,8 @@
   {
     "question": "moštvo / ekipa",
     "answer": "team",
-    "type": "word"
+    "type": "word",
+    "pic": "👥"
   },
   {
     "question": "Se ukvarjaš s športom?",
@@ -87,6 +96,7 @@
   {
     "question": "olimpijske igre",
     "answer": "Olympic Games",
-    "type": "phrase"
+    "type": "phrase",
+    "pic": "🏅"
   }
 ]

@@ -42,7 +42,8 @@
   {
     "question": "večer",
     "answer": "evening",
-    "type": "word"
+    "type": "word",
+    "pic": "🌆"
   },
   {
     "question": "februar",
@@ -92,7 +93,8 @@
   {
     "question": "jutro",
     "answer": "morning",
-    "type": "word"
+    "type": "word",
+    "pic": "🌅"
   },
   {
     "question": "november",

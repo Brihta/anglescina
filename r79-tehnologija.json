@@ -12,7 +12,8 @@
   {
     "question": "polnilec",
     "answer": "charger",
-    "type": "word"
+    "type": "word",
+    "pic": "🔌"
   },
   {
     "question": "reklama / komercialen",
@@ -22,7 +23,8 @@
   {
     "question": "slušalke",
     "answer": "headphones",
-    "type": "word"
+    "type": "word",
+    "pic": "🎧"
   },
   {
     "question": "posnel sem",
@@ -62,6 +64,7 @@
   {
     "question": "gledati televizijo",
     "answer": "watch TV",
-    "type": "phrase"
+    "type": "phrase",
+    "pic": "📺"
   }
 ]

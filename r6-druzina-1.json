@@ -12,12 +12,14 @@
   {
     "question": "dojenček",
     "answer": "baby",
-    "type": "word"
+    "type": "word",
+    "pic": "👶"
   },
   {
     "question": "deček / fant",
     "answer": "boy",
-    "type": "word"
+    "type": "word",
+    "pic": "👦"
   },
   {
     "question": "brat",
@@ -62,7 +64,8 @@
   {
     "question": "deklica",
     "answer": "girl",
-    "type": "word"
+    "type": "word",
+    "pic": "👧"
   },
   {
     "question": "dober prijatelj",
@@ -87,7 +90,8 @@
   {
     "question": "objem / objeti",
     "answer": "hug",
-    "type": "word"
+    "type": "word",
+    "pic": "🤗"
   },
   {
     "question": "mož",
@@ -107,7 +111,8 @@
   {
     "question": "poljubiti",
     "answer": "kiss",
-    "type": "word"
+    "type": "word",
+    "pic": "😘"
   },
   {
     "question": "ljubeč",

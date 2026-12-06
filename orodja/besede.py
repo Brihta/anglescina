@@ -28,6 +28,53 @@ KOREN = Path(__file__).resolve().parent.parent
 MAPA = KOREN / "besede"
 GLAVE = {"naslov", "vrstni red", "vse enote", "emoji", "skupina"}
 SKUPINE = MAPA / "skupine.txt"
+SLIKE = MAPA / "slike.txt"   # angleško = emoji (velja v vseh naborih)
+
+
+def kljuc_slike(en, clen=True):
+    s = re.sub(r"\s+", " ", en.strip().lower())
+    return re.sub(r"^(a|an|the|to) ", "", s) if clen else s
+
+
+def slike():
+    """Slovar emojijev {beseda: emoji} in izjeme {beseda: [(začetek slovenskega, emoji)]}.
+    Izjema je vrstica »angleško = slovensko = emoji« (emoji je lahko prazen: brez slike)."""
+    out, izjeme, napake = {}, {}, []
+    if not SLIKE.exists():
+        return (out, izjeme), napake
+    for st, vr in enumerate(SLIKE.read_text(encoding="utf-8").splitlines(), 1):
+        vr = vr.strip()
+        if not vr or vr.startswith("#"):
+            continue
+        deli = [d.strip() for d in re.split(r" =(?: |$)", vr)]
+        if len(deli) == 3:
+            izjeme.setdefault(kljuc_slike(deli[0], False), []).append((deli[1].lower(), deli[2]))
+            continue
+        if len(deli) != 2:
+            napake.append(f"slike.txt:{st}: pričakujem »angleško = emoji« ali »angleško = slovensko = emoji«: {vr}")
+            continue
+        k, e = kljuc_slike(deli[0], False), deli[1]
+        if k in out and out[k] != e:
+            napake.append(f"slike.txt:{st}: »{k}« ima že sliko {out[k]}")
+        out[k] = e
+    return (out, izjeme), napake
+
+
+def slika_za(en, sl, slovar):
+    """Cela beseda, nato brez »a/an/the/to«, nato katera koli oblika iz »a / b«. Povedi nimajo slike."""
+    out, izjeme = slovar
+    if re.search(r"[.!?]$", en.strip()):
+        return ""
+    kandidati = [kljuc_slike(en, False), kljuc_slike(en)]
+    for x in en.split("/"):
+        kandidati += [kljuc_slike(x, False), kljuc_slike(x)]
+    for k in kandidati:
+        for zacetek, e in izjeme.get(k, []):
+            if sl.lower().startswith(zacetek):
+                return e
+        if k in out:
+            return out[k]
+    return ""
 
 
 def vrsta(en):
@@ -115,9 +162,10 @@ def naravno(s):
 
 def main():
     samo_preveri = "--preveri" in sys.argv
-    datoteke = sorted((p for p in MAPA.glob("*.txt") if p != SKUPINE), key=lambda p: naravno(p.stem))
+    datoteke = sorted((p for p in MAPA.glob("*.txt") if p not in (SKUPINE, SLIKE)), key=lambda p: naravno(p.stem))
     nabori, napake = [], []
     sk = skupine()
+    slovar, napake = slike()
     idji = [g["id"] for g in sk]
     for p in datoteke:
         n, nap, _ = preberi(p)
@@ -135,6 +183,13 @@ def main():
     print(f"✅ {len(nabori)} naborov, {sum(len(n['items']) for n in nabori)} besed, brez napak.")
     if samo_preveri:
         return
+    for n in nabori:
+        for it in n["items"]:
+            e = slika_za(it["answer"], it["question"], slovar)
+            if e:
+                it["pic"] = e
+    s_sliko = sum(1 for n in nabori for it in n["items"] if "pic" in it)
+    print(f"🖼️  {s_sliko} besed ima sliko (besede/slike.txt).")
     nabori.sort(key=lambda n: (idji.index(n["group"]), n["order"], naravno(n["id"])))
     seznam = []
     for n in nabori:

@@ -157,7 +157,8 @@
   {
     "question": "kovanci",
     "answer": "coins",
-    "type": "word"
+    "type": "word",
+    "pic": "🪙"
   },
   {
     "question": "zavezati se",

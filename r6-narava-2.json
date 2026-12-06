@@ -7,12 +7,14 @@
   {
     "question": "jezero",
     "answer": "lake",
-    "type": "word"
+    "type": "word",
+    "pic": "🏞️"
   },
   {
     "question": "listje",
     "answer": "leaves",
-    "type": "word"
+    "type": "word",
+    "pic": "🍂"
   },
   {
     "question": "narediti sneženega moža",
@@ -22,7 +24,8 @@
   {
     "question": "javorjev list",
     "answer": "maple leaf",
-    "type": "phrase"
+    "type": "phrase",
+    "pic": "🍁"
   },
   {
     "question": "travnik",
@@ -47,7 +50,8 @@
   {
     "question": "ocean",
     "answer": "ocean",
-    "type": "word"
+    "type": "word",
+    "pic": "🌊"
   },
   {
     "question": "trgati rože",
@@ -57,7 +61,8 @@
   {
     "question": "rastlina / saditi",
     "answer": "plant",
-    "type": "word"
+    "type": "word",
+    "pic": "🪴"
   },
   {
     "question": "ribnik",
@@ -77,32 +82,38 @@
   {
     "question": "dež / deževati",
     "answer": "rain",
-    "type": "word"
+    "type": "word",
+    "pic": "🌧️"
   },
   {
     "question": "mavrica",
     "answer": "rainbow",
-    "type": "word"
+    "type": "word",
+    "pic": "🌈"
   },
   {
     "question": "dežna kaplja",
     "answer": "raindrop",
-    "type": "word"
+    "type": "word",
+    "pic": "💧"
   },
   {
     "question": "deževen",
     "answer": "rainy",
-    "type": "word"
+    "type": "word",
+    "pic": "🌧️"
   },
   {
     "question": "reka",
     "answer": "river",
-    "type": "word"
+    "type": "word",
+    "pic": "🏞️"
   },
   {
     "question": "vrtnica",
     "answer": "rose",
-    "type": "word"
+    "type": "word",
+    "pic": "🌹"
   },
   {
     "question": "savana",
@@ -112,12 +123,14 @@
   {
     "question": "morje",
     "answer": "sea",
-    "type": "word"
+    "type": "word",
+    "pic": "🌊"
   },
   {
     "question": "semena",
     "answer": "seeds",
-    "type": "word"
+    "type": "word",
+    "pic": "🌱"
   },
   {
     "question": "senca",
@@ -137,7 +150,8 @@
   {
     "question": "nebo",
     "answer": "sky",
-    "type": "word"
+    "type": "word",
+    "pic": "🌌"
   },
   {
     "question": "pobočje",

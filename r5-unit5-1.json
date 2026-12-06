@@ -37,7 +37,8 @@
   {
     "question": "Zasaditi",
     "answer": "To plant",
-    "type": "phrase"
+    "type": "phrase",
+    "pic": "🪴"
   },
   {
     "question": "Popraviti",
@@ -97,7 +98,8 @@
   {
     "question": "Zemljevid",
     "answer": "Map",
-    "type": "word"
+    "type": "word",
+    "pic": "🗺️"
   },
   {
     "question": "Smrt",

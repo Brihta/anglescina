@@ -12,17 +12,20 @@
   {
     "question": "cerkev",
     "answer": "church",
-    "type": "word"
+    "type": "word",
+    "pic": "⛪"
   },
   {
     "question": "most",
     "answer": "bridge",
-    "type": "word"
+    "type": "word",
+    "pic": "🌉"
   },
   {
     "question": "muzej",
     "answer": "museum",
-    "type": "word"
+    "type": "word",
+    "pic": "🏛️"
   },
   {
     "question": "spomenik",
@@ -32,17 +35,20 @@
   {
     "question": "stolp",
     "answer": "tower",
-    "type": "word"
+    "type": "word",
+    "pic": "🗼"
   },
   {
     "question": "grad",
     "answer": "castle",
-    "type": "word"
+    "type": "word",
+    "pic": "🏰"
   },
   {
     "question": "živalski vrt",
     "answer": "zoo",
-    "type": "word"
+    "type": "word",
+    "pic": "🦁"
   },
   {
     "question": "Kje je muzej?",
@@ -72,12 +78,14 @@
   {
     "question": "razglednica",
     "answer": "postcard",
-    "type": "word"
+    "type": "word",
+    "pic": "💌"
   },
   {
     "question": "znamka",
     "answer": "stamp",
-    "type": "word"
+    "type": "word",
+    "pic": "📮"
   },
   {
     "question": "kamp",
@@ -92,7 +100,8 @@
   {
     "question": "šotor",
     "answer": "tent",
-    "type": "word"
+    "type": "word",
+    "pic": "⛺"
   },
   {
     "question": "bazen",
@@ -102,6 +111,7 @@
   {
     "question": "plaža",
     "answer": "beach",
-    "type": "word"
+    "type": "word",
+    "pic": "🏖️"
   }
 ]

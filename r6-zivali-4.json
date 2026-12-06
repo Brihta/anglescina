@@ -7,32 +7,38 @@
   {
     "question": "morski pes",
     "answer": "shark",
-    "type": "word"
+    "type": "word",
+    "pic": "🦈"
   },
   {
     "question": "ovca / ovce",
     "answer": "sheep",
-    "type": "word"
+    "type": "word",
+    "pic": "🐑"
   },
   {
     "question": "oklep / lupina",
     "answer": "shell",
-    "type": "word"
+    "type": "word",
+    "pic": "🐚"
   },
   {
     "question": "lenivec",
     "answer": "sloth",
-    "type": "word"
+    "type": "word",
+    "pic": "🦥"
   },
   {
     "question": "polž",
     "answer": "snail",
-    "type": "word"
+    "type": "word",
+    "pic": "🐌"
   },
   {
     "question": "kača",
     "answer": "snake",
-    "type": "word"
+    "type": "word",
+    "pic": "🐍"
   },
   {
     "question": "smrček / gobec",
@@ -42,7 +48,8 @@
   {
     "question": "veverica",
     "answer": "squirrel",
-    "type": "word"
+    "type": "word",
+    "pic": "🐿️"
   },
   {
     "question": "hlev",
@@ -67,7 +74,8 @@
   {
     "question": "labod",
     "answer": "swan",
-    "type": "word"
+    "type": "word",
+    "pic": "🦢"
   },
   {
     "question": "rep",
@@ -87,12 +95,14 @@
   {
     "question": "tiger",
     "answer": "tiger",
-    "type": "word"
+    "type": "word",
+    "pic": "🐅"
   },
   {
     "question": "kopenska želva",
     "answer": "tortoise",
-    "type": "word"
+    "type": "word",
+    "pic": "🐢"
   },
   {
     "question": "dresirati velike mačke",
@@ -107,12 +117,14 @@
   {
     "question": "puran",
     "answer": "turkey",
-    "type": "word"
+    "type": "word",
+    "pic": "🦃"
   },
   {
     "question": "želva",
     "answer": "turtle",
-    "type": "word"
+    "type": "word",
+    "pic": "🐢"
   },
   {
     "question": "okel",
@@ -122,12 +134,14 @@
   {
     "question": "osa",
     "answer": "wasp",
-    "type": "word"
+    "type": "word",
+    "pic": "🐝"
   },
   {
     "question": "kit",
     "answer": "whale",
-    "type": "word"
+    "type": "word",
+    "pic": "🐳"
   },
   {
     "question": "brki (živalski)",
@@ -142,21 +156,25 @@
   {
     "question": "volk",
     "answer": "wolf",
-    "type": "word"
+    "type": "word",
+    "pic": "🐺"
   },
   {
     "question": "črvi",
     "answer": "worms",
-    "type": "word"
+    "type": "word",
+    "pic": "🪱"
   },
   {
     "question": "zebra",
     "answer": "zebra",
-    "type": "word"
+    "type": "word",
+    "pic": "🦓"
   },
   {
     "question": "živalski vrt",
     "answer": "zoo",
-    "type": "word"
+    "type": "word",
+    "pic": "🦁"
   }
 ]

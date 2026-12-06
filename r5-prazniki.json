@@ -7,17 +7,20 @@
   {
     "question": "rojstni dan",
     "answer": "birthday",
-    "type": "word"
+    "type": "word",
+    "pic": "🎂"
   },
   {
     "question": "rojstnodnevna zabava",
     "answer": "birthday party",
-    "type": "phrase"
+    "type": "phrase",
+    "pic": "🥳"
   },
   {
     "question": "darilo za rojstni dan",
     "answer": "birthday present",
-    "type": "phrase"
+    "type": "phrase",
+    "pic": "🎁"
   },
   {
     "question": "praznovati / slaviti",
@@ -37,22 +40,26 @@
   {
     "question": "velika noč",
     "answer": "Easter",
-    "type": "word"
+    "type": "word",
+    "pic": "🐣"
   },
   {
     "question": "pirhi / pisanice",
     "answer": "Easter eggs",
-    "type": "phrase"
+    "type": "phrase",
+    "pic": "🥚"
   },
   {
     "question": "duh / prikazen",
     "answer": "ghost",
-    "type": "word"
+    "type": "word",
+    "pic": "👻"
   },
   {
     "question": "noč čarovnic",
     "answer": "Halloween",
-    "type": "word"
+    "type": "word",
+    "pic": "🎃"
   },
   {
     "question": "praznik",
@@ -72,7 +79,8 @@
   {
     "question": "pošast / spaka / grdoba",
     "answer": "monster",
-    "type": "word"
+    "type": "word",
+    "pic": "👾"
   },
   {
     "question": "silvestrovo",
@@ -82,17 +90,20 @@
   {
     "question": "zabava",
     "answer": "party",
-    "type": "word"
+    "type": "word",
+    "pic": "🎉"
   },
   {
     "question": "darilo",
     "answer": "present",
-    "type": "word"
+    "type": "word",
+    "pic": "🎁"
   },
   {
     "question": "buča",
     "answer": "pumpkin",
-    "type": "word"
+    "type": "word",
+    "pic": "🎃"
   },
   {
     "question": "pustni torek",
@@ -102,12 +113,14 @@
   {
     "question": "okostnjak",
     "answer": "skeleton",
-    "type": "word"
+    "type": "word",
+    "pic": "💀"
   },
   {
     "question": "snežak / sneženi mož",
     "answer": "snowman",
-    "type": "word"
+    "type": "word",
+    "pic": "⛄"
   },
   {
     "question": "sladkarije ali ponagajamo (za noč čarovnic)",
@@ -117,11 +130,13 @@
   {
     "question": "vampir",
     "answer": "vampire",
-    "type": "word"
+    "type": "word",
+    "pic": "🧛"
   },
   {
     "question": "čarovnica",
     "answer": "witch",
-    "type": "word"
+    "type": "word",
+    "pic": "🧙"
   }
 ]

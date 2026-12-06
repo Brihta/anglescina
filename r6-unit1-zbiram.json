@@ -32,12 +32,14 @@
   {
     "question": "frnikole",
     "answer": "marbles",
-    "type": "word"
+    "type": "word",
+    "pic": "🔮"
   },
   {
     "question": "školjke",
     "answer": "shells",
-    "type": "word"
+    "type": "word",
+    "pic": "🐚"
   },
   {
     "question": "razglednice",
@@ -47,12 +49,14 @@
   {
     "question": "nalepke",
     "answer": "stickers",
-    "type": "word"
+    "type": "word",
+    "pic": "🏷️"
   },
   {
     "question": "kovanci",
     "answer": "coins",
-    "type": "word"
+    "type": "word",
+    "pic": "🪙"
   },
   {
     "question": "papirnati prtički",
@@ -182,11 +186,13 @@
   {
     "question": "kolo",
     "answer": "bike",
-    "type": "word"
+    "type": "word",
+    "pic": "🚲"
   },
   {
     "question": "avto",
     "answer": "car",
-    "type": "word"
+    "type": "word",
+    "pic": "🚗"
   }
 ]

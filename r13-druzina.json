@@ -2,17 +2,20 @@
   {
     "question": "družina",
     "answer": "family",
-    "type": "word"
+    "type": "word",
+    "pic": "👪"
   },
   {
     "question": "dedek",
     "answer": "grandfather / grandpa",
-    "type": "word"
+    "type": "word",
+    "pic": "👴"
   },
   {
     "question": "babica",
     "answer": "grandmother / grandma",
-    "type": "word"
+    "type": "word",
+    "pic": "👵"
   },
   {
     "question": "mama",
@@ -47,7 +50,8 @@
   {
     "question": "dojenček",
     "answer": "baby",
-    "type": "word"
+    "type": "word",
+    "pic": "👶"
   },
   {
     "question": "ti",

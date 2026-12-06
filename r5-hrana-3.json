@@ -7,52 +7,62 @@
   {
     "question": "sok",
     "answer": "juice",
-    "type": "word"
+    "type": "word",
+    "pic": "🧃"
   },
   {
     "question": "kivi",
     "answer": "kiwi",
-    "type": "word"
+    "type": "word",
+    "pic": "🥝"
   },
   {
     "question": "limona",
     "answer": "lemon",
-    "type": "word"
+    "type": "word",
+    "pic": "🍋"
   },
   {
     "question": "limonada",
     "answer": "lemonade",
-    "type": "word"
+    "type": "word",
+    "pic": "🍋"
   },
   {
     "question": "zelena solata",
     "answer": "lettuce",
-    "type": "word"
+    "type": "word",
+    "pic": "🥬"
   },
   {
     "question": "kosilo / opoldanska malica",
     "answer": "lunch",
-    "type": "word"
+    "type": "word",
+    "pic": "🍱"
   },
   {
     "question": "meso",
     "answer": "meat",
-    "type": "word"
+    "type": "word",
+    "pic": "🥩"
   },
   {
     "question": "mleko",
     "answer": "milk",
-    "type": "word"
+    "type": "word",
+    "pic": "🥛"
   },
   {
     "question": "mlečni napitek",
     "answer": "milkshake",
-    "type": "word"
+    "type": "word",
+    "pic": "🥤"
   },
   {
     "question": "mafin / kolaček",
     "answer": "muffin",
-    "type": "word"
+    "type": "word",
+    "pic": "🧁"
   },
   {
     "question": "žvečiti",
@@ -62,37 +72,44 @@
   {
     "question": "ponev",
     "answer": "pan",
-    "type": "word"
+    "type": "word",
+    "pic": "🍳"
   },
   {
     "question": "palačinka",
     "answer": "pancake",
-    "type": "word"
+    "type": "word",
+    "pic": "🥞"
   },
   {
     "question": "testenine",
     "answer": "pasta",
-    "type": "word"
+    "type": "word",
+    "pic": "🍝"
   },
   {
     "question": "breskev",
     "answer": "peach",
-    "type": "word"
+    "type": "word",
+    "pic": "🍑"
   },
   {
     "question": "kikiriki / arašidi",
     "answer": "peanuts",
-    "type": "word"
+    "type": "word",
+    "pic": "🥜"
   },
   {
     "question": "hruška",
     "answer": "pear",
-    "type": "word"
+    "type": "word",
+    "pic": "🍐"
   },
   {
     "question": "grah",
     "answer": "peas",
-    "type": "word"
+    "type": "word",
+    "pic": "🫛"
   },
   {
     "question": "lupiti / olupiti",
@@ -107,17 +124,20 @@
   {
     "question": "sadni kolač / pita",
     "answer": "pie",
-    "type": "word"
+    "type": "word",
+    "pic": "🥧"
   },
   {
     "question": "ananas",
     "answer": "pineapple",
-    "type": "word"
+    "type": "word",
+    "pic": "🍍"
   },
   {
     "question": "pica",
     "answer": "pizza",
-    "type": "word"
+    "type": "word",
+    "pic": "🍕"
   },
   {
     "question": "sliva",
@@ -127,12 +147,14 @@
   {
     "question": "pokovka",
     "answer": "popcorn",
-    "type": "word"
+    "type": "word",
+    "pic": "🍿"
   },
   {
     "question": "krompir",
     "answer": "potato",
-    "type": "word"
+    "type": "word",
+    "pic": "🥔"
   },
   {
     "question": "naliti",
@@ -147,6 +169,7 @@
   {
     "question": "malina",
     "answer": "raspberry",
-    "type": "word"
+    "type": "word",
+    "pic": "🍓"
   }
 ]

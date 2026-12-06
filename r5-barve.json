@@ -2,37 +2,44 @@
   {
     "question": "črn / črna barva",
     "answer": "black",
-    "type": "word"
+    "type": "word",
+    "pic": "⚫"
   },
   {
     "question": "moder / modra barva",
     "answer": "blue",
-    "type": "word"
+    "type": "word",
+    "pic": "🔵"
   },
   {
     "question": "rjav / rjava barva",
     "answer": "brown",
-    "type": "word"
+    "type": "word",
+    "pic": "🟤"
   },
   {
     "question": "barva",
     "answer": "colour",
-    "type": "word"
+    "type": "word",
+    "pic": "🎨"
   },
   {
     "question": "zlato",
     "answer": "gold",
-    "type": "word"
+    "type": "word",
+    "pic": "🥇"
   },
   {
     "question": "zlat / zlato rumen",
     "answer": "golden",
-    "type": "word"
+    "type": "word",
+    "pic": "🥇"
   },
   {
     "question": "zelen / zelena barva",
     "answer": "green",
-    "type": "word"
+    "type": "word",
+    "pic": "🟢"
   },
   {
     "question": "siv",
@@ -42,7 +49,8 @@
   {
     "question": "oranžen / oranžna barva / pomaranča",
     "answer": "orange",
-    "type": "word"
+    "type": "word",
+    "pic": "🟠"
   },
   {
     "question": "roza / rožnat / rožnata barva",
@@ -57,12 +65,14 @@
   {
     "question": "škrlaten / vijoličasto rdeč",
     "answer": "purple",
-    "type": "word"
+    "type": "word",
+    "pic": "🟣"
   },
   {
     "question": "rdeč / rdeča barva",
     "answer": "red",
-    "type": "word"
+    "type": "word",
+    "pic": "🔴"
   },
   {
     "question": "okrogel / okoli / okrog",
@@ -82,16 +92,19 @@
   {
     "question": "vijoličast",
     "answer": "violet",
-    "type": "word"
+    "type": "word",
+    "pic": "🟣"
   },
   {
     "question": "bel / bela barva",
     "answer": "white",
-    "type": "word"
+    "type": "word",
+    "pic": "⚪"
   },
   {
     "question": "rumen / rumena barva",
     "answer": "yellow",
-    "type": "word"
+    "type": "word",
+    "pic": "🟡"
   }
 ]

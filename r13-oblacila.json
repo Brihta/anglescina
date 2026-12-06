@@ -2,32 +2,38 @@
   {
     "question": "oblačila",
     "answer": "clothes",
-    "type": "word"
+    "type": "word",
+    "pic": "👕"
   },
   {
     "question": "majica (s kratkimi rokavi)",
     "answer": "T-shirt",
-    "type": "word"
+    "type": "word",
+    "pic": "👕"
   },
   {
     "question": "srajca",
     "answer": "shirt",
-    "type": "word"
+    "type": "word",
+    "pic": "👔"
   },
   {
     "question": "pulover",
     "answer": "jumper",
-    "type": "word"
+    "type": "word",
+    "pic": "🧥"
   },
   {
     "question": "jakna",
     "answer": "jacket",
-    "type": "word"
+    "type": "word",
+    "pic": "🧥"
   },
   {
     "question": "plašč",
     "answer": "coat",
-    "type": "word"
+    "type": "word",
+    "pic": "🧥"
   },
   {
     "question": "trenirka",
@@ -37,56 +43,67 @@
   {
     "question": "hlače",
     "answer": "trousers",
-    "type": "word"
+    "type": "word",
+    "pic": "👖"
   },
   {
     "question": "kavbojke",
     "answer": "jeans",
-    "type": "word"
+    "type": "word",
+    "pic": "👖"
   },
   {
     "question": "kratke hlače",
     "answer": "shorts",
-    "type": "word"
+    "type": "word",
+    "pic": "🩳"
   },
   {
     "question": "krilo",
     "answer": "skirt",
-    "type": "word"
+    "type": "word",
+    "pic": "👗"
   },
   {
     "question": "obleka",
     "answer": "dress",
-    "type": "word"
+    "type": "word",
+    "pic": "👗"
   },
   {
     "question": "nogavice",
     "answer": "socks",
-    "type": "word"
+    "type": "word",
+    "pic": "🧦"
   },
   {
     "question": "čevlji",
     "answer": "shoes",
-    "type": "word"
+    "type": "word",
+    "pic": "👞"
   },
   {
     "question": "copati",
     "answer": "slippers",
-    "type": "word"
+    "type": "word",
+    "pic": "🥿"
   },
   {
     "question": "klobuk",
     "answer": "hat",
-    "type": "word"
+    "type": "word",
+    "pic": "👒"
   },
   {
     "question": "kapa (s šiltom)",
     "answer": "cap",
-    "type": "word"
+    "type": "word",
+    "pic": "🧢"
   },
   {
     "question": "palčnik (rokavica brez prstov)",
     "answer": "mitten",
-    "type": "word"
+    "type": "word",
+    "pic": "🧤"
   }
 ]

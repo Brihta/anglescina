@@ -12,12 +12,14 @@
   {
     "question": "knjiga",
     "answer": "book",
-    "type": "word"
+    "type": "word",
+    "pic": "📕"
   },
   {
     "question": "knjige",
     "answer": "books",
-    "type": "word"
+    "type": "word",
+    "pic": "📚"
   },
   {
     "question": "razred",
@@ -32,12 +34,14 @@
   {
     "question": "dnevnik",
     "answer": "diary",
-    "type": "word"
+    "type": "word",
+    "pic": "📔"
   },
   {
     "question": "slovar",
     "answer": "dictionary",
-    "type": "word"
+    "type": "word",
+    "pic": "📘"
   },
   {
     "question": "risati",
@@ -47,22 +51,26 @@
   {
     "question": "nalivno pero",
     "answer": "fountain pen",
-    "type": "phrase"
+    "type": "phrase",
+    "pic": "🖋️"
   },
   {
     "question": "geografija",
     "answer": "Geography",
-    "type": "word"
+    "type": "word",
+    "pic": "🗺️"
   },
   {
     "question": "globus",
     "answer": "globe",
-    "type": "word"
+    "type": "word",
+    "pic": "🌍"
   },
   {
     "question": "lepilo v stiku",
     "answer": "glue stick",
-    "type": "phrase"
+    "type": "phrase",
+    "pic": "🧴"
   },
   {
     "question": "kako se črkuje",
@@ -87,7 +95,8 @@
   {
     "question": "pismo / črka",
     "answer": "letter",
-    "type": "word"
+    "type": "word",
+    "pic": "✉️"
   },
   {
     "question": "omarica",
@@ -127,21 +136,25 @@
   {
     "question": "čopič",
     "answer": "paintbrush",
-    "type": "word"
+    "type": "word",
+    "pic": "🖌️"
   },
   {
     "question": "pero",
     "answer": "pen",
-    "type": "word"
+    "type": "word",
+    "pic": "🖊️"
   },
   {
     "question": "svinčnik",
     "answer": "pencil",
-    "type": "word"
+    "type": "word",
+    "pic": "✏️"
   },
   {
     "question": "peresnica",
     "answer": "pencil case",
-    "type": "phrase"
+    "type": "phrase",
+    "pic": "✏️"
   }
 ]

@@ -17,7 +17,8 @@
   {
     "question": "fotelj",
     "answer": "armchair",
-    "type": "word"
+    "type": "word",
+    "pic": "💺"
   },
   {
     "question": "podstrešje",
@@ -37,7 +38,8 @@
   {
     "question": "postelja",
     "answer": "bed",
-    "type": "word"
+    "type": "word",
+    "pic": "🛏️"
   },
   {
     "question": "posteljno pregrinjalo",
@@ -52,12 +54,14 @@
   {
     "question": "odeja / prevleka",
     "answer": "blanket",
-    "type": "word"
+    "type": "word",
+    "pic": "🛌"
   },
   {
     "question": "steklenica",
     "answer": "bottle",
-    "type": "word"
+    "type": "word",
+    "pic": "🍾"
   },
   {
     "question": "steklenice",
@@ -67,7 +71,8 @@
   {
     "question": "skleda",
     "answer": "bowl",
-    "type": "word"
+    "type": "word",
+    "pic": "🥣"
   },
   {
     "question": "preproga",
@@ -82,12 +87,14 @@
   {
     "question": "stol",
     "answer": "chair",
-    "type": "word"
+    "type": "word",
+    "pic": "🪑"
   },
   {
     "question": "ura",
     "answer": "clock",
-    "type": "word"
+    "type": "word",
+    "pic": "🕒"
   },
   {
     "question": "zapreti",
@@ -112,7 +119,8 @@
   {
     "question": "štedilnik",
     "answer": "cooker",
-    "type": "word"
+    "type": "word",
+    "pic": "🍳"
   },
   {
     "question": "kot / vogal",

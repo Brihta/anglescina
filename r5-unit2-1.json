@@ -2,12 +2,14 @@
   {
     "question": "copati",
     "answer": "slippers",
-    "type": "word"
+    "type": "word",
+    "pic": "🥿"
   },
   {
     "question": "volnena kapa",
     "answer": "woollen hat",
-    "type": "phrase"
+    "type": "phrase",
+    "pic": "🧢"
   },
   {
     "question": "Danijeva srajca in kavbojke so na mizi.",

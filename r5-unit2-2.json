@@ -52,12 +52,14 @@
   {
     "question": "modra kapa",
     "answer": "blue cap",
-    "type": "phrase"
+    "type": "phrase",
+    "pic": "🧢"
   },
   {
     "question": "rdeča majica",
     "answer": "red T-shirt",
-    "type": "phrase"
+    "type": "phrase",
+    "pic": "👕"
   },
   {
     "question": "črne hlače",
@@ -87,7 +89,8 @@
   {
     "question": "sto",
     "answer": "a hundred",
-    "type": "phrase"
+    "type": "phrase",
+    "pic": "💯"
   },
   {
     "question": "Ona nosi pulover, hlače in rokavičke.",

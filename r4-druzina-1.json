@@ -2,7 +2,8 @@
   {
     "question": "fant / deček",
     "answer": "boy",
-    "type": "word"
+    "type": "word",
+    "pic": "👦"
   },
   {
     "question": "otroci",
@@ -17,7 +18,8 @@
   {
     "question": "deklica / dekle",
     "answer": "girl",
-    "type": "word"
+    "type": "word",
+    "pic": "👧"
   },
   {
     "question": "ime",
@@ -97,7 +99,8 @@
   {
     "question": "družina",
     "answer": "family",
-    "type": "word"
+    "type": "word",
+    "pic": "👪"
   },
   {
     "question": "Koliko si star(a)?",
@@ -122,12 +125,14 @@
   {
     "question": "babica / stara mama",
     "answer": "grandma / grandmother",
-    "type": "word"
+    "type": "word",
+    "pic": "👵"
   },
   {
     "question": "dedek / stari oče",
     "answer": "grandpa / grandfather",
-    "type": "word"
+    "type": "word",
+    "pic": "👴"
   },
   {
     "question": "vnukinja",
@@ -137,7 +142,8 @@
   {
     "question": "dojenček / otročiček",
     "answer": "baby",
-    "type": "word"
+    "type": "word",
+    "pic": "👶"
   },
   {
     "question": "sin",

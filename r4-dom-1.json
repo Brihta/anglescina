@@ -2,27 +2,32 @@
   {
     "question": "steklenica",
     "answer": "bottle",
-    "type": "word"
+    "type": "word",
+    "pic": "🍾"
   },
   {
     "question": "vrata",
     "answer": "door",
-    "type": "word"
+    "type": "word",
+    "pic": "🚪"
   },
   {
     "question": "okno",
     "answer": "window",
-    "type": "word"
+    "type": "word",
+    "pic": "🪟"
   },
   {
     "question": "hiša",
     "answer": "house",
-    "type": "word"
+    "type": "word",
+    "pic": "🏠"
   },
   {
     "question": "dom / doma",
     "answer": "home",
-    "type": "word"
+    "type": "word",
+    "pic": "🏠"
   },
   {
     "question": "Zapri okno.",
@@ -57,7 +62,8 @@
   {
     "question": "škatla",
     "answer": "box",
-    "type": "word"
+    "type": "word",
+    "pic": "📦"
   },
   {
     "question": "soba",
@@ -72,7 +78,8 @@
   {
     "question": "postelja",
     "answer": "bed",
-    "type": "word"
+    "type": "word",
+    "pic": "🛏️"
   },
   {
     "question": "Ugasni luč.",
@@ -117,7 +124,8 @@
   {
     "question": "garaža",
     "answer": "garage",
-    "type": "word"
+    "type": "word",
+    "pic": "🚗"
   },
   {
     "question": "hodnik / predsoba / avla",
@@ -142,12 +150,14 @@
   {
     "question": "streha",
     "answer": "roof",
-    "type": "word"
+    "type": "word",
+    "pic": "🏠"
   },
   {
     "question": "stranišče / WC / straniščna školjka",
     "answer": "toilet",
-    "type": "word"
+    "type": "word",
+    "pic": "🚽"
   },
   {
     "question": "dvorišče",
@@ -157,12 +167,14 @@
   {
     "question": "naslanjač / fotelj",
     "answer": "armchair",
-    "type": "word"
+    "type": "word",
+    "pic": "💺"
   },
   {
     "question": "kad / banja",
     "answer": "bath",
-    "type": "word"
+    "type": "word",
+    "pic": "🛁"
   },
   {
     "question": "preproga",
@@ -172,6 +184,7 @@
   {
     "question": "stol",
     "answer": "chair",
-    "type": "word"
+    "type": "word",
+    "pic": "🪑"
   }
 ]

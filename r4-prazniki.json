@@ -2,17 +2,20 @@
   {
     "question": "poroka",
     "answer": "wedding",
-    "type": "word"
+    "type": "word",
+    "pic": "💒"
   },
   {
     "question": "zvonec / zvonček / zvon",
     "answer": "bell",
-    "type": "word"
+    "type": "word",
+    "pic": "🔔"
   },
   {
     "question": "rojstni dan",
     "answer": "birthday",
-    "type": "word"
+    "type": "word",
+    "pic": "🎂"
   },
   {
     "question": "upihniti / ugasniti",
@@ -22,7 +25,8 @@
   {
     "question": "božične voščilnice",
     "answer": "Christmas cards",
-    "type": "phrase"
+    "type": "phrase",
+    "pic": "💌"
   },
   {
     "question": "praznovati",
@@ -32,7 +36,8 @@
   {
     "question": "božič",
     "answer": "Christmas",
-    "type": "word"
+    "type": "word",
+    "pic": "🎄"
   },
   {
     "question": "Želim ti vesel božič.",
@@ -42,7 +47,8 @@
   {
     "question": "božična voščilnica",
     "answer": "Christmas card",
-    "type": "phrase"
+    "type": "phrase",
+    "pic": "💌"
   },
   {
     "question": "božična večerja",
@@ -52,7 +58,8 @@
   {
     "question": "božično drevo / novoletna jelka",
     "answer": "Christmas tree",
-    "type": "phrase"
+    "type": "phrase",
+    "pic": "🎄"
   },
   {
     "question": "pisani okraski",
@@ -67,7 +74,8 @@
   {
     "question": "okraski",
     "answer": "decorations",
-    "type": "word"
+    "type": "word",
+    "pic": "🎊"
   },
   {
     "question": "Kako lepi okraski!",
@@ -77,12 +85,14 @@
   {
     "question": "vila",
     "answer": "fairy",
-    "type": "word"
+    "type": "word",
+    "pic": "🧚"
   },
   {
     "question": "Božiček",
     "answer": "Father Christmas",
-    "type": "phrase"
+    "type": "phrase",
+    "pic": "🎅"
   },
   {
     "question": "Pomagaj mi napisati božične voščilnice.",
@@ -112,7 +122,8 @@
   {
     "question": "darila",
     "answer": "presents",
-    "type": "word"
+    "type": "word",
+    "pic": "🎁"
   },
   {
     "question": "božična darila",
@@ -122,12 +133,14 @@
   {
     "question": "Božiček / Dedek Mraz",
     "answer": "Santa / Santa Claus",
-    "type": "word"
+    "type": "word",
+    "pic": "🎅"
   },
   {
     "question": "znamke",
     "answer": "stamps",
-    "type": "word"
+    "type": "word",
+    "pic": "📮"
   },
   {
     "question": "tradicija / izročilo",

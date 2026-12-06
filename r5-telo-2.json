@@ -2,22 +2,26 @@
   {
     "question": "zdrav",
     "answer": "healthy",
-    "type": "word"
+    "type": "word",
+    "pic": "🍏"
   },
   {
     "question": "srce",
     "answer": "heart",
-    "type": "word"
+    "type": "word",
+    "pic": "❤️"
   },
   {
     "question": "poškodovan / ranjen",
     "answer": "hurt",
-    "type": "word"
+    "type": "word",
+    "pic": "🤕"
   },
   {
     "question": "injekcija",
     "answer": "injection / shot",
-    "type": "word"
+    "type": "word",
+    "pic": "💉"
   },
   {
     "question": "koleno",
@@ -27,22 +31,26 @@
   {
     "question": "noga",
     "answer": "leg",
-    "type": "word"
+    "type": "word",
+    "pic": "🦵"
   },
   {
     "question": "noge",
     "answer": "legs",
-    "type": "word"
+    "type": "word",
+    "pic": "🦵"
   },
   {
     "question": "brki",
     "answer": "moustache",
-    "type": "word"
+    "type": "word",
+    "pic": "🥸"
   },
   {
     "question": "usta",
     "answer": "mouth",
-    "type": "word"
+    "type": "word",
+    "pic": "👄"
   },
   {
     "question": "vrat",
@@ -52,7 +60,8 @@
   {
     "question": "nos",
     "answer": "nose",
-    "type": "word"
+    "type": "word",
+    "pic": "👃"
   },
   {
     "question": "operirati",
@@ -67,7 +76,8 @@
   {
     "question": "šapa / taca",
     "answer": "paw",
-    "type": "word"
+    "type": "word",
+    "pic": "🐾"
   },
   {
     "question": "repek",
@@ -102,7 +112,8 @@
   {
     "question": "bolan",
     "answer": "sick",
-    "type": "word"
+    "type": "word",
+    "pic": "🤒"
   },
   {
     "question": "trebuh / želodec",
@@ -112,12 +123,14 @@
   {
     "question": "zobje",
     "answer": "teeth",
-    "type": "word"
+    "type": "word",
+    "pic": "🦷"
   },
   {
     "question": "palec",
     "answer": "thumb",
-    "type": "word"
+    "type": "word",
+    "pic": "👍"
   },
   {
     "question": "prst na nogi",
@@ -132,12 +145,14 @@
   {
     "question": "jezik",
     "answer": "tongue",
-    "type": "word"
+    "type": "word",
+    "pic": "👅"
   },
   {
     "question": "zob",
     "answer": "tooth",
-    "type": "word"
+    "type": "word",
+    "pic": "🦷"
   },
   {
     "question": "trup",

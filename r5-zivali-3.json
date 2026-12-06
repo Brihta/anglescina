@@ -2,12 +2,14 @@
   {
     "question": "pav",
     "answer": "peacock",
-    "type": "word"
+    "type": "word",
+    "pic": "🦚"
   },
   {
     "question": "pingvin",
     "answer": "penguin",
-    "type": "word"
+    "type": "word",
+    "pic": "🐧"
   },
   {
     "question": "bolnišnica za male živali",
@@ -22,7 +24,8 @@
   {
     "question": "prašič / pujs",
     "answer": "pig",
-    "type": "word"
+    "type": "word",
+    "pic": "🐖"
   },
   {
     "question": "piranja",
@@ -37,12 +40,14 @@
   {
     "question": "zajec / kunec",
     "answer": "rabbit",
-    "type": "word"
+    "type": "word",
+    "pic": "🐇"
   },
   {
     "question": "podgana",
     "answer": "rat",
-    "type": "word"
+    "type": "word",
+    "pic": "🐀"
   },
   {
     "question": "taščica",
@@ -57,27 +62,32 @@
   {
     "question": "morski pes",
     "answer": "shark",
-    "type": "word"
+    "type": "word",
+    "pic": "🦈"
   },
   {
     "question": "ovca / ovce",
     "answer": "sheep",
-    "type": "word"
+    "type": "word",
+    "pic": "🐑"
   },
   {
     "question": "želvji oklep / polževa hišica",
     "answer": "shell",
-    "type": "word"
+    "type": "word",
+    "pic": "🐚"
   },
   {
     "question": "polž",
     "answer": "snail",
-    "type": "word"
+    "type": "word",
+    "pic": "🐌"
   },
   {
     "question": "kača",
     "answer": "snake",
-    "type": "word"
+    "type": "word",
+    "pic": "🐍"
   },
   {
     "question": "smrček / gobec",
@@ -102,7 +112,8 @@
   {
     "question": "tiger",
     "answer": "tiger",
-    "type": "word"
+    "type": "word",
+    "pic": "🐅"
   },
   {
     "question": "trup / rilec / slonov trobec",
@@ -112,12 +123,14 @@
   {
     "question": "puran",
     "answer": "turkey",
-    "type": "word"
+    "type": "word",
+    "pic": "🦃"
   },
   {
     "question": "želva",
     "answer": "turtle",
-    "type": "word"
+    "type": "word",
+    "pic": "🐢"
   },
   {
     "question": "okel / čekan",
@@ -132,7 +145,8 @@
   {
     "question": "kit",
     "answer": "whale",
-    "type": "word"
+    "type": "word",
+    "pic": "🐳"
   },
   {
     "question": "živalski brki",
@@ -147,27 +161,32 @@
   {
     "question": "volk",
     "answer": "wolf",
-    "type": "word"
+    "type": "word",
+    "pic": "🐺"
   },
   {
     "question": "črv / glista",
     "answer": "worm",
-    "type": "word"
+    "type": "word",
+    "pic": "🪱"
   },
   {
     "question": "črvi",
     "answer": "worms",
-    "type": "word"
+    "type": "word",
+    "pic": "🪱"
   },
   {
     "question": "zebra",
     "answer": "zebra",
-    "type": "word"
+    "type": "word",
+    "pic": "🦓"
   },
   {
     "question": "živalski vrt",
     "answer": "zoo",
-    "type": "word"
+    "type": "word",
+    "pic": "🦁"
   },
   {
     "question": "oskrbnik v živalskem vrtu",

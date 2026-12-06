@@ -2,32 +2,38 @@
   {
     "question": "riba / ribe",
     "answer": "fish",
-    "type": "word"
+    "type": "word",
+    "pic": "🐟"
   },
   {
     "question": "papiga / papagaj",
     "answer": "parrot",
-    "type": "word"
+    "type": "word",
+    "pic": "🦜"
   },
   {
     "question": "mravlja",
     "answer": "ant / an ant",
-    "type": "word"
+    "type": "word",
+    "pic": "🐜"
   },
   {
     "question": "rak / rakovica",
     "answer": "crab",
-    "type": "word"
+    "type": "word",
+    "pic": "🦀"
   },
   {
     "question": "meduza / klobučnjak",
     "answer": "jellyfish",
-    "type": "word"
+    "type": "word",
+    "pic": "🪼"
   },
   {
     "question": "hobotnica",
     "answer": "octopus / an octopus",
-    "type": "word"
+    "type": "word",
+    "pic": "🐙"
   },
   {
     "question": "žival",
@@ -37,12 +43,14 @@
   {
     "question": "delfin",
     "answer": "dolphin",
-    "type": "word"
+    "type": "word",
+    "pic": "🐬"
   },
   {
     "question": "koza",
     "answer": "goat",
-    "type": "word"
+    "type": "word",
+    "pic": "🐐"
   },
   {
     "question": "morska bitja",
@@ -72,76 +80,91 @@
   {
     "question": "morska zvezda",
     "answer": "starfish",
-    "type": "word"
+    "type": "word",
+    "pic": "⭐"
   },
   {
     "question": "volk",
     "answer": "wolf",
-    "type": "word"
+    "type": "word",
+    "pic": "🐺"
   },
   {
     "question": "hrošč / žužek / žuželka",
     "answer": "bug",
-    "type": "word"
+    "type": "word",
+    "pic": "🐛"
   },
   {
     "question": "metulj",
     "answer": "butterfly",
-    "type": "word"
+    "type": "word",
+    "pic": "🦋"
   },
   {
     "question": "mačka / maček",
     "answer": "cat",
-    "type": "word"
+    "type": "word",
+    "pic": "🐈"
   },
   {
     "question": "petelin",
     "answer": "cock / cockerel",
-    "type": "word"
+    "type": "word",
+    "pic": "🐓"
   },
   {
     "question": "krava",
     "answer": "cow",
-    "type": "word"
+    "type": "word",
+    "pic": "🐄"
   },
   {
     "question": "krokodil",
     "answer": "crocodile",
-    "type": "word"
+    "type": "word",
+    "pic": "🐊"
   },
   {
     "question": "pes",
     "answer": "dog",
-    "type": "word"
+    "type": "word",
+    "pic": "🐕"
   },
   {
     "question": "osel",
     "answer": "donkey",
-    "type": "word"
+    "type": "word",
+    "pic": "🫏"
   },
   {
     "question": "raca",
     "answer": "duck",
-    "type": "word"
+    "type": "word",
+    "pic": "🦆"
   },
   {
     "question": "slon",
     "answer": "elephant / an elephant",
-    "type": "word"
+    "type": "word",
+    "pic": "🐘"
   },
   {
     "question": "lisica / lisjak",
     "answer": "fox",
-    "type": "word"
+    "type": "word",
+    "pic": "🦊"
   },
   {
     "question": "žaba",
     "answer": "frog",
-    "type": "word"
+    "type": "word",
+    "pic": "🐸"
   },
   {
     "question": "zlata ribica",
     "answer": "goldfish",
-    "type": "word"
+    "type": "word",
+    "pic": "🐠"
   }
 ]

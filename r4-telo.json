@@ -2,12 +2,14 @@
   {
     "question": "stopala / noge",
     "answer": "feet",
-    "type": "word"
+    "type": "word",
+    "pic": "🦶"
   },
   {
     "question": "prst (na roki)",
     "answer": "finger",
-    "type": "word"
+    "type": "word",
+    "pic": "☝️"
   },
   {
     "question": "Stojiš na nogah.",
@@ -17,7 +19,8 @@
   {
     "question": "slabo (biti slabo) / siliti na bruhanje",
     "answer": "sick",
-    "type": "word"
+    "type": "word",
+    "pic": "🤢"
   },
   {
     "question": "Malo mi je slabo.",
@@ -27,7 +30,8 @@
   {
     "question": "palec",
     "answer": "thumb",
-    "type": "word"
+    "type": "word",
+    "pic": "👍"
   },
   {
     "question": "želodček / trebušček",
@@ -37,17 +41,20 @@
   {
     "question": "stopalo / noga",
     "answer": "foot",
-    "type": "word"
+    "type": "word",
+    "pic": "🦶"
   },
   {
     "question": "prsti",
     "answer": "fingers",
-    "type": "word"
+    "type": "word",
+    "pic": "🖐️"
   },
   {
     "question": "noga",
     "answer": "leg",
-    "type": "word"
+    "type": "word",
+    "pic": "🦵"
   },
   {
     "question": "vrat",
@@ -62,17 +69,20 @@
   {
     "question": "roka",
     "answer": "arm",
-    "type": "word"
+    "type": "word",
+    "pic": "💪"
   },
   {
     "question": "obraz / lice",
     "answer": "face",
-    "type": "word"
+    "type": "word",
+    "pic": "😀"
   },
   {
     "question": "glava",
     "answer": "head",
-    "type": "word"
+    "type": "word",
+    "pic": "🙂"
   },
   {
     "question": "rama",
@@ -82,6 +92,7 @@
   {
     "question": "nos",
     "answer": "nose",
-    "type": "word"
+    "type": "word",
+    "pic": "👃"
   }
 ]

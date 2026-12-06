@@ -22,7 +22,8 @@
   {
     "question": "likovna umetnost",
     "answer": "Art",
-    "type": "word"
+    "type": "word",
+    "pic": "🎨"
   },
   {
     "question": "članek",
@@ -32,7 +33,8 @@
   {
     "question": "knjige",
     "answer": "books",
-    "type": "word"
+    "type": "word",
+    "pic": "📚"
   },
   {
     "question": "poglavje",
@@ -62,12 +64,14 @@
   {
     "question": "dnevnik",
     "answer": "diary",
-    "type": "word"
+    "type": "word",
+    "pic": "📔"
   },
   {
     "question": "slovar",
     "answer": "dictionary",
-    "type": "word"
+    "type": "word",
+    "pic": "📘"
   },
   {
     "question": "risati",
@@ -107,7 +111,8 @@
   {
     "question": "geografija",
     "answer": "Geography",
-    "type": "word"
+    "type": "word",
+    "pic": "🗺️"
   },
   {
     "question": "nemščina",
@@ -132,7 +137,8 @@
   {
     "question": "zgodovina",
     "answer": "History",
-    "type": "word"
+    "type": "word",
+    "pic": "🏛️"
   },
   {
     "question": "opravil sem",
@@ -157,12 +163,14 @@
   {
     "question": "pismo / črka",
     "answer": "letter",
-    "type": "word"
+    "type": "word",
+    "pic": "✉️"
   },
   {
     "question": "matematika",
     "answer": "Maths",
-    "type": "word"
+    "type": "word",
+    "pic": "➕"
   },
   {
     "question": "oglasna deska",
@@ -172,7 +180,8 @@
   {
     "question": "glasba",
     "answer": "Music",
-    "type": "word"
+    "type": "word",
+    "pic": "🎵"
   },
   {
     "question": "opomba",

@@ -57,7 +57,8 @@
   {
     "question": "zvonec",
     "answer": "bell",
-    "type": "word"
+    "type": "word",
+    "pic": "🔔"
   },
   {
     "question": "klop",
@@ -97,7 +98,8 @@
   {
     "question": "ples",
     "answer": "dance",
-    "type": "word"
+    "type": "word",
+    "pic": "💃"
   },
   {
     "question": "kopati luknje",
@@ -122,7 +124,8 @@
   {
     "question": "kmetija",
     "answer": "farm",
-    "type": "word"
+    "type": "word",
+    "pic": "🚜"
   },
   {
     "question": "v redu / dobro",
@@ -182,6 +185,7 @@
   {
     "question": "objeti (se)",
     "answer": "hug",
-    "type": "word"
+    "type": "word",
+    "pic": "🤗"
   }
 ]

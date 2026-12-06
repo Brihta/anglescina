@@ -2,52 +2,62 @@
   {
     "question": "ena / eden / enica",
     "answer": "one",
-    "type": "word"
+    "type": "word",
+    "pic": "1️⃣"
   },
   {
     "question": "dva",
     "answer": "two",
-    "type": "word"
+    "type": "word",
+    "pic": "2️⃣"
   },
   {
     "question": "tri",
     "answer": "three",
-    "type": "word"
+    "type": "word",
+    "pic": "3️⃣"
   },
   {
     "question": "štiri",
     "answer": "four",
-    "type": "word"
+    "type": "word",
+    "pic": "4️⃣"
   },
   {
     "question": "pet",
     "answer": "five",
-    "type": "word"
+    "type": "word",
+    "pic": "5️⃣"
   },
   {
     "question": "šest",
     "answer": "six",
-    "type": "word"
+    "type": "word",
+    "pic": "6️⃣"
   },
   {
     "question": "sedem",
     "answer": "seven",
-    "type": "word"
+    "type": "word",
+    "pic": "7️⃣"
   },
   {
     "question": "osem",
     "answer": "eight",
-    "type": "word"
+    "type": "word",
+    "pic": "8️⃣"
   },
   {
     "question": "devet",
     "answer": "nine",
-    "type": "word"
+    "type": "word",
+    "pic": "9️⃣"
   },
   {
     "question": "deset",
     "answer": "ten",
-    "type": "word"
+    "type": "word",
+    "pic": "🔟"
   },
   {
     "question": "manj",
@@ -57,7 +67,8 @@
   {
     "question": "minus / manj",
     "answer": "minus",
-    "type": "word"
+    "type": "word",
+    "pic": "➖"
   },
   {
     "question": "več",
@@ -67,7 +78,8 @@
   {
     "question": "plus / in",
     "answer": "plus",
-    "type": "word"
+    "type": "word",
+    "pic": "➕"
   },
   {
     "question": "manj kot",
@@ -87,7 +99,8 @@
   {
     "question": "nič / ničla",
     "answer": "zero",
-    "type": "word"
+    "type": "word",
+    "pic": "0️⃣"
   },
   {
     "question": "enajst",

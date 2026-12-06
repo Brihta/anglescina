@@ -7,7 +7,8 @@
   {
     "question": "žalosten / nesrečen",
     "answer": "sad",
-    "type": "word"
+    "type": "word",
+    "pic": "😢"
   },
   {
     "question": "lep / čudovit / krasen",
@@ -27,7 +28,8 @@
   {
     "question": "nor / prismojen",
     "answer": "crazy",
-    "type": "word"
+    "type": "word",
+    "pic": "🤪"
   },
   {
     "question": "sam",
@@ -47,7 +49,8 @@
   {
     "question": "kul / dober / super",
     "answer": "cool",
-    "type": "word"
+    "type": "word",
+    "pic": "😎"
   },
   {
     "question": "lahek / enostaven",
@@ -62,7 +65,8 @@
   {
     "question": "zabaven / smešen",
     "answer": "funny",
-    "type": "word"
+    "type": "word",
+    "pic": "😂"
   },
   {
     "question": "vesel / zadovoljen",
@@ -87,7 +91,8 @@
   {
     "question": "vesel / srečen / zadovoljen",
     "answer": "happy",
-    "type": "word"
+    "type": "word",
+    "pic": "😀"
   },
   {
     "question": "star",
@@ -107,7 +112,8 @@
   {
     "question": "prestrašen / boječ",
     "answer": "afraid",
-    "type": "word"
+    "type": "word",
+    "pic": "😨"
   },
   {
     "question": "Bojim se pajkov. / Strah me je pajkov.",
@@ -127,12 +133,14 @@
   {
     "question": "lačen",
     "answer": "hungry",
-    "type": "word"
+    "type": "word",
+    "pic": "😋"
   },
   {
     "question": "utrujen / izčrpan",
     "answer": "tired",
-    "type": "word"
+    "type": "word",
+    "pic": "😴"
   },
   {
     "question": "hiter / hitro",

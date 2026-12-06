@@ -2,7 +2,8 @@
   {
     "question": "vreme",
     "answer": "weather",
-    "type": "word"
+    "type": "word",
+    "pic": "🌦️"
   },
   {
     "question": "Kakšno je vreme danes?",

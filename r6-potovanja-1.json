@@ -7,12 +7,14 @@
   {
     "question": "sidro",
     "answer": "anchor",
-    "type": "word"
+    "type": "word",
+    "pic": "⚓"
   },
   {
     "question": "Avstralija",
     "answer": "Australia",
-    "type": "word"
+    "type": "word",
+    "pic": "🇦🇺"
   },
   {
     "question": "avstralski / Avstralec",
@@ -22,7 +24,8 @@
   {
     "question": "Avstrija",
     "answer": "Austria",
-    "type": "word"
+    "type": "word",
+    "pic": "🇦🇹"
   },
   {
     "question": "avstrijski / Avstrijec",
@@ -32,7 +35,8 @@
   {
     "question": "čoln",
     "answer": "boat",
-    "type": "word"
+    "type": "word",
+    "pic": "🚤"
   },
   {
     "question": "britanski / Britanec",
@@ -47,7 +51,8 @@
   {
     "question": "Kanada",
     "answer": "Canada",
-    "type": "word"
+    "type": "word",
+    "pic": "🇨🇦"
   },
   {
     "question": "kanadski / Kanadčan",
@@ -72,7 +77,8 @@
   {
     "question": "Hrvaška",
     "answer": "Croatia",
-    "type": "word"
+    "type": "word",
+    "pic": "🇭🇷"
   },
   {
     "question": "hrvaščina / hrvaški / Hrvat",
@@ -87,7 +93,8 @@
   {
     "question": "Anglija",
     "answer": "England",
-    "type": "word"
+    "type": "word",
+    "pic": "🏴󠁧󠁢󠁥󠁮󠁧󠁿"
   },
   {
     "question": "angleščina / angleški / Anglež",
@@ -102,7 +109,8 @@
   {
     "question": "zastava",
     "answer": "flag",
-    "type": "word"
+    "type": "word",
+    "pic": "🚩"
   },
   {
     "question": "nemščina / nemški",
@@ -112,7 +120,8 @@
   {
     "question": "Velika Britanija",
     "answer": "Great Britain",
-    "type": "phrase"
+    "type": "phrase",
+    "pic": "🇬🇧"
   },
   {
     "question": "madžarščina / madžarski / Madžar",

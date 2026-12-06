@@ -7,17 +7,20 @@
   {
     "question": "vila",
     "answer": "fairy",
-    "type": "word"
+    "type": "word",
+    "pic": "🧚"
   },
   {
     "question": "darilo",
     "answer": "gift / present",
-    "type": "word"
+    "type": "word",
+    "pic": "🎁"
   },
   {
     "question": "buča",
     "answer": "pumpkin",
-    "type": "word"
+    "type": "word",
+    "pic": "🎃"
   },
   {
     "question": "dan reformacije",

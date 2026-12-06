@@ -2,7 +2,8 @@
   {
     "question": "žirafa",
     "answer": "giraffe",
-    "type": "word"
+    "type": "word",
+    "pic": "🦒"
   },
   {
     "question": "Imam domačo žival.",
@@ -12,12 +13,14 @@
   {
     "question": "leopard",
     "answer": "leopard",
-    "type": "word"
+    "type": "word",
+    "pic": "🐆"
   },
   {
     "question": "domača žival / hišni ljubljenček",
     "answer": "pet",
-    "type": "word"
+    "type": "word",
+    "pic": "🐶"
   },
   {
     "question": "Imam veliko domačih živali.",
@@ -37,12 +40,14 @@
   {
     "question": "muca / mucka / muci",
     "answer": "pussy cat",
-    "type": "phrase"
+    "type": "phrase",
+    "pic": "🐱"
   },
   {
     "question": "ovca / ovce",
     "answer": "sheep",
-    "type": "word"
+    "type": "word",
+    "pic": "🐑"
   },
   {
     "question": "kača kot hišni ljubljenček",
@@ -52,22 +57,26 @@
   {
     "question": "zajček",
     "answer": "bunny",
-    "type": "word"
+    "type": "word",
+    "pic": "🐰"
   },
   {
     "question": "gnezdo",
     "answer": "nest",
-    "type": "word"
+    "type": "word",
+    "pic": "🪺"
   },
   {
     "question": "povodni konj",
     "answer": "hippo",
-    "type": "word"
+    "type": "word",
+    "pic": "🦛"
   },
   {
     "question": "severni jelen",
     "answer": "reindeer",
-    "type": "word"
+    "type": "word",
+    "pic": "🦌"
   },
   {
     "question": "taščica",
@@ -77,12 +86,14 @@
   {
     "question": "medved",
     "answer": "bear",
-    "type": "word"
+    "type": "word",
+    "pic": "🐻"
   },
   {
     "question": "kost",
     "answer": "bone",
-    "type": "word"
+    "type": "word",
+    "pic": "🦴"
   },
   {
     "question": "Pes gloda kost.",
@@ -107,7 +118,8 @@
   {
     "question": "miši",
     "answer": "mice",
-    "type": "word"
+    "type": "word",
+    "pic": "🐭"
   },
   {
     "question": "rep",
@@ -127,12 +139,14 @@
   {
     "question": "jež",
     "answer": "hedgehog",
-    "type": "word"
+    "type": "word",
+    "pic": "🦔"
   },
   {
     "question": "kužek",
     "answer": "puppy",
-    "type": "word"
+    "type": "word",
+    "pic": "🐶"
   },
   {
     "question": "skozi vratca za mačko",
@@ -142,6 +156,7 @@
   {
     "question": "gos",
     "answer": "goose",
-    "type": "word"
+    "type": "word",
+    "pic": "🪿"
   }
 ]

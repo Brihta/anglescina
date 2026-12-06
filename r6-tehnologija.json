@@ -2,12 +2,14 @@
   {
     "question": "fotoaparat",
     "answer": "camera",
-    "type": "word"
+    "type": "word",
+    "pic": "📷"
   },
   {
     "question": "računalnik",
     "answer": "computer / desktop computer",
-    "type": "word"
+    "type": "word",
+    "pic": "💻"
   },
   {
     "question": "digitalni fotoaparat",
@@ -22,17 +24,20 @@
   {
     "question": "slušalke",
     "answer": "headphones",
-    "type": "word"
+    "type": "word",
+    "pic": "🎧"
   },
   {
     "question": "prenosnik / notesnik",
     "answer": "laptop",
-    "type": "word"
+    "type": "word",
+    "pic": "💻"
   },
   {
     "question": "mobilni telefon",
     "answer": "mobile phone",
-    "type": "phrase"
+    "type": "phrase",
+    "pic": "📱"
   },
   {
     "question": "glasbeni stolp",
@@ -42,12 +47,14 @@
   {
     "question": "radio",
     "answer": "radio",
-    "type": "word"
+    "type": "word",
+    "pic": "📻"
   },
   {
     "question": "pametni telefon",
     "answer": "smartphone",
-    "type": "word"
+    "type": "word",
+    "pic": "📱"
   },
   {
     "question": "brskati po internetu",
@@ -57,11 +64,13 @@
   {
     "question": "tablica",
     "answer": "tablet",
-    "type": "word"
+    "type": "word",
+    "pic": "📱"
   },
   {
     "question": "televizija",
     "answer": "television",
-    "type": "word"
+    "type": "word",
+    "pic": "📺"
   }
 ]

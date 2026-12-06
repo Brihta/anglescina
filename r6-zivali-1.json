@@ -7,7 +7,8 @@
   {
     "question": "mravlja",
     "answer": "ant",
-    "type": "word"
+    "type": "word",
+    "pic": "🐜"
   },
   {
     "question": "antilopa",
@@ -17,7 +18,8 @@
   {
     "question": "netopir",
     "answer": "bat",
-    "type": "word"
+    "type": "word",
+    "pic": "🦇"
   },
   {
     "question": "kljun",
@@ -27,22 +29,26 @@
   {
     "question": "medved",
     "answer": "bear",
-    "type": "word"
+    "type": "word",
+    "pic": "🐻"
   },
   {
     "question": "ptica",
     "answer": "bird",
-    "type": "word"
+    "type": "word",
+    "pic": "🐦"
   },
   {
     "question": "bivol",
     "answer": "buffalo",
-    "type": "word"
+    "type": "word",
+    "pic": "🐃"
   },
   {
     "question": "kamela",
     "answer": "camel",
-    "type": "word"
+    "type": "word",
+    "pic": "🐫"
   },
   {
     "question": "kanarček",
@@ -52,7 +58,8 @@
   {
     "question": "mačka",
     "answer": "cat",
-    "type": "word"
+    "type": "word",
+    "pic": "🐈"
   },
   {
     "question": "kameleon",
@@ -67,17 +74,20 @@
   {
     "question": "gepard",
     "answer": "cheetah",
-    "type": "word"
+    "type": "word",
+    "pic": "🐆"
   },
   {
     "question": "piščanec",
     "answer": "chicken",
-    "type": "word"
+    "type": "word",
+    "pic": "🐔"
   },
   {
     "question": "šimpanz",
     "answer": "chimp / chimpanzee",
-    "type": "word"
+    "type": "word",
+    "pic": "🐒"
   },
   {
     "question": "krempelj",
@@ -87,71 +97,85 @@
   {
     "question": "kobra",
     "answer": "cobra",
-    "type": "word"
+    "type": "word",
+    "pic": "🐍"
   },
   {
     "question": "krava",
     "answer": "cow",
-    "type": "word"
+    "type": "word",
+    "pic": "🐄"
   },
   {
     "question": "krokodil",
     "answer": "crocodile",
-    "type": "word"
+    "type": "word",
+    "pic": "🐊"
   },
   {
     "question": "vrana",
     "answer": "crow",
-    "type": "word"
+    "type": "word",
+    "pic": "🐦‍⬛"
   },
   {
     "question": "jelen",
     "answer": "deer",
-    "type": "word"
+    "type": "word",
+    "pic": "🦌"
   },
   {
     "question": "pes",
     "answer": "dog",
-    "type": "word"
+    "type": "word",
+    "pic": "🐕"
   },
   {
     "question": "delfin",
     "answer": "dolphin",
-    "type": "word"
+    "type": "word",
+    "pic": "🐬"
   },
   {
     "question": "osel",
     "answer": "donkey",
-    "type": "word"
+    "type": "word",
+    "pic": "🫏"
   },
   {
     "question": "raca",
     "answer": "duck",
-    "type": "word"
+    "type": "word",
+    "pic": "🦆"
   },
   {
     "question": "orel",
     "answer": "eagle",
-    "type": "word"
+    "type": "word",
+    "pic": "🦅"
   },
   {
     "question": "slon",
     "answer": "elephant",
-    "type": "word"
+    "type": "word",
+    "pic": "🐘"
   },
   {
     "question": "sokol",
     "answer": "falcon",
-    "type": "word"
+    "type": "word",
+    "pic": "🦅"
   },
   {
     "question": "kmetija",
     "answer": "farm",
-    "type": "word"
+    "type": "word",
+    "pic": "🚜"
   },
   {
     "question": "perje",
     "answer": "feathers",
-    "type": "word"
+    "type": "word",
+    "pic": "🪶"
   }
 ]

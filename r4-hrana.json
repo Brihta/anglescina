@@ -2,7 +2,8 @@
   {
     "question": "čaj",
     "answer": "tea",
-    "type": "word"
+    "type": "word",
+    "pic": "🍵"
   },
   {
     "question": "skodelica čaja",
@@ -17,17 +18,20 @@
   {
     "question": "dober / izvrsten / slasten",
     "answer": "yummy",
-    "type": "word"
+    "type": "word",
+    "pic": "😋"
   },
   {
     "question": "banana",
     "answer": "banana",
-    "type": "word"
+    "type": "word",
+    "pic": "🍌"
   },
   {
     "question": "hrana",
     "answer": "food",
-    "type": "word"
+    "type": "word",
+    "pic": "🍽️"
   },
   {
     "question": "Lačen sem.",
@@ -37,72 +41,86 @@
   {
     "question": "mleko",
     "answer": "milk",
-    "type": "word"
+    "type": "word",
+    "pic": "🥛"
   },
   {
     "question": "voda",
     "answer": "water",
-    "type": "word"
+    "type": "word",
+    "pic": "💧"
   },
   {
     "question": "pica",
     "answer": "pizza",
-    "type": "word"
+    "type": "word",
+    "pic": "🍕"
   },
   {
     "question": "jajce",
     "answer": "egg / an egg",
-    "type": "word"
+    "type": "word",
+    "pic": "🥚"
   },
   {
     "question": "jabolko",
     "answer": "apple / an apple",
-    "type": "word"
+    "type": "word",
+    "pic": "🍎"
   },
   {
     "question": "sladoled",
     "answer": "ice-cream / an ice-cream",
-    "type": "word"
+    "type": "word",
+    "pic": "🍦"
   },
   {
     "question": "sadje",
     "answer": "fruits",
-    "type": "word"
+    "type": "word",
+    "pic": "🍎"
   },
   {
     "question": "torta",
     "answer": "cake",
-    "type": "word"
+    "type": "word",
+    "pic": "🎂"
   },
   {
     "question": "korenje",
     "answer": "carrot",
-    "type": "word"
+    "type": "word",
+    "pic": "🥕"
   },
   {
     "question": "korenčkova torta",
     "answer": "carrot cake",
-    "type": "phrase"
+    "type": "phrase",
+    "pic": "🍰"
   },
   {
     "question": "korenčkova juha",
     "answer": "carrot soup",
-    "type": "phrase"
+    "type": "phrase",
+    "pic": "🍲"
   },
   {
     "question": "kosilo / večerja",
     "answer": "dinner",
-    "type": "word"
+    "type": "word",
+    "pic": "🍽️"
   },
   {
     "question": "juha",
     "answer": "soup",
-    "type": "word"
+    "type": "word",
+    "pic": "🍲"
   },
   {
     "question": "kuhati",
     "answer": "cook",
-    "type": "word"
+    "type": "word",
+    "pic": "🍳"
   },
   {
     "question": "skuhati kosilo / večerjo",
@@ -117,7 +135,8 @@
   {
     "question": "kosilo",
     "answer": "lunch",
-    "type": "word"
+    "type": "word",
+    "pic": "🍱"
   },
   {
     "question": "kositi",
@@ -137,12 +156,14 @@
   {
     "question": "sol",
     "answer": "salt",
-    "type": "word"
+    "type": "word",
+    "pic": "🧂"
   },
   {
     "question": "sladkor",
     "answer": "sugar",
-    "type": "word"
+    "type": "word",
+    "pic": "🍬"
   },
   {
     "question": "steklenica soka",
@@ -152,17 +173,20 @@
   {
     "question": "krof",
     "answer": "doughnut",
-    "type": "word"
+    "type": "word",
+    "pic": "🍩"
   },
   {
     "question": "sok",
     "answer": "juice",
-    "type": "word"
+    "type": "word",
+    "pic": "🧃"
   },
   {
     "question": "palačinka",
     "answer": "pancake",
-    "type": "word"
+    "type": "word",
+    "pic": "🥞"
   },
   {
     "question": "sliva",
@@ -172,11 +196,13 @@
   {
     "question": "pomaranča",
     "answer": "an orange",
-    "type": "phrase"
+    "type": "phrase",
+    "pic": "🍊"
   },
   {
     "question": "nož",
     "answer": "knife",
-    "type": "word"
+    "type": "word",
+    "pic": "🔪"
   }
 ]

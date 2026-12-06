@@ -2,7 +2,8 @@
   {
     "question": "abeceda",
     "answer": "alphabet",
-    "type": "word"
+    "type": "word",
+    "pic": "🔤"
   },
   {
     "question": "odgovor / odgovoriti",
@@ -12,12 +13,14 @@
   {
     "question": "knjiga",
     "answer": "book",
-    "type": "word"
+    "type": "word",
+    "pic": "📕"
   },
   {
     "question": "koledar",
     "answer": "calendar",
-    "type": "word"
+    "type": "word",
+    "pic": "📅"
   },
   {
     "question": "risati / narisati",
@@ -57,7 +60,8 @@
   {
     "question": "črka / pismo",
     "answer": "letter",
-    "type": "word"
+    "type": "word",
+    "pic": "✉️"
   },
   {
     "question": "vrv / vrstica",
@@ -72,7 +76,8 @@
   {
     "question": "nalivno pero",
     "answer": "pen",
-    "type": "word"
+    "type": "word",
+    "pic": "🖊️"
   },
   {
     "question": "pregovor / rek",
@@ -82,12 +87,14 @@
   {
     "question": "učenka / učenec",
     "answer": "pupil",
-    "type": "word"
+    "type": "word",
+    "pic": "🎒"
   },
   {
     "question": "vprašanje",
     "answer": "question",
-    "type": "word"
+    "type": "word",
+    "pic": "❓"
   },
   {
     "question": "brati / prebrati",
@@ -97,7 +104,8 @@
   {
     "question": "šola",
     "answer": "school",
-    "type": "word"
+    "type": "word",
+    "pic": "🏫"
   },
   {
     "question": "slovenščina / slovenski",

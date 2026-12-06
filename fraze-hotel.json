@@ -2,7 +2,8 @@
   {
     "question": "hotel",
     "answer": "hotel",
-    "type": "word"
+    "type": "word",
+    "pic": "🏨"
   },
   {
     "question": "recepcija",
@@ -52,7 +53,8 @@
   {
     "question": "jedilni list",
     "answer": "menu",
-    "type": "word"
+    "type": "word",
+    "pic": "📋"
   },
   {
     "question": "račun",
@@ -62,22 +64,26 @@
   {
     "question": "zajtrk",
     "answer": "breakfast",
-    "type": "word"
+    "type": "word",
+    "pic": "🍳"
   },
   {
     "question": "kosilo",
     "answer": "lunch",
-    "type": "word"
+    "type": "word",
+    "pic": "🍱"
   },
   {
     "question": "večerja",
     "answer": "dinner",
-    "type": "word"
+    "type": "word",
+    "pic": "🍽️"
   },
   {
     "question": "juha",
     "answer": "soup",
-    "type": "word"
+    "type": "word",
+    "pic": "🍲"
   },
   {
     "question": "glavna jed",
@@ -92,12 +98,14 @@
   {
     "question": "riba",
     "answer": "fish",
-    "type": "word"
+    "type": "word",
+    "pic": "🐟"
   },
   {
     "question": "meso",
     "answer": "meat",
-    "type": "word"
+    "type": "word",
+    "pic": "🥩"
   },
   {
     "question": "ocvrt",
@@ -112,22 +120,26 @@
   {
     "question": "zelenjava",
     "answer": "vegetables",
-    "type": "word"
+    "type": "word",
+    "pic": "🥦"
   },
   {
     "question": "sladica",
     "answer": "dessert",
-    "type": "word"
+    "type": "word",
+    "pic": "🍨"
   },
   {
     "question": "pijača",
     "answer": "drinks",
-    "type": "word"
+    "type": "word",
+    "pic": "🥤"
   },
   {
     "question": "kava",
     "answer": "coffee",
-    "type": "word"
+    "type": "word",
+    "pic": "☕"
   },
   {
     "question": "skodelica čaja",

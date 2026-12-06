@@ -2,7 +2,8 @@
   {
     "question": "žoga",
     "answer": "ball",
-    "type": "word"
+    "type": "word",
+    "pic": "⚽"
   },
   {
     "question": "zabava / zabaven",
@@ -12,7 +13,8 @@
   {
     "question": "igra",
     "answer": "game",
-    "type": "word"
+    "type": "word",
+    "pic": "🎮"
   },
   {
     "question": "lov",
@@ -37,12 +39,14 @@
   {
     "question": "peti / zapeti",
     "answer": "sing",
-    "type": "word"
+    "type": "word",
+    "pic": "🎤"
   },
   {
     "question": "pesem",
     "answer": "song",
-    "type": "word"
+    "type": "word",
+    "pic": "🎶"
   },
   {
     "question": "Poslušaj pesem.",
@@ -77,37 +81,44 @@
   {
     "question": "violina",
     "answer": "violin",
-    "type": "word"
+    "type": "word",
+    "pic": "🎻"
   },
   {
     "question": "igrače",
     "answer": "toys",
-    "type": "word"
+    "type": "word",
+    "pic": "🧸"
   },
   {
     "question": "balon",
     "answer": "balloon",
-    "type": "word"
+    "type": "word",
+    "pic": "🎈"
   },
   {
     "question": "kocke (za igro)",
     "answer": "blocks",
-    "type": "word"
+    "type": "word",
+    "pic": "🧱"
   },
   {
     "question": "družabna igra / namizna igra",
     "answer": "board game",
-    "type": "phrase"
+    "type": "phrase",
+    "pic": "🎲"
   },
   {
     "question": "karte",
     "answer": "cards",
-    "type": "word"
+    "type": "word",
+    "pic": "🃏"
   },
   {
     "question": "punčka / lutka",
     "answer": "doll",
-    "type": "word"
+    "type": "word",
+    "pic": "🪆"
   },
   {
     "question": "obroč",
@@ -117,27 +128,32 @@
   {
     "question": "zmaj (igrača)",
     "answer": "kite",
-    "type": "word"
+    "type": "word",
+    "pic": "🪁"
   },
   {
     "question": "sestavljanka",
     "answer": "puzzle",
-    "type": "word"
+    "type": "word",
+    "pic": "🧩"
   },
   {
     "question": "robot",
     "answer": "robot",
-    "type": "word"
+    "type": "word",
+    "pic": "🤖"
   },
   {
     "question": "medvedek",
     "answer": "teddy bear",
-    "type": "phrase"
+    "type": "phrase",
+    "pic": "🧸"
   },
   {
     "question": "jojo",
     "answer": "yo-yo / a yo-yo",
-    "type": "word"
+    "type": "word",
+    "pic": "🪀"
   },
   {
     "question": "ploskati / zaploskati",
@@ -167,11 +183,13 @@
   {
     "question": "klovn",
     "answer": "clown",
-    "type": "word"
+    "type": "word",
+    "pic": "🤡"
   },
   {
     "question": "plesati",
     "answer": "dance",
-    "type": "word"
+    "type": "word",
+    "pic": "💃"
   }
 ]

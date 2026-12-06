@@ -2,47 +2,56 @@
   {
     "question": "hrček",
     "answer": "hamster",
-    "type": "word"
+    "type": "word",
+    "pic": "🐹"
   },
   {
     "question": "kokoš",
     "answer": "hen",
-    "type": "word"
+    "type": "word",
+    "pic": "🐔"
   },
   {
     "question": "konj",
     "answer": "horse",
-    "type": "word"
+    "type": "word",
+    "pic": "🐎"
   },
   {
     "question": "žuželka / insekt",
     "answer": "insect",
-    "type": "word"
+    "type": "word",
+    "pic": "🐞"
   },
   {
     "question": "kenguru",
     "answer": "kangaroo",
-    "type": "word"
+    "type": "word",
+    "pic": "🦘"
   },
   {
     "question": "pikapolonica",
     "answer": "ladybird / ladybug",
-    "type": "word"
+    "type": "word",
+    "pic": "🐞"
   },
   {
     "question": "kuščar",
     "answer": "lizard",
-    "type": "word"
+    "type": "word",
+    "pic": "🦎"
   },
   {
     "question": "opica",
     "answer": "monkey",
-    "type": "word"
+    "type": "word",
+    "pic": "🐒"
   },
   {
     "question": "miš",
     "answer": "mouse",
-    "type": "word"
+    "type": "word",
+    "pic": "🐭"
   },
   {
     "question": "pupek",
@@ -52,47 +61,56 @@
   {
     "question": "prašič / pujs",
     "answer": "pig",
-    "type": "word"
+    "type": "word",
+    "pic": "🐖"
   },
   {
     "question": "čebelja matica / matica (čebela) / čebela matica",
     "answer": "queen bee",
-    "type": "phrase"
+    "type": "phrase",
+    "pic": "🐝"
   },
   {
     "question": "nosorog",
     "answer": "rhino",
-    "type": "word"
+    "type": "word",
+    "pic": "🦏"
   },
   {
     "question": "kača",
     "answer": "snake",
-    "type": "word"
+    "type": "word",
+    "pic": "🐍"
   },
   {
     "question": "pajek",
     "answer": "spider",
-    "type": "word"
+    "type": "word",
+    "pic": "🕷️"
   },
   {
     "question": "tiger",
     "answer": "tiger",
-    "type": "word"
+    "type": "word",
+    "pic": "🐅"
   },
   {
     "question": "želva",
     "answer": "turtle",
-    "type": "word"
+    "type": "word",
+    "pic": "🐢"
   },
   {
     "question": "netopir vampir / veliki krvoses (netopir)",
     "answer": "vampire bat",
-    "type": "phrase"
+    "type": "phrase",
+    "pic": "🦇"
   },
   {
     "question": "kit",
     "answer": "whale",
-    "type": "word"
+    "type": "word",
+    "pic": "🐳"
   },
   {
     "question": "jak",
@@ -102,7 +120,8 @@
   {
     "question": "zebra",
     "answer": "zebra",
-    "type": "word"
+    "type": "word",
+    "pic": "🦓"
   },
   {
     "question": "Ljubke živali.",
@@ -112,7 +131,8 @@
   {
     "question": "lev",
     "answer": "lion",
-    "type": "word"
+    "type": "word",
+    "pic": "🦁"
   },
   {
     "question": "Koliko živali!",
@@ -127,12 +147,14 @@
   {
     "question": "ptica / ptič",
     "answer": "bird",
-    "type": "word"
+    "type": "word",
+    "pic": "🐦"
   },
   {
     "question": "muca / muci",
     "answer": "a pussy cat",
-    "type": "phrase"
+    "type": "phrase",
+    "pic": "🐱"
   },
   {
     "question": "krokodil kot hišni ljubljenček",
@@ -142,6 +164,7 @@
   {
     "question": "kmetija",
     "answer": "farm",
-    "type": "word"
+    "type": "word",
+    "pic": "🚜"
   }
 ]

@@ -2,32 +2,38 @@
   {
     "question": "koruza",
     "answer": "corn",
-    "type": "word"
+    "type": "word",
+    "pic": "🌽"
   },
   {
     "question": "koruzni kosmiči",
     "answer": "cornflakes",
-    "type": "word"
+    "type": "word",
+    "pic": "🥣"
   },
   {
     "question": "kumara",
     "answer": "cucumber",
-    "type": "word"
+    "type": "word",
+    "pic": "🥒"
   },
   {
     "question": "kumare",
     "answer": "cucumbers",
-    "type": "word"
+    "type": "word",
+    "pic": "🥒"
   },
   {
     "question": "skodelica",
     "answer": "cup",
-    "type": "word"
+    "type": "word",
+    "pic": "☕"
   },
   {
     "question": "tortica / kolaček",
     "answer": "cupcake",
-    "type": "word"
+    "type": "word",
+    "pic": "🧁"
   },
   {
     "question": "mlečni izdelki",
@@ -37,22 +43,26 @@
   {
     "question": "sladica",
     "answer": "dessert",
-    "type": "word"
+    "type": "word",
+    "pic": "🍨"
   },
   {
     "question": "večerja / glavni obrok (večji)",
     "answer": "dinner",
-    "type": "word"
+    "type": "word",
+    "pic": "🍽️"
   },
   {
     "question": "krof",
     "answer": "doughnut",
-    "type": "word"
+    "type": "word",
+    "pic": "🍩"
   },
   {
     "question": "pijača",
     "answer": "drink",
-    "type": "word"
+    "type": "word",
+    "pic": "🥤"
   },
   {
     "question": "piti to",
@@ -62,7 +72,8 @@
   {
     "question": "pijače",
     "answer": "drinks",
-    "type": "word"
+    "type": "word",
+    "pic": "🥤"
   },
   {
     "question": "jesti",
@@ -77,57 +88,68 @@
   {
     "question": "jajce",
     "answer": "egg",
-    "type": "word"
+    "type": "word",
+    "pic": "🥚"
   },
   {
     "question": "jajca",
     "answer": "eggs",
-    "type": "word"
+    "type": "word",
+    "pic": "🥚"
   },
   {
     "question": "gazirane pijače",
     "answer": "fizzy drinks",
-    "type": "phrase"
+    "type": "phrase",
+    "pic": "🥤"
   },
   {
     "question": "hrana",
     "answer": "food",
-    "type": "word"
+    "type": "word",
+    "pic": "🍽️"
   },
   {
     "question": "vilice",
     "answer": "fork",
-    "type": "word"
+    "type": "word",
+    "pic": "🍴"
   },
   {
     "question": "sadje",
     "answer": "fruit",
-    "type": "word"
+    "type": "word",
+    "pic": "🍎"
   },
   {
     "question": "sadna pita",
     "answer": "fruit pie",
-    "type": "phrase"
+    "type": "phrase",
+    "pic": "🥧"
   },
   {
     "question": "grozdje",
     "answer": "grapes",
-    "type": "word"
+    "type": "word",
+    "pic": "🍇"
   },
   {
     "question": "hamburger",
     "answer": "hamburger",
-    "type": "word"
+    "type": "word",
+    "pic": "🍔"
   },
   {
     "question": "med",
     "answer": "honey",
-    "type": "word"
+    "type": "word",
+    "pic": "🍯"
   },
   {
     "question": "hot dog / vroča hrenovka",
     "answer": "hot dog",
-    "type": "phrase"
+    "type": "phrase",
+    "pic": "🌭"
   },
   {
     "question": "rad bi / rada bi",
@@ -137,46 +159,55 @@
   {
     "question": "sladoled",
     "answer": "ice cream",
-    "type": "phrase"
+    "type": "phrase",
+    "pic": "🍦"
   },
   {
     "question": "marmelada",
     "answer": "jam",
-    "type": "word"
+    "type": "word",
+    "pic": "🍓"
   },
   {
     "question": "sok",
     "answer": "juice",
-    "type": "word"
+    "type": "word",
+    "pic": "🧃"
   },
   {
     "question": "grelec vode",
     "answer": "kettle",
-    "type": "word"
+    "type": "word",
+    "pic": "🫖"
   },
   {
     "question": "kivi",
     "answer": "kiwi",
-    "type": "word"
+    "type": "word",
+    "pic": "🥝"
   },
   {
     "question": "nož",
     "answer": "knife",
-    "type": "word"
+    "type": "word",
+    "pic": "🔪"
   },
   {
     "question": "noži",
     "answer": "knives",
-    "type": "word"
+    "type": "word",
+    "pic": "🔪"
   },
   {
     "question": "limona",
     "answer": "lemon",
-    "type": "word"
+    "type": "word",
+    "pic": "🍋"
   },
   {
     "question": "zelena solata",
     "answer": "lettuce",
-    "type": "word"
+    "type": "word",
+    "pic": "🥬"
   }
 ]

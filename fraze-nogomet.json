@@ -37,7 +37,8 @@
   {
     "question": "sodnik",
     "answer": "referee",
-    "type": "word"
+    "type": "word",
+    "pic": "🟨"
   },
   {
     "question": "trener",
@@ -52,7 +53,8 @@
   {
     "question": "vratar",
     "answer": "goalkeeper",
-    "type": "word"
+    "type": "word",
+    "pic": "🧤"
   },
   {
     "question": "prvi polčas",
@@ -117,7 +119,8 @@
   {
     "question": "gol",
     "answer": "goal",
-    "type": "word"
+    "type": "word",
+    "pic": "🥅"
   },
   {
     "question": "Zmagali smo.",

@@ -12,12 +12,14 @@
   {
     "question": "baletni copati",
     "answer": "ballet shoes",
-    "type": "phrase"
+    "type": "phrase",
+    "pic": "🩰"
   },
   {
     "question": "perlice / perle",
     "answer": "beads",
-    "type": "word"
+    "type": "word",
+    "pic": "📿"
   },
   {
     "question": "pas",
@@ -32,7 +34,8 @@
   {
     "question": "škornji",
     "answer": "boots",
-    "type": "word"
+    "type": "word",
+    "pic": "👢"
   },
   {
     "question": "metuljček",
@@ -57,12 +60,14 @@
   {
     "question": "gumb",
     "answer": "button",
-    "type": "word"
+    "type": "word",
+    "pic": "🔘"
   },
   {
     "question": "kapa s šiltom",
     "answer": "cap",
-    "type": "word"
+    "type": "word",
+    "pic": "🧢"
   },
   {
     "question": "jopica",
@@ -72,22 +77,26 @@
   {
     "question": "oblačila",
     "answer": "clothes",
-    "type": "word"
+    "type": "word",
+    "pic": "👕"
   },
   {
     "question": "plašč",
     "answer": "coat",
-    "type": "word"
+    "type": "word",
+    "pic": "🧥"
   },
   {
     "question": "čelada",
     "answer": "crash helmet",
-    "type": "phrase"
+    "type": "phrase",
+    "pic": "⛑️"
   },
   {
     "question": "obleka",
     "answer": "dress",
-    "type": "word"
+    "type": "word",
+    "pic": "👗"
   },
   {
     "question": "uhani",
@@ -107,27 +116,32 @@
   {
     "question": "očala",
     "answer": "glasses",
-    "type": "word"
+    "type": "word",
+    "pic": "👓"
   },
   {
     "question": "rokavica",
     "answer": "glove",
-    "type": "word"
+    "type": "word",
+    "pic": "🧤"
   },
   {
     "question": "rokavice",
     "answer": "gloves",
-    "type": "word"
+    "type": "word",
+    "pic": "🧤"
   },
   {
     "question": "ročna torbica",
     "answer": "handbag",
-    "type": "word"
+    "type": "word",
+    "pic": "👜"
   },
   {
     "question": "klobuk",
     "answer": "hat",
-    "type": "word"
+    "type": "word",
+    "pic": "👒"
   },
   {
     "question": "ruta",

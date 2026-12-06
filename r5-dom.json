@@ -2,17 +2,20 @@
   {
     "question": "košara",
     "answer": "basket",
-    "type": "word"
+    "type": "word",
+    "pic": "🧺"
   },
   {
     "question": "postelja",
     "answer": "bed",
-    "type": "word"
+    "type": "word",
+    "pic": "🛏️"
   },
   {
     "question": "škatla",
     "answer": "box",
-    "type": "word"
+    "type": "word",
+    "pic": "📦"
   },
   {
     "question": "sveženj / butara",
@@ -27,7 +30,8 @@
   {
     "question": "stol",
     "answer": "chair",
-    "type": "word"
+    "type": "word",
+    "pic": "🪑"
   },
   {
     "question": "kot / vogal",
@@ -37,7 +41,8 @@
   {
     "question": "hišica / koča",
     "answer": "cottage",
-    "type": "word"
+    "type": "word",
+    "pic": "🏡"
   },
   {
     "question": "predal",
@@ -52,12 +57,14 @@
   {
     "question": "hladilnik",
     "answer": "fridge / refrigerator",
-    "type": "word"
+    "type": "word",
+    "pic": "🧊"
   },
   {
     "question": "vrt",
     "answer": "garden",
-    "type": "word"
+    "type": "word",
+    "pic": "🏡"
   },
   {
     "question": "kavelj / obesiti / trnek",
@@ -77,7 +84,8 @@
   {
     "question": "lestev",
     "answer": "ladder",
-    "type": "word"
+    "type": "word",
+    "pic": "🪜"
   },
   {
     "question": "predpražnik / manjša preproga",
@@ -92,7 +100,8 @@
   {
     "question": "ogledalo / zrcalo",
     "answer": "mirror",
-    "type": "word"
+    "type": "word",
+    "pic": "🪞"
   },
   {
     "question": "šipa / okensko steklo",
@@ -102,7 +111,8 @@
   {
     "question": "blazina",
     "answer": "pillow",
-    "type": "word"
+    "type": "word",
+    "pic": "🛌"
   },
   {
     "question": "soba",

@@ -82,7 +82,8 @@
   {
     "question": "dedek",
     "answer": "granddad / grandfather",
-    "type": "word"
+    "type": "word",
+    "pic": "👴"
   },
   {
     "question": "vnukinja",
@@ -92,7 +93,8 @@
   {
     "question": "babica",
     "answer": "grandmother",
-    "type": "word"
+    "type": "word",
+    "pic": "👵"
   },
   {
     "question": "stari starši",

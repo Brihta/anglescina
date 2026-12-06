@@ -17,7 +17,8 @@
   {
     "question": "badminton",
     "answer": "badminton",
-    "type": "word"
+    "type": "word",
+    "pic": "🏸"
   },
   {
     "question": "dude",
@@ -27,17 +28,20 @@
   {
     "question": "balet",
     "answer": "ballet",
-    "type": "word"
+    "type": "word",
+    "pic": "🩰"
   },
   {
     "question": "košarka",
     "answer": "basketball",
-    "type": "word"
+    "type": "word",
+    "pic": "🏀"
   },
   {
     "question": "karte",
     "answer": "cards",
-    "type": "word"
+    "type": "word",
+    "pic": "🃏"
   },
   {
     "question": "tekmovanje",
@@ -67,7 +71,8 @@
   {
     "question": "igralne kocke",
     "answer": "dice",
-    "type": "word"
+    "type": "word",
+    "pic": "🎲"
   },
   {
     "question": "domine",
@@ -82,7 +87,8 @@
   {
     "question": "bobni",
     "answer": "drums",
-    "type": "word"
+    "type": "word",
+    "pic": "🥁"
   },
   {
     "question": "zabava",
@@ -102,7 +108,8 @@
   {
     "question": "flavta",
     "answer": "flute",
-    "type": "word"
+    "type": "word",
+    "pic": "🪈"
   },
   {
     "question": "spuščati zmaja",
@@ -112,12 +119,14 @@
   {
     "question": "nogomet",
     "answer": "football",
-    "type": "word"
+    "type": "word",
+    "pic": "⚽"
   },
   {
     "question": "kitara",
     "answer": "guitar",
-    "type": "word"
+    "type": "word",
+    "pic": "🎸"
   },
   {
     "question": "telovadnica",
@@ -127,12 +136,14 @@
   {
     "question": "gimnastika",
     "answer": "gymnastics",
-    "type": "word"
+    "type": "word",
+    "pic": "🤸"
   },
   {
     "question": "rokomet",
     "answer": "handball",
-    "type": "word"
+    "type": "word",
+    "pic": "🤾"
   },
   {
     "question": "iti na piknik",
@@ -147,7 +158,8 @@
   {
     "question": "drsanje",
     "answer": "ice skating",
-    "type": "phrase"
+    "type": "phrase",
+    "pic": "⛸️"
   },
   {
     "question": "glasbilo",

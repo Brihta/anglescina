@@ -2,7 +2,8 @@
   {
     "question": "prestrašen",
     "answer": "frightened",
-    "type": "word"
+    "type": "word",
+    "pic": "😨"
   },
   {
     "question": "strašljiv / grozljiv / strašen",
@@ -17,7 +18,8 @@
   {
     "question": "smešen / šaljiv / zabaven",
     "answer": "funny",
-    "type": "word"
+    "type": "word",
+    "pic": "😂"
   },
   {
     "question": "dober",
@@ -37,7 +39,8 @@
   {
     "question": "srečen / vesel / zadovoljen",
     "answer": "happy",
-    "type": "word"
+    "type": "word",
+    "pic": "😀"
   },
   {
     "question": "trd",
@@ -72,7 +75,8 @@
   {
     "question": "vroč",
     "answer": "hot",
-    "type": "word"
+    "type": "word",
+    "pic": "🥵"
   },
   {
     "question": "pomemben / važen",
@@ -177,7 +181,8 @@
   {
     "question": "ponosen",
     "answer": "proud",
-    "type": "word"
+    "type": "word",
+    "pic": "😌"
   },
   {
     "question": "čist / popoln / naraven",

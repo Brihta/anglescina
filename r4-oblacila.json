@@ -2,7 +2,8 @@
   {
     "question": "gumb",
     "answer": "button",
-    "type": "word"
+    "type": "word",
+    "pic": "🔘"
   },
   {
     "question": "Pripni ga na svojo majico.",
@@ -12,12 +13,14 @@
   {
     "question": "varnostna zaponka",
     "answer": "safety pin",
-    "type": "phrase"
+    "type": "phrase",
+    "pic": "🧷"
   },
   {
     "question": "čevelj",
     "answer": "shoe",
-    "type": "word"
+    "type": "word",
+    "pic": "👞"
   },
   {
     "question": "zavezati si čevelj",
@@ -37,7 +40,8 @@
   {
     "question": "kavbojke",
     "answer": "jeans",
-    "type": "word"
+    "type": "word",
+    "pic": "👖"
   },
   {
     "question": "žep",
@@ -57,37 +61,44 @@
   {
     "question": "čevlji",
     "answer": "shoes",
-    "type": "word"
+    "type": "word",
+    "pic": "👞"
   },
   {
     "question": "škorenj",
     "answer": "boot",
-    "type": "word"
+    "type": "word",
+    "pic": "👢"
   },
   {
     "question": "rokavice",
     "answer": "gloves",
-    "type": "word"
+    "type": "word",
+    "pic": "🧤"
   },
   {
     "question": "palčniki",
     "answer": "mittens",
-    "type": "word"
+    "type": "word",
+    "pic": "🧤"
   },
   {
     "question": "šal",
     "answer": "scarf",
-    "type": "word"
+    "type": "word",
+    "pic": "🧣"
   },
   {
     "question": "copati",
     "answer": "slippers",
-    "type": "word"
+    "type": "word",
+    "pic": "🥿"
   },
   {
     "question": "superge / teniske",
     "answer": "sneakers / trainers",
-    "type": "word"
+    "type": "word",
+    "pic": "👟"
   },
   {
     "question": "športna oblačila",
@@ -97,11 +108,13 @@
   {
     "question": "sončna očala",
     "answer": "sunglasses",
-    "type": "word"
+    "type": "word",
+    "pic": "🕶️"
   },
   {
     "question": "jakna",
     "answer": "jacket",
-    "type": "word"
+    "type": "word",
+    "pic": "🧥"
   }
 ]

@@ -17,17 +17,20 @@
   {
     "question": "slika (umetnina)",
     "answer": "painting",
-    "type": "word"
+    "type": "word",
+    "pic": "🖼️"
   },
   {
     "question": "klavir",
     "answer": "piano",
-    "type": "word"
+    "type": "word",
+    "pic": "🎹"
   },
   {
     "question": "piknik",
     "answer": "picnic",
-    "type": "word"
+    "type": "word",
+    "pic": "🧺"
   },
   {
     "question": "igrati se zunaj",
@@ -52,7 +55,8 @@
   {
     "question": "lopar",
     "answer": "racket",
-    "type": "word"
+    "type": "word",
+    "pic": "🎾"
   },
   {
     "question": "rolanje",
@@ -62,7 +66,8 @@
   {
     "question": "tek",
     "answer": "running",
-    "type": "word"
+    "type": "word",
+    "pic": "🏃"
   },
   {
     "question": "rezultat",
@@ -77,12 +82,14 @@
   {
     "question": "smučanje",
     "answer": "skiing",
-    "type": "word"
+    "type": "word",
+    "pic": "⛷️"
   },
   {
     "question": "smuči",
     "answer": "skis",
-    "type": "word"
+    "type": "word",
+    "pic": "🎿"
   },
   {
     "question": "prespanje pri prijatelju",
@@ -97,22 +104,26 @@
   {
     "question": "deskanje na snegu",
     "answer": "snowboarding",
-    "type": "word"
+    "type": "word",
+    "pic": "🏂"
   },
   {
     "question": "znamke",
     "answer": "stamps",
-    "type": "word"
+    "type": "word",
+    "pic": "📮"
   },
   {
     "question": "nalepke",
     "answer": "stickers",
-    "type": "word"
+    "type": "word",
+    "pic": "🏷️"
   },
   {
     "question": "plavanje",
     "answer": "swimming",
-    "type": "word"
+    "type": "word",
+    "pic": "🏊"
   },
   {
     "question": "bazen",
@@ -122,7 +133,8 @@
   {
     "question": "gugalnica / zanihati",
     "answer": "swing",
-    "type": "word"
+    "type": "word",
+    "pic": "🛝"
   },
   {
     "question": "guganje / nihanje",
@@ -132,7 +144,8 @@
   {
     "question": "namizni tenis",
     "answer": "table tennis",
-    "type": "phrase"
+    "type": "phrase",
+    "pic": "🏓"
   },
   {
     "question": "soigralec v ekipi",
@@ -142,7 +155,8 @@
   {
     "question": "tenis",
     "answer": "tennis",
-    "type": "word"
+    "type": "word",
+    "pic": "🎾"
   },
   {
     "question": "drevesni ples",
@@ -152,16 +166,19 @@
   {
     "question": "trobenta",
     "answer": "trumpet",
-    "type": "word"
+    "type": "word",
+    "pic": "🎺"
   },
   {
     "question": "odbojka",
     "answer": "volleyball",
-    "type": "word"
+    "type": "word",
+    "pic": "🏐"
   },
   {
     "question": "deskanje na vodi",
     "answer": "windsurfing",
-    "type": "word"
+    "type": "word",
+    "pic": "🏄"
   }
 ]

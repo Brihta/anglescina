@@ -2,7 +2,8 @@
   {
     "question": "Madžarska",
     "answer": "Hungary",
-    "type": "word"
+    "type": "word",
+    "pic": "🇭🇺"
   },
   {
     "question": "sem iz",
@@ -17,7 +18,8 @@
   {
     "question": "Irska",
     "answer": "Ireland",
-    "type": "word"
+    "type": "word",
+    "pic": "🇮🇪"
   },
   {
     "question": "irski / Irec",
@@ -32,7 +34,8 @@
   {
     "question": "Italija",
     "answer": "Italy",
-    "type": "word"
+    "type": "word",
+    "pic": "🇮🇹"
   },
   {
     "question": "Ljubljana",
@@ -52,7 +55,8 @@
   {
     "question": "Nova Zelandija",
     "answer": "New Zealand",
-    "type": "phrase"
+    "type": "phrase",
+    "pic": "🇳🇿"
   },
   {
     "question": "Novozelandec",
@@ -77,7 +81,8 @@
   {
     "question": "Slovenija",
     "answer": "Slovenia",
-    "type": "word"
+    "type": "word",
+    "pic": "🇸🇮"
   },
   {
     "question": "slovenski / Slovenec / slovenščina",
@@ -92,7 +97,8 @@
   {
     "question": "ZDA",
     "answer": "the USA",
-    "type": "phrase"
+    "type": "phrase",
+    "pic": "🇺🇸"
   },
   {
     "question": "Dunaj",

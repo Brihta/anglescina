@@ -17,17 +17,20 @@
   {
     "question": "motor",
     "answer": "motorbike",
-    "type": "word"
+    "type": "word",
+    "pic": "🏍️"
   },
   {
     "question": "avtobus (turistični)",
     "answer": "coach",
-    "type": "word"
+    "type": "word",
+    "pic": "🚌"
   },
   {
     "question": "peš",
     "answer": "on foot",
-    "type": "phrase"
+    "type": "phrase",
+    "pic": "🚶"
   },
   {
     "question": "prijazen",
@@ -37,7 +40,8 @@
   {
     "question": "domače živali",
     "answer": "pets",
-    "type": "word"
+    "type": "word",
+    "pic": "🐶"
   },
   {
     "question": "ukvarjati se s športom",

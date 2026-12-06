@@ -2,7 +2,8 @@
   {
     "question": "jesen",
     "answer": "autumn",
-    "type": "word"
+    "type": "word",
+    "pic": "🍂"
   },
   {
     "question": "bambus",
@@ -27,17 +28,20 @@
   {
     "question": "oblak",
     "answer": "cloud",
-    "type": "word"
+    "type": "word",
+    "pic": "☁️"
   },
   {
     "question": "oblačno",
     "answer": "cloudy",
-    "type": "word"
+    "type": "word",
+    "pic": "☁️"
   },
   {
     "question": "hladen",
     "answer": "cool",
-    "type": "word"
+    "type": "word",
+    "pic": "🥶"
   },
   {
     "question": "vlažen",
@@ -47,7 +51,8 @@
   {
     "question": "Zemlja",
     "answer": "Earth",
-    "type": "word"
+    "type": "word",
+    "pic": "🌍"
   },
   {
     "question": "vzhod",
@@ -67,17 +72,20 @@
   {
     "question": "megleno",
     "answer": "foggy",
-    "type": "word"
+    "type": "word",
+    "pic": "🌫️"
   },
   {
     "question": "gozd",
     "answer": "forest",
-    "type": "word"
+    "type": "word",
+    "pic": "🌲"
   },
   {
     "question": "trava",
     "answer": "grass",
-    "type": "word"
+    "type": "word",
+    "pic": "🌱"
   },
   {
     "question": "vročina",
@@ -87,12 +95,14 @@
   {
     "question": "hrib / grič",
     "answer": "hill",
-    "type": "word"
+    "type": "word",
+    "pic": "⛰️"
   },
   {
     "question": "iglu",
     "answer": "igloo",
-    "type": "word"
+    "type": "word",
+    "pic": "🛖"
   },
   {
     "question": "džungla",
@@ -102,7 +112,8 @@
   {
     "question": "jezero",
     "answer": "lake",
-    "type": "word"
+    "type": "word",
+    "pic": "🏞️"
   },
   {
     "question": "dežela / kopno / pristati",
@@ -112,17 +123,20 @@
   {
     "question": "listi",
     "answer": "leaves",
-    "type": "word"
+    "type": "word",
+    "pic": "🍂"
   },
   {
     "question": "gora",
     "answer": "mountain",
-    "type": "word"
+    "type": "word",
+    "pic": "⛰️"
   },
   {
     "question": "gore",
     "answer": "mountains",
-    "type": "word"
+    "type": "word",
+    "pic": "🏔️"
   },
   {
     "question": "sever",
@@ -132,17 +146,20 @@
   {
     "question": "palma",
     "answer": "palm / palm tree",
-    "type": "word"
+    "type": "word",
+    "pic": "🌴"
   },
   {
     "question": "delno oblačno",
     "answer": "partly cloudy",
-    "type": "phrase"
+    "type": "phrase",
+    "pic": "⛅"
   },
   {
     "question": "rastlina",
     "answer": "plant",
-    "type": "word"
+    "type": "word",
+    "pic": "🪴"
   },
   {
     "question": "onesnaževati",
@@ -152,7 +169,8 @@
   {
     "question": "dež",
     "answer": "rain",
-    "type": "word"
+    "type": "word",
+    "pic": "🌧️"
   },
   {
     "question": "reciklirati",
@@ -162,6 +180,7 @@
   {
     "question": "reka",
     "answer": "river",
-    "type": "word"
+    "type": "word",
+    "pic": "🏞️"
   }
 ]

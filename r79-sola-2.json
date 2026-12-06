@@ -17,7 +17,8 @@
   {
     "question": "svinčnik",
     "answer": "pencil",
-    "type": "word"
+    "type": "word",
+    "pic": "✏️"
   },
   {
     "question": "špricanje pouka",
@@ -57,7 +58,8 @@
   {
     "question": "vprašanje / vprašati",
     "answer": "question",
-    "type": "word"
+    "type": "word",
+    "pic": "❓"
   },
   {
     "question": "vprašanja",
@@ -82,7 +84,8 @@
   {
     "question": "šola",
     "answer": "school",
-    "type": "word"
+    "type": "word",
+    "pic": "🏫"
   },
   {
     "question": "šolski pevski zbor",
@@ -97,7 +100,8 @@
   {
     "question": "znanost / naravoslovje",
     "answer": "science",
-    "type": "word"
+    "type": "word",
+    "pic": "🔬"
   },
   {
     "question": "stavek",
@@ -152,7 +156,8 @@
   {
     "question": "vozni red / urnik",
     "answer": "timetable",
-    "type": "word"
+    "type": "word",
+    "pic": "🗓️"
   },
   {
     "question": "tema",

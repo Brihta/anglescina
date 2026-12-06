@@ -2,17 +2,20 @@
   {
     "question": "riž",
     "answer": "rice",
-    "type": "word"
+    "type": "word",
+    "pic": "🍚"
   },
   {
     "question": "žemlje",
     "answer": "rolls",
-    "type": "word"
+    "type": "word",
+    "pic": "🥖"
   },
   {
     "question": "solata",
     "answer": "salad",
-    "type": "word"
+    "type": "word",
+    "pic": "🥗"
   },
   {
     "question": "salama",
@@ -22,22 +25,26 @@
   {
     "question": "sol",
     "answer": "salt",
-    "type": "word"
+    "type": "word",
+    "pic": "🧂"
   },
   {
     "question": "sendvič",
     "answer": "sandwich",
-    "type": "word"
+    "type": "word",
+    "pic": "🥪"
   },
   {
     "question": "sendviči",
     "answer": "sandwiches",
-    "type": "word"
+    "type": "word",
+    "pic": "🥪"
   },
   {
     "question": "klobasa",
     "answer": "sausage",
-    "type": "word"
+    "type": "word",
+    "pic": "🌭"
   },
   {
     "question": "postreči / servirati",
@@ -52,22 +59,26 @@
   {
     "question": "juha",
     "answer": "soup",
-    "type": "word"
+    "type": "word",
+    "pic": "🍲"
   },
   {
     "question": "špageti",
     "answer": "spaghetti",
-    "type": "word"
+    "type": "word",
+    "pic": "🍝"
   },
   {
     "question": "špinača",
     "answer": "spinach",
-    "type": "word"
+    "type": "word",
+    "pic": "🥬"
   },
   {
     "question": "žlica",
     "answer": "spoon",
-    "type": "word"
+    "type": "word",
+    "pic": "🥄"
   },
   {
     "question": "namazati",
@@ -87,7 +98,8 @@
   {
     "question": "jagoda",
     "answer": "strawberry",
-    "type": "word"
+    "type": "word",
+    "pic": "🍓"
   },
   {
     "question": "jabolčni zavitek",
@@ -97,12 +109,14 @@
   {
     "question": "večerja (manjša)",
     "answer": "supper",
-    "type": "word"
+    "type": "word",
+    "pic": "🍽️"
   },
   {
     "question": "sladkarije / bonboni",
     "answer": "sweets",
-    "type": "word"
+    "type": "word",
+    "pic": "🍬"
   },
   {
     "question": "namizni prt",
@@ -117,22 +131,26 @@
   {
     "question": "čaj",
     "answer": "tea",
-    "type": "word"
+    "type": "word",
+    "pic": "🍵"
   },
   {
     "question": "čajna žlička",
     "answer": "teaspoon",
-    "type": "word"
+    "type": "word",
+    "pic": "🥄"
   },
   {
     "question": "paradižnik",
     "answer": "tomato",
-    "type": "word"
+    "type": "word",
+    "pic": "🍅"
   },
   {
     "question": "paradižniki",
     "answer": "tomatoes",
-    "type": "word"
+    "type": "word",
+    "pic": "🍅"
   },
   {
     "question": "tradicionalni zajtrk",
@@ -142,41 +160,49 @@
   {
     "question": "zelenjavna juha",
     "answer": "vegetable soup",
-    "type": "phrase"
+    "type": "phrase",
+    "pic": "🍲"
   },
   {
     "question": "zelenjava",
     "answer": "vegetables",
-    "type": "word"
+    "type": "word",
+    "pic": "🥦"
   },
   {
     "question": "voda",
     "answer": "water",
-    "type": "word"
+    "type": "word",
+    "pic": "💧"
   },
   {
     "question": "bidon",
     "answer": "water bottle",
-    "type": "phrase"
+    "type": "phrase",
+    "pic": "🍶"
   },
   {
     "question": "lubenica",
     "answer": "watermelon",
-    "type": "word"
+    "type": "word",
+    "pic": "🍉"
   },
   {
     "question": "jogurt",
     "answer": "yoghurt",
-    "type": "word"
+    "type": "word",
+    "pic": "🥣"
   },
   {
     "question": "fuj / zoprn",
     "answer": "yucky",
-    "type": "word"
+    "type": "word",
+    "pic": "🤢"
   },
   {
     "question": "njami / okusen",
     "answer": "yummy",
-    "type": "word"
+    "type": "word",
+    "pic": "😋"
   }
 ]

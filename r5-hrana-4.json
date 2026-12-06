@@ -7,7 +7,8 @@
   {
     "question": "žemljica",
     "answer": "roll",
-    "type": "word"
+    "type": "word",
+    "pic": "🥖"
   },
   {
     "question": "salama",
@@ -17,7 +18,8 @@
   {
     "question": "sendvič",
     "answer": "sandwich",
-    "type": "word"
+    "type": "word",
+    "pic": "🥪"
   },
   {
     "question": "zajemalka / kepica (sladoleda)",
@@ -42,12 +44,14 @@
   {
     "question": "juha",
     "answer": "soup",
-    "type": "word"
+    "type": "word",
+    "pic": "🍲"
   },
   {
     "question": "špageti",
     "answer": "spaghetti",
-    "type": "word"
+    "type": "word",
+    "pic": "🍝"
   },
   {
     "question": "namazati",
@@ -72,7 +76,8 @@
   {
     "question": "jagoda",
     "answer": "strawberry",
-    "type": "word"
+    "type": "word",
+    "pic": "🍓"
   },
   {
     "question": "zavitek",
@@ -82,7 +87,8 @@
   {
     "question": "sladkor",
     "answer": "sugar",
-    "type": "word"
+    "type": "word",
+    "pic": "🍬"
   },
   {
     "question": "sladek / bombon",
@@ -102,7 +108,8 @@
   {
     "question": "čaj",
     "answer": "tea",
-    "type": "word"
+    "type": "word",
+    "pic": "🍵"
   },
   {
     "question": "pločevinka",
@@ -112,7 +119,8 @@
   {
     "question": "paradižnik",
     "answer": "tomato",
-    "type": "word"
+    "type": "word",
+    "pic": "🍅"
   },
   {
     "question": "vanilija",
@@ -122,7 +130,8 @@
   {
     "question": "zelenjava",
     "answer": "vegetable",
-    "type": "word"
+    "type": "word",
+    "pic": "🥦"
   },
   {
     "question": "zelenjavno nabodalo",
@@ -137,21 +146,25 @@
   {
     "question": "voda",
     "answer": "water",
-    "type": "word"
+    "type": "word",
+    "pic": "💧"
   },
   {
     "question": "vino",
     "answer": "wine",
-    "type": "word"
+    "type": "word",
+    "pic": "🍷"
   },
   {
     "question": "jogurt",
     "answer": "yoghurt",
-    "type": "word"
+    "type": "word",
+    "pic": "🥣"
   },
   {
     "question": "okusen / izvrsten / prima",
     "answer": "yummy",
-    "type": "word"
+    "type": "word",
+    "pic": "😋"
   }
 ]

@@ -2,22 +2,26 @@
   {
     "question": "prehlad",
     "answer": "a cold",
-    "type": "phrase"
+    "type": "phrase",
+    "pic": "🤧"
   },
   {
     "question": "kašelj",
     "answer": "a cough",
-    "type": "phrase"
+    "type": "phrase",
+    "pic": "😷"
   },
   {
     "question": "vročina",
     "answer": "a fever",
-    "type": "phrase"
+    "type": "phrase",
+    "pic": "🤒"
   },
   {
     "question": "glavobol",
     "answer": "a headache",
-    "type": "phrase"
+    "type": "phrase",
+    "pic": "🤕"
   },
   {
     "question": "bolečina v kolenu",
@@ -62,7 +66,8 @@
   {
     "question": "roka",
     "answer": "arm",
-    "type": "word"
+    "type": "word",
+    "pic": "💪"
   },
   {
     "question": "hrbet",
@@ -112,32 +117,38 @@
   {
     "question": "zobozdravnik",
     "answer": "dentist",
-    "type": "word"
+    "type": "word",
+    "pic": "🦷"
   },
   {
     "question": "uho",
     "answer": "ear",
-    "type": "word"
+    "type": "word",
+    "pic": "👂"
   },
   {
     "question": "ušesa",
     "answer": "ears",
-    "type": "word"
+    "type": "word",
+    "pic": "👂"
   },
   {
     "question": "oko",
     "answer": "eye",
-    "type": "word"
+    "type": "word",
+    "pic": "👁️"
   },
   {
     "question": "oči",
     "answer": "eyes",
-    "type": "word"
+    "type": "word",
+    "pic": "👀"
   },
   {
     "question": "obraz",
     "answer": "face",
-    "type": "word"
+    "type": "word",
+    "pic": "😀"
   },
   {
     "question": "obraz in telo",
@@ -147,11 +158,13 @@
   {
     "question": "stopala",
     "answer": "feet",
-    "type": "word"
+    "type": "word",
+    "pic": "🦶"
   },
   {
     "question": "prst",
     "answer": "finger",
-    "type": "word"
+    "type": "word",
+    "pic": "☝️"
   }
 ]

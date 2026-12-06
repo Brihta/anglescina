@@ -2,52 +2,62 @@
   {
     "question": "telo",
     "answer": "body",
-    "type": "word"
+    "type": "word",
+    "pic": "🧍"
   },
   {
     "question": "glava",
     "answer": "head",
-    "type": "word"
+    "type": "word",
+    "pic": "🙂"
   },
   {
     "question": "lasje",
     "answer": "hair",
-    "type": "word"
+    "type": "word",
+    "pic": "💇"
   },
   {
     "question": "obraz",
     "answer": "face",
-    "type": "word"
+    "type": "word",
+    "pic": "😀"
   },
   {
     "question": "oko",
     "answer": "eye",
-    "type": "word"
+    "type": "word",
+    "pic": "👁️"
   },
   {
     "question": "oči",
     "answer": "eyes",
-    "type": "word"
+    "type": "word",
+    "pic": "👀"
   },
   {
     "question": "uho",
     "answer": "ear",
-    "type": "word"
+    "type": "word",
+    "pic": "👂"
   },
   {
     "question": "ušesa",
     "answer": "ears",
-    "type": "word"
+    "type": "word",
+    "pic": "👂"
   },
   {
     "question": "nos",
     "answer": "nose",
-    "type": "word"
+    "type": "word",
+    "pic": "👃"
   },
   {
     "question": "usta",
     "answer": "mouth",
-    "type": "word"
+    "type": "word",
+    "pic": "👄"
   },
   {
     "question": "vrat",
@@ -62,32 +72,38 @@
   {
     "question": "roka (od rame do zapestja)",
     "answer": "arm",
-    "type": "word"
+    "type": "word",
+    "pic": "💪"
   },
   {
     "question": "roka (dlan)",
     "answer": "hand",
-    "type": "word"
+    "type": "word",
+    "pic": "✋"
   },
   {
     "question": "prsti (na roki)",
     "answer": "fingers",
-    "type": "word"
+    "type": "word",
+    "pic": "🖐️"
   },
   {
     "question": "noga",
     "answer": "leg",
-    "type": "word"
+    "type": "word",
+    "pic": "🦵"
   },
   {
     "question": "noge",
     "answer": "legs",
-    "type": "word"
+    "type": "word",
+    "pic": "🦵"
   },
   {
     "question": "stopalo",
     "answer": "foot",
-    "type": "word"
+    "type": "word",
+    "pic": "🦶"
   },
   {
     "question": "prsti na nogi",
@@ -102,7 +118,8 @@
   {
     "question": "šapa",
     "answer": "paw",
-    "type": "word"
+    "type": "word",
+    "pic": "🐾"
   },
   {
     "question": "brki (pri živalih)",

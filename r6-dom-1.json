@@ -17,7 +17,8 @@
   {
     "question": "postelja",
     "answer": "bed",
-    "type": "word"
+    "type": "word",
+    "pic": "🛏️"
   },
   {
     "question": "posteljnina",
@@ -32,7 +33,8 @@
   {
     "question": "koš",
     "answer": "bin",
-    "type": "word"
+    "type": "word",
+    "pic": "🗑️"
   },
   {
     "question": "žaluzije / rolete",
@@ -52,27 +54,32 @@
   {
     "question": "škatla",
     "answer": "box",
-    "type": "word"
+    "type": "word",
+    "pic": "📦"
   },
   {
     "question": "metla",
     "answer": "broom",
-    "type": "word"
+    "type": "word",
+    "pic": "🧹"
   },
   {
     "question": "krtača",
     "answer": "brush",
-    "type": "word"
+    "type": "word",
+    "pic": "🪥"
   },
   {
     "question": "pograd",
     "answer": "bunk bed",
-    "type": "phrase"
+    "type": "phrase",
+    "pic": "🛏️"
   },
   {
     "question": "sveča",
     "answer": "candle",
-    "type": "word"
+    "type": "word",
+    "pic": "🕯️"
   },
   {
     "question": "svečnik",
@@ -102,22 +109,26 @@
   {
     "question": "stenska ura",
     "answer": "clock",
-    "type": "word"
+    "type": "word",
+    "pic": "🕒"
   },
   {
     "question": "glavnik",
     "answer": "comb",
-    "type": "word"
+    "type": "word",
+    "pic": "🪮"
   },
   {
     "question": "štedilnik",
     "answer": "cooker",
-    "type": "word"
+    "type": "word",
+    "pic": "🍳"
   },
   {
     "question": "ura s kukavico",
     "answer": "cuckoo clock",
-    "type": "phrase"
+    "type": "phrase",
+    "pic": "🕰️"
   },
   {
     "question": "omara",
@@ -147,7 +158,8 @@
   {
     "question": "ograja",
     "answer": "fence",
-    "type": "word"
+    "type": "word",
+    "pic": "🚧"
   },
   {
     "question": "stanovanje / raven / ravno",
@@ -162,7 +174,8 @@
   {
     "question": "vrt",
     "answer": "garden",
-    "type": "word"
+    "type": "word",
+    "pic": "🏡"
   },
   {
     "question": "vrata (vhodna) / velika vrata",
@@ -177,6 +190,7 @@
   {
     "question": "fen / sušilnik za lase",
     "answer": "hairdryer",
-    "type": "word"
+    "type": "word",
+    "pic": "💨"
   }
 ]

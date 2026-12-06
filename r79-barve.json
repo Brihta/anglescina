@@ -2,17 +2,20 @@
   {
     "question": "črna",
     "answer": "black",
-    "type": "word"
+    "type": "word",
+    "pic": "⚫"
   },
   {
     "question": "moder",
     "answer": "blue",
-    "type": "word"
+    "type": "word",
+    "pic": "🔵"
   },
   {
     "question": "rjava",
     "answer": "brown",
-    "type": "word"
+    "type": "word",
+    "pic": "🟤"
   },
   {
     "question": "temno modra",
@@ -22,12 +25,14 @@
   {
     "question": "zlata",
     "answer": "gold",
-    "type": "word"
+    "type": "word",
+    "pic": "🥇"
   },
   {
     "question": "zelena",
     "answer": "green",
-    "type": "word"
+    "type": "word",
+    "pic": "🟢"
   },
   {
     "question": "siva",
@@ -42,7 +47,8 @@
   {
     "question": "oranžna / pomaranča",
     "answer": "orange",
-    "type": "word"
+    "type": "word",
+    "pic": "🟠"
   },
   {
     "question": "roza",
@@ -52,26 +58,31 @@
   {
     "question": "vijolična",
     "answer": "purple / violet",
-    "type": "word"
+    "type": "word",
+    "pic": "🟣"
   },
   {
     "question": "rdeča",
     "answer": "red",
-    "type": "word"
+    "type": "word",
+    "pic": "🔴"
   },
   {
     "question": "srebrna",
     "answer": "silver",
-    "type": "word"
+    "type": "word",
+    "pic": "🥈"
   },
   {
     "question": "bela",
     "answer": "white",
-    "type": "word"
+    "type": "word",
+    "pic": "⚪"
   },
   {
     "question": "rumena",
     "answer": "yellow",
-    "type": "word"
+    "type": "word",
+    "pic": "🟡"
   }
 ]

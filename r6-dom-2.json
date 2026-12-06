@@ -17,7 +17,8 @@
   {
     "question": "hiša",
     "answer": "house",
-    "type": "word"
+    "type": "word",
+    "pic": "🏠"
   },
   {
     "question": "likalnik / železo / likati",
@@ -27,12 +28,14 @@
   {
     "question": "ključ",
     "answer": "key",
-    "type": "word"
+    "type": "word",
+    "pic": "🔑"
   },
   {
     "question": "ključi",
     "answer": "keys",
-    "type": "word"
+    "type": "word",
+    "pic": "🔑"
   },
   {
     "question": "kuhinja",
@@ -42,12 +45,14 @@
   {
     "question": "lestev",
     "answer": "ladder",
-    "type": "word"
+    "type": "word",
+    "pic": "🪜"
   },
   {
     "question": "svetilka",
     "answer": "lamp",
-    "type": "word"
+    "type": "word",
+    "pic": "💡"
   },
   {
     "question": "luč",
@@ -72,17 +77,20 @@
   {
     "question": "ogledalo",
     "answer": "mirror",
-    "type": "word"
+    "type": "word",
+    "pic": "🪞"
   },
   {
     "question": "obešanka / ključavnica",
     "answer": "padlock",
-    "type": "word"
+    "type": "word",
+    "pic": "🔒"
   },
   {
     "question": "lončnica",
     "answer": "potted plant",
-    "type": "phrase"
+    "type": "phrase",
+    "pic": "🪴"
   },
   {
     "question": "grablje",
@@ -97,7 +105,8 @@
   {
     "question": "streha",
     "answer": "roof",
-    "type": "word"
+    "type": "word",
+    "pic": "🏠"
   },
   {
     "question": "soba",
@@ -122,12 +131,14 @@
   {
     "question": "spalna vreča",
     "answer": "sleeping bag",
-    "type": "phrase"
+    "type": "phrase",
+    "pic": "🛌"
   },
   {
     "question": "gugalnica",
     "answer": "swing",
-    "type": "word"
+    "type": "word",
+    "pic": "🛝"
   },
   {
     "question": "miza",
@@ -137,27 +148,32 @@
   {
     "question": "namizna svetilka",
     "answer": "table lamp",
-    "type": "phrase"
+    "type": "phrase",
+    "pic": "💡"
   },
   {
     "question": "pipa",
     "answer": "tap",
-    "type": "word"
+    "type": "word",
+    "pic": "🚰"
   },
   {
     "question": "šotor",
     "answer": "tent",
-    "type": "word"
+    "type": "word",
+    "pic": "⛺"
   },
   {
     "question": "svetilka / bakla",
     "answer": "torch",
-    "type": "word"
+    "type": "word",
+    "pic": "🔦"
   },
   {
     "question": "brisača",
     "answer": "towel",
-    "type": "word"
+    "type": "word",
+    "pic": "🧻"
   },
   {
     "question": "vaza",
@@ -177,11 +193,13 @@
   {
     "question": "koš za smeti",
     "answer": "waste bin / waste-paper basket",
-    "type": "phrase"
+    "type": "phrase",
+    "pic": "🗑️"
   },
   {
     "question": "okno",
     "answer": "window",
-    "type": "word"
+    "type": "word",
+    "pic": "🪟"
   }
 ]

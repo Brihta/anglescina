@@ -2,7 +2,8 @@
   {
     "question": "prestrašen",
     "answer": "frightened",
-    "type": "word"
+    "type": "word",
+    "pic": "😨"
   },
   {
     "question": "prijeten",
@@ -12,7 +13,8 @@
   {
     "question": "ponosen",
     "answer": "proud",
-    "type": "word"
+    "type": "word",
+    "pic": "😌"
   },
   {
     "question": "enak",
@@ -37,7 +39,8 @@
   {
     "question": "presenečen",
     "answer": "surprised",
-    "type": "word"
+    "type": "word",
+    "pic": "😮"
   },
   {
     "question": "ogromen / velikanski / gromozanski",
@@ -47,7 +50,8 @@
   {
     "question": "pameten / bister / prebrisan",
     "answer": "clever",
-    "type": "word"
+    "type": "word",
+    "pic": "🤓"
   },
   {
     "question": "nevaren",
@@ -92,7 +96,8 @@
   {
     "question": "pameten / bister",
     "answer": "smart",
-    "type": "word"
+    "type": "word",
+    "pic": "🤓"
   },
   {
     "question": "poseben",
@@ -177,7 +182,8 @@
   {
     "question": "neumen / trapast / smešen",
     "answer": "silly",
-    "type": "word"
+    "type": "word",
+    "pic": "🤪"
   },
   {
     "question": "Sem pa res trapa.",
@@ -192,6 +198,7 @@
   {
     "question": "dežnik",
     "answer": "an umbrella",
-    "type": "phrase"
+    "type": "phrase",
+    "pic": "☂️"
   }
 ]

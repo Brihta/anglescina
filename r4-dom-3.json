@@ -2,7 +2,8 @@
   {
     "question": "umivalnik (korito) / pomivalno korito",
     "answer": "sink",
-    "type": "word"
+    "type": "word",
+    "pic": "🚰"
   },
   {
     "question": "po hiši / naokrog po hiši",
@@ -32,7 +33,8 @@
   {
     "question": "vhodna vrata",
     "answer": "front door",
-    "type": "phrase"
+    "type": "phrase",
+    "pic": "🚪"
   },
   {
     "question": "Ali so vhodna vrata zaprta?",
@@ -102,7 +104,8 @@
   {
     "question": "wc / stranišče",
     "answer": "WC",
-    "type": "word"
+    "type": "word",
+    "pic": "🚽"
   },
   {
     "question": "knjižna polica",
@@ -132,7 +135,8 @@
   {
     "question": "stranišče",
     "answer": "loo",
-    "type": "word"
+    "type": "word",
+    "pic": "🚽"
   },
   {
     "question": "nered / razmetanost",

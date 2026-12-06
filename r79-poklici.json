@@ -12,12 +12,14 @@
   {
     "question": "astronavt",
     "answer": "astronaut",
-    "type": "word"
+    "type": "word",
+    "pic": "🚀"
   },
   {
     "question": "pek",
     "answer": "baker",
-    "type": "word"
+    "type": "word",
+    "pic": "🥖"
   },
   {
     "question": "voznik avtobusa",
@@ -32,17 +34,20 @@
   {
     "question": "klovn",
     "answer": "clown",
-    "type": "word"
+    "type": "word",
+    "pic": "🤡"
   },
   {
     "question": "kuhar / kuhati",
     "answer": "cook",
-    "type": "word"
+    "type": "word",
+    "pic": "🍳"
   },
   {
     "question": "zobozdravnik",
     "answer": "dentist",
-    "type": "word"
+    "type": "word",
+    "pic": "🦷"
   },
   {
     "question": "urednik",
@@ -57,7 +62,8 @@
   {
     "question": "vrtnar",
     "answer": "gardener",
-    "type": "word"
+    "type": "word",
+    "pic": "🌻"
   },
   {
     "question": "frizer",
@@ -77,7 +83,8 @@
   {
     "question": "mehanik",
     "answer": "mechanic",
-    "type": "word"
+    "type": "word",
+    "pic": "🔧"
   },
   {
     "question": "menih",
@@ -87,7 +94,8 @@
   {
     "question": "medicinska sestra",
     "answer": "nurse",
-    "type": "word"
+    "type": "word",
+    "pic": "🩺"
   },
   {
     "question": "poklic",
@@ -97,12 +105,14 @@
   {
     "question": "pilot",
     "answer": "pilot",
-    "type": "word"
+    "type": "word",
+    "pic": "✈️"
   },
   {
     "question": "policist",
     "answer": "police officer / policeman",
-    "type": "phrase"
+    "type": "phrase",
+    "pic": "👮"
   },
   {
     "question": "mornar",
@@ -122,12 +132,14 @@
   {
     "question": "pevec",
     "answer": "singer",
-    "type": "word"
+    "type": "word",
+    "pic": "🎤"
   },
   {
     "question": "natakar",
     "answer": "waiter",
-    "type": "word"
+    "type": "word",
+    "pic": "🍽️"
   },
   {
     "question": "pisatelj",

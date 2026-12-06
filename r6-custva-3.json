@@ -7,7 +7,8 @@
   {
     "question": "ponosen",
     "answer": "proud",
-    "type": "word"
+    "type": "word",
+    "pic": "😌"
   },
   {
     "question": "točen",
@@ -37,12 +38,14 @@
   {
     "question": "žalosten",
     "answer": "sad",
-    "type": "word"
+    "type": "word",
+    "pic": "😢"
   },
   {
     "question": "prestrašen",
     "answer": "scared",
-    "type": "word"
+    "type": "word",
+    "pic": "😨"
   },
   {
     "question": "sebičen",
@@ -62,12 +65,14 @@
   {
     "question": "sramežljiv",
     "answer": "shy",
-    "type": "word"
+    "type": "word",
+    "pic": "😳"
   },
   {
     "question": "neumen / smešen",
     "answer": "silly",
-    "type": "word"
+    "type": "word",
+    "pic": "🤪"
   },
   {
     "question": "počasen",
@@ -82,7 +87,8 @@
   {
     "question": "pameten",
     "answer": "smart",
-    "type": "word"
+    "type": "word",
+    "pic": "🤓"
   },
   {
     "question": "družaben",

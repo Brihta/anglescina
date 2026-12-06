@@ -7,7 +7,8 @@
   {
     "question": "pisarna",
     "answer": "office",
-    "type": "word"
+    "type": "word",
+    "pic": "🏢"
   },
   {
     "question": "poslovna stavba",
@@ -27,7 +28,8 @@
   {
     "question": "policijska postaja",
     "answer": "police station",
-    "type": "phrase"
+    "type": "phrase",
+    "pic": "🚓"
   },
   {
     "question": "poštni nabiralnik",
@@ -37,37 +39,44 @@
   {
     "question": "pošta",
     "answer": "post office",
-    "type": "phrase"
+    "type": "phrase",
+    "pic": "🏤"
   },
   {
     "question": "razglednica",
     "answer": "postcard",
-    "type": "word"
+    "type": "word",
+    "pic": "💌"
   },
   {
     "question": "poštar",
     "answer": "postman",
-    "type": "word"
+    "type": "word",
+    "pic": "📬"
   },
   {
     "question": "skiro",
     "answer": "scooter",
-    "type": "word"
+    "type": "word",
+    "pic": "🛴"
   },
   {
     "question": "trgovina",
     "answer": "shop",
-    "type": "word"
+    "type": "word",
+    "pic": "🏪"
   },
   {
     "question": "nakupovanje",
     "answer": "shopping",
-    "type": "word"
+    "type": "word",
+    "pic": "🛍️"
   },
   {
     "question": "nebotičnik",
     "answer": "skyscraper",
-    "type": "word"
+    "type": "word",
+    "pic": "🏙️"
   },
   {
     "question": "športna trgovina",
@@ -77,7 +86,8 @@
   {
     "question": "znamka",
     "answer": "stamp",
-    "type": "word"
+    "type": "word",
+    "pic": "📮"
   },
   {
     "question": "album za znamke",
@@ -87,7 +97,8 @@
   {
     "question": "znamke",
     "answer": "stamps",
-    "type": "word"
+    "type": "word",
+    "pic": "📮"
   },
   {
     "question": "ulica",
@@ -97,26 +108,31 @@
   {
     "question": "trgovina z živili",
     "answer": "supermarket",
-    "type": "word"
+    "type": "word",
+    "pic": "🛒"
   },
   {
     "question": "taksi",
     "answer": "taxi",
-    "type": "word"
+    "type": "word",
+    "pic": "🚕"
   },
   {
     "question": "gledališče",
     "answer": "theatre",
-    "type": "word"
+    "type": "word",
+    "pic": "🎭"
   },
   {
     "question": "vlak",
     "answer": "train",
-    "type": "word"
+    "type": "word",
+    "pic": "🚆"
   },
   {
     "question": "vas",
     "answer": "village",
-    "type": "word"
+    "type": "word",
+    "pic": "🏘️"
   }
 ]

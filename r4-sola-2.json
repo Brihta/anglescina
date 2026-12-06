@@ -12,12 +12,14 @@
   {
     "question": "glasba / glasbena vzgoja",
     "answer": "Music",
-    "type": "word"
+    "type": "word",
+    "pic": "🎵"
   },
   {
     "question": "likovna umetnost / likovna vzgoja",
     "answer": "Art",
-    "type": "word"
+    "type": "word",
+    "pic": "🎨"
   },
   {
     "question": "ročna dela / tehnika / tehnična vzgoja",
@@ -27,12 +29,14 @@
   {
     "question": "naravoslovje",
     "answer": "Science",
-    "type": "word"
+    "type": "word",
+    "pic": "🔬"
   },
   {
     "question": "zgodovina",
     "answer": "History",
-    "type": "word"
+    "type": "word",
+    "pic": "🏛️"
   },
   {
     "question": "po pouku",
@@ -67,7 +71,8 @@
   {
     "question": "kalkulator",
     "answer": "calculator",
-    "type": "word"
+    "type": "word",
+    "pic": "🧮"
   },
   {
     "question": "razred",
@@ -122,7 +127,8 @@
   {
     "question": "učenec / učenka",
     "answer": "pupil",
-    "type": "word"
+    "type": "word",
+    "pic": "🎒"
   },
   {
     "question": "šolski predmeti",
@@ -162,12 +168,14 @@
   {
     "question": "delovni zvezek",
     "answer": "workbook",
-    "type": "word"
+    "type": "word",
+    "pic": "📒"
   },
   {
     "question": "papir",
     "answer": "paper",
-    "type": "word"
+    "type": "word",
+    "pic": "📄"
   },
   {
     "question": "Dopolni manjkajoče črke.",

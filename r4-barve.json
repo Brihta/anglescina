@@ -2,7 +2,8 @@
   {
     "question": "barva / barvati / pobarvati",
     "answer": "colour",
-    "type": "word"
+    "type": "word",
+    "pic": "🎨"
   },
   {
     "question": "pika",
@@ -12,27 +13,32 @@
   {
     "question": "črna / črn",
     "answer": "black",
-    "type": "word"
+    "type": "word",
+    "pic": "⚫"
   },
   {
     "question": "modra / moder",
     "answer": "blue",
-    "type": "word"
+    "type": "word",
+    "pic": "🔵"
   },
   {
     "question": "rjava / rjav",
     "answer": "brown",
-    "type": "word"
+    "type": "word",
+    "pic": "🟤"
   },
   {
     "question": "zlata / zlat",
     "answer": "gold",
-    "type": "word"
+    "type": "word",
+    "pic": "🥇"
   },
   {
     "question": "zelena / zelen",
     "answer": "green",
-    "type": "word"
+    "type": "word",
+    "pic": "🟢"
   },
   {
     "question": "siva / siv",
@@ -42,7 +48,8 @@
   {
     "question": "oranžna / oranžen / pomaranča",
     "answer": "orange",
-    "type": "word"
+    "type": "word",
+    "pic": "🟠"
   },
   {
     "question": "roza / rožnata / rožnat",
@@ -52,27 +59,32 @@
   {
     "question": "vijolična / škrlaten / vijoličasto rdeč",
     "answer": "purple",
-    "type": "word"
+    "type": "word",
+    "pic": "🟣"
   },
   {
     "question": "rdeča / rdeč",
     "answer": "red",
-    "type": "word"
+    "type": "word",
+    "pic": "🔴"
   },
   {
     "question": "srebrna / srebrn",
     "answer": "silver",
-    "type": "word"
+    "type": "word",
+    "pic": "🥈"
   },
   {
     "question": "bela / bel",
     "answer": "white",
-    "type": "word"
+    "type": "word",
+    "pic": "⚪"
   },
   {
     "question": "rumena / rumen",
     "answer": "yellow",
-    "type": "word"
+    "type": "word",
+    "pic": "🟡"
   },
   {
     "question": "Kakšne barve je tvoja papiga?",
@@ -87,12 +99,14 @@
   {
     "question": "vijoličast / vijoličasta barva",
     "answer": "violet",
-    "type": "word"
+    "type": "word",
+    "pic": "🟣"
   },
   {
     "question": "pisan / živobarven",
     "answer": "colourful",
-    "type": "word"
+    "type": "word",
+    "pic": "🌈"
   },
   {
     "question": "temnorjav",
@@ -122,7 +136,8 @@
   {
     "question": "krog",
     "answer": "circle",
-    "type": "word"
+    "type": "word",
+    "pic": "⭕"
   },
   {
     "question": "pravokotnik",
@@ -132,12 +147,14 @@
   {
     "question": "kvadrat / kvadraten",
     "answer": "square",
-    "type": "word"
+    "type": "word",
+    "pic": "🟥"
   },
   {
     "question": "trikotnik",
     "answer": "triangle",
-    "type": "word"
+    "type": "word",
+    "pic": "🔺"
   },
   {
     "question": "velik krog",

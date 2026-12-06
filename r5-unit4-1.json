@@ -2,7 +2,8 @@
   {
     "question": "Dom",
     "answer": "Home",
-    "type": "word"
+    "type": "word",
+    "pic": "🏠"
   },
   {
     "question": "Kuhinja",
@@ -22,7 +23,8 @@
   {
     "question": "Krožnik",
     "answer": "Plate",
-    "type": "word"
+    "type": "word",
+    "pic": "🍽️"
   },
   {
     "question": "Užitki",
@@ -37,27 +39,32 @@
   {
     "question": "Kakav",
     "answer": "Cocoa",
-    "type": "word"
+    "type": "word",
+    "pic": "☕"
   },
   {
     "question": "Jagode",
     "answer": "Strawberries",
-    "type": "word"
+    "type": "word",
+    "pic": "🍓"
   },
   {
     "question": "Maline",
     "answer": "Raspberries",
-    "type": "word"
+    "type": "word",
+    "pic": "🍓"
   },
   {
     "question": "Borovnice",
     "answer": "Blueberries",
-    "type": "word"
+    "type": "word",
+    "pic": "🫐"
   },
   {
     "question": "Mandarine",
     "answer": "Tangerines",
-    "type": "word"
+    "type": "word",
+    "pic": "🍊"
   },
   {
     "question": "Majoneza",
@@ -67,57 +74,68 @@
   {
     "question": "Piškoti",
     "answer": "Cookies",
-    "type": "word"
+    "type": "word",
+    "pic": "🍪"
   },
   {
     "question": "Sadje",
     "answer": "Fruits",
-    "type": "word"
+    "type": "word",
+    "pic": "🍎"
   },
   {
     "question": "Zelenjava",
     "answer": "Vegetables",
-    "type": "word"
+    "type": "word",
+    "pic": "🥦"
   },
   {
     "question": "Sladice",
     "answer": "Desserts",
-    "type": "word"
+    "type": "word",
+    "pic": "🍨"
   },
   {
     "question": "Kozarec",
     "answer": "Glass",
-    "type": "word"
+    "type": "word",
+    "pic": "🥛"
   },
   {
     "question": "Žlica",
     "answer": "Spoon",
-    "type": "word"
+    "type": "word",
+    "pic": "🥄"
   },
   {
     "question": "Vilica",
     "answer": "Fork",
-    "type": "word"
+    "type": "word",
+    "pic": "🍴"
   },
   {
     "question": "Skleda",
     "answer": "Bowl",
-    "type": "word"
+    "type": "word",
+    "pic": "🥣"
   },
   {
     "question": "Čajna žlička",
     "answer": "Teaspoon",
-    "type": "word"
+    "type": "word",
+    "pic": "🥄"
   },
   {
     "question": "Nož",
     "answer": "Knife",
-    "type": "word"
+    "type": "word",
+    "pic": "🔪"
   },
   {
     "question": "Lonec",
     "answer": "Pot",
-    "type": "word"
+    "type": "word",
+    "pic": "🍲"
   },
   {
     "question": "Kremast",
@@ -142,7 +160,8 @@
   {
     "question": "Kuhati",
     "answer": "To cook",
-    "type": "phrase"
+    "type": "phrase",
+    "pic": "🍳"
   },
   {
     "question": "Narezati",
@@ -167,7 +186,8 @@
   {
     "question": "Ljubiti / Imeti zelo rad",
     "answer": "To love",
-    "type": "phrase"
+    "type": "phrase",
+    "pic": "❤️"
   },
   {
     "question": "Narediti",

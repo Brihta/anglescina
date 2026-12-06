@@ -2,7 +2,8 @@
   {
     "question": "letalo",
     "answer": "aeroplane",
-    "type": "word"
+    "type": "word",
+    "pic": "✈️"
   },
   {
     "question": "Afrika",
@@ -12,32 +13,38 @@
   {
     "question": "sidro",
     "answer": "anchor",
-    "type": "word"
+    "type": "word",
+    "pic": "⚓"
   },
   {
     "question": "Avstralija",
     "answer": "Australia",
-    "type": "word"
+    "type": "word",
+    "pic": "🇦🇺"
   },
   {
     "question": "Avstrija",
     "answer": "Austria",
-    "type": "word"
+    "type": "word",
+    "pic": "🇦🇹"
   },
   {
     "question": "prtljaga",
     "answer": "baggage",
-    "type": "word"
+    "type": "word",
+    "pic": "🧳"
   },
   {
     "question": "čoln",
     "answer": "boat",
-    "type": "word"
+    "type": "word",
+    "pic": "🚤"
   },
   {
     "question": "avtobus",
     "answer": "bus",
-    "type": "word"
+    "type": "word",
+    "pic": "🚌"
   },
   {
     "question": "z avtom",
@@ -47,7 +54,8 @@
   {
     "question": "avto",
     "answer": "car",
-    "type": "word"
+    "type": "word",
+    "pic": "🚗"
   },
   {
     "question": "kočija",
@@ -62,7 +70,8 @@
   {
     "question": "Hrvaška",
     "answer": "Croatia",
-    "type": "word"
+    "type": "word",
+    "pic": "🇭🇷"
   },
   {
     "question": "odhod",
@@ -72,7 +81,8 @@
   {
     "question": "Anglija",
     "answer": "England",
-    "type": "word"
+    "type": "word",
+    "pic": "🏴󠁧󠁢󠁥󠁮󠁧󠁿"
   },
   {
     "question": "Evropa",
@@ -87,46 +97,55 @@
   {
     "question": "trajekt",
     "answer": "ferry",
-    "type": "word"
+    "type": "word",
+    "pic": "⛴️"
   },
   {
     "question": "Francija",
     "answer": "France",
-    "type": "word"
+    "type": "word",
+    "pic": "🇫🇷"
   },
   {
     "question": "Nemčija",
     "answer": "Germany",
-    "type": "word"
+    "type": "word",
+    "pic": "🇩🇪"
   },
   {
     "question": "Velika Britanija",
     "answer": "Great Britain",
-    "type": "phrase"
+    "type": "phrase",
+    "pic": "🇬🇧"
   },
   {
     "question": "Madžarska",
     "answer": "Hungary",
-    "type": "word"
+    "type": "word",
+    "pic": "🇭🇺"
   },
   {
     "question": "Islandija",
     "answer": "Iceland",
-    "type": "word"
+    "type": "word",
+    "pic": "🇮🇸"
   },
   {
     "question": "Indija",
     "answer": "India",
-    "type": "word"
+    "type": "word",
+    "pic": "🇮🇳"
   },
   {
     "question": "Irska",
     "answer": "Ireland",
-    "type": "word"
+    "type": "word",
+    "pic": "🇮🇪"
   },
   {
     "question": "otok",
     "answer": "island",
-    "type": "word"
+    "type": "word",
+    "pic": "🏝️"
   }
 ]

@@ -2,7 +2,8 @@
   {
     "question": "knjiga",
     "answer": "book",
-    "type": "word"
+    "type": "word",
+    "pic": "📕"
   },
   {
     "question": "angleščina",
@@ -12,12 +13,14 @@
   {
     "question": "matematika",
     "answer": "Maths",
-    "type": "word"
+    "type": "word",
+    "pic": "➕"
   },
   {
     "question": "voščenke / barvice",
     "answer": "crayons",
-    "type": "word"
+    "type": "word",
+    "pic": "🖍️"
   },
   {
     "question": "seznam",
@@ -27,12 +30,14 @@
   {
     "question": "število / številka",
     "answer": "number",
-    "type": "word"
+    "type": "word",
+    "pic": "🔢"
   },
   {
     "question": "škarje",
     "answer": "scissors",
-    "type": "word"
+    "type": "word",
+    "pic": "✂️"
   },
   {
     "question": "Poslušaj.",
@@ -72,7 +77,8 @@
   {
     "question": "abeceda",
     "answer": "alphabet",
-    "type": "word"
+    "type": "word",
+    "pic": "🔤"
   },
   {
     "question": "angleška abeceda",
@@ -82,12 +88,14 @@
   {
     "question": "vprašanje",
     "answer": "question",
-    "type": "word"
+    "type": "word",
+    "pic": "❓"
   },
   {
     "question": "kviz",
     "answer": "quiz",
-    "type": "word"
+    "type": "word",
+    "pic": "❓"
   },
   {
     "question": "črkovati",
@@ -97,27 +105,32 @@
   {
     "question": "šolska torba",
     "answer": "schoolbag / satchel",
-    "type": "word"
+    "type": "word",
+    "pic": "🎒"
   },
   {
     "question": "torba / vreča",
     "answer": "bag",
-    "type": "word"
+    "type": "word",
+    "pic": "👜"
   },
   {
     "question": "domača naloga",
     "answer": "homework",
-    "type": "word"
+    "type": "word",
+    "pic": "📝"
   },
   {
     "question": "šola",
     "answer": "school",
-    "type": "word"
+    "type": "word",
+    "pic": "🏫"
   },
   {
     "question": "knjiga pravljic / slikanica",
     "answer": "storybook",
-    "type": "word"
+    "type": "word",
+    "pic": "📖"
   },
   {
     "question": "pogrešati / (gospa) učiteljica",
@@ -127,7 +140,8 @@
   {
     "question": "tabla",
     "answer": "blackboard",
-    "type": "word"
+    "type": "word",
+    "pic": "🟩"
   },
   {
     "question": "luč",
@@ -147,12 +161,14 @@
   {
     "question": "učilnica / razred",
     "answer": "classroom",
-    "type": "word"
+    "type": "word",
+    "pic": "🏫"
   },
   {
     "question": "barvica",
     "answer": "coloured pencil",
-    "type": "phrase"
+    "type": "phrase",
+    "pic": "✏️"
   },
   {
     "question": "šestilo",
@@ -162,41 +178,49 @@
   {
     "question": "radirka",
     "answer": "eraser",
-    "type": "word"
+    "type": "word",
+    "pic": "🧽"
   },
   {
     "question": "flomaster",
     "answer": "felt-tip pen",
-    "type": "phrase"
+    "type": "phrase",
+    "pic": "🖍️"
   },
   {
     "question": "zvezek",
     "answer": "notebook",
-    "type": "word"
+    "type": "word",
+    "pic": "📓"
   },
   {
     "question": "pisalo / kemični svinčnik / (nalivno) pero",
     "answer": "pen",
-    "type": "word"
+    "type": "word",
+    "pic": "🖊️"
   },
   {
     "question": "svinčnik",
     "answer": "pencil",
-    "type": "word"
+    "type": "word",
+    "pic": "✏️"
   },
   {
     "question": "šilček",
     "answer": "pencil sharpener",
-    "type": "phrase"
+    "type": "phrase",
+    "pic": "✏️"
   },
   {
     "question": "peresnica / puščica",
     "answer": "pencil-case",
-    "type": "word"
+    "type": "word",
+    "pic": "✏️"
   },
   {
     "question": "ravnilo",
     "answer": "ruler",
-    "type": "word"
+    "type": "word",
+    "pic": "📏"
   }
 ]

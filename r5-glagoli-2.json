@@ -117,7 +117,8 @@
   {
     "question": "poljubiti",
     "answer": "kiss",
-    "type": "word"
+    "type": "word",
+    "pic": "😘"
   },
   {
     "question": "klečati",
@@ -167,7 +168,8 @@
   {
     "question": "ljubiti / zelo rad imeti / oboževati",
     "answer": "love",
-    "type": "word"
+    "type": "word",
+    "pic": "❤️"
   },
   {
     "question": "napraviti / narediti / izdelati",

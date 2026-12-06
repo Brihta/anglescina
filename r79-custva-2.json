@@ -12,7 +12,8 @@
   {
     "question": "besen",
     "answer": "furious",
-    "type": "word"
+    "type": "word",
+    "pic": "😡"
   },
   {
     "question": "velikan / ogromen",
@@ -42,7 +43,8 @@
   {
     "question": "srečen",
     "answer": "happy",
-    "type": "word"
+    "type": "word",
+    "pic": "😀"
   },
   {
     "question": "priden",
@@ -57,7 +59,8 @@
   {
     "question": "vroč",
     "answer": "hot",
-    "type": "word"
+    "type": "word",
+    "pic": "🥵"
   },
   {
     "question": "ogromen",
@@ -132,7 +135,8 @@
   {
     "question": "živčen",
     "answer": "nervous",
-    "type": "word"
+    "type": "word",
+    "pic": "😬"
   },
   {
     "question": "lep / prijeten",

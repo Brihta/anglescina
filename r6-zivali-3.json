@@ -2,7 +2,8 @@
   {
     "question": "kuščar",
     "answer": "lizard",
-    "type": "word"
+    "type": "word",
+    "pic": "🦎"
   },
   {
     "question": "iskati hrano",
@@ -22,27 +23,32 @@
   {
     "question": "miši",
     "answer": "mice",
-    "type": "word"
+    "type": "word",
+    "pic": "🐭"
   },
   {
     "question": "komar",
     "answer": "mosquito",
-    "type": "word"
+    "type": "word",
+    "pic": "🦟"
   },
   {
     "question": "puma",
     "answer": "mountain lion / puma",
-    "type": "phrase"
+    "type": "phrase",
+    "pic": "🐆"
   },
   {
     "question": "miš",
     "answer": "mouse",
-    "type": "word"
+    "type": "word",
+    "pic": "🐭"
   },
   {
     "question": "gnezdo",
     "answer": "nest",
-    "type": "word"
+    "type": "word",
+    "pic": "🪺"
   },
   {
     "question": "pupek",
@@ -52,17 +58,20 @@
   {
     "question": "noj",
     "answer": "ostrich",
-    "type": "word"
+    "type": "word",
+    "pic": "🐦"
   },
   {
     "question": "sova",
     "answer": "owl",
-    "type": "word"
+    "type": "word",
+    "pic": "🦉"
   },
   {
     "question": "vol",
     "answer": "ox",
-    "type": "word"
+    "type": "word",
+    "pic": "🐂"
   },
   {
     "question": "voli",
@@ -72,7 +81,8 @@
   {
     "question": "panda",
     "answer": "panda",
-    "type": "word"
+    "type": "word",
+    "pic": "🐼"
   },
   {
     "question": "panter",
@@ -82,27 +92,32 @@
   {
     "question": "papiga",
     "answer": "parrot",
-    "type": "word"
+    "type": "word",
+    "pic": "🦜"
   },
   {
     "question": "šapa",
     "answer": "paw",
-    "type": "word"
+    "type": "word",
+    "pic": "🐾"
   },
   {
     "question": "pav",
     "answer": "peacock",
-    "type": "word"
+    "type": "word",
+    "pic": "🦚"
   },
   {
     "question": "pingvin",
     "answer": "penguin",
-    "type": "word"
+    "type": "word",
+    "pic": "🐧"
   },
   {
     "question": "hišni ljubljenček",
     "answer": "pet",
-    "type": "word"
+    "type": "word",
+    "pic": "🐶"
   },
   {
     "question": "trgovina z malimi živalmi",
@@ -112,12 +127,14 @@
   {
     "question": "prašič",
     "answer": "pig",
-    "type": "word"
+    "type": "word",
+    "pic": "🐖"
   },
   {
     "question": "golob",
     "answer": "pigeon",
-    "type": "word"
+    "type": "word",
+    "pic": "🕊️"
   },
   {
     "question": "piranja",
@@ -127,22 +144,26 @@
   {
     "question": "kuža / mladiček",
     "answer": "puppy",
-    "type": "word"
+    "type": "word",
+    "pic": "🐶"
   },
   {
     "question": "zajec",
     "answer": "rabbit",
-    "type": "word"
+    "type": "word",
+    "pic": "🐇"
   },
   {
     "question": "podgana",
     "answer": "rat",
-    "type": "word"
+    "type": "word",
+    "pic": "🐀"
   },
   {
     "question": "nosorog",
     "answer": "rhino",
-    "type": "word"
+    "type": "word",
+    "pic": "🦏"
   },
   {
     "question": "luske",
@@ -152,6 +173,7 @@
   {
     "question": "škorpijon",
     "answer": "scorpion",
-    "type": "word"
+    "type": "word",
+    "pic": "🦂"
   }
 ]

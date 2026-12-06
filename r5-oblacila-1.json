@@ -2,7 +2,8 @@
   {
     "question": "kopalke",
     "answer": "bathing suit / swimsuit / trunks",
-    "type": "phrase"
+    "type": "phrase",
+    "pic": "🩱"
   },
   {
     "question": "pas",
@@ -17,22 +18,26 @@
   {
     "question": "škorenj / visok čevelj",
     "answer": "boot",
-    "type": "word"
+    "type": "word",
+    "pic": "👢"
   },
   {
     "question": "škornji",
     "answer": "boots",
-    "type": "word"
+    "type": "word",
+    "pic": "👢"
   },
   {
     "question": "gumb / zapeti gumbe",
     "answer": "button",
-    "type": "word"
+    "type": "word",
+    "pic": "🔘"
   },
   {
     "question": "kapa (s ščitnikom) / čepica",
     "answer": "cap",
-    "type": "word"
+    "type": "word",
+    "pic": "🧢"
   },
   {
     "question": "modna pista",
@@ -42,17 +47,20 @@
   {
     "question": "oblačila / obleka",
     "answer": "clothes",
-    "type": "word"
+    "type": "word",
+    "pic": "👕"
   },
   {
     "question": "plašč / suknjič",
     "answer": "coat",
-    "type": "word"
+    "type": "word",
+    "pic": "🧥"
   },
   {
     "question": "(ženska) obleka / obleči (se)",
     "answer": "dress",
-    "type": "word"
+    "type": "word",
+    "pic": "👗"
   },
   {
     "question": "lepo se obleči",
@@ -82,22 +90,26 @@
   {
     "question": "rokavica",
     "answer": "glove",
-    "type": "word"
+    "type": "word",
+    "pic": "🧤"
   },
   {
     "question": "rokavice",
     "answer": "gloves",
-    "type": "word"
+    "type": "word",
+    "pic": "🧤"
   },
   {
     "question": "(ročna) torbica",
     "answer": "handbag",
-    "type": "word"
+    "type": "word",
+    "pic": "👜"
   },
   {
     "question": "klobuk / klobuček",
     "answer": "hat",
-    "type": "word"
+    "type": "word",
+    "pic": "👒"
   },
   {
     "question": "ruta",
@@ -117,32 +129,38 @@
   {
     "question": "jopič / suknjič",
     "answer": "jacket",
-    "type": "word"
+    "type": "word",
+    "pic": "🧥"
   },
   {
     "question": "kavbojke",
     "answer": "jeans",
-    "type": "word"
+    "type": "word",
+    "pic": "👖"
   },
   {
     "question": "dolg plašč",
     "answer": "long coat",
-    "type": "phrase"
+    "type": "phrase",
+    "pic": "🧥"
   },
   {
     "question": "palčnik / palčna rokavica",
     "answer": "mitten",
-    "type": "word"
+    "type": "word",
+    "pic": "🧤"
   },
   {
     "question": "palčniki",
     "answer": "mittens",
-    "type": "word"
+    "type": "word",
+    "pic": "🧤"
   },
   {
     "question": "verižica",
     "answer": "necklace",
-    "type": "word"
+    "type": "word",
+    "pic": "📿"
   },
   {
     "question": "spalna srajca",
@@ -157,7 +175,8 @@
   {
     "question": "pulover",
     "answer": "pullover",
-    "type": "word"
+    "type": "word",
+    "pic": "🧥"
   },
   {
     "question": "zavlačevati / motiti / sleči",

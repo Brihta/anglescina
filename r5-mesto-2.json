@@ -12,17 +12,20 @@
   {
     "question": "knjižnica",
     "answer": "library",
-    "type": "word"
+    "type": "word",
+    "pic": "📚"
   },
   {
     "question": "pošta",
     "answer": "mail / post office",
-    "type": "word"
+    "type": "word",
+    "pic": "🏤"
   },
   {
     "question": "muzej",
     "answer": "museum",
-    "type": "word"
+    "type": "word",
+    "pic": "🏛️"
   },
   {
     "question": "glasbena trgovina",
@@ -32,7 +35,8 @@
   {
     "question": "pisarna / urad",
     "answer": "office",
-    "type": "word"
+    "type": "word",
+    "pic": "🏢"
   },
   {
     "question": "nasproti",
@@ -57,7 +61,8 @@
   {
     "question": "policijska postaja",
     "answer": "police station",
-    "type": "phrase"
+    "type": "phrase",
+    "pic": "🚓"
   },
   {
     "question": "poslati (po pošti)",
@@ -67,12 +72,14 @@
   {
     "question": "restavracija",
     "answer": "restaurant",
-    "type": "word"
+    "type": "word",
+    "pic": "🍽️"
   },
   {
     "question": "cesta",
     "answer": "road",
-    "type": "word"
+    "type": "word",
+    "pic": "🛣️"
   },
   {
     "question": "Rim",
@@ -92,7 +99,8 @@
   {
     "question": "trgovina",
     "answer": "shop",
-    "type": "word"
+    "type": "word",
+    "pic": "🏪"
   },
   {
     "question": "prometni znak",
@@ -107,22 +115,26 @@
   {
     "question": "znamke",
     "answer": "stamps",
-    "type": "word"
+    "type": "word",
+    "pic": "📮"
   },
   {
     "question": "samopostrežna trgovina",
     "answer": "supermarket",
-    "type": "word"
+    "type": "word",
+    "pic": "🛒"
   },
   {
     "question": "mesto",
     "answer": "town",
-    "type": "word"
+    "type": "word",
+    "pic": "🏘️"
   },
   {
     "question": "semafor",
     "answer": "traffic lights",
-    "type": "phrase"
+    "type": "phrase",
+    "pic": "🚦"
   },
   {
     "question": "videoteka",
@@ -132,7 +144,8 @@
   {
     "question": "vas",
     "answer": "village",
-    "type": "word"
+    "type": "word",
+    "pic": "🏘️"
   },
   {
     "question": "pot",

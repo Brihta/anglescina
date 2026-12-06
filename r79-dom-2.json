@@ -12,7 +12,8 @@
   {
     "question": "vrata",
     "answer": "door",
-    "type": "word"
+    "type": "word",
+    "pic": "🚪"
   },
   {
     "question": "kljuka",
@@ -27,7 +28,8 @@
   {
     "question": "vrtati / vrtalnik / sveder",
     "answer": "drill",
-    "type": "word"
+    "type": "word",
+    "pic": "🪛"
   },
   {
     "question": "sušilniki",
@@ -42,7 +44,8 @@
   {
     "question": "ograja",
     "answer": "fence",
-    "type": "word"
+    "type": "word",
+    "pic": "🚧"
   },
   {
     "question": "stanovanje",
@@ -57,17 +60,20 @@
   {
     "question": "vilice",
     "answer": "fork",
-    "type": "word"
+    "type": "word",
+    "pic": "🍴"
   },
   {
     "question": "garaža",
     "answer": "garage",
-    "type": "word"
+    "type": "word",
+    "pic": "🚗"
   },
   {
     "question": "vrt",
     "answer": "garden",
-    "type": "word"
+    "type": "word",
+    "pic": "🏡"
   },
   {
     "question": "obleči se",
@@ -82,7 +88,8 @@
   {
     "question": "kozarec / steklo",
     "answer": "glass",
-    "type": "word"
+    "type": "word",
+    "pic": "🥛"
   },
   {
     "question": "hodnik / veža",
@@ -92,7 +99,8 @@
   {
     "question": "kladivo",
     "answer": "hammer",
-    "type": "word"
+    "type": "word",
+    "pic": "🔨"
   },
   {
     "question": "kopati se",
@@ -102,7 +110,8 @@
   {
     "question": "hiša",
     "answer": "house",
-    "type": "word"
+    "type": "word",
+    "pic": "🏠"
   },
   {
     "question": "gospodinjstvo",
@@ -122,7 +131,8 @@
   {
     "question": "ključ",
     "answer": "key",
-    "type": "word"
+    "type": "word",
+    "pic": "🔑"
   },
   {
     "question": "obeski za ključe",
@@ -137,11 +147,13 @@
   {
     "question": "nož",
     "answer": "knife",
-    "type": "word"
+    "type": "word",
+    "pic": "🔪"
   },
   {
     "question": "svetilka",
     "answer": "lamp",
-    "type": "word"
+    "type": "word",
+    "pic": "💡"
   }
 ]

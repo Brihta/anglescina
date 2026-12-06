@@ -7,52 +7,62 @@
   {
     "question": "pižama",
     "answer": "pyjamas",
-    "type": "word"
+    "type": "word",
+    "pic": "🩱"
   },
   {
     "question": "dežni plašč",
     "answer": "raincoat",
-    "type": "word"
+    "type": "word",
+    "pic": "🧥"
   },
   {
     "question": "prstan",
     "answer": "ring",
-    "type": "word"
+    "type": "word",
+    "pic": "💍"
   },
   {
     "question": "sandala",
     "answer": "sandal",
-    "type": "word"
+    "type": "word",
+    "pic": "👡"
   },
   {
     "question": "sandali",
     "answer": "sandals",
-    "type": "word"
+    "type": "word",
+    "pic": "👡"
   },
   {
     "question": "šal",
     "answer": "scarf",
-    "type": "word"
+    "type": "word",
+    "pic": "🧣"
   },
   {
     "question": "srajca / športna majica",
     "answer": "shirt",
-    "type": "word"
+    "type": "word",
+    "pic": "👔"
   },
   {
     "question": "čevelj",
     "answer": "shoe",
-    "type": "word"
+    "type": "word",
+    "pic": "👞"
   },
   {
     "question": "čevlji",
     "answer": "shoes",
-    "type": "word"
+    "type": "word",
+    "pic": "👞"
   },
   {
     "question": "kratke hlače",
     "answer": "shorts",
-    "type": "word"
+    "type": "word",
+    "pic": "🩳"
   },
   {
     "question": "smučarska bunda",
@@ -62,7 +72,8 @@
   {
     "question": "krilo",
     "answer": "skirt",
-    "type": "word"
+    "type": "word",
+    "pic": "👗"
   },
   {
     "question": "nočno perilo",
@@ -72,32 +83,38 @@
   {
     "question": "copat",
     "answer": "slipper",
-    "type": "word"
+    "type": "word",
+    "pic": "🥿"
   },
   {
     "question": "(kratka) nogavica",
     "answer": "sock",
-    "type": "word"
+    "type": "word",
+    "pic": "🧦"
   },
   {
     "question": "nogavice",
     "answer": "socks",
-    "type": "word"
+    "type": "word",
+    "pic": "🧦"
   },
   {
     "question": "sončna očala",
     "answer": "sunglasses",
-    "type": "word"
+    "type": "word",
+    "pic": "🕶️"
   },
   {
     "question": "pulover / pletena jopica",
     "answer": "sweater",
-    "type": "word"
+    "type": "word",
+    "pic": "🧥"
   },
   {
     "question": "majica s kratkimi rokavi",
     "answer": "T-shirt",
-    "type": "word"
+    "type": "word",
+    "pic": "👕"
   },
   {
     "question": "sleči / odložiti",
@@ -107,17 +124,20 @@
   {
     "question": "športni copat",
     "answer": "tennis shoe",
-    "type": "phrase"
+    "type": "phrase",
+    "pic": "👟"
   },
   {
     "question": "športni copati",
     "answer": "tennis shoes",
-    "type": "phrase"
+    "type": "phrase",
+    "pic": "👟"
   },
   {
     "question": "kravata / zavezati kravato",
     "answer": "tie",
-    "type": "word"
+    "type": "word",
+    "pic": "👔"
   },
   {
     "question": "hlačne nogavice / pajkice",
@@ -127,17 +147,20 @@
   {
     "question": "superge / športni copati",
     "answer": "trainers",
-    "type": "word"
+    "type": "word",
+    "pic": "👟"
   },
   {
     "question": "hlače",
     "answer": "trousers",
-    "type": "word"
+    "type": "word",
+    "pic": "👖"
   },
   {
     "question": "uniforma",
     "answer": "uniform",
-    "type": "word"
+    "type": "word",
+    "pic": "🥼"
   },
   {
     "question": "nositi (na sebi) / imeti oblečeno",

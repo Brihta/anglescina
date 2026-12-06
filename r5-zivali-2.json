@@ -2,57 +2,68 @@
   {
     "question": "lisica / lisjak",
     "answer": "fox",
-    "type": "word"
+    "type": "word",
+    "pic": "🦊"
   },
   {
     "question": "žaba",
     "answer": "frog",
-    "type": "word"
+    "type": "word",
+    "pic": "🐸"
   },
   {
     "question": "gosi",
     "answer": "geese",
-    "type": "word"
+    "type": "word",
+    "pic": "🪿"
   },
   {
     "question": "žirafa",
     "answer": "giraffe",
-    "type": "word"
+    "type": "word",
+    "pic": "🦒"
   },
   {
     "question": "koza",
     "answer": "goat",
-    "type": "word"
+    "type": "word",
+    "pic": "🐐"
   },
   {
     "question": "zlata ribica",
     "answer": "goldfish",
-    "type": "word"
+    "type": "word",
+    "pic": "🐠"
   },
   {
     "question": "gos / goska",
     "answer": "goose",
-    "type": "word"
+    "type": "word",
+    "pic": "🪿"
   },
   {
     "question": "hrček",
     "answer": "hamster",
-    "type": "word"
+    "type": "word",
+    "pic": "🐹"
   },
   {
     "question": "kokoš / kura",
     "answer": "hen",
-    "type": "word"
+    "type": "word",
+    "pic": "🐔"
   },
   {
     "question": "povodni konj",
     "answer": "hippo",
-    "type": "word"
+    "type": "word",
+    "pic": "🦛"
   },
   {
     "question": "povodni konj / nilski konj",
     "answer": "hippopotamus",
-    "type": "word"
+    "type": "word",
+    "pic": "🦛"
   },
   {
     "question": "kopito",
@@ -77,27 +88,32 @@
   {
     "question": "konj",
     "answer": "horse",
-    "type": "word"
+    "type": "word",
+    "pic": "🐎"
   },
   {
     "question": "žuželka / mrčes",
     "answer": "insect",
-    "type": "word"
+    "type": "word",
+    "pic": "🐞"
   },
   {
     "question": "kenguru",
     "answer": "kangaroo",
-    "type": "word"
+    "type": "word",
+    "pic": "🦘"
   },
   {
     "question": "mucek / mucka",
     "answer": "kitten",
-    "type": "word"
+    "type": "word",
+    "pic": "🐱"
   },
   {
     "question": "koala",
     "answer": "koala",
-    "type": "word"
+    "type": "word",
+    "pic": "🐨"
   },
   {
     "question": "nesti (jajca)",
@@ -107,12 +123,14 @@
   {
     "question": "lev",
     "answer": "lion",
-    "type": "word"
+    "type": "word",
+    "pic": "🦁"
   },
   {
     "question": "kuščar / martinček",
     "answer": "lizard",
-    "type": "word"
+    "type": "word",
+    "pic": "🦎"
   },
   {
     "question": "griva",
@@ -122,7 +140,8 @@
   {
     "question": "miši",
     "answer": "mice",
-    "type": "word"
+    "type": "word",
+    "pic": "🐭"
   },
   {
     "question": "pezdirk (majhna rečna riba)",
@@ -132,37 +151,44 @@
   {
     "question": "opica",
     "answer": "monkey",
-    "type": "word"
+    "type": "word",
+    "pic": "🐒"
   },
   {
     "question": "komar",
     "answer": "mosquito",
-    "type": "word"
+    "type": "word",
+    "pic": "🦟"
   },
   {
     "question": "divja koza / gams",
     "answer": "mountain goat",
-    "type": "phrase"
+    "type": "phrase",
+    "pic": "🐐"
   },
   {
     "question": "miš",
     "answer": "mouse",
-    "type": "word"
+    "type": "word",
+    "pic": "🐭"
   },
   {
     "question": "noj",
     "answer": "ostrich",
-    "type": "word"
+    "type": "word",
+    "pic": "🐦"
   },
   {
     "question": "sova",
     "answer": "owl",
-    "type": "word"
+    "type": "word",
+    "pic": "🦉"
   },
   {
     "question": "panda",
     "answer": "panda",
-    "type": "word"
+    "type": "word",
+    "pic": "🐼"
   },
   {
     "question": "panter",
@@ -172,6 +198,7 @@
   {
     "question": "papiga / papagaj",
     "answer": "parrot",
-    "type": "word"
+    "type": "word",
+    "pic": "🦜"
   }
 ]

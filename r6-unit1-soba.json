@@ -17,12 +17,14 @@
   {
     "question": "stol",
     "answer": "chair",
-    "type": "word"
+    "type": "word",
+    "pic": "🪑"
   },
   {
     "question": "fotelj",
     "answer": "armchair",
-    "type": "word"
+    "type": "word",
+    "pic": "💺"
   },
   {
     "question": "okenska polica",
@@ -32,7 +34,8 @@
   {
     "question": "vrata",
     "answer": "door",
-    "type": "word"
+    "type": "word",
+    "pic": "🚪"
   },
   {
     "question": "tla",
@@ -52,7 +55,8 @@
   {
     "question": "kovček",
     "answer": "suitcase",
-    "type": "word"
+    "type": "word",
+    "pic": "🧳"
   },
   {
     "question": "ptičja kletka",
@@ -77,7 +81,8 @@
   {
     "question": "družina",
     "answer": "family",
-    "type": "word"
+    "type": "word",
+    "pic": "👪"
   },
   {
     "question": "starši",
@@ -87,17 +92,20 @@
   {
     "question": "babica",
     "answer": "grandmother / grandma",
-    "type": "word"
+    "type": "word",
+    "pic": "👵"
   },
   {
     "question": "dedek",
     "answer": "grandfather / grandpa",
-    "type": "word"
+    "type": "word",
+    "pic": "👴"
   },
   {
     "question": "igrače",
     "answer": "toys",
-    "type": "word"
+    "type": "word",
+    "pic": "🧸"
   },
   {
     "question": "Čigava je ta torba?",

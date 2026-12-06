@@ -2,7 +2,8 @@
   {
     "question": "letalo",
     "answer": "plane",
-    "type": "word"
+    "type": "word",
+    "pic": "✈️"
   },
   {
     "question": "vozovnica",
@@ -12,7 +13,8 @@
   {
     "question": "letališče",
     "answer": "airport",
-    "type": "word"
+    "type": "word",
+    "pic": "🛫"
   },
   {
     "question": "potnik",
@@ -47,7 +49,8 @@
   {
     "question": "trajekt",
     "answer": "ferry",
-    "type": "word"
+    "type": "word",
+    "pic": "⛴️"
   },
   {
     "question": "kabina",
@@ -67,7 +70,8 @@
   {
     "question": "avto",
     "answer": "car",
-    "type": "word"
+    "type": "word",
+    "pic": "🚗"
   },
   {
     "question": "avtocesta",
@@ -97,27 +101,32 @@
   {
     "question": "pošta",
     "answer": "post office",
-    "type": "phrase"
+    "type": "phrase",
+    "pic": "🏤"
   },
   {
     "question": "banka",
     "answer": "bank",
-    "type": "word"
+    "type": "word",
+    "pic": "🏦"
   },
   {
     "question": "restavracija",
     "answer": "restaurant",
-    "type": "word"
+    "type": "word",
+    "pic": "🍽️"
   },
   {
     "question": "policijska postaja",
     "answer": "police station",
-    "type": "phrase"
+    "type": "phrase",
+    "pic": "🚓"
   },
   {
     "question": "bolnišnica",
     "answer": "hospital",
-    "type": "word"
+    "type": "word",
+    "pic": "🏥"
   },
   {
     "question": "Pojdi naravnost.",
@@ -142,12 +151,14 @@
   {
     "question": "avtobus",
     "answer": "bus",
-    "type": "word"
+    "type": "word",
+    "pic": "🚌"
   },
   {
     "question": "avtobusna postaja",
     "answer": "bus stop",
-    "type": "phrase"
+    "type": "phrase",
+    "pic": "🚏"
   },
   {
     "question": "vozovnica za avtobus",
@@ -162,12 +173,14 @@
   {
     "question": "taksi",
     "answer": "taxi",
-    "type": "word"
+    "type": "word",
+    "pic": "🚕"
   },
   {
     "question": "vlak",
     "answer": "train",
-    "type": "word"
+    "type": "word",
+    "pic": "🚆"
   },
   {
     "question": "prvi vlak",

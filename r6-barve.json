@@ -7,32 +7,38 @@
   {
     "question": "črn",
     "answer": "black",
-    "type": "word"
+    "type": "word",
+    "pic": "⚫"
   },
   {
     "question": "moder",
     "answer": "blue",
-    "type": "word"
+    "type": "word",
+    "pic": "🔵"
   },
   {
     "question": "rjav",
     "answer": "brown",
-    "type": "word"
+    "type": "word",
+    "pic": "🟤"
   },
   {
     "question": "barva",
     "answer": "colour",
-    "type": "word"
+    "type": "word",
+    "pic": "🎨"
   },
   {
     "question": "zlat",
     "answer": "gold",
-    "type": "word"
+    "type": "word",
+    "pic": "🥇"
   },
   {
     "question": "zelen",
     "answer": "green",
-    "type": "word"
+    "type": "word",
+    "pic": "🟢"
   },
   {
     "question": "siv",
@@ -42,7 +48,8 @@
   {
     "question": "pomaranča / oranžna",
     "answer": "orange",
-    "type": "word"
+    "type": "word",
+    "pic": "🍊"
   },
   {
     "question": "roza",
@@ -52,17 +59,20 @@
   {
     "question": "vijoličen",
     "answer": "purple",
-    "type": "word"
+    "type": "word",
+    "pic": "🟣"
   },
   {
     "question": "rdeč",
     "answer": "red",
-    "type": "word"
+    "type": "word",
+    "pic": "🔴"
   },
   {
     "question": "srebrn",
     "answer": "silver",
-    "type": "word"
+    "type": "word",
+    "pic": "🥈"
   },
   {
     "question": "črta / proga",
@@ -72,11 +82,13 @@
   {
     "question": "bel",
     "answer": "white",
-    "type": "word"
+    "type": "word",
+    "pic": "⚪"
   },
   {
     "question": "rumen / rumena",
     "answer": "yellow",
-    "type": "word"
+    "type": "word",
+    "pic": "🟡"
   }
 ]

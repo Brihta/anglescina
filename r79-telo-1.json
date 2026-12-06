@@ -17,12 +17,14 @@
   {
     "question": "roka",
     "answer": "arm",
-    "type": "word"
+    "type": "word",
+    "pic": "💪"
   },
   {
     "question": "brada",
     "answer": "beard",
-    "type": "word"
+    "type": "word",
+    "pic": "🧔"
   },
   {
     "question": "žulj / mehur",
@@ -32,12 +34,14 @@
   {
     "question": "telo",
     "answer": "body",
-    "type": "word"
+    "type": "word",
+    "pic": "🧍"
   },
   {
     "question": "kost",
     "answer": "bone",
-    "type": "word"
+    "type": "word",
+    "pic": "🦴"
   },
   {
     "question": "črevesje",
@@ -67,7 +71,8 @@
   {
     "question": "uho",
     "answer": "ear",
-    "type": "word"
+    "type": "word",
+    "pic": "👂"
   },
   {
     "question": "komolec",
@@ -77,7 +82,8 @@
   {
     "question": "oko",
     "answer": "eye",
-    "type": "word"
+    "type": "word",
+    "pic": "👁️"
   },
   {
     "question": "obrvi",
@@ -92,7 +98,8 @@
   {
     "question": "obraz",
     "answer": "face",
-    "type": "word"
+    "type": "word",
+    "pic": "😀"
   },
   {
     "question": "umetno zobovje / proteza",
@@ -102,7 +109,8 @@
   {
     "question": "stopala",
     "answer": "feet",
-    "type": "word"
+    "type": "word",
+    "pic": "🦶"
   },
   {
     "question": "vročičen",
@@ -117,7 +125,8 @@
   {
     "question": "prst",
     "answer": "finger",
-    "type": "word"
+    "type": "word",
+    "pic": "☝️"
   },
   {
     "question": "noht",
@@ -127,26 +136,31 @@
   {
     "question": "stopalo",
     "answer": "foot",
-    "type": "word"
+    "type": "word",
+    "pic": "🦶"
   },
   {
     "question": "lasje",
     "answer": "hair",
-    "type": "word"
+    "type": "word",
+    "pic": "💇"
   },
   {
     "question": "roka / dlan",
     "answer": "hand",
-    "type": "word"
+    "type": "word",
+    "pic": "✋"
   },
   {
     "question": "glava",
     "answer": "head",
-    "type": "word"
+    "type": "word",
+    "pic": "🙂"
   },
   {
     "question": "srce",
     "answer": "heart",
-    "type": "word"
+    "type": "word",
+    "pic": "❤️"
   }
 ]

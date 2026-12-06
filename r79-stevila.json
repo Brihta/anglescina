@@ -2,7 +2,8 @@
   {
     "question": "krog",
     "answer": "circle",
-    "type": "word"
+    "type": "word",
+    "pic": "⭕"
   },
   {
     "question": "kocka",
@@ -22,7 +23,8 @@
   {
     "question": "številka",
     "answer": "number",
-    "type": "word"
+    "type": "word",
+    "pic": "🔢"
   },
   {
     "question": "oštevilčen",
@@ -52,6 +54,7 @@
   {
     "question": "trikotnik",
     "answer": "triangle",
-    "type": "word"
+    "type": "word",
+    "pic": "🔺"
   }
 ]

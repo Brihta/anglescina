@@ -2,22 +2,26 @@
   {
     "question": "letališče",
     "answer": "airport",
-    "type": "word"
+    "type": "word",
+    "pic": "🛫"
   },
   {
     "question": "reševalno vozilo",
     "answer": "ambulance",
-    "type": "word"
+    "type": "word",
+    "pic": "🚑"
   },
   {
     "question": "pekarna",
     "answer": "bakery",
-    "type": "word"
+    "type": "word",
+    "pic": "🥐"
   },
   {
     "question": "banka",
     "answer": "bank",
-    "type": "word"
+    "type": "word",
+    "pic": "🏦"
   },
   {
     "question": "blok",
@@ -32,7 +36,8 @@
   {
     "question": "most",
     "answer": "bridge",
-    "type": "word"
+    "type": "word",
+    "pic": "🌉"
   },
   {
     "question": "avtobusna postaja",
@@ -42,12 +47,14 @@
   {
     "question": "avtobusno postajališče",
     "answer": "bus stop",
-    "type": "phrase"
+    "type": "phrase",
+    "pic": "🚏"
   },
   {
     "question": "kavarna",
     "answer": "cafe",
-    "type": "word"
+    "type": "word",
+    "pic": "☕"
   },
   {
     "question": "glavno mesto",
@@ -57,22 +64,26 @@
   {
     "question": "grad",
     "answer": "castle",
-    "type": "word"
+    "type": "word",
+    "pic": "🏰"
   },
   {
     "question": "cerkev",
     "answer": "church",
-    "type": "word"
+    "type": "word",
+    "pic": "⛪"
   },
   {
     "question": "kino",
     "answer": "cinema",
-    "type": "word"
+    "type": "word",
+    "pic": "🎦"
   },
   {
     "question": "mesto",
     "answer": "city / town",
-    "type": "word"
+    "type": "word",
+    "pic": "🏙️"
   },
   {
     "question": "prehod",
@@ -97,16 +108,19 @@
   {
     "question": "bolnišnica",
     "answer": "hospital",
-    "type": "word"
+    "type": "word",
+    "pic": "🏥"
   },
   {
     "question": "hotel",
     "answer": "hotel",
-    "type": "word"
+    "type": "word",
+    "pic": "🏨"
   },
   {
     "question": "knjižnica",
     "answer": "library",
-    "type": "word"
+    "type": "word",
+    "pic": "📚"
   }
 ]

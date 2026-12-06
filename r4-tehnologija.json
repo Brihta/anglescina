@@ -2,7 +2,8 @@
   {
     "question": "telefon",
     "answer": "telephone",
-    "type": "word"
+    "type": "word",
+    "pic": "☎️"
   },
   {
     "question": "vžig",
@@ -17,17 +18,20 @@
   {
     "question": "rentgenska slika",
     "answer": "x-ray",
-    "type": "word"
+    "type": "word",
+    "pic": "🩻"
   },
   {
     "question": "računalnik",
     "answer": "computer",
-    "type": "word"
+    "type": "word",
+    "pic": "💻"
   },
   {
     "question": "mobilni telefon / mobi / mobitel",
     "answer": "cell phone",
-    "type": "phrase"
+    "type": "phrase",
+    "pic": "📱"
   },
   {
     "question": "Vaš telefon je zaseden.",
@@ -37,7 +41,8 @@
   {
     "question": "televizor / televizija",
     "answer": "TV",
-    "type": "word"
+    "type": "word",
+    "pic": "📺"
   },
   {
     "question": "novice",
@@ -47,16 +52,19 @@
   {
     "question": "računalniška miška",
     "answer": "computer mouse",
-    "type": "phrase"
+    "type": "phrase",
+    "pic": "🖱️"
   },
   {
     "question": "mobilni telefon",
     "answer": "mobile phone",
-    "type": "phrase"
+    "type": "phrase",
+    "pic": "📱"
   },
   {
     "question": "televizija / televizor",
     "answer": "television",
-    "type": "word"
+    "type": "word",
+    "pic": "📺"
   }
 ]

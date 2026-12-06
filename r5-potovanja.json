@@ -7,22 +7,26 @@
   {
     "question": "Avstralija",
     "answer": "Australia",
-    "type": "word"
+    "type": "word",
+    "pic": "🇦🇺"
   },
   {
     "question": "čoln",
     "answer": "boat",
-    "type": "word"
+    "type": "word",
+    "pic": "🚤"
   },
   {
     "question": "avto",
     "answer": "car",
-    "type": "word"
+    "type": "word",
+    "pic": "🚗"
   },
   {
     "question": "kompas",
     "answer": "compass",
-    "type": "word"
+    "type": "word",
+    "pic": "🧭"
   },
   {
     "question": "kolesariti",
@@ -32,7 +36,8 @@
   {
     "question": "kolesarjenje",
     "answer": "cycling",
-    "type": "word"
+    "type": "word",
+    "pic": "🚴"
   },
   {
     "question": "voziti",
@@ -47,12 +52,14 @@
   {
     "question": "Islandija",
     "answer": "Iceland",
-    "type": "word"
+    "type": "word",
+    "pic": "🇮🇸"
   },
   {
     "question": "Japonska",
     "answer": "Japan",
-    "type": "word"
+    "type": "word",
+    "pic": "🇯🇵"
   },
   {
     "question": "jadro / jadrati",
@@ -62,21 +69,25 @@
   {
     "question": "jadranje",
     "answer": "sailing",
-    "type": "word"
+    "type": "word",
+    "pic": "⛵"
   },
   {
     "question": "jadrnica",
     "answer": "sailing boat",
-    "type": "phrase"
+    "type": "phrase",
+    "pic": "⛵"
   },
   {
     "question": "ladja",
     "answer": "ship",
-    "type": "word"
+    "type": "word",
+    "pic": "🚢"
   },
   {
     "question": "tovornjak",
     "answer": "truck",
-    "type": "word"
+    "type": "word",
+    "pic": "🚚"
   }
 ]

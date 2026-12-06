@@ -2,7 +2,8 @@
   {
     "question": "imeti rad / ljubiti",
     "answer": "love",
-    "type": "word"
+    "type": "word",
+    "pic": "❤️"
   },
   {
     "question": "stvar / zadeva",
@@ -172,12 +173,14 @@
   {
     "question": "policist",
     "answer": "police officer",
-    "type": "phrase"
+    "type": "phrase",
+    "pic": "👮"
   },
   {
     "question": "kmet",
     "answer": "farmer",
-    "type": "word"
+    "type": "word",
+    "pic": "🚜"
   },
   {
     "question": "učitelj / učiteljica",

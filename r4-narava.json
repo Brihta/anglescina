@@ -2,7 +2,8 @@
   {
     "question": "otok",
     "answer": "island",
-    "type": "word"
+    "type": "word",
+    "pic": "🏝️"
   },
   {
     "question": "tla / zemlja",
@@ -12,7 +13,8 @@
   {
     "question": "Luna / mesec",
     "answer": "Moon",
-    "type": "word"
+    "type": "word",
+    "pic": "🌙"
   },
   {
     "question": "morsko dno",
@@ -22,27 +24,32 @@
   {
     "question": "deževati / dež",
     "answer": "rain",
-    "type": "word"
+    "type": "word",
+    "pic": "🌧️"
   },
   {
     "question": "vesolje",
     "answer": "space",
-    "type": "word"
+    "type": "word",
+    "pic": "🚀"
   },
   {
     "question": "kamen",
     "answer": "stone",
-    "type": "word"
+    "type": "word",
+    "pic": "🪨"
   },
   {
     "question": "sonce",
     "answer": "sun",
-    "type": "word"
+    "type": "word",
+    "pic": "☀️"
   },
   {
     "question": "drevo",
     "answer": "tree",
-    "type": "word"
+    "type": "word",
+    "pic": "🌳"
   },
   {
     "question": "popek / brst",
@@ -62,12 +69,14 @@
   {
     "question": "gozd",
     "answer": "woods",
-    "type": "word"
+    "type": "word",
+    "pic": "🌲"
   },
   {
     "question": "hladen / mrzel",
     "answer": "cold",
-    "type": "word"
+    "type": "word",
+    "pic": "🥶"
   },
   {
     "question": "sever",
@@ -87,7 +96,8 @@
   {
     "question": "snežen / poln snega",
     "answer": "snowy",
-    "type": "word"
+    "type": "word",
+    "pic": "🌨️"
   },
   {
     "question": "s snegom bogata zima",
@@ -107,12 +117,14 @@
   {
     "question": "list",
     "answer": "leaf",
-    "type": "word"
+    "type": "word",
+    "pic": "🍃"
   },
   {
     "question": "polna luna",
     "answer": "full moon",
-    "type": "phrase"
+    "type": "phrase",
+    "pic": "🌕"
   },
   {
     "question": "ribnik / jezerce / mlaka",
@@ -122,22 +134,26 @@
   {
     "question": "seme",
     "answer": "seed",
-    "type": "word"
+    "type": "word",
+    "pic": "🌱"
   },
   {
     "question": "sneg",
     "answer": "snow",
-    "type": "word"
+    "type": "word",
+    "pic": "❄️"
   },
   {
     "question": "palma",
     "answer": "palm tree",
-    "type": "phrase"
+    "type": "phrase",
+    "pic": "🌴"
   },
   {
     "question": "ogenj",
     "answer": "fire",
-    "type": "word"
+    "type": "word",
+    "pic": "🔥"
   },
   {
     "question": "slama",
@@ -147,7 +163,8 @@
   {
     "question": "les",
     "answer": "wood",
-    "type": "word"
+    "type": "word",
+    "pic": "🪵"
   },
   {
     "question": "zrak",
@@ -162,7 +179,8 @@
   {
     "question": "nebo",
     "answer": "sky",
-    "type": "word"
+    "type": "word",
+    "pic": "🌌"
   },
   {
     "question": "Dotakneš se neba.",

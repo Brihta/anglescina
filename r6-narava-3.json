@@ -2,12 +2,14 @@
   {
     "question": "sneg / snežiti",
     "answer": "snow",
-    "type": "word"
+    "type": "word",
+    "pic": "❄️"
   },
   {
     "question": "snežen",
     "answer": "snowy",
-    "type": "word"
+    "type": "word",
+    "pic": "🌨️"
   },
   {
     "question": "zemlja / prst",
@@ -22,12 +24,14 @@
   {
     "question": "pomlad",
     "answer": "spring",
-    "type": "word"
+    "type": "word",
+    "pic": "🌷"
   },
   {
     "question": "zvezda",
     "answer": "star",
-    "type": "word"
+    "type": "word",
+    "pic": "⭐"
   },
   {
     "question": "para",
@@ -37,32 +41,38 @@
   {
     "question": "nevihta",
     "answer": "storm",
-    "type": "word"
+    "type": "word",
+    "pic": "⛈️"
   },
   {
     "question": "nevihten",
     "answer": "stormy",
-    "type": "word"
+    "type": "word",
+    "pic": "⛈️"
   },
   {
     "question": "poletje",
     "answer": "summer",
-    "type": "word"
+    "type": "word",
+    "pic": "☀️"
   },
   {
     "question": "sonce",
     "answer": "sun",
-    "type": "word"
+    "type": "word",
+    "pic": "☀️"
   },
   {
     "question": "sončen",
     "answer": "sunny",
-    "type": "word"
+    "type": "word",
+    "pic": "☀️"
   },
   {
     "question": "sončno vreme",
     "answer": "sunshine",
-    "type": "word"
+    "type": "word",
+    "pic": "☀️"
   },
   {
     "question": "močvirje",
@@ -77,12 +87,14 @@
   {
     "question": "grmenje",
     "answer": "thunder",
-    "type": "word"
+    "type": "word",
+    "pic": "⚡"
   },
   {
     "question": "drevo",
     "answer": "tree",
-    "type": "word"
+    "type": "word",
+    "pic": "🌳"
   },
   {
     "question": "dolina",
@@ -107,7 +119,8 @@
   {
     "question": "vreme",
     "answer": "weather",
-    "type": "word"
+    "type": "word",
+    "pic": "🌦️"
   },
   {
     "question": "zahod",
@@ -127,17 +140,20 @@
   {
     "question": "veter",
     "answer": "wind",
-    "type": "word"
+    "type": "word",
+    "pic": "💨"
   },
   {
     "question": "vetroven",
     "answer": "windy",
-    "type": "word"
+    "type": "word",
+    "pic": "💨"
   },
   {
     "question": "zima",
     "answer": "winter",
-    "type": "word"
+    "type": "word",
+    "pic": "❄️"
   },
   {
     "question": "gozdnat / lesen",

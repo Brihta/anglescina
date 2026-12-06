@@ -2,7 +2,8 @@
   {
     "question": "košarka",
     "answer": "basketball",
-    "type": "word"
+    "type": "word",
+    "pic": "🏀"
   },
   {
     "question": "plezati po drevesih",
@@ -12,7 +13,8 @@
   {
     "question": "igralna kocka",
     "answer": "dice",
-    "type": "word"
+    "type": "word",
+    "pic": "🎲"
   },
   {
     "question": "basen",
@@ -22,7 +24,8 @@
   {
     "question": "ribiška palica",
     "answer": "fishing rod",
-    "type": "phrase"
+    "type": "phrase",
+    "pic": "🎣"
   },
   {
     "question": "spuščati zmaja",
@@ -32,7 +35,8 @@
   {
     "question": "nogomet",
     "answer": "football",
-    "type": "word"
+    "type": "word",
+    "pic": "⚽"
   },
   {
     "question": "zabava / razvedrilo",
@@ -42,7 +46,8 @@
   {
     "question": "igra",
     "answer": "game",
-    "type": "word"
+    "type": "word",
+    "pic": "🎮"
   },
   {
     "question": "iti na plavanje",
@@ -57,7 +62,8 @@
   {
     "question": "kitara",
     "answer": "guitar",
-    "type": "word"
+    "type": "word",
+    "pic": "🎸"
   },
   {
     "question": "telovadba / telesna vzgoja",
@@ -67,7 +73,8 @@
   {
     "question": "drsanje",
     "answer": "ice skate",
-    "type": "phrase"
+    "type": "phrase",
+    "pic": "⛸️"
   },
   {
     "question": "šala",
@@ -82,12 +89,14 @@
   {
     "question": "karate",
     "answer": "karate",
-    "type": "word"
+    "type": "word",
+    "pic": "🥋"
   },
   {
     "question": "papirnati zmaj",
     "answer": "kite",
-    "type": "word"
+    "type": "word",
+    "pic": "🪁"
   },
   {
     "question": "Rdeča kapica",
@@ -102,6 +111,7 @@
   {
     "question": "slika",
     "answer": "painting",
-    "type": "word"
+    "type": "word",
+    "pic": "🖼️"
   }
 ]

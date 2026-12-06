@@ -7,32 +7,38 @@
   {
     "question": "jogurt",
     "answer": "yoghurt",
-    "type": "word"
+    "type": "word",
+    "pic": "🥣"
   },
   {
     "question": "kosmiči (müsli)",
     "answer": "muesli",
-    "type": "word"
+    "type": "word",
+    "pic": "🥣"
   },
   {
     "question": "kruh",
     "answer": "bread",
-    "type": "word"
+    "type": "word",
+    "pic": "🍞"
   },
   {
     "question": "žemljice",
     "answer": "rolls",
-    "type": "word"
+    "type": "word",
+    "pic": "🥖"
   },
   {
     "question": "marmelada",
     "answer": "jam",
-    "type": "word"
+    "type": "word",
+    "pic": "🍓"
   },
   {
     "question": "med",
     "answer": "honey",
-    "type": "word"
+    "type": "word",
+    "pic": "🍯"
   },
   {
     "question": "kuhano jajce",
@@ -42,12 +48,14 @@
   {
     "question": "slanina",
     "answer": "bacon",
-    "type": "word"
+    "type": "word",
+    "pic": "🥓"
   },
   {
     "question": "sir",
     "answer": "cheese",
-    "type": "word"
+    "type": "word",
+    "pic": "🧀"
   },
   {
     "question": "Nasmešek, prosim!",
@@ -62,27 +70,32 @@
   {
     "question": "sladoled",
     "answer": "ice cream",
-    "type": "phrase"
+    "type": "phrase",
+    "pic": "🍦"
   },
   {
     "question": "čebula",
     "answer": "onions",
-    "type": "word"
+    "type": "word",
+    "pic": "🧅"
   },
   {
     "question": "krompir",
     "answer": "potatoes",
-    "type": "word"
+    "type": "word",
+    "pic": "🥔"
   },
   {
     "question": "bučke",
     "answer": "courgettes",
-    "type": "word"
+    "type": "word",
+    "pic": "🥒"
   },
   {
     "question": "piknik z žarom",
     "answer": "barbecue",
-    "type": "word"
+    "type": "word",
+    "pic": "🍖"
   },
   {
     "question": "To je moja najljubša jed.",
@@ -97,7 +110,8 @@
   {
     "question": "slasten",
     "answer": "delicious",
-    "type": "word"
+    "type": "word",
+    "pic": "😋"
   },
   {
     "question": "zelo sladek",
@@ -107,7 +121,8 @@
   {
     "question": "okusen",
     "answer": "tasty",
-    "type": "word"
+    "type": "word",
+    "pic": "😋"
   },
   {
     "question": "pekoč / oster",
@@ -117,7 +132,8 @@
   {
     "question": "njami",
     "answer": "yummy",
-    "type": "word"
+    "type": "word",
+    "pic": "😋"
   },
   {
     "question": "Bilo je zelo okusno.",

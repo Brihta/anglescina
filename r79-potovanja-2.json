@@ -2,22 +2,26 @@
   {
     "question": "Japonska",
     "answer": "Japan",
-    "type": "word"
+    "type": "word",
+    "pic": "🇯🇵"
   },
   {
     "question": "tovornjak",
     "answer": "lorry",
-    "type": "word"
+    "type": "word",
+    "pic": "🚚"
   },
   {
     "question": "motor",
     "answer": "motorbike",
-    "type": "word"
+    "type": "word",
+    "pic": "🏍️"
   },
   {
     "question": "peš",
     "answer": "on foot",
-    "type": "phrase"
+    "type": "phrase",
+    "pic": "🚶"
   },
   {
     "question": "čez krov",
@@ -37,12 +41,14 @@
   {
     "question": "železniška postaja",
     "answer": "railway station",
-    "type": "phrase"
+    "type": "phrase",
+    "pic": "🚉"
   },
   {
     "question": "raketa",
     "answer": "rocket",
-    "type": "word"
+    "type": "word",
+    "pic": "🚀"
   },
   {
     "question": "pot",
@@ -62,12 +68,14 @@
   {
     "question": "peščena plaža",
     "answer": "sandy beach",
-    "type": "phrase"
+    "type": "phrase",
+    "pic": "🏖️"
   },
   {
     "question": "Škotska",
     "answer": "Scotland",
-    "type": "word"
+    "type": "word",
+    "pic": "🏴󠁧󠁢󠁳󠁣󠁴󠁿"
   },
   {
     "question": "morska obala",
@@ -77,12 +85,14 @@
   {
     "question": "ladja",
     "answer": "ship",
-    "type": "word"
+    "type": "word",
+    "pic": "🚢"
   },
   {
     "question": "Slovenija",
     "answer": "Slovenia",
-    "type": "word"
+    "type": "word",
+    "pic": "🇸🇮"
   },
   {
     "question": "spominek",
@@ -92,22 +102,26 @@
   {
     "question": "kovček",
     "answer": "suitcase",
-    "type": "word"
+    "type": "word",
+    "pic": "🧳"
   },
   {
     "question": "taksi",
     "answer": "taxi",
-    "type": "word"
+    "type": "word",
+    "pic": "🚕"
   },
   {
     "question": "šotor",
     "answer": "tent",
-    "type": "word"
+    "type": "word",
+    "pic": "⛺"
   },
   {
     "question": "tipi",
     "answer": "tepee",
-    "type": "word"
+    "type": "word",
+    "pic": "⛺"
   },
   {
     "question": "pnevmatika",
@@ -117,7 +131,8 @@
   {
     "question": "turist",
     "answer": "tourist",
-    "type": "word"
+    "type": "word",
+    "pic": "📸"
   },
   {
     "question": "kolo",
@@ -127,6 +142,7 @@
   {
     "question": "svet",
     "answer": "world",
-    "type": "word"
+    "type": "word",
+    "pic": "🌍"
   }
 ]

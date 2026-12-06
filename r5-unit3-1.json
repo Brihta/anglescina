@@ -2,12 +2,14 @@
   {
     "question": "Mladiček / Psiček",
     "answer": "Puppy",
-    "type": "word"
+    "type": "word",
+    "pic": "🐶"
   },
   {
     "question": "Morski prašiček",
     "answer": "Guinea pig",
-    "type": "phrase"
+    "type": "phrase",
+    "pic": "🐹"
   },
   {
     "question": "Mungos",
@@ -17,37 +19,44 @@
   {
     "question": "Pes",
     "answer": "Dog",
-    "type": "word"
+    "type": "word",
+    "pic": "🐕"
   },
   {
     "question": "Osel",
     "answer": "Donkey",
-    "type": "word"
+    "type": "word",
+    "pic": "🫏"
   },
   {
     "question": "Veverica",
     "answer": "Squirrel",
-    "type": "word"
+    "type": "word",
+    "pic": "🐿️"
   },
   {
     "question": "Lama",
     "answer": "Llama",
-    "type": "word"
+    "type": "word",
+    "pic": "🦙"
   },
   {
     "question": "Pajek",
     "answer": "Spider",
-    "type": "word"
+    "type": "word",
+    "pic": "🕷️"
   },
   {
     "question": "Labod",
     "answer": "Swan",
-    "type": "word"
+    "type": "word",
+    "pic": "🦢"
   },
   {
     "question": "Streha",
     "answer": "Roof",
-    "type": "word"
+    "type": "word",
+    "pic": "🏠"
   },
   {
     "question": "Travnik",
@@ -82,7 +91,8 @@
   {
     "question": "Dolgočasen",
     "answer": "Boring",
-    "type": "word"
+    "type": "word",
+    "pic": "🥱"
   },
   {
     "question": "Dajati volno",

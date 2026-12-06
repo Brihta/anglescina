@@ -2,7 +2,8 @@
   {
     "question": "jesen",
     "answer": "autumn",
-    "type": "word"
+    "type": "word",
+    "pic": "🍂"
   },
   {
     "question": "jama / votlina",
@@ -22,17 +23,20 @@
   {
     "question": "oblak",
     "answer": "cloud",
-    "type": "word"
+    "type": "word",
+    "pic": "☁️"
   },
   {
     "question": "oblačen / oblačno",
     "answer": "cloudy",
-    "type": "word"
+    "type": "word",
+    "pic": "☁️"
   },
   {
     "question": "hladen / mrzel",
     "answer": "cold",
-    "type": "word"
+    "type": "word",
+    "pic": "🥶"
   },
   {
     "question": "rosen / orosen",
@@ -67,27 +71,32 @@
   {
     "question": "ogenj / požar",
     "answer": "fire",
-    "type": "word"
+    "type": "word",
+    "pic": "🔥"
   },
   {
     "question": "cvet / cvetlica / roža",
     "answer": "flower",
-    "type": "word"
+    "type": "word",
+    "pic": "🌸"
   },
   {
     "question": "megla",
     "answer": "fog",
-    "type": "word"
+    "type": "word",
+    "pic": "🌫️"
   },
   {
     "question": "meglen",
     "answer": "foggy",
-    "type": "word"
+    "type": "word",
+    "pic": "🌫️"
   },
   {
     "question": "gozd",
     "answer": "forest",
-    "type": "word"
+    "type": "word",
+    "pic": "🌲"
   },
   {
     "question": "ledeno mrzel / prekrit z ivjem",
@@ -97,7 +106,8 @@
   {
     "question": "trava",
     "answer": "grass",
-    "type": "word"
+    "type": "word",
+    "pic": "🌱"
   },
   {
     "question": "seno",
@@ -107,7 +117,8 @@
   {
     "question": "hrib / grič",
     "answer": "hill",
-    "type": "word"
+    "type": "word",
+    "pic": "⛰️"
   },
   {
     "question": "luknja / odprtina",
@@ -117,7 +128,8 @@
   {
     "question": "led",
     "answer": "ice",
-    "type": "word"
+    "type": "word",
+    "pic": "🧊"
   },
   {
     "question": "leden",
@@ -127,12 +139,14 @@
   {
     "question": "listje / listi",
     "answer": "leaves",
-    "type": "word"
+    "type": "word",
+    "pic": "🍂"
   },
   {
     "question": "mesec / luna",
     "answer": "moon",
-    "type": "word"
+    "type": "word",
+    "pic": "🌙"
   },
   {
     "question": "narava",
@@ -142,11 +156,13 @@
   {
     "question": "gnezdo",
     "answer": "nest",
-    "type": "word"
+    "type": "word",
+    "pic": "🪺"
   },
   {
     "question": "ocean",
     "answer": "ocean",
-    "type": "word"
+    "type": "word",
+    "pic": "🌊"
   }
 ]

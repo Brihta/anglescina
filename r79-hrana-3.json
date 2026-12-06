@@ -7,17 +7,20 @@
   {
     "question": "pita",
     "answer": "pie",
-    "type": "word"
+    "type": "word",
+    "pic": "🥧"
   },
   {
     "question": "pica",
     "answer": "pizza",
-    "type": "word"
+    "type": "word",
+    "pic": "🍕"
   },
   {
     "question": "krožnik",
     "answer": "plate",
-    "type": "word"
+    "type": "word",
+    "pic": "🍽️"
   },
   {
     "question": "sliva",
@@ -27,17 +30,20 @@
   {
     "question": "lonec",
     "answer": "pot",
-    "type": "word"
+    "type": "word",
+    "pic": "🍲"
   },
   {
     "question": "krompir",
     "answer": "potato",
-    "type": "word"
+    "type": "word",
+    "pic": "🥔"
   },
   {
     "question": "riž",
     "answer": "rice",
-    "type": "word"
+    "type": "word",
+    "pic": "🍚"
   },
   {
     "question": "zrel",
@@ -47,7 +53,8 @@
   {
     "question": "solata",
     "answer": "salad",
-    "type": "word"
+    "type": "word",
+    "pic": "🥗"
   },
   {
     "question": "salama",
@@ -57,7 +64,8 @@
   {
     "question": "sol",
     "answer": "salt",
-    "type": "word"
+    "type": "word",
+    "pic": "🧂"
   },
   {
     "question": "slan",
@@ -67,7 +75,8 @@
   {
     "question": "sendvič",
     "answer": "sandwich",
-    "type": "word"
+    "type": "word",
+    "pic": "🥪"
   },
   {
     "question": "krožniček",
@@ -77,7 +86,8 @@
   {
     "question": "klobasa",
     "answer": "sausage",
-    "type": "word"
+    "type": "word",
+    "pic": "🌭"
   },
   {
     "question": "začimbe",
@@ -92,7 +102,8 @@
   {
     "question": "juha",
     "answer": "soup",
-    "type": "word"
+    "type": "word",
+    "pic": "🍲"
   },
   {
     "question": "kisel",
@@ -102,7 +113,8 @@
   {
     "question": "špageti",
     "answer": "spaghetti",
-    "type": "word"
+    "type": "word",
+    "pic": "🍝"
   },
   {
     "question": "pekoč / začinjen",
@@ -112,7 +124,8 @@
   {
     "question": "žlica",
     "answer": "spoon",
-    "type": "word"
+    "type": "word",
+    "pic": "🥄"
   },
   {
     "question": "postan / zastarel",
@@ -122,22 +135,26 @@
   {
     "question": "zrezek",
     "answer": "steak",
-    "type": "word"
+    "type": "word",
+    "pic": "🥩"
   },
   {
     "question": "jagoda",
     "answer": "strawberry",
-    "type": "word"
+    "type": "word",
+    "pic": "🍓"
   },
   {
     "question": "sladkor",
     "answer": "sugar",
-    "type": "word"
+    "type": "word",
+    "pic": "🍬"
   },
   {
     "question": "sladkarije",
     "answer": "sweets",
-    "type": "word"
+    "type": "word",
+    "pic": "🍬"
   },
   {
     "question": "okus / okusiti",
@@ -152,12 +169,14 @@
   {
     "question": "čaj",
     "answer": "tea",
-    "type": "word"
+    "type": "word",
+    "pic": "🍵"
   },
   {
     "question": "paradižnik",
     "answer": "tomato",
-    "type": "word"
+    "type": "word",
+    "pic": "🍅"
   },
   {
     "question": "nekuhan",
@@ -167,7 +186,8 @@
   {
     "question": "zelenjava",
     "answer": "vegetables",
-    "type": "word"
+    "type": "word",
+    "pic": "🥦"
   },
   {
     "question": "vegetarijanec",
@@ -177,11 +197,13 @@
   {
     "question": "jogurt",
     "answer": "yoghurt",
-    "type": "word"
+    "type": "word",
+    "pic": "🥣"
   },
   {
     "question": "bučke",
     "answer": "zucchini",
-    "type": "word"
+    "type": "word",
+    "pic": "🥒"
   }
 ]

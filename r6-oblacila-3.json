@@ -7,22 +7,26 @@
   {
     "question": "copati",
     "answer": "slippers",
-    "type": "word"
+    "type": "word",
+    "pic": "🥿"
   },
   {
     "question": "športni copati / superge",
     "answer": "sneakers",
-    "type": "word"
+    "type": "word",
+    "pic": "👟"
   },
   {
     "question": "nogavice",
     "answer": "socks",
-    "type": "word"
+    "type": "word",
+    "pic": "🧦"
   },
   {
     "question": "športna torba",
     "answer": "sports bag",
-    "type": "phrase"
+    "type": "phrase",
+    "pic": "👜"
   },
   {
     "question": "športna oprema",
@@ -37,7 +41,8 @@
   {
     "question": "sončna očala",
     "answer": "sunglasses",
-    "type": "word"
+    "type": "word",
+    "pic": "🕶️"
   },
   {
     "question": "naramnice (za hlače)",
@@ -57,22 +62,26 @@
   {
     "question": "kopalke",
     "answer": "swimsuit",
-    "type": "word"
+    "type": "word",
+    "pic": "🩱"
   },
   {
     "question": "majica s kratkimi rokavi",
     "answer": "T-shirt",
-    "type": "word"
+    "type": "word",
+    "pic": "👕"
   },
   {
     "question": "športni čevlji / športni copati",
     "answer": "tennis shoes",
-    "type": "phrase"
+    "type": "phrase",
+    "pic": "👟"
   },
   {
     "question": "kravata",
     "answer": "tie",
-    "type": "word"
+    "type": "word",
+    "pic": "👔"
   },
   {
     "question": "hlačne nogavice",
@@ -87,7 +96,8 @@
   {
     "question": "športni copati / superge / športni čevlji",
     "answer": "trainers",
-    "type": "word"
+    "type": "word",
+    "pic": "👟"
   },
   {
     "question": "ženska obleka s hlačami",
@@ -97,7 +107,8 @@
   {
     "question": "hlače",
     "answer": "trousers",
-    "type": "word"
+    "type": "word",
+    "pic": "👖"
   },
   {
     "question": "spodnje hlače",
@@ -107,7 +118,8 @@
   {
     "question": "uniforma",
     "answer": "uniform",
-    "type": "word"
+    "type": "word",
+    "pic": "🥼"
   },
   {
     "question": "oblačila za oba spola",
@@ -127,7 +139,8 @@
   {
     "question": "denarnica",
     "answer": "wallet",
-    "type": "word"
+    "type": "word",
+    "pic": "👛"
   },
   {
     "question": "gledati / ročna ura",

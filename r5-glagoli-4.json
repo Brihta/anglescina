@@ -157,12 +157,14 @@
   {
     "question": "mahati / pomahati",
     "answer": "wave",
-    "type": "word"
+    "type": "word",
+    "pic": "👋"
   },
   {
     "question": "žvižgati",
     "answer": "whistle",
-    "type": "word"
+    "type": "word",
+    "pic": "📣"
   },
   {
     "question": "migati",

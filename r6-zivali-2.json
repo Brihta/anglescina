@@ -17,7 +17,8 @@
   {
     "question": "riba / ribe",
     "answer": "fish",
-    "type": "word"
+    "type": "word",
+    "pic": "🐟"
   },
   {
     "question": "akvarij (okrogel)",
@@ -47,12 +48,14 @@
   {
     "question": "lisica",
     "answer": "fox",
-    "type": "word"
+    "type": "word",
+    "pic": "🦊"
   },
   {
     "question": "gosi",
     "answer": "geese",
-    "type": "word"
+    "type": "word",
+    "pic": "🪿"
   },
   {
     "question": "škrge",
@@ -62,42 +65,50 @@
   {
     "question": "žirafa",
     "answer": "giraffe",
-    "type": "word"
+    "type": "word",
+    "pic": "🦒"
   },
   {
     "question": "koza",
     "answer": "goat",
-    "type": "word"
+    "type": "word",
+    "pic": "🐐"
   },
   {
     "question": "zlata ribica",
     "answer": "goldfish",
-    "type": "word"
+    "type": "word",
+    "pic": "🐠"
   },
   {
     "question": "gos",
     "answer": "goose",
-    "type": "word"
+    "type": "word",
+    "pic": "🪿"
   },
   {
     "question": "gorila",
     "answer": "gorilla",
-    "type": "word"
+    "type": "word",
+    "pic": "🦍"
   },
   {
     "question": "morski prašiček",
     "answer": "guinea pig",
-    "type": "phrase"
+    "type": "phrase",
+    "pic": "🐹"
   },
   {
     "question": "hrček",
     "answer": "hamster",
-    "type": "word"
+    "type": "word",
+    "pic": "🐹"
   },
   {
     "question": "povodni konj",
     "answer": "hippopotamus",
-    "type": "word"
+    "type": "word",
+    "pic": "🦛"
   },
   {
     "question": "panj",
@@ -122,7 +133,8 @@
   {
     "question": "konj",
     "answer": "horse",
-    "type": "word"
+    "type": "word",
+    "pic": "🐎"
   },
   {
     "question": "grba",
@@ -132,17 +144,20 @@
   {
     "question": "žuželka",
     "answer": "insect",
-    "type": "word"
+    "type": "word",
+    "pic": "🐞"
   },
   {
     "question": "meduza",
     "answer": "jellyfish",
-    "type": "word"
+    "type": "word",
+    "pic": "🪼"
   },
   {
     "question": "kenguru",
     "answer": "kangaroo",
-    "type": "word"
+    "type": "word",
+    "pic": "🦘"
   },
   {
     "question": "pasja uta",
@@ -152,11 +167,13 @@
   {
     "question": "koala",
     "answer": "koala",
-    "type": "word"
+    "type": "word",
+    "pic": "🐨"
   },
   {
     "question": "lev",
     "answer": "lion",
-    "type": "word"
+    "type": "word",
+    "pic": "🦁"
   }
 ]
